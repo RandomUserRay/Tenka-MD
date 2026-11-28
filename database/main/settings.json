@@ -49,6 +49,11 @@
     {
       "cmd": "unknown",
       "err": "db.getAllUsers is not a function",
+      "at": 1795902485706
+    },
+    {
+      "cmd": "unknown",
+      "err": "db.getAllUsers is not a function",
       "at": 1795883362903
     },
     {
@@ -290,11 +295,6 @@
       "cmd": "unknown",
       "err": "sock.sendPreview is not a function",
       "at": 1793444800385
-    },
-    {
-      "cmd": "unknown",
-      "err": "sock.sendPreview is not a function",
-      "at": 1793444778294
     }
   ],
   "jpmBlacklist": [],
