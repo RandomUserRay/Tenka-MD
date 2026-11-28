@@ -35966,7 +35966,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1086102,
+    "exp": 1086117,
     "level": 1,
     "koin": 5888550,
     "unlockedFeatures": [],
@@ -35975,7 +35975,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-28T22:02:13.605Z",
+    "lastSeen": "2026-11-28T22:02:23.178Z",
     "cooldowns": {
       "toimg": 1784896295473,
       "tovideo": 1783750078239,
@@ -36229,7 +36229,8 @@
       "autosticker": 1795787186107,
       "rulesgrup": 1795787231219,
       "ar": 1795787541765,
-      "antiremove": 1795868365705
+      "antiremove": 1795868365705,
+      "listowner": 1795903343263
     },
     "clanId": null,
     "isRegistered": false,
@@ -144007,7 +144008,7 @@
   "628988955311": {
     "jid": "628988955311",
     "rpg": {},
-    "exp": 8700,
+    "exp": 8715,
     "energi": 99999,
     "name": "terakomari🩸",
     "lastSeen": "2026-11-27T07:51:59.467Z",
