@@ -72076,10 +72076,10 @@
     "jid": "6287811930699",
     "name": "SONy",
     "number": "6287811930699",
-    "energi": 99996,
+    "energi": 99995,
     "isPremium": false,
     "isBanned": false,
-    "exp": 74371,
+    "exp": 74386,
     "level": 1,
     "koin": 18768,
     "unlockedFeatures": [],
@@ -72088,7 +72088,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-28T18:21:36.896Z",
+    "lastSeen": "2026-11-28T18:22:09.722Z",
     "cooldowns": {
       "allmenu": 1785158983555,
       "carbon": 1784895972889,
@@ -72155,7 +72155,8 @@
       "ai": 1790779136102,
       "caudiosticker": 1795603457433,
       "film": 1795890077151,
-      "filmget": 1795890096948
+      "filmget": 1795890096948,
+      "mcpedl": 1795890129788
     },
     "clanId": null,
     "isRegistered": false,
