@@ -149748,13 +149748,14 @@
   "6283826245234": {
     "jid": "6283826245234",
     "rpg": {},
-    "exp": 45,
+    "exp": 60,
     "name": "cy",
-    "lastSeen": "2026-11-28T17:50:37.312Z",
+    "lastSeen": "2026-11-28T17:51:55.251Z",
     "cooldowns": {
-      "caudiostiker": 1795888242046
+      "caudiostiker": 1795888242046,
+      "qc": 1795888315314
     },
-    "energi": 15,
+    "energi": 14,
     "lastActiveDate": "29/11/2026",
     "activeDays": 1
   },
