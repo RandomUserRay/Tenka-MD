@@ -149082,7 +149082,7 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 30975,
+    "exp": 30990,
     "cooldowns": {
       "s": 1795828868270,
       "bratimg": 1795945526218,
@@ -150577,7 +150577,11 @@
     "registeredAt": 1795947562886,
     "name": "Zrilzz",
     "lastSeen": "2026-11-29T10:19:22.885Z",
-    "cooldowns": {}
+    "cooldowns": {
+      "profil": 1795947565598
+    },
+    "lastActiveDate": "29/11/2026",
+    "activeDays": 1
   },
   "6283194058051": {
     "jid": "6283194058051",
