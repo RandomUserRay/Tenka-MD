@@ -150179,9 +150179,9 @@
       "mana": 135,
       "stamina": 135
     },
-    "exp": 76509,
+    "exp": 76539,
     "name": "~ekal",
-    "lastSeen": "2026-11-29T14:32:04.194Z",
+    "lastSeen": "2026-11-29T14:32:30.642Z",
     "cooldowns": {
       "hapus": 1795902516218,
       "kick": 1795902609620,
@@ -150205,13 +150205,18 @@
       "bratanime": 1795962367981,
       "game": 1795962407540,
       "tebakbendera": 1795962523771,
-      "cekpacar": 1795962725340
+      "cekpacar": 1795962725340,
+      "tembak": 1795962751503
     },
     "lastActiveDate": "29/11/2026",
     "activeDays": 1,
-    "energi": 204,
+    "energi": 203,
     "koin": 40866,
-    "registeredAt": 1795962273367
+    "registeredAt": 1795962273367,
+    "fun": {
+      "tembakTarget": "6285651337082@s.whatsapp.net",
+      "tembakCount": 1
+    }
   },
   "6282361895905": {
     "jid": "6282361895905",
@@ -150351,7 +150356,8 @@
       "pin": 1795944744950
     },
     "lastActiveDate": "29/11/2026",
-    "activeDays": 1
+    "activeDays": 1,
+    "fun": {}
   },
   "6281386661990": {
     "jid": "6281386661990",
@@ -150813,7 +150819,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 26847,
+    "exp": 26862,
     "name": "Jeje🕸️🕸️🕷️",
     "lastSeen": "2026-11-29T14:32:15.909Z",
     "cooldowns": {
