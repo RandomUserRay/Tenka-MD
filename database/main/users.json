@@ -148943,22 +148943,22 @@
   "6287793046240": {
     "jid": "6287793046240",
     "rpg": {
-      "level": 3,
-      "maxHealth": 120,
-      "maxMana": 110,
-      "maxStamina": 110,
-      "health": 120,
-      "mana": 110,
-      "stamina": 110
+      "level": 4,
+      "maxHealth": 130,
+      "maxMana": 115,
+      "maxStamina": 115,
+      "health": 130,
+      "mana": 115,
+      "stamina": 115
     },
-    "exp": 28726,
+    "exp": 31014,
     "name": "Yoga",
-    "lastSeen": "2026-11-29T09:05:41.541Z",
+    "lastSeen": "2026-11-29T09:07:08.057Z",
     "cooldowns": {
       "ytmp4": 1795877433405,
       "unmute": 1795934465981,
       "daily": 1795878779509,
-      "tebakkata": 1795943142344,
+      "tebakkata": 1795943228329,
       "tekateki": 1795934525641,
       "transfer": 1795882861133,
       "warn": 1795934406418,
@@ -148971,10 +148971,10 @@
       "tebakhewan": 1795934708363,
       "tebakbendera": 1795943102501
     },
-    "energi": 100022,
+    "energi": 100030,
     "lastActiveDate": "29/11/2026",
     "activeDays": 2,
-    "koin": 16097
+    "koin": 16659
   },
   "628568780781": {
     "name": "Savage  Loveee",
@@ -149058,7 +149058,7 @@
     "lastSeen": "2026-11-29T08:42:17.457Z",
     "jid": "62895326396053",
     "rpg": {},
-    "exp": 7262,
+    "exp": 7277,
     "cooldowns": {
       "s": 1795828868270,
       "bratimg": 1795835521002,
@@ -150266,13 +150266,13 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 22683,
+    "exp": 22728,
     "energi": 86,
     "koin": 12184,
     "name": ".",
-    "lastSeen": "2026-11-29T09:06:50.618Z",
+    "lastSeen": "2026-11-29T09:07:20.293Z",
     "cooldowns": {
-      "tebakkata": 1795943210962
+      "tebakkata": 1795943240577
     },
     "lastActiveDate": "29/11/2026",
     "activeDays": 1
