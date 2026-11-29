@@ -101901,7 +101901,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 7380,
+    "exp": 7395,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -147342,7 +147342,11 @@
     "energi": 999999,
     "name": "𝚉~",
     "lastSeen": "2026-11-29T01:33:50.205Z",
-    "cooldowns": {}
+    "cooldowns": {
+      "femboy": 1795916032414
+    },
+    "lastActiveDate": "29/11/2026",
+    "activeDays": 1
   },
   "6285743769562": {
     "jid": "6285743769562",
@@ -149857,7 +149861,7 @@
   "6281229462443": {
     "jid": "6281229462443",
     "rpg": {},
-    "exp": 435,
+    "exp": 450,
     "name": "AIMAN 🗿👍",
     "lastSeen": "2026-11-29T01:26:55.642Z",
     "energi": 999999,
