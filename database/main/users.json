@@ -29235,7 +29235,7 @@
     "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 299471,
+    "exp": 299486,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -29246,7 +29246,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-29T01:02:43.256Z",
+    "lastSeen": "2026-11-29T01:03:25.717Z",
     "cooldowns": {
       "menu": 1788620000470,
       "allmenu": 1786790208296,
@@ -149505,18 +149505,19 @@
   "6281373334023": {
     "jid": "6281373334023",
     "rpg": {},
-    "exp": 810,
+    "exp": 825,
     "name": "Kids Udah Punya Pacar",
-    "lastSeen": "2026-11-29T00:36:30.642Z",
+    "lastSeen": "2026-11-29T01:03:23.973Z",
     "cooldowns": {
       "brat": 1795881717177,
       "bratimg": 1795910661257,
       "bratvid": 1795912593893,
       "bratvid2": 1795912501138,
       "p": 1795881584202,
-      "s": 1795910873303
+      "s": 1795910873303,
+      "tt": 1795914206934
     },
-    "energi": 99992,
+    "energi": 99990,
     "lastActiveDate": "29/11/2026",
     "activeDays": 2
   },
