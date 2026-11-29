@@ -151061,14 +151061,15 @@
   },
   "6285764955868": {
     "name": "c",
-    "lastSeen": "2026-11-29T16:20:34.151Z",
+    "lastSeen": "2026-11-29T16:20:54.898Z",
     "jid": "6285764955868",
     "rpg": {},
-    "exp": 30,
+    "exp": 45,
     "cooldowns": {
       "menu": 1795969233494
     },
     "lastActiveDate": "29/11/2026",
-    "activeDays": 1
+    "activeDays": 1,
+    "energi": 23
   }
 }
