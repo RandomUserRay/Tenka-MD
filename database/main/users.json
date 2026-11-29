@@ -3022,7 +3022,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 6540,
+    "exp": 6555,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -149598,18 +149598,19 @@
   "6285864808102": {
     "jid": "6285864808102",
     "rpg": {},
-    "exp": 3365,
-    "energi": 999998,
+    "exp": 3380,
+    "energi": 999999,
     "koin": 578,
     "name": "Alvaro 999",
-    "lastSeen": "2026-11-29T07:30:56.399Z",
+    "lastSeen": "2026-11-29T07:32:18.290Z",
     "cooldowns": {
       "afk": 1795933264207,
       "pin": 1795932515798,
       "s": 1795932759941,
       "play": 1795932838892,
       "asahotak": 1795937298641,
-      "tembak": 1795937456737
+      "tembak": 1795937456737,
+      "cerai": 1795937538670
     },
     "lastActiveDate": "29/11/2026",
     "activeDays": 1,
