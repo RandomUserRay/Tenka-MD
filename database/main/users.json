@@ -148867,14 +148867,14 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 16756,
+    "exp": 16771,
     "name": "Yoga",
-    "lastSeen": "2026-11-29T04:48:50.300Z",
+    "lastSeen": "2026-11-29T04:49:13.071Z",
     "cooldowns": {
       "ytmp4": 1795877433405,
       "unmute": 1795877536130,
       "daily": 1795878779509,
-      "tebakkata": 1795883157437,
+      "tebakkata": 1795927753652,
       "tekateki": 1795883009736,
       "transfer": 1795882861133,
       "warn": 1795927730403
@@ -148891,7 +148891,7 @@
     "rpg": {},
     "exp": 90,
     "cooldowns": {
-      "saudio": 1795927697329
+      "saudio": 1795927744780
     },
     "energi": 99969,
     "lastActiveDate": "29/11/2026",
@@ -150129,11 +150129,15 @@
     "exp": 90,
     "name": "¡rfan ahli cuaca",
     "lastSeen": "2026-11-29T04:49:04.122Z",
-    "cooldowns": {}
+    "cooldowns": {
+      "afk": 1795927746250
+    },
+    "lastActiveDate": "29/11/2026",
+    "activeDays": 1
   },
   "6283114739816": {
     "jid": "6283114739816",
     "rpg": {},
-    "exp": 60
+    "exp": 105
   }
 }
