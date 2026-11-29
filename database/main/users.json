@@ -35979,7 +35979,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1088862,
+    "exp": 1088892,
     "level": 1,
     "koin": 5888550,
     "unlockedFeatures": [],
@@ -123058,7 +123058,7 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 39195,
+    "exp": 39210,
     "energi": 999999,
     "name": "Noah",
     "lastSeen": "2026-11-29T07:01:24.820Z",
@@ -142125,10 +142125,10 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 27892,
+    "exp": 27967,
     "energi": 999999,
     "name": "Finzz Str",
-    "lastSeen": "2026-11-29T06:58:45.590Z",
+    "lastSeen": "2026-11-29T07:04:13.678Z",
     "cooldowns": {
       "topchat": 1794064007423,
       "goblok": 1794066799223,
@@ -142161,13 +142161,14 @@
       "ceklevel": 1795933828862,
       "tolak": 1795935166920,
       "play": 1795935389246,
-      "terima": 1795935219057
+      "terima": 1795935848003,
+      "putus": 1795935853814
     },
     "lastActiveDate": "29/11/2026",
     "activeDays": 12,
     "fun": {
       "tembakCount": 2,
-      "jadiPacar": 1795935259575,
+      "jadiPacar": 1795935847841,
       "terimaCount": 1
     },
     "koin": 1607
@@ -143325,9 +143326,9 @@
       "mana": 130,
       "stamina": 130
     },
-    "exp": 63411,
+    "exp": 63426,
     "name": "ejaa",
-    "lastSeen": "2026-11-29T06:55:39.304Z",
+    "lastSeen": "2026-11-29T07:03:45.208Z",
     "energi": 999998,
     "cooldowns": {
       "cekhoki": 1794067206867,
@@ -143340,7 +143341,7 @@
       "tebaknegara": 1794714075398,
       "cekganteng": 1794714003352,
       "tolak": 1794714170372,
-      "tembak": 1795935213779,
+      "tembak": 1795935825553,
       "catur": 1794714256494,
       "topchat": 1795931422530,
       "asah": 1794828522926,
@@ -143360,9 +143361,10 @@
     "activeDays": 6,
     "koin": 26109,
     "fun": {
-      "tembakCount": 3,
+      "tembakCount": 4,
       "ditolakCount": 2,
-      "jadiPacar": 1795935259575
+      "jadiPacar": 1795935847841,
+      "terimaCount": 1
     },
     "inventory": {}
   },
