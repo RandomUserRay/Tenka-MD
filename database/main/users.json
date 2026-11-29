@@ -54599,7 +54599,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 10455,
+    "exp": 10500,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -54608,7 +54608,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-29T07:15:08.332Z",
+    "lastSeen": "2026-11-29T07:15:25.523Z",
     "cooldowns": {
       "demote": 1795936508824,
       "kick": 1795936149320,
@@ -54616,7 +54616,8 @@
       "terima": 1794462952774,
       "menu": 1794462110511,
       "putus": 1794462365579,
-      "tolak": 1794463074082
+      "tolak": 1794463074082,
+      "promote": 1795936526115
     },
     "clanId": null,
     "isRegistered": false,
@@ -130101,10 +130102,10 @@
   "60173850654": {
     "jid": "60173850654",
     "rpg": {},
-    "exp": 7635,
+    "exp": 7650,
     "energi": 999999,
     "name": "𝑟𝑖𝑙𝑙 | 𝒛𝒚𝒐",
-    "lastSeen": "2026-11-29T07:14:09.772Z",
+    "lastSeen": "2026-11-29T07:15:38.649Z",
     "cooldowns": {
       "antitoxic": 1791712219702,
       "admin": 1794064070951,
@@ -130115,7 +130116,7 @@
       "gc": 1794114179384,
       "close": 1795429698359,
       "del": 1794129209995,
-      "demote": 1795936428684,
+      "demote": 1795936539157,
       "smeme": 1794129642004,
       "warn": 1794130268879,
       "promote": 1794152015434,
@@ -142125,7 +142126,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 28447,
+    "exp": 28462,
     "energi": 999999,
     "name": "Finzz Str",
     "lastSeen": "2026-11-29T07:08:35.250Z",
@@ -143326,7 +143327,7 @@
       "mana": 130,
       "stamina": 130
     },
-    "exp": 63756,
+    "exp": 63771,
     "name": "ejaa",
     "lastSeen": "2026-11-29T07:06:45.875Z",
     "energi": 999999,
@@ -143940,7 +143941,7 @@
       "mana": 150,
       "stamina": 150
     },
-    "exp": 108654,
+    "exp": 108669,
     "name": "ilan",
     "lastSeen": "2026-11-29T07:14:56.933Z",
     "energi": 999999,
@@ -149592,7 +149593,7 @@
   "6285864808102": {
     "jid": "6285864808102",
     "rpg": {},
-    "exp": 3050,
+    "exp": 3065,
     "energi": 999999,
     "koin": 578,
     "name": "Alvaro 999",
