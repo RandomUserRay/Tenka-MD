@@ -99807,7 +99807,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 59520,
+    "exp": 59550,
     "level": 1,
     "koin": 1000000,
     "saldo": 0,
@@ -99817,11 +99817,11 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-29T01:46:43.920Z",
+    "lastSeen": "2026-11-29T01:47:08.445Z",
     "cooldowns": {
       "play": 1795280158555,
-      "menu": 1794353524121,
-      "menucat": 1793483061389,
+      "menu": 1795916821533,
+      "menucat": 1795916828916,
       "cekfemboy": 1795588773134,
       "femboy": 1795916805625,
       "s": 1795266364715,
@@ -123041,10 +123041,10 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 37395,
+    "exp": 37410,
     "energi": 999999,
     "name": "Noah",
-    "lastSeen": "2026-11-29T01:46:17.857Z",
+    "lastSeen": "2026-11-29T01:46:49.232Z",
     "cooldowns": {
       "femboy": 1795916558485,
       "s": 1795242058628,
@@ -123052,7 +123052,7 @@
       "cekmesum": 1793388210554,
       "play": 1795273863099,
       "smeme": 1793425061108,
-      "cekganteng": 1795834343486,
+      "cekganteng": 1795916809377,
       "top": 1795761258770,
       "cekimut": 1795915509640,
       "mutegc": 1793721193619,
@@ -147341,7 +147341,7 @@
   "128234888892638": {
     "jid": "128234888892638",
     "rpg": {},
-    "exp": 645,
+    "exp": 660,
     "energi": 999999,
     "name": "𝚉~",
     "lastSeen": "2026-11-29T01:33:50.205Z",
@@ -148356,7 +148356,7 @@
     "lastSeen": "2026-11-27T11:10:01.808Z",
     "jid": "6285284835843",
     "rpg": {},
-    "exp": 90,
+    "exp": 105,
     "energi": 99999,
     "cooldowns": {
       "menu": 1795777707565,
@@ -149868,13 +149868,14 @@
   "6281229462443": {
     "jid": "6281229462443",
     "rpg": {},
-    "exp": 870,
+    "exp": 900,
     "name": "AIMAN 🗿👍",
-    "lastSeen": "2026-11-29T01:43:07.787Z",
+    "lastSeen": "2026-11-29T01:46:54.092Z",
     "energi": 999999,
     "cooldowns": {
       "femboy": 1795915619168,
-      "cektsundere": 1795916589040
+      "cektsundere": 1795916589040,
+      "cekyandere": 1795916814631
     },
     "lastActiveDate": "29/11/2026",
     "activeDays": 1
