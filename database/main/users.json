@@ -150415,8 +150415,12 @@
     "jid": "6282154636241",
     "rpg": {},
     "exp": 30,
-    "cooldowns": {},
-    "energi": 23
+    "cooldowns": {
+      "pin": 1795944604628
+    },
+    "energi": 23,
+    "lastActiveDate": "29/11/2026",
+    "activeDays": 1
   },
   "6285168864979": {
     "name": "Reza💢⭐",
