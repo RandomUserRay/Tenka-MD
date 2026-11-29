@@ -1,6 +1,6 @@
 {
   "commandErrors": 718,
-  "commandsExecuted": 149969,
+  "commandsExecuted": 149971,
   "command_totalchat": 29,
   "command_menu": 2915,
   "command_fb": 22,
@@ -1182,7 +1182,7 @@
   "command_tobikini": 4,
   "command_listmutemember": 2,
   "command_hdvideo": 4,
-  "command_tebakanime": 257,
+  "command_tebakanime": 258,
   "command_bisakah": 1,
   "command_ffstalk": 14,
   "command_bratgif": 2,
@@ -1514,5 +1514,6 @@
   "command_hneko": 1,
   "command_kobo-ai": 2,
   "command_mcpe": 1,
-  "command_wikipedia": 5
+  "command_wikipedia": 5,
+  "command_pout": 1
 }
