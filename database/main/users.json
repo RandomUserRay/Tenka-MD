@@ -27181,7 +27181,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 186861,
+    "exp": 186876,
     "level": 1,
     "koin": 1302993,
     "unlockedFeatures": [],
@@ -150916,5 +150916,14 @@
     "jid": "6285373780416",
     "rpg": {},
     "exp": 15
+  },
+  "6283188425251": {
+    "name": "Yung",
+    "lastSeen": "2026-11-29T13:42:47.446Z",
+    "jid": "6283188425251",
+    "rpg": {},
+    "exp": 15,
+    "cooldowns": {},
+    "energi": 24
   }
 }
