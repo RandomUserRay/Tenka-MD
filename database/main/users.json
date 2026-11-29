@@ -1607,7 +1607,7 @@
     "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 330881,
+    "exp": 330896,
     "level": 1,
     "koin": 44507,
     "unlockedFeatures": [],
@@ -149080,7 +149080,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 25094,
+    "exp": 25109,
     "cooldowns": {
       "s": 1795828868270,
       "bratimg": 1795945526218,
@@ -150065,15 +150065,15 @@
   "6282353608612": {
     "jid": "6282353608612",
     "rpg": {
-      "level": 2,
-      "maxHealth": 110,
-      "maxMana": 105,
-      "maxStamina": 105,
-      "health": 110,
-      "mana": 105,
-      "stamina": 105
+      "level": 3,
+      "maxHealth": 120,
+      "maxMana": 110,
+      "maxStamina": 110,
+      "health": 120,
+      "mana": 110,
+      "stamina": 110
     },
-    "exp": 19516,
+    "exp": 21231,
     "name": "~ekal",
     "lastSeen": "2026-11-29T10:15:35.786Z",
     "cooldowns": {
@@ -150095,8 +150095,8 @@
     },
     "lastActiveDate": "29/11/2026",
     "activeDays": 1,
-    "energi": 67,
-    "koin": 13105
+    "energi": 71,
+    "koin": 13668
   },
   "6282361895905": {
     "jid": "6282361895905",
