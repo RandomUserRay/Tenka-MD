@@ -148882,7 +148882,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 19631,
+    "exp": 19646,
     "name": "Yoga",
     "lastSeen": "2026-11-29T06:08:50.279Z",
     "cooldowns": {
@@ -150245,7 +150245,8 @@
     "name": "abcd",
     "lastSeen": "2026-11-29T06:13:43.847Z",
     "cooldowns": {
-      "toimg": 1795932821115
+      "toimg": 1795932821115,
+      "menu": 1795932830047
     },
     "energi": 22,
     "lastActiveDate": "29/11/2026",
