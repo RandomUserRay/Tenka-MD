@@ -150179,7 +150179,7 @@
       "mana": 135,
       "stamina": 135
     },
-    "exp": 76374,
+    "exp": 76389,
     "name": "~ekal",
     "lastSeen": "2026-11-29T14:27:04.343Z",
     "cooldowns": {
@@ -150982,7 +150982,7 @@
   },
   "6281346304055": {
     "name": "Mastercommand",
-    "lastSeen": "2026-11-29T14:27:31.543Z",
+    "lastSeen": "2026-11-29T14:27:39.314Z",
     "jid": "6281346304055",
     "rpg": {
       "level": 2,
@@ -150993,15 +150993,16 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 15730,
+    "exp": 15745,
     "cooldowns": {
-      "menu": 1795962270421,
+      "menu": 1795962466137,
       "menucat": 1795962305755,
       "cekkhodam": 1795961320357,
       "tebakanime": 1795960912980,
       "tebakkimia": 1795961123081,
       "cekfemboy": 1795961406530,
-      "bratanime": 1795962379660
+      "bratanime": 1795962379660,
+      "allmenu": 1795962462579
     },
     "lastActiveDate": "29/11/2026",
     "activeDays": 1,
