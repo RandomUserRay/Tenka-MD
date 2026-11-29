@@ -48,6 +48,11 @@
   "errorLog": [
     {
       "cmd": "unknown",
+      "err": "db.getAllUsers is not a function",
+      "at": 1795989420282
+    },
+    {
+      "cmd": "unknown",
       "err": "AIRich is not a constructor",
       "at": 1795962830453
     },
@@ -290,11 +295,6 @@
       "cmd": "unknown",
       "err": "sock.sendPreview is not a function",
       "at": 1793469001768
-    },
-    {
-      "cmd": "unknown",
-      "err": "sock.sendPreview is not a function",
-      "at": 1793468992080
     }
   ],
   "jpmBlacklist": [],
