@@ -150171,15 +150171,15 @@
   "6282353608612": {
     "jid": "6282353608612",
     "rpg": {
-      "level": 8,
-      "maxHealth": 170,
-      "maxMana": 135,
-      "maxStamina": 135,
-      "health": 170,
-      "mana": 135,
-      "stamina": 135
+      "level": 9,
+      "maxHealth": 180,
+      "maxMana": 140,
+      "maxStamina": 140,
+      "health": 180,
+      "mana": 140,
+      "stamina": 140
     },
-    "exp": 78864,
+    "exp": 80665,
     "name": "~ekal",
     "lastSeen": "2026-11-29T14:43:00.642Z",
     "cooldowns": {
@@ -150215,8 +150215,8 @@
     },
     "lastActiveDate": "29/11/2026",
     "activeDays": 1,
-    "energi": 210,
-    "koin": 42855,
+    "energi": 217,
+    "koin": 44585,
     "registeredAt": 1795962273367,
     "fun": {
       "tembakTarget": "6285651337082@s.whatsapp.net",
