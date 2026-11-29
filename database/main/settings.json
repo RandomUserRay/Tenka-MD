@@ -48,6 +48,11 @@
   "errorLog": [
     {
       "cmd": "unknown",
+      "err": "AIRich is not a constructor",
+      "at": 1795946860581
+    },
+    {
+      "cmd": "unknown",
       "err": "fetch failed",
       "at": 1795932899774
     },
@@ -290,11 +295,6 @@
       "cmd": "unknown",
       "err": "sock.sendPreview is not a function",
       "at": 1793467097482
-    },
-    {
-      "cmd": "unknown",
-      "err": "sock.sendPreview is not a function",
-      "at": 1793453903468
     }
   ],
   "jpmBlacklist": [],
