@@ -27177,7 +27177,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 186156,
+    "exp": 186186,
     "level": 1,
     "koin": 1302993,
     "unlockedFeatures": [],
@@ -27186,7 +27186,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-29T12:59:33.189Z",
+    "lastSeen": "2026-11-29T12:59:45.309Z",
     "cooldowns": {
       "afk": 1789121430469,
       "play": 1791552202634,
@@ -27198,7 +27198,7 @@
       "bratimg": 1790165011861,
       "sticker": 1783167183924,
       "s": 1795074181944,
-      "d": 1795957173448,
+      "d": 1795957185399,
       "cekhoki": 1783269818738,
       "menu": 1790150372108,
       "tebaknegara": 1785228313783,
@@ -51127,7 +51127,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 21720,
+    "exp": 21735,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -51192,7 +51192,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 169842,
+    "exp": 169857,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -127909,10 +127909,15 @@
   "6285188774905": {
     "jid": "6285188774905",
     "rpg": {},
-    "exp": 690,
+    "exp": 720,
     "energi": 99999,
     "name": "Noella💢💥",
-    "lastSeen": "2026-11-29T12:57:52.583Z"
+    "lastSeen": "2026-11-29T13:00:02.669Z",
+    "cooldowns": {
+      "d": 1795957202910
+    },
+    "lastActiveDate": "29/11/2026",
+    "activeDays": 1
   },
   "6285231478059": {
     "jid": "6285231478059",
@@ -150833,6 +150838,6 @@
   "6285836221085": {
     "jid": "6285836221085",
     "rpg": {},
-    "exp": 75
+    "exp": 90
   }
 }
