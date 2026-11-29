@@ -150240,17 +150240,17 @@
   },
   "628813318443": {
     "name": "Payuk's",
-    "lastSeen": "2026-11-29T06:27:52.335Z",
+    "lastSeen": "2026-11-29T06:28:24.599Z",
     "jid": "628813318443",
     "rpg": {},
-    "exp": 2526,
+    "exp": 2541,
     "cooldowns": {
       "daily": 1795931953742,
-      "cekkhodam": 1795933672338
+      "cekkhodam": 1795933704605
     },
     "lastActiveDate": "29/11/2026",
     "activeDays": 1,
-    "energi": 21
+    "energi": 20
   },
   "6285220336923": {
     "name": "fawaz",
@@ -150283,9 +150283,14 @@
   },
   "6282154636241": {
     "name": "Rafid",
-    "lastSeen": "2026-11-29T06:27:54.405Z",
+    "lastSeen": "2026-11-29T06:28:28.575Z",
     "jid": "6282154636241",
     "rpg": {},
-    "exp": 15
+    "exp": 30,
+    "cooldowns": {
+      "menu": 1795933710779
+    },
+    "lastActiveDate": "29/11/2026",
+    "activeDays": 1
   }
 }
