@@ -29252,7 +29252,7 @@
     "energi": 99978,
     "isPremium": false,
     "isBanned": false,
-    "exp": 300296,
+    "exp": 300311,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -149792,7 +149792,7 @@
   "6281373334023": {
     "jid": "6281373334023",
     "rpg": {},
-    "exp": 2310,
+    "exp": 2325,
     "name": "Kids Udah Punya Pacar",
     "lastSeen": "2026-11-29T13:18:29.380Z",
     "cooldowns": {
@@ -150873,5 +150873,10 @@
     "jid": "6282287087493",
     "rpg": {},
     "exp": 30
+  },
+  "6287777311312": {
+    "jid": "6287777311312",
+    "rpg": {},
+    "exp": 15
   }
 }
