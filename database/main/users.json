@@ -148951,7 +148951,7 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 31104,
+    "exp": 31119,
     "name": "Yoga",
     "lastSeen": "2026-11-29T09:08:14.639Z",
     "cooldowns": {
@@ -149057,8 +149057,16 @@
     "name": "《~[AFIF▪︎KHALAF▪︎FAITH]~》",
     "lastSeen": "2026-11-29T08:42:17.457Z",
     "jid": "62895326396053",
-    "rpg": {},
-    "exp": 8881,
+    "rpg": {
+      "level": 2,
+      "maxHealth": 110,
+      "maxMana": 105,
+      "maxStamina": 105,
+      "health": 110,
+      "mana": 105,
+      "stamina": 105
+    },
+    "exp": 10823,
     "cooldowns": {
       "s": 1795828868270,
       "bratimg": 1795835521002,
@@ -149068,10 +149076,10 @@
       "mario": 1795940683312,
       "tebakbendera": 1795941738715
     },
-    "energi": 100020,
+    "energi": 100023,
     "lastActiveDate": "29/11/2026",
     "activeDays": 2,
-    "koin": 3882
+    "koin": 5769
   },
   "6288901948128": {
     "jid": "6288901948128",
@@ -150266,7 +150274,7 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 30684,
+    "exp": 30699,
     "energi": 109,
     "koin": 17563,
     "name": ".",
