@@ -19416,10 +19416,10 @@
     "jid": "6283175764519",
     "name": "Rizky Haykal",
     "number": "6283175764519",
-    "energi": 99999,
+    "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 93317,
+    "exp": 93347,
     "level": 1,
     "koin": 15882,
     "unlockedFeatures": [],
@@ -19428,7 +19428,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-29T06:35:18.726Z",
+    "lastSeen": "2026-11-29T06:35:33.231Z",
     "cooldowns": {
       "bratvid": 1793439768929,
       "setan": 1782040946136,
@@ -19451,7 +19451,8 @@
       "me": 1783942298349,
       "job": 1795933491623,
       "brat": 1793439746731,
-      "smeme": 1793618083816
+      "smeme": 1793618083816,
+      "sticker": 1795934126857
     },
     "clanId": null,
     "isRegistered": false,
@@ -148670,7 +148671,7 @@
   "6281400389433": {
     "jid": "6281400389433",
     "rpg": {},
-    "exp": 750,
+    "exp": 765,
     "energi": 99999
   },
   "6288740380319": {
@@ -148881,10 +148882,10 @@
   "6289643360666": {
     "jid": "6289643360666",
     "rpg": {},
-    "exp": 930,
+    "exp": 945,
     "energi": 99997,
     "name": "KuuzoStecu😛",
-    "lastSeen": "2026-11-29T06:33:43.456Z",
+    "lastSeen": "2026-11-29T06:35:28.120Z",
     "cooldowns": {
       "hidetag": 1795933297166,
       "menu": 1795933516085,
@@ -148912,9 +148913,9 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 19946,
+    "exp": 19976,
     "name": "Yoga",
-    "lastSeen": "2026-11-29T06:35:18.583Z",
+    "lastSeen": "2026-11-29T06:35:40.032Z",
     "cooldowns": {
       "ytmp4": 1795877433405,
       "unmute": 1795877536130,
@@ -148925,7 +148926,7 @@
       "warn": 1795927730403,
       "cekkhodam": 1795933519208,
       "cekpintar": 1795933979720,
-      "cekganteng": 1795934118684
+      "cekganteng": 1795934140163
     },
     "energi": 100003,
     "lastActiveDate": "29/11/2026",
@@ -150268,7 +150269,7 @@
     "lastSeen": "2026-11-29T06:35:21.808Z",
     "jid": "628813318443",
     "rpg": {},
-    "exp": 2601,
+    "exp": 2616,
     "cooldowns": {
       "daily": 1795931953742,
       "cekkhodam": 1795933672338,
@@ -150317,14 +150318,14 @@
   },
   "6285168864979": {
     "name": "Reza💢⭐",
-    "lastSeen": "2026-11-29T06:34:35.175Z",
+    "lastSeen": "2026-11-29T06:35:37.581Z",
     "jid": "6285168864979",
     "rpg": {},
-    "exp": 75,
+    "exp": 90,
     "cooldowns": {
       "cekpintar": 1795933894148,
       "brat2": 1795933948287,
-      "cekganteng": 1795934066738,
+      "cekganteng": 1795934137696,
       "menu": 1795934077502
     },
     "lastActiveDate": "29/11/2026",
@@ -150334,8 +150335,13 @@
   "6282172944975": {
     "jid": "6282172944975",
     "rpg": {},
-    "exp": 465,
+    "exp": 495,
     "name": "muiz",
-    "lastSeen": "2026-11-29T06:35:24.322Z"
+    "lastSeen": "2026-11-29T06:35:38.771Z",
+    "cooldowns": {
+      "cekganteng": 1795934138898
+    },
+    "lastActiveDate": "29/11/2026",
+    "activeDays": 1
   }
 }
