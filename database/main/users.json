@@ -29235,7 +29235,7 @@
     "energi": 99984,
     "isPremium": false,
     "isBanned": false,
-    "exp": 299681,
+    "exp": 299696,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -29246,9 +29246,9 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-29T02:36:06.032Z",
+    "lastSeen": "2026-11-29T02:37:08.998Z",
     "cooldowns": {
-      "menu": 1788620000470,
+      "menu": 1795919830385,
       "allmenu": 1786790208296,
       "s": 1795700331478,
       "brat": 1783160134077,
@@ -149557,7 +149557,8 @@
       "p": 1795881584202,
       "s": 1795919073071,
       "tt": 1795914206934,
-      "simi": 1795914659864
+      "simi": 1795914659864,
+      "ttsearch": 1795919816610
     },
     "energi": 99980,
     "lastActiveDate": "29/11/2026",
