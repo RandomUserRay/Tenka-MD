@@ -26734,7 +26734,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 10095,
+    "exp": 10110,
     "level": 1,
     "koin": 3544,
     "unlockedFeatures": [],
@@ -26743,7 +26743,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-08-28T09:54:17.569Z",
+    "lastSeen": "2026-11-29T11:16:26.871Z",
     "cooldowns": {
       "afk": 1783672820098,
       "bank": 1783672841115,
@@ -26752,7 +26752,7 @@
       "divorce": 1783673279390,
       "play": 1785059516535,
       "putihkan": 1783731190853,
-      "menu": 1787898971580,
+      "menu": 1795950988837,
       "allmenu": 1787574597858,
       "cekfemboy": 1783675300481,
       "buildml": 1783675360991,
@@ -26817,7 +26817,9 @@
     },
     "inventory": {},
     "access": [],
-    "saldo": 0
+    "saldo": 0,
+    "lastActiveDate": "29/11/2026",
+    "activeDays": 1
   },
   "6282280488177": {
     "jid": "6282280488177",
@@ -148479,7 +148481,7 @@
   "628212850131": {
     "jid": "628212850131",
     "rpg": {},
-    "exp": 8598,
+    "exp": 8613,
     "name": "NOVA sad boys🥶",
     "lastSeen": "2026-11-29T11:03:29.135Z",
     "cooldowns": {
@@ -150715,11 +150717,11 @@
   "6288973781537": {
     "jid": "6288973781537",
     "rpg": {},
-    "exp": 765,
+    "exp": 780,
     "name": "Jeje🕸️🕸️🕷️",
-    "lastSeen": "2026-11-29T11:15:55.469Z",
+    "lastSeen": "2026-11-29T11:16:28.395Z",
     "cooldowns": {
-      "tebakanime": 1795950956789
+      "tebakanime": 1795950989989
     },
     "lastActiveDate": "29/11/2026",
     "activeDays": 1
