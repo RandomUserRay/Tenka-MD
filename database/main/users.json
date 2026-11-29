@@ -150735,7 +150735,7 @@
   "6285253946639": {
     "jid": "6285253946639",
     "rpg": {},
-    "exp": 105,
+    "exp": 135,
     "energi": 99999
   },
   "6285792416444": {
@@ -151068,15 +151068,15 @@
     "lastSeen": "2026-11-29T22:03:08.635Z",
     "jid": "6281346304055",
     "rpg": {
-      "level": 3,
-      "maxHealth": 120,
-      "maxMana": 110,
-      "maxStamina": 110,
-      "health": 120,
-      "mana": 110,
-      "stamina": 110
+      "level": 4,
+      "maxHealth": 130,
+      "maxMana": 115,
+      "maxStamina": 115,
+      "health": 130,
+      "mana": 115,
+      "stamina": 115
     },
-    "exp": 29582,
+    "exp": 31642,
     "cooldowns": {
       "menu": 1795989371310,
       "menucat": 1795962505186,
@@ -151091,8 +151091,8 @@
     },
     "lastActiveDate": "30/11/2026",
     "activeDays": 2,
-    "energi": 100025,
-    "koin": 17198,
+    "energi": 100033,
+    "koin": 18518,
     "registeredAt": 1795963085676
   },
   "6285343792401": {
