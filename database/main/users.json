@@ -29232,10 +29232,10 @@
     "jid": "6285187171485",
     "name": "ラム",
     "number": "6285187171485",
-    "energi": 99986,
+    "energi": 99985,
     "isPremium": false,
     "isBanned": false,
-    "exp": 299636,
+    "exp": 299651,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -29246,7 +29246,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-29T01:09:40.117Z",
+    "lastSeen": "2026-11-29T01:11:03.121Z",
     "cooldowns": {
       "menu": 1788620000470,
       "allmenu": 1786790208296,
@@ -149515,7 +149515,8 @@
       "bratvid2": 1795912501138,
       "p": 1795881584202,
       "s": 1795910873303,
-      "tt": 1795914206934
+      "tt": 1795914206934,
+      "simi": 1795914659864
     },
     "energi": 99986,
     "lastActiveDate": "29/11/2026",
