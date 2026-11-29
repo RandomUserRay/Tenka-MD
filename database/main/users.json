@@ -29240,10 +29240,10 @@
     "jid": "6285187171485",
     "name": "ラム",
     "number": "6285187171485",
-    "energi": 99983,
+    "energi": 99982,
     "isPremium": false,
     "isBanned": false,
-    "exp": 299831,
+    "exp": 299846,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -29254,7 +29254,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-29T03:29:03.142Z",
+    "lastSeen": "2026-11-29T03:34:10.670Z",
     "cooldowns": {
       "menu": 1788620000470,
       "allmenu": 1786790208296,
@@ -149583,7 +149583,7 @@
   "6282342809822": {
     "jid": "6282342809822",
     "rpg": {},
-    "exp": 300,
+    "exp": 315,
     "energi": 99999,
     "cooldowns": {
       "ytmp4": 1795923056705
