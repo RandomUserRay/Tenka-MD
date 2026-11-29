@@ -27177,7 +27177,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 186306,
+    "exp": 186336,
     "level": 1,
     "koin": 1302993,
     "unlockedFeatures": [],
@@ -51127,7 +51127,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 21810,
+    "exp": 21825,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -127909,7 +127909,7 @@
   "6285188774905": {
     "jid": "6285188774905",
     "rpg": {},
-    "exp": 795,
+    "exp": 810,
     "energi": 99999,
     "name": "Noella💢💥",
     "lastSeen": "2026-11-29T13:01:04.676Z",
@@ -150779,11 +150779,12 @@
   "6283857823432": {
     "jid": "6283857823432",
     "rpg": {},
-    "exp": 75,
+    "exp": 90,
     "name": "外国人はいない",
-    "lastSeen": "2026-11-29T11:22:43.867Z",
+    "lastSeen": "2026-11-29T13:02:25.604Z",
     "cooldowns": {
-      "menu": 1795951366130
+      "menu": 1795951366130,
+      "menucat": 1795957346230
     },
     "lastActiveDate": "29/11/2026",
     "activeDays": 1
