@@ -6594,7 +6594,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 10255,
+    "exp": 10270,
     "level": 1,
     "koin": 5857,
     "unlockedFeatures": [],
@@ -6603,7 +6603,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-29T02:44:15.187Z",
+    "lastSeen": "2026-11-29T02:45:04.215Z",
     "cooldowns": {
       "profil": 1780205174104,
       "afk": 1795438203087,
@@ -6622,7 +6622,8 @@
       "cekbaik": 1795920058691,
       "cekjahat": 1795920163352,
       "cekumur": 1795920213353,
-      "cekpsikopat": 1795920255371
+      "cekpsikopat": 1795920255371,
+      "cekmesum": 1795920304444
     },
     "clanId": null,
     "isRegistered": false,
@@ -123047,15 +123048,15 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 37980,
+    "exp": 37995,
     "energi": 999999,
     "name": "Noah",
-    "lastSeen": "2026-11-29T02:44:12.494Z",
+    "lastSeen": "2026-11-29T02:45:23.241Z",
     "cooldowns": {
       "femboy": 1795917381524,
       "s": 1795242058628,
       "me": 1795406513945,
-      "cekmesum": 1795920252673,
+      "cekmesum": 1795920323509,
       "play": 1795273863099,
       "smeme": 1793425061108,
       "cekganteng": 1795916809377,
@@ -142100,7 +142101,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 24727,
+    "exp": 24742,
     "energi": 999999,
     "name": "Finzz Str",
     "lastSeen": "2026-11-29T02:18:40.238Z",
@@ -143896,7 +143897,7 @@
       "mana": 150,
       "stamina": 150
     },
-    "exp": 106479,
+    "exp": 106494,
     "name": "ilan",
     "lastSeen": "2026-11-27T13:52:35.863Z",
     "energi": 99999,
@@ -149406,7 +149407,7 @@
   "6282326528522": {
     "jid": "6282326528522",
     "rpg": {},
-    "exp": 150,
+    "exp": 180,
     "energi": 99999
   },
   "6285761120005": {
