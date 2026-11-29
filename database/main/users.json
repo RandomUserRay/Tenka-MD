@@ -139357,16 +139357,16 @@
   "6285701050337": {
     "jid": "6285701050337",
     "rpg": {
-      "level": 3,
-      "maxHealth": 120,
-      "maxMana": 110,
-      "maxStamina": 110,
-      "health": 120,
-      "mana": 110,
-      "stamina": 110
+      "level": 4,
+      "maxHealth": 130,
+      "maxMana": 115,
+      "maxStamina": 115,
+      "health": 130,
+      "mana": 115,
+      "stamina": 115
     },
-    "exp": 28720,
-    "energi": 1000010,
+    "exp": 30818,
+    "energi": 1000013,
     "name": "kenal pot?",
     "lastSeen": "2026-11-29T02:04:44.337Z",
     "cooldowns": {
@@ -139390,7 +139390,7 @@
     "lastActiveDate": "29/11/2026",
     "activeDays": 9,
     "fun": {},
-    "koin": 3655
+    "koin": 5150
   },
   "6285381607022": {
     "jid": "6285381607022",
@@ -142096,7 +142096,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 23737,
+    "exp": 23752,
     "energi": 999999,
     "name": "Finzz Str",
     "lastSeen": "2026-11-29T02:06:30.396Z",
