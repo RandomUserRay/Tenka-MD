@@ -50886,8 +50886,8 @@
         "name": "Zay"
       },
       "6285165048021@s.whatsapp.net": {
-        "count": 3903,
-        "lastChat": 1795927543265,
+        "count": 3902,
+        "lastChat": 1795927385155,
         "name": "Noah"
       },
       "6285882172857@s.whatsapp.net": {
@@ -57689,8 +57689,8 @@
         "name": "kenal pot?"
       },
       "6285810348037@s.whatsapp.net": {
-        "count": 167,
-        "lastChat": 1795927536076,
+        "count": 166,
+        "lastChat": 1795927354436,
         "name": "ejaa"
       },
       "6282131144804@s.whatsapp.net": {
@@ -57734,8 +57734,8 @@
         "name": "𝑟𝑖𝑙𝑙 | 𝒛𝒚𝒐"
       },
       "6287750218855@s.whatsapp.net": {
-        "count": 576,
-        "lastChat": 1795927554098,
+        "count": 573,
+        "lastChat": 1795927358327,
         "name": "all"
       },
       "6281273632015@s.whatsapp.net": {
@@ -58694,8 +58694,8 @@
         "name": "farrr"
       },
       "6285717515172@s.whatsapp.net": {
-        "count": 34,
-        "lastChat": 1795884328800,
+        "count": 35,
+        "lastChat": 1795927568992,
         "name": "Thiryzty X Wanzty"
       },
       "6283163738775@s.whatsapp.net": {
@@ -58807,10 +58807,24 @@
         "count": 1,
         "lastChat": 1795927483583,
         "name": "¡rfan ahli cuaca"
+      },
+      "628814031710@s.whatsapp.net": {
+        "count": 2,
+        "lastChat": 1795927529517,
+        "name": "."
       }
     },
     "jid": "120363410471540300@g.us",
-    "name": "debug FarrMdV3"
+    "name": "debug FarrMdV3",
+    "warnings": {
+      "628814031710@s.whatsapp.net": [
+        {
+          "reason": "Tidak ada alasan",
+          "by": "6285717515172@s.whatsapp.net",
+          "time": 1795927568995
+        }
+      ]
+    }
   },
   "120363430128531903@g.us": {
     "chatStats": {
