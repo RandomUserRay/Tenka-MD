@@ -148543,7 +148543,11 @@
     "energi": 99997,
     "name": "Az-Ril +&?!90",
     "lastSeen": "2026-11-29T03:51:47.250Z",
-    "cooldowns": {}
+    "cooldowns": {
+      "pin": 1795924317554
+    },
+    "lastActiveDate": "29/11/2026",
+    "activeDays": 1
   },
   "6287869263368": {
     "jid": "6287869263368",
