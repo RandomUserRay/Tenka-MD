@@ -149583,13 +149583,16 @@
   "6282342809822": {
     "jid": "6282342809822",
     "rpg": {},
-    "exp": 495,
+    "exp": 510,
     "energi": 99999,
     "cooldowns": {
-      "ytmp4": 1795923056705
+      "ytmp4": 1795923056705,
+      "unmutemember": 1795923418060
     },
     "lastActiveDate": "29/11/2026",
-    "activeDays": 1
+    "activeDays": 1,
+    "name": "raquella´",
+    "lastSeen": "2026-11-29T03:36:57.940Z"
   },
   "6282246117433": {
     "jid": "6282246117433",
@@ -149895,7 +149898,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 14905,
+    "exp": 14920,
     "name": "~ekal",
     "lastSeen": "2026-11-29T03:35:06.638Z",
     "cooldowns": {
