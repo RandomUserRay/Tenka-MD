@@ -150064,13 +150064,14 @@
   "6281386661990": {
     "jid": "6281386661990",
     "rpg": {},
-    "exp": 45,
+    "exp": 60,
     "name": "mimsi imut",
-    "lastSeen": "2026-11-29T04:13:58.904Z",
+    "lastSeen": "2026-11-29T04:15:13.738Z",
     "cooldowns": {
       "menu": 1795925650580
     },
     "lastActiveDate": "29/11/2026",
-    "activeDays": 1
+    "activeDays": 1,
+    "energi": 24
   }
 }
