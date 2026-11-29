@@ -54599,7 +54599,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 10935,
+    "exp": 10950,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -54608,7 +54608,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-29T07:27:56.004Z",
+    "lastSeen": "2026-11-29T07:28:17.385Z",
     "cooldowns": {
       "demote": 1795936508824,
       "kick": 1795936149320,
@@ -54619,7 +54619,8 @@
       "tolak": 1794463074082,
       "promote": 1795936704718,
       "owner": 1795937220374,
-      "menucat": 1795937262042
+      "menucat": 1795937262042,
+      "sendbug": 1795937297493
     },
     "clanId": null,
     "isRegistered": false,
@@ -149595,16 +149596,17 @@
   "6285864808102": {
     "jid": "6285864808102",
     "rpg": {},
-    "exp": 3245,
+    "exp": 3260,
     "energi": 999999,
     "koin": 578,
     "name": "Alvaro 999",
-    "lastSeen": "2026-11-29T06:21:02.469Z",
+    "lastSeen": "2026-11-29T07:28:18.336Z",
     "cooldowns": {
       "afk": 1795933264207,
       "pin": 1795932515798,
       "s": 1795932759941,
-      "play": 1795932838892
+      "play": 1795932838892,
+      "asahotak": 1795937298641
     },
     "lastActiveDate": "29/11/2026",
     "activeDays": 1
