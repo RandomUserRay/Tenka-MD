@@ -54599,7 +54599,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 10890,
+    "exp": 10905,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -54608,7 +54608,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-29T07:26:43.034Z",
+    "lastSeen": "2026-11-29T07:26:59.873Z",
     "cooldowns": {
       "demote": 1795936508824,
       "kick": 1795936149320,
@@ -54617,7 +54617,8 @@
       "menu": 1795937206137,
       "putus": 1794462365579,
       "tolak": 1794463074082,
-      "promote": 1795936704718
+      "promote": 1795936704718,
+      "owner": 1795937220374
     },
     "clanId": null,
     "isRegistered": false,
@@ -143327,7 +143328,7 @@
       "mana": 130,
       "stamina": 130
     },
-    "exp": 64041,
+    "exp": 64056,
     "name": "ejaa",
     "lastSeen": "2026-11-29T07:17:31.996Z",
     "energi": 999998,
