@@ -101901,7 +101901,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 7185,
+    "exp": 7200,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -123044,7 +123044,7 @@
     "name": "Noah",
     "lastSeen": "2026-11-29T01:26:56.697Z",
     "cooldowns": {
-      "femboy": 1795915595777,
+      "femboy": 1795915619873,
       "s": 1795242058628,
       "me": 1795406513945,
       "cekmesum": 1793388210554,
@@ -149857,7 +149857,11 @@
     "name": "AIMAN 🗿👍",
     "lastSeen": "2026-11-29T01:26:55.642Z",
     "energi": 999999,
-    "cooldowns": {}
+    "cooldowns": {
+      "femboy": 1795915619168
+    },
+    "lastActiveDate": "29/11/2026",
+    "activeDays": 1
   },
   "6283157513014": {
     "jid": "6283157513014",
