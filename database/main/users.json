@@ -6594,7 +6594,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 10300,
+    "exp": 10315,
     "level": 1,
     "koin": 5857,
     "unlockedFeatures": [],
@@ -6603,7 +6603,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-29T02:46:59.702Z",
+    "lastSeen": "2026-11-29T02:47:58.107Z",
     "cooldowns": {
       "profil": 1780205174104,
       "afk": 1795438203087,
@@ -6624,7 +6624,8 @@
       "cekumur": 1795920213353,
       "cekpsikopat": 1795920255371,
       "cekmesum": 1795920304444,
-      "cekkepribadian": 1795920419873
+      "cekkepribadian": 1795920419873,
+      "cekjodoh": 1795920478647
     },
     "clanId": null,
     "isRegistered": false,
@@ -142104,7 +142105,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 24832,
+    "exp": 24877,
     "energi": 999999,
     "name": "Finzz Str",
     "lastSeen": "2026-11-29T02:46:12.180Z",
