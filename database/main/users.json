@@ -99807,7 +99807,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 59505,
+    "exp": 59520,
     "level": 1,
     "koin": 1000000,
     "saldo": 0,
@@ -99817,13 +99817,13 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-29T01:46:30.930Z",
+    "lastSeen": "2026-11-29T01:46:43.920Z",
     "cooldowns": {
       "play": 1795280158555,
       "menu": 1794353524121,
       "menucat": 1793483061389,
       "cekfemboy": 1795588773134,
-      "femboy": 1795916532885,
+      "femboy": 1795916805625,
       "s": 1795266364715,
       "cekganteng": 1795916389170,
       "cekcantik": 1795916435352,
@@ -148618,12 +148618,13 @@
   "6282132056108": {
     "jid": "6282132056108",
     "rpg": {},
-    "exp": 225,
+    "exp": 240,
     "energi": 999999,
     "name": "Mimiw",
-    "lastSeen": "2026-11-29T01:41:10.980Z",
+    "lastSeen": "2026-11-29T01:46:39.519Z",
     "cooldowns": {
-      "femboy": 1795916474867
+      "femboy": 1795916474867,
+      "cekyandere": 1795916799732
     },
     "lastActiveDate": "29/11/2026",
     "activeDays": 1
@@ -149867,7 +149868,7 @@
   "6281229462443": {
     "jid": "6281229462443",
     "rpg": {},
-    "exp": 855,
+    "exp": 870,
     "name": "AIMAN 🗿👍",
     "lastSeen": "2026-11-29T01:43:07.787Z",
     "energi": 999999,
