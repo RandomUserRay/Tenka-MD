@@ -51127,7 +51127,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 21645,
+    "exp": 21660,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -150207,11 +150207,12 @@
     "lastSeen": "2026-11-29T09:30:28.839Z",
     "jid": "6285651337082",
     "rpg": {},
-    "exp": 2991,
+    "exp": 3021,
     "energi": 28,
     "koin": 617,
     "cooldowns": {
-      "matematika": 1795923088063
+      "matematika": 1795923088063,
+      "pin": 1795944638295
     },
     "lastActiveDate": "29/11/2026",
     "activeDays": 1
