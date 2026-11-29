@@ -27177,7 +27177,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 186141,
+    "exp": 186156,
     "level": 1,
     "koin": 1302993,
     "unlockedFeatures": [],
@@ -27186,7 +27186,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-29T12:51:42.707Z",
+    "lastSeen": "2026-11-29T12:59:33.189Z",
     "cooldowns": {
       "afk": 1789121430469,
       "play": 1791552202634,
@@ -27198,7 +27198,7 @@
       "bratimg": 1790165011861,
       "sticker": 1783167183924,
       "s": 1795074181944,
-      "d": 1795009781268,
+      "d": 1795957173448,
       "cekhoki": 1783269818738,
       "menu": 1790150372108,
       "tebaknegara": 1785228313783,
@@ -150833,6 +150833,6 @@
   "6285836221085": {
     "jid": "6285836221085",
     "rpg": {},
-    "exp": 60
+    "exp": 75
   }
 }
