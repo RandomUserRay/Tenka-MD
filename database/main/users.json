@@ -54599,7 +54599,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 10905,
+    "exp": 10935,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -54608,17 +54608,18 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-29T07:26:59.873Z",
+    "lastSeen": "2026-11-29T07:27:56.004Z",
     "cooldowns": {
       "demote": 1795936508824,
       "kick": 1795936149320,
       "tembak": 1794477124789,
       "terima": 1794462952774,
-      "menu": 1795937206137,
+      "menu": 1795937276577,
       "putus": 1794462365579,
       "tolak": 1794463074082,
       "promote": 1795936704718,
-      "owner": 1795937220374
+      "owner": 1795937220374,
+      "menucat": 1795937262042
     },
     "clanId": null,
     "isRegistered": false,
@@ -123060,7 +123061,7 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 39255,
+    "exp": 39270,
     "energi": 999999,
     "name": "Noah",
     "lastSeen": "2026-11-29T07:01:24.820Z",
@@ -142127,7 +142128,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 28717,
+    "exp": 28732,
     "energi": 999999,
     "name": "Finzz Str",
     "lastSeen": "2026-11-29T07:08:35.250Z",
@@ -143328,7 +143329,7 @@
       "mana": 130,
       "stamina": 130
     },
-    "exp": 64071,
+    "exp": 64086,
     "name": "ejaa",
     "lastSeen": "2026-11-29T07:17:31.996Z",
     "energi": 999998,
@@ -149594,7 +149595,7 @@
   "6285864808102": {
     "jid": "6285864808102",
     "rpg": {},
-    "exp": 3230,
+    "exp": 3245,
     "energi": 999999,
     "koin": 578,
     "name": "Alvaro 999",
