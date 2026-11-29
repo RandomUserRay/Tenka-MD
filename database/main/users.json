@@ -141945,7 +141945,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 18683,
+    "exp": 18713,
     "energi": 99999,
     "name": "Rift",
     "lastSeen": "2026-11-29T05:29:03.874Z",
@@ -150266,13 +150266,14 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 25802,
+    "exp": 25817,
     "energi": 100,
     "koin": 14569,
     "name": ".",
-    "lastSeen": "2026-11-29T09:07:20.293Z",
+    "lastSeen": "2026-11-29T09:07:58.768Z",
     "cooldowns": {
-      "tebakkata": 1795943240577
+      "tebakkata": 1795943240577,
+      "tebakhewan": 1795943279428
     },
     "lastActiveDate": "29/11/2026",
     "activeDays": 1
