@@ -57250,7 +57250,7 @@
     "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 19323,
+    "exp": 19338,
     "level": 1,
     "koin": 49982,
     "unlockedFeatures": [],
@@ -57259,7 +57259,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-30T09:32:29.916Z",
+    "lastSeen": "2026-11-30T09:32:49.741Z",
     "cooldowns": {
       "siapa": 1787623380343,
       "tidur": 1783953896752,
@@ -57323,7 +57323,8 @@
       "stickerpack": 1795687605637,
       "tiktokstalk": 1795688090215,
       "robloxstalk": 1795688166832,
-      "cekcupu": 1796031150779
+      "cekcupu": 1796031150779,
+      "cekbaik": 1796031170168
     },
     "clanId": "TOM",
     "isRegistered": false,
@@ -151353,5 +151354,10 @@
     "energi": 23,
     "lastActiveDate": "30/11/2026",
     "activeDays": 1
+  },
+  "62881026794630": {
+    "jid": "62881026794630",
+    "rpg": {},
+    "exp": 15
   }
 }
