@@ -149968,15 +149968,15 @@
     "lastSeen": "2026-11-30T08:40:15.375Z",
     "jid": "6282191679904",
     "rpg": {
-      "level": 2,
-      "maxHealth": 110,
-      "maxMana": 105,
-      "maxStamina": 105,
-      "health": 110,
-      "mana": 105,
-      "stamina": 105
+      "level": 3,
+      "maxHealth": 120,
+      "maxMana": 110,
+      "maxStamina": 110,
+      "health": 120,
+      "mana": 110,
+      "stamina": 110
     },
-    "exp": 19172,
+    "exp": 22069,
     "cooldowns": {
       "antikudeta": 1795880799799,
       "settema": 1795880855640,
@@ -150014,9 +150014,9 @@
     },
     "lastActiveDate": "30/11/2026",
     "activeDays": 3,
-    "energi": 100003,
+    "energi": 100008,
     "registeredAt": 1795881337802,
-    "koin": 5084
+    "koin": 6973
   },
   "62881022223777": {
     "jid": "62881022223777",
