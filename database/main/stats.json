@@ -1,6 +1,6 @@
 {
   "commandErrors": 720,
-  "commandsExecuted": 150483,
+  "commandsExecuted": 150485,
   "command_totalchat": 29,
   "command_menu": 2943,
   "command_fb": 22,
@@ -23,7 +23,7 @@
   "command_addlist": 3,
   "command_hapuslist": 2,
   "command_editlist": 2,
-  "command_ai": 203,
+  "command_ai": 204,
   "command_savekontak": 6,
   "command_playch": 13,
   "command_cekidch": 16,
@@ -1516,5 +1516,6 @@
   "command_mcpe": 1,
   "command_wikipedia": 5,
   "command_pout": 1,
-  "command_up": 2
+  "command_up": 2,
+  "command_ourin-ai": 1
 }
