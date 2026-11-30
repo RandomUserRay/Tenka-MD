@@ -57734,8 +57734,8 @@
         "name": "ejaa"
       },
       "6282131144804@s.whatsapp.net": {
-        "count": 1022,
-        "lastChat": 1796040194916,
+        "count": 1024,
+        "lastChat": 1796040209042,
         "name": "r.maendr"
       },
       "6285973219550@s.whatsapp.net": {
@@ -58078,7 +58078,8 @@
         }
       ]
     },
-    "mutegc": true
+    "mutegc": false,
+    "onlynsfw": false
   },
   "120363411773241917@g.us": {
     "chatStats": {
