@@ -149887,10 +149887,10 @@
   },
   "6283179440194": {
     "name": "GenBox Official —͟͟͞͞",
-    "lastSeen": "2026-11-30T02:56:39.590Z",
+    "lastSeen": "2026-11-30T02:57:21.303Z",
     "jid": "6283179440194",
     "rpg": {},
-    "exp": 420,
+    "exp": 435,
     "cooldowns": {
       "brat": 1795998067477,
       "menu": 1795938906641,
@@ -149898,10 +149898,10 @@
       "cekpintar": 1795938764579,
       "wikipedia": 1795938881682,
       "tetris": 1795939248135,
-      "bratvid": 1796005706246,
+      "bratvid": 1796007446081,
       "s": 1796005805712
     },
-    "energi": 99991,
+    "energi": 99990,
     "lastActiveDate": "30/11/2026",
     "activeDays": 3
   },
@@ -151192,11 +151192,15 @@
   },
   "6285287896068": {
     "name": "Adhyasta Nirwasita",
-    "lastSeen": "2026-11-30T02:29:03.315Z",
+    "lastSeen": "2026-11-30T02:57:23.225Z",
     "jid": "6285287896068",
     "rpg": {},
-    "exp": 15,
-    "cooldowns": {},
-    "energi": 24
+    "exp": 30,
+    "cooldowns": {
+      "bratvid": 1796007448096
+    },
+    "energi": 23,
+    "lastActiveDate": "30/11/2026",
+    "activeDays": 1
   }
 }
