@@ -35988,7 +35988,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1092447,
+    "exp": 1092462,
     "level": 1,
     "koin": 5888550,
     "unlockedFeatures": [],
@@ -35997,7 +35997,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-30T14:51:27.226Z",
+    "lastSeen": "2026-11-30T14:51:33.161Z",
     "cooldowns": {
       "toimg": 1784896295473,
       "tovideo": 1783750078239,
@@ -36185,7 +36185,7 @@
       "tebakanimechar": 1790251799705,
       "intro": 1791636439654,
       "mutegc": 1795429390310,
-      "unmutegc": 1795429599510,
+      "unmutegc": 1796050293322,
       "antitoxic": 1791467541507,
       "antispam": 1794469502402,
       "addcmdsticker": 1791467204540,
@@ -139500,16 +139500,16 @@
   "6282177728614": {
     "jid": "6282177728614",
     "rpg": {},
-    "exp": 4515,
-    "energi": 99999,
+    "exp": 4530,
+    "energi": 999999,
     "name": "Manusia",
-    "lastSeen": "2026-11-29T13:54:10.642Z",
+    "lastSeen": "2026-11-30T14:51:58.595Z",
     "cooldowns": {
-      "cekfemboy": 1795960452862,
+      "cekfemboy": 1796050321416,
       "cekganteng": 1795960418489
     },
-    "lastActiveDate": "29/11/2026",
-    "activeDays": 2
+    "lastActiveDate": "30/11/2026",
+    "activeDays": 3
   },
   "6285893955975": {
     "jid": "6285893955975",
@@ -143430,10 +143430,10 @@
       "mana": 130,
       "stamina": 130
     },
-    "exp": 67986,
+    "exp": 68016,
     "name": "ejaa",
-    "lastSeen": "2026-11-30T13:16:46.052Z",
-    "energi": 9995,
+    "lastSeen": "2026-11-30T14:51:44.548Z",
+    "energi": 999999,
     "cooldowns": {
       "cekhoki": 1794067206867,
       "afk": 1794708030891,
@@ -143460,7 +143460,8 @@
       "cekfemboy": 1796033852887,
       "terima": 1795960291471,
       "putus": 1795937563647,
-      "cektsundere": 1796018056071
+      "cektsundere": 1796018056071,
+      "cekpintar": 1796050304709
     },
     "lastActiveDate": "30/11/2026",
     "activeDays": 7,
@@ -148560,7 +148561,7 @@
   "6285754257562": {
     "jid": "6285754257562",
     "rpg": {},
-    "exp": 1935,
+    "exp": 1950,
     "energi": 999999,
     "name": "Dimas",
     "lastSeen": "2026-11-30T10:23:33.843Z",
@@ -151504,5 +151505,18 @@
     "jid": "6285183817758",
     "rpg": {},
     "exp": 30
+  },
+  "6289508754256": {
+    "name": "Uwapp",
+    "lastSeen": "2026-11-30T14:51:45.080Z",
+    "jid": "6289508754256",
+    "rpg": {},
+    "exp": 15,
+    "energi": 999999,
+    "cooldowns": {
+      "cekfemboy": 1796050306823
+    },
+    "lastActiveDate": "30/11/2026",
+    "activeDays": 1
   }
 }
