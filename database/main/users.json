@@ -9909,7 +9909,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 63075,
+    "exp": 63105,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -148562,13 +148562,14 @@
   "6285754257562": {
     "jid": "6285754257562",
     "rpg": {},
-    "exp": 1980,
+    "exp": 1995,
     "energi": 999999,
     "name": "Dimas",
-    "lastSeen": "2026-11-30T14:52:44.189Z",
+    "lastSeen": "2026-11-30T14:53:12.987Z",
     "cooldowns": {
       "ytmp4": 1795956469175,
-      "cekfemboy": 1796050344931
+      "cekfemboy": 1796050344931,
+      "allmenu": 1796050364856
     },
     "lastActiveDate": "30/11/2026",
     "activeDays": 2
@@ -151509,14 +151510,15 @@
     "exp": 30
   },
   "6289508754256": {
-    "name": "Uwapp",
-    "lastSeen": "2026-11-30T14:51:45.080Z",
+    "name": ".",
+    "lastSeen": "2026-11-30T14:53:23.495Z",
     "jid": "6289508754256",
     "rpg": {},
-    "exp": 30,
-    "energi": 999999,
+    "exp": 60,
+    "energi": 999998,
     "cooldowns": {
-      "cekfemboy": 1796050306823
+      "cekfemboy": 1796050306823,
+      "sticker": 1796050391783
     },
     "lastActiveDate": "30/11/2026",
     "activeDays": 1
