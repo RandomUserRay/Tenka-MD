@@ -139420,10 +139420,10 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 35378,
-    "energi": 999999,
+    "exp": 35393,
+    "energi": 999998,
     "name": "kenal pot?",
-    "lastSeen": "2026-11-30T05:56:09.391Z",
+    "lastSeen": "2026-11-30T05:58:23.470Z",
     "cooldowns": {
       "kiss": 1793890237110,
       "menu": 1793890359651,
@@ -139446,11 +139446,15 @@
       "kick": 1796018169517,
       "tolak": 1795956503691,
       "s": 1795958687622,
-      "cekpintar": 1796018140462
+      "cekpintar": 1796018140462,
+      "tembak": 1796018303933
     },
     "lastActiveDate": "30/11/2026",
     "activeDays": 10,
-    "fun": {},
+    "fun": {
+      "tembakTarget": "6285810348037@s.whatsapp.net",
+      "tembakCount": 1
+    },
     "koin": 5150
   },
   "6285381607022": {
