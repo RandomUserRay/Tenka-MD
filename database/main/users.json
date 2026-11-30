@@ -35988,7 +35988,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1091082,
+    "exp": 1091097,
     "level": 1,
     "koin": 5888550,
     "unlockedFeatures": [],
@@ -132039,7 +132039,7 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 6015,
+    "exp": 6030,
     "energi": 999999,
     "name": "zangetsu",
     "lastSeen": "2026-11-30T10:18:06.048Z",
@@ -144166,8 +144166,16 @@
   },
   "628988955311": {
     "jid": "628988955311",
-    "rpg": {},
-    "exp": 9990,
+    "rpg": {
+      "level": 2,
+      "maxHealth": 110,
+      "maxMana": 105,
+      "maxStamina": 105,
+      "health": 110,
+      "mana": 105,
+      "stamina": 105
+    },
+    "exp": 10005,
     "energi": 999999,
     "name": "terakomari🩸",
     "lastSeen": "2026-11-30T10:23:33.815Z",
