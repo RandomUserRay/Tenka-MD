@@ -149871,9 +149871,9 @@
   "6281373334023": {
     "jid": "6281373334023",
     "rpg": {},
-    "exp": 2445,
+    "exp": 2475,
     "name": "Kids Udah Punya Pacar | Off Sementara",
-    "lastSeen": "2026-11-30T09:21:57.767Z",
+    "lastSeen": "2026-11-30T09:22:16.568Z",
     "cooldowns": {
       "brat": 1795881717177,
       "bratimg": 1796028183429,
@@ -150938,9 +150938,9 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 32357,
+    "exp": 32372,
     "name": "Jeje🕸️🕸️🕷️",
-    "lastSeen": "2026-11-30T09:21:30.972Z",
+    "lastSeen": "2026-11-30T09:22:20.218Z",
     "cooldowns": {
       "tebakanime": 1796030495364,
       "tebakkimia": 1795961260992,
@@ -151334,10 +151334,14 @@
   "6285880982988": {
     "jid": "6285880982988",
     "rpg": {},
-    "exp": 90,
+    "exp": 105,
     "name": "Naufal",
     "lastSeen": "2026-11-30T09:21:51.258Z",
-    "cooldowns": {},
-    "energi": 23
+    "cooldowns": {
+      "ytmp4": 1796030530545
+    },
+    "energi": 23,
+    "lastActiveDate": "30/11/2026",
+    "activeDays": 1
   }
 }
