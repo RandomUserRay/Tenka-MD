@@ -92957,12 +92957,12 @@
   },
   "6285811077982": {
     "jid": "6285811077982",
-    "name": "matbit2006",
+    "name": "matbit2006卍,,中国",
     "number": "6285811077982",
-    "energi": 99999,
+    "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1050,
+    "exp": 1080,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -92972,8 +92972,10 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-08-30T13:38:20.474Z",
-    "cooldowns": {},
+    "lastSeen": "2026-11-30T08:24:19.285Z",
+    "cooldowns": {
+      "pp": 1796027059826
+    },
     "clanId": null,
     "isRegistered": false,
     "regName": null,
@@ -92981,7 +92983,9 @@
     "regGender": null,
     "rpg": {},
     "inventory": {},
-    "access": []
+    "access": [],
+    "lastActiveDate": "30/11/2026",
+    "activeDays": 1
   },
   "6289529758757": {
     "jid": "6289529758757",
