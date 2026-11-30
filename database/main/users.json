@@ -137590,9 +137590,9 @@
       "maxHealth": 100,
       "maxStamina": 100
     },
-    "exp": 7298,
-    "name": "Arven",
-    "lastSeen": "2026-11-21T11:28:03.881Z",
+    "exp": 7313,
+    "name": "ArvenGood",
+    "lastSeen": "2026-11-30T01:51:31.013Z",
     "cooldowns": {
       "menu": 1793318162944,
       "afk": 1793626449233,
@@ -137608,10 +137608,11 @@
       "nebang": 1794129014808,
       "heal": 1794128928175,
       "mulung": 1794129020371,
-      "kerja": 1794129041468
+      "kerja": 1794129041468,
+      "sc": 1796003492055
     },
-    "lastActiveDate": "21/11/2026",
-    "activeDays": 8,
+    "lastActiveDate": "30/11/2026",
+    "activeDays": 9,
     "energi": 99999,
     "inventory": {
       "wood": 7,
