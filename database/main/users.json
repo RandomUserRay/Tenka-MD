@@ -87737,7 +87737,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 7935,
+    "exp": 7950,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -132040,17 +132040,18 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 6285,
+    "exp": 6300,
     "energi": 999999,
     "name": "zangetsu",
-    "lastSeen": "2026-11-30T10:34:12.414Z",
+    "lastSeen": "2026-11-30T10:40:22.980Z",
     "cooldowns": {
       "top": 1794052312142,
       "cekfemboy": 1796033887896,
       "kapan": 1794740285365,
       "tebakanime": 1794753914155,
       "istirahat": 1794754171192,
-      "topchat": 1796034852531
+      "topchat": 1796034852531,
+      "promote": 1796035223652
     },
     "lastActiveDate": "30/11/2026",
     "activeDays": 4
