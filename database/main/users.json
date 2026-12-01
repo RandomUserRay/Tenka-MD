@@ -139448,7 +139448,7 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 36368,
+    "exp": 36323,
     "energi": 999998,
     "name": "kenal pot?",
     "lastSeen": "2026-12-01T06:39:32.687Z",
@@ -139502,22 +139502,18 @@
   "6282177728614": {
     "jid": "6282177728614",
     "rpg": {},
-    "exp": 4665,
-    "energi": 999999,
+    "exp": 4650,
+    "energi": 99999,
     "name": "Manusia",
-    "lastSeen": "2026-12-01T07:30:11.825Z",
+    "lastSeen": "2026-11-30T14:51:58.595Z",
     "cooldowns": {
       "cekfemboy": 1796050321416,
       "cekganteng": 1795960418489,
-      "cektsundere": 1796050343338,
-      "terima": 1796110211947
+      "cektsundere": 1796050343338
     },
-    "lastActiveDate": "1/12/2026",
-    "activeDays": 4,
-    "fun": {
-      "pasangan": "6285196007841@s.whatsapp.net",
-      "jadiPacar": 1796110211827
-    }
+    "lastActiveDate": "30/11/2026",
+    "activeDays": 3,
+    "fun": {}
   },
   "6285893955975": {
     "jid": "6285893955975",
@@ -142212,7 +142208,7 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 36982,
+    "exp": 36937,
     "energi": 999998,
     "name": "Finzz Str",
     "lastSeen": "2026-12-01T07:29:39.129Z",
@@ -142266,10 +142262,10 @@
     "activeDays": 14,
     "fun": {
       "tembakCount": 5,
-      "jadiPacar": 1796110211827,
-      "terimaCount": 2,
+      "jadiPacar": 1795935847841,
+      "terimaCount": 1,
       "ditolakCount": 1,
-      "pasangan": "6282177728614@s.whatsapp.net"
+      "tembakTarget": "6282177728614@s.whatsapp.net"
     },
     "koin": 1607
   },
@@ -151795,7 +151791,7 @@
   "6281217365807": {
     "jid": "6281217365807",
     "rpg": {},
-    "exp": 150
+    "exp": 165
   },
   "42654008144017": {
     "jid": "42654008144017",
