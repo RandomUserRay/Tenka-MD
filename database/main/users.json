@@ -131374,8 +131374,16 @@
   },
   "6285230568463": {
     "jid": "6285230568463",
-    "rpg": {},
-    "exp": 9990,
+    "rpg": {
+      "level": 2,
+      "maxHealth": 110,
+      "maxMana": 105,
+      "maxStamina": 105,
+      "health": 110,
+      "mana": 105,
+      "stamina": 105
+    },
+    "exp": 10005,
     "name": "Ren🔱",
     "lastSeen": "2026-10-23T19:03:20.617Z",
     "cooldowns": {
@@ -143452,7 +143460,7 @@
       "mana": 130,
       "stamina": 130
     },
-    "exp": 68721,
+    "exp": 68736,
     "name": "ejaa",
     "lastSeen": "2026-12-01T09:30:37.193Z",
     "energi": 999999,
