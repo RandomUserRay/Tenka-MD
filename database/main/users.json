@@ -29257,12 +29257,12 @@
     "jid": "6285187171485",
     "name": "ラム",
     "number": "6285187171485",
-    "energi": 99989,
+    "energi": 99987,
     "isPremium": false,
     "isBanned": false,
-    "exp": 302066,
+    "exp": 302111,
     "level": 1,
-    "koin": 5109,
+    "koin": 4109,
     "unlockedFeatures": [
       "tools"
     ],
@@ -29271,7 +29271,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-01T14:37:52.160Z",
+    "lastSeen": "2026-12-01T14:39:44.917Z",
     "cooldowns": {
       "menu": 1788620000470,
       "allmenu": 1786790208296,
@@ -29377,7 +29377,7 @@
       "sell": 1784640486767,
       "resetwelcome": 1784812230522,
       "linkgc": 1784877391100,
-      "casino": 1788181108069,
+      "casino": 1796135963288,
       "freelance": 1785504330830,
       "kerja": 1796135797980,
       "stamina": 1785475261392,
@@ -95540,7 +95540,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 135,
+    "exp": 120,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -152020,7 +152020,15 @@
   "6285845790965": {
     "jid": "6285845790965",
     "rpg": {},
-    "exp": 285
+    "exp": 330,
+    "name": "absolute solver",
+    "lastSeen": "2026-12-01T14:39:32.245Z",
+    "cooldowns": {
+      "ai": 1796135975318
+    },
+    "energi": 23,
+    "lastActiveDate": "1/12/2026",
+    "activeDays": 1
   },
   "6285246460859": {
     "jid": "6285246460859",
@@ -152173,20 +152181,6 @@
     "lastActiveDate": "1/12/2026",
     "activeDays": 1
   },
-  "6282147519422": {
-    "jid": "6282147519422",
-    "rpg": {},
-    "exp": 105
-  },
-  "6289696446391": {
-    "jid": "6289696446391",
-    "rpg": {},
-    "exp": 345,
-    "name": "just call me felix",
-    "lastSeen": "2026-12-01T10:42:45.407Z",
-    "energi": 999999,
-    "cooldowns": {}
-  },
   "6289525729785": {
     "jid": "6289525729785",
     "rpg": {},
@@ -152207,12 +152201,26 @@
     "rpg": {},
     "exp": 45
   },
+  "6282147519422": {
+    "jid": "6282147519422",
+    "rpg": {},
+    "exp": 105
+  },
+  "6289696446391": {
+    "jid": "6289696446391",
+    "rpg": {},
+    "exp": 345,
+    "name": "just call me felix",
+    "lastSeen": "2026-12-01T10:42:45.407Z",
+    "energi": 999999,
+    "cooldowns": {}
+  },
   "6285712434034": {
     "jid": "6285712434034",
     "rpg": {},
-    "exp": 450,
+    "exp": 480,
     "name": "シkael||<≤⭐✨♣️👅🦊",
-    "lastSeen": "2026-12-01T14:37:06.619Z",
+    "lastSeen": "2026-12-01T14:39:44.175Z",
     "cooldowns": {
       "pin": 1796135584244,
       "stiker": 1796135637904,
