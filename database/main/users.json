@@ -87781,9 +87781,9 @@
     "activeDays": 10,
     "fun": {
       "tembakCount": 2,
-      "jadiPacar": 1794129253423,
-      "terimaCount": 1,
-      "tembakTarget": "62895333355197@s.whatsapp.net"
+      "jadiPacar": 1796118016650,
+      "terimaCount": 2,
+      "pasangan": "62895333355197@s.whatsapp.net"
     }
   },
   "6285792126411": {
@@ -106792,7 +106792,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 279815,
+    "exp": 279830,
     "level": 1,
     "koin": 20000,
     "saldo": 0,
@@ -106802,7 +106802,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-29T04:46:08.992Z",
+    "lastSeen": "2026-12-01T09:40:17.341Z",
     "cooldowns": {
       "menu": 1795877217560,
       "owner": 1793769454839,
@@ -145113,9 +145113,19 @@
   "62895333355197": {
     "jid": "62895333355197",
     "rpg": {},
-    "exp": 165,
-    "energi": 99999,
-    "fun": {}
+    "exp": 180,
+    "energi": 999999,
+    "fun": {
+      "pasangan": "6289671886267@s.whatsapp.net",
+      "jadiPacar": 1796118016650
+    },
+    "name": "mpruy",
+    "lastSeen": "2026-12-01T09:40:16.649Z",
+    "cooldowns": {
+      "terima": 1796118016739
+    },
+    "lastActiveDate": "1/12/2026",
+    "activeDays": 1
   },
   "6285609605778": {
     "jid": "6285609605778",
