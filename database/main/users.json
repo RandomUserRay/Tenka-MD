@@ -35989,7 +35989,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1092582,
+    "exp": 1092747,
     "level": 1,
     "koin": 5888550,
     "unlockedFeatures": [],
@@ -35998,7 +35998,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-01T10:18:56.577Z",
+    "lastSeen": "2026-12-01T10:21:06.965Z",
     "cooldowns": {
       "toimg": 1784896295473,
       "tovideo": 1783750078239,
@@ -36187,11 +36187,11 @@
       "intro": 1791636439654,
       "mutegc": 1795429390310,
       "unmutegc": 1796050293322,
-      "antitoxic": 1791467541507,
+      "antitoxic": 1796120446468,
       "antispam": 1794469502402,
       "addcmdsticker": 1791467204540,
       "antiswgc": 1795787043433,
-      "listtoxic": 1791478857550,
+      "listtoxic": 1796120405806,
       "antilinkgc": 1791478899306,
       "jahy": 1791478974837,
       "setintro": 1791479189533,
@@ -87739,7 +87739,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9990,
+    "exp": 10080,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -87749,7 +87749,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-01T10:05:05.072Z",
+    "lastSeen": "2026-12-01T10:21:18.808Z",
     "cooldowns": {
       "menu": 1793799196728,
       "kiss": 1793841990016,
@@ -87767,14 +87767,23 @@
       "topchat": 1796034922896,
       "konsol": 1796111502777,
       "afk": 1796117604805,
-      "putus": 1796117995899
+      "putus": 1796117995899,
+      "antitoxic": 1796120478859
     },
     "clanId": null,
     "isRegistered": false,
     "regName": null,
     "regAge": null,
     "regGender": null,
-    "rpg": {},
+    "rpg": {
+      "level": 2,
+      "maxHealth": 110,
+      "maxMana": 105,
+      "maxStamina": 105,
+      "health": 110,
+      "mana": 105,
+      "stamina": 105
+    },
     "inventory": {},
     "access": [],
     "lastActiveDate": "1/12/2026",
@@ -91143,7 +91152,7 @@
     "energi": 999997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 13290,
+    "exp": 13305,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -125849,7 +125858,7 @@
       "health": 120,
       "mana": 110
     },
-    "exp": 26856,
+    "exp": 26991,
     "name": "paduka riyy",
     "lastSeen": "2026-12-01T08:53:47.423Z",
     "cooldowns": {
@@ -130187,11 +130196,11 @@
   "6287892819825": {
     "jid": "6287892819825",
     "rpg": {},
-    "exp": 900,
+    "exp": 960,
     "name": "hell?",
-    "lastSeen": "2026-12-01T10:18:18.591Z",
+    "lastSeen": "2026-12-01T10:19:54.103Z",
     "cooldowns": {
-      "play": 1796120286055,
+      "play": 1796120399150,
       "ytmp4": 1791538540149,
       "femboy": 1791882324135,
       "tt": 1795586489969,
@@ -130199,7 +130208,7 @@
       "saudio": 1795653113274,
       "s": 1795689600480
     },
-    "energi": 99996,
+    "energi": 99994,
     "lastActiveDate": "1/12/2026",
     "activeDays": 9
   },
@@ -139516,7 +139525,7 @@
   "6282177728614": {
     "jid": "6282177728614",
     "rpg": {},
-    "exp": 4920,
+    "exp": 4995,
     "energi": 999999,
     "name": "Manusia",
     "lastSeen": "2026-12-01T07:30:11.825Z",
@@ -141325,7 +141334,7 @@
   "60146734682": {
     "jid": "60146734682",
     "rpg": {},
-    "exp": 7965,
+    "exp": 7980,
     "energi": 99999,
     "name": "milky Tiger",
     "lastSeen": "2026-11-30T11:26:28.787Z",
@@ -143138,10 +143147,10 @@
   "6282371910720": {
     "jid": "6282371910720",
     "rpg": {},
-    "exp": 1530,
-    "energi": 99999,
-    "name": "ㅤㅤㅤ",
-    "lastSeen": "2026-11-30T23:06:02.541Z",
+    "exp": 1545,
+    "energi": 999999,
+    "name": "Ardi",
+    "lastSeen": "2026-12-01T10:19:50.850Z",
     "cooldowns": {
       "owner": 1795958226274,
       "allmenu": 1795429767478,
@@ -143463,7 +143472,7 @@
       "mana": 135,
       "stamina": 135
     },
-    "exp": 70041,
+    "exp": 70071,
     "name": "ejaa",
     "lastSeen": "2026-12-01T09:43:37.886Z",
     "energi": 999998,
@@ -144083,9 +144092,9 @@
       "mana": 155,
       "stamina": 155
     },
-    "exp": 113949,
+    "exp": 114099,
     "name": "ilan",
-    "lastSeen": "2026-12-01T10:06:23.625Z",
+    "lastSeen": "2026-12-01T10:21:12.182Z",
     "energi": 999999,
     "cooldowns": {
       "menu": 1795958226816,
@@ -152020,20 +152029,20 @@
   },
   "6282144441828": {
     "name": "broken dream",
-    "lastSeen": "2026-12-01T10:21:37.563Z",
+    "lastSeen": "2026-12-01T10:02:48.774Z",
     "jid": "6282144441828",
     "rpg": {},
-    "exp": 990,
+    "exp": 870,
     "cooldowns": {
       "allmenu": 1796119226309,
       "menu": 1796119225367,
       "menucat": 1796114031676,
-      "cekfemboy": 1796120365125,
+      "cekfemboy": 1796114155238,
       "cekpacar": 1796116981784,
       "fuckmylife": 1796116996927,
-      "gay": 1796120497816,
+      "gay": 1796117022393,
       "mimpi": 1796117050101,
-      "lesby": 1796120407978,
+      "lesby": 1796117087980,
       "ngentot": 1796117105437,
       "horny": 1796117110622,
       "jodoh": 1796117139008,
@@ -152080,6 +152089,16 @@
     "lastActiveDate": "1/12/2026",
     "activeDays": 1
   },
+  "6282147519422": {
+    "jid": "6282147519422",
+    "rpg": {},
+    "exp": 105
+  },
+  "6289696446391": {
+    "jid": "6289696446391",
+    "rpg": {},
+    "exp": 330
+  },
   "6289525729785": {
     "jid": "6289525729785",
     "rpg": {},
@@ -152099,25 +152118,5 @@
     "jid": "62895350897892",
     "rpg": {},
     "exp": 45
-  },
-  "6282147519422": {
-    "jid": "6282147519422",
-    "rpg": {},
-    "exp": 105
-  },
-  "6289696446391": {
-    "jid": "6289696446391",
-    "rpg": {},
-    "exp": 285
-  },
-  "6285712434034": {
-    "jid": "6285712434034",
-    "rpg": {},
-    "exp": 45
-  },
-  "62895364418075": {
-    "jid": "62895364418075",
-    "rpg": {},
-    "exp": 30
   }
 }
