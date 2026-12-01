@@ -29260,9 +29260,9 @@
     "energi": 99985,
     "isPremium": false,
     "isBanned": false,
-    "exp": 303832,
+    "exp": 203847,
     "level": 1,
-    "koin": 23203,
+    "koin": 73203,
     "unlockedFeatures": [
       "tools"
     ],
@@ -29271,7 +29271,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-01T14:46:09.256Z",
+    "lastSeen": "2026-12-01T14:46:20.577Z",
     "cooldowns": {
       "menu": 1796136002761,
       "allmenu": 1786790208296,
@@ -29443,7 +29443,8 @@
       "caudiosticker": 1795914546031,
       "marry": 1796135768537,
       "menucat": 1796136253180,
-      "rampok": 1796136199861
+      "rampok": 1796136199861,
+      "buykoin": 1796136380645
     },
     "clanId": null,
     "isRegistered": false,
