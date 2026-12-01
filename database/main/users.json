@@ -823,7 +823,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 70398,
+    "exp": 70413,
     "level": 1,
     "koin": 135542,
     "unlockedFeatures": [],
@@ -3023,7 +3023,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 6870,
+    "exp": 6945,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -20908,7 +20908,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 6313,
+    "exp": 6283,
     "level": 1,
     "koin": 24367,
     "unlockedFeatures": [],
@@ -113978,7 +113978,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 5400,
+    "exp": 5310,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -123714,7 +123714,7 @@
   "6285757873904": {
     "jid": "6285757873904",
     "rpg": {},
-    "exp": 2820,
+    "exp": 2730,
     "energi": 99999
   },
   "62887437405128": {
@@ -127890,7 +127890,7 @@
     "lastSeen": "2026-09-29T13:38:18.353Z",
     "jid": "6283878944881",
     "rpg": {},
-    "exp": 675,
+    "exp": 510,
     "cooldowns": {
       "tenka": 1790688976868,
       "rvo": 1790689059091,
@@ -142410,16 +142410,17 @@
   "6282121238563": {
     "jid": "6282121238563",
     "rpg": {},
-    "exp": 165,
+    "exp": 225,
     "name": "ZIKK",
-    "lastSeen": "2026-11-20T08:44:03.221Z",
+    "lastSeen": "2026-12-01T06:56:43.841Z",
     "cooldowns": {
       "bratvid": 1793960012239,
-      "menu": 1795164195349
+      "menu": 1796108189590,
+      "brat": 1796108203888
     },
-    "energi": 99999,
-    "lastActiveDate": "20/11/2026",
-    "activeDays": 2
+    "energi": 999998,
+    "lastActiveDate": "1/12/2026",
+    "activeDays": 3
   },
   "628135366019": {
     "jid": "628135366019",
@@ -144823,7 +144824,7 @@
     "lastSeen": "2026-11-28T16:01:03.486Z",
     "jid": "6283140460210",
     "rpg": {},
-    "exp": 6900,
+    "exp": 6825,
     "lastActiveDate": "28/11/2026",
     "activeDays": 2,
     "energi": 99999,
@@ -151747,7 +151748,7 @@
   "6285769012449": {
     "jid": "6285769012449",
     "rpg": {},
-    "exp": 90
+    "exp": 75
   },
   "6285792732857": {
     "name": "Destruction.",
@@ -151766,15 +151767,5 @@
     "jid": "6281217365807",
     "rpg": {},
     "exp": 75
-  },
-  "42654008144017": {
-    "jid": "42654008144017",
-    "rpg": {},
-    "exp": 165
-  },
-  "628812464949": {
-    "jid": "628812464949",
-    "rpg": {},
-    "exp": 15
   }
 }
