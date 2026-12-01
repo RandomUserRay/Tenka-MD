@@ -58405,13 +58405,13 @@
         "name": "KEN"
       },
       "628212850131@s.whatsapp.net": {
-        "count": 702,
-        "lastChat": 1796112996685,
+        "count": 703,
+        "lastChat": 1796113019871,
         "name": "NOVA sad boys🥶"
       },
       "6287818872530@s.whatsapp.net": {
-        "count": 360,
-        "lastChat": 1796113010669,
+        "count": 361,
+        "lastChat": 1796113016295,
         "name": "{𝗚𝗶𝗼𝘃𝗮𝗻 𝗔𝗱𝗺𝗶𝗻 𝗝𝗕}😈✌️"
       },
       "6283183331963@s.whatsapp.net": {
@@ -60196,14 +60196,15 @@
   "120363414168991603@g.us": {
     "chatStats": {
       "6285864808102@s.whatsapp.net": {
-        "count": 33,
-        "lastChat": 1796113001741,
+        "count": 34,
+        "lastChat": 1796113019066,
         "name": "Alvaro 999"
       }
     },
     "jid": "120363414168991603@g.us",
     "name": "Bot",
-    "game": true
+    "game": true,
+    "onlynsfw": true
   },
   "120363429422921809@g.us": {
     "chatStats": {
