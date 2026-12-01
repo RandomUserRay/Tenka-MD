@@ -20790,7 +20790,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 63509,
+    "exp": 63524,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -151974,5 +151974,17 @@
     "jid": "6283159501580",
     "rpg": {},
     "exp": 45
+  },
+  "6282144441828": {
+    "name": "broken dream",
+    "lastSeen": "2026-12-01T08:28:29.023Z",
+    "jid": "6282144441828",
+    "rpg": {},
+    "exp": 30,
+    "cooldowns": {
+      "allmenu": 1796113711453
+    },
+    "lastActiveDate": "1/12/2026",
+    "activeDays": 1
   }
 }
