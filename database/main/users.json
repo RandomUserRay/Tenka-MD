@@ -29260,7 +29260,7 @@
     "energi": 99987,
     "isPremium": false,
     "isBanned": false,
-    "exp": 302126,
+    "exp": 302141,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -29271,7 +29271,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-01T14:39:55.315Z",
+    "lastSeen": "2026-12-01T14:40:28.197Z",
     "cooldowns": {
       "menu": 1796136002761,
       "allmenu": 1786790208296,
@@ -29441,7 +29441,8 @@
       "stickerpack": 1793607085825,
       "pin": 1796135516262,
       "caudiosticker": 1795914546031,
-      "marry": 1796135768537
+      "marry": 1796135768537,
+      "menucat": 1796136028357
     },
     "clanId": null,
     "isRegistered": false,
@@ -152225,7 +152226,8 @@
       "pin": 1796135584244,
       "stiker": 1796135637904,
       "terima": 1796135706122,
-      "kasih": 1796135731874
+      "kasih": 1796135731874,
+      "owner": 1796136021798
     },
     "energi": 22,
     "lastActiveDate": "1/12/2026",
