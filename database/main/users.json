@@ -29257,10 +29257,10 @@
     "jid": "6285187171485",
     "name": "ラム",
     "number": "6285187171485",
-    "energi": 99986,
+    "energi": 99985,
     "isPremium": false,
     "isBanned": false,
-    "exp": 302582,
+    "exp": 302597,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -29271,7 +29271,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-01T14:43:04.035Z",
+    "lastSeen": "2026-12-01T14:43:19.752Z",
     "cooldowns": {
       "menu": 1796136002761,
       "allmenu": 1786790208296,
@@ -29442,7 +29442,8 @@
       "pin": 1796135516262,
       "caudiosticker": 1795914546031,
       "marry": 1796135768537,
-      "menucat": 1796136109953
+      "menucat": 1796136109953,
+      "rampok": 1796136199861
     },
     "clanId": null,
     "isRegistered": false,
@@ -152021,15 +152022,16 @@
   "6285845790965": {
     "jid": "6285845790965",
     "rpg": {},
-    "exp": 375,
+    "exp": 390,
     "name": "absolute solver",
-    "lastSeen": "2026-12-01T14:42:55.840Z",
+    "lastSeen": "2026-12-01T14:43:19.480Z",
     "cooldowns": {
       "ai": 1796135975318,
       "menu": 1796136145705,
-      "rampok": 1796136176020
+      "rampok": 1796136176020,
+      "rob": 1796136199558
     },
-    "energi": 22,
+    "energi": 21,
     "lastActiveDate": "1/12/2026",
     "activeDays": 1
   },
