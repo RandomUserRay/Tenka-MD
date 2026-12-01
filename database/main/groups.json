@@ -30533,8 +30533,8 @@
         "name": "Ver? u ok?"
       },
       "60146734682@s.whatsapp.net": {
-        "count": 1404,
-        "lastChat": 1796120566563,
+        "count": 1405,
+        "lastChat": 1796120582742,
         "name": "milky Tiger"
       },
       "6283114662019@s.whatsapp.net": {
@@ -57759,8 +57759,8 @@
         "name": "ejaa"
       },
       "6282131144804@s.whatsapp.net": {
-        "count": 1056,
-        "lastChat": 1796120563495,
+        "count": 1057,
+        "lastChat": 1796120576310,
         "name": "r.maendr"
       },
       "6285973219550@s.whatsapp.net": {
@@ -58137,7 +58137,10 @@
     },
     "mutegc": false,
     "toxicMethod": "kick",
-    "antitoxic": true
+    "antitoxic": true,
+    "toxicWarns": {
+      "6285743196164@s.whatsapp.net": 1
+    }
   },
   "120363411773241917@g.us": {
     "chatStats": {
