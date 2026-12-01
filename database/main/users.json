@@ -114003,7 +114003,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 13080,
+    "exp": 13095,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -151032,13 +151032,16 @@
   "628987646932": {
     "jid": "628987646932",
     "rpg": {},
-    "exp": 225,
+    "exp": 240,
     "energi": 99999,
     "cooldowns": {
-      "menu": 1796137763175
+      "menu": 1796137763175,
+      "energi": 1796137794156
     },
     "lastActiveDate": "1/12/2026",
-    "activeDays": 1
+    "activeDays": 1,
+    "name": "-spikeyzy",
+    "lastSeen": "2026-12-01T15:09:54.068Z"
   },
   "6281116615121": {
     "jid": "6281116615121",
