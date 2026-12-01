@@ -139502,7 +139502,7 @@
   "6282177728614": {
     "jid": "6282177728614",
     "rpg": {},
-    "exp": 4635,
+    "exp": 4650,
     "energi": 99999,
     "name": "Manusia",
     "lastSeen": "2026-11-30T14:51:58.595Z",
@@ -139512,7 +139512,8 @@
       "cektsundere": 1796050343338
     },
     "lastActiveDate": "30/11/2026",
-    "activeDays": 3
+    "activeDays": 3,
+    "fun": {}
   },
   "6285893955975": {
     "jid": "6285893955975",
@@ -142207,16 +142208,16 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 36907,
-    "energi": 99999,
+    "exp": 36937,
+    "energi": 999998,
     "name": "Finzz Str",
-    "lastSeen": "2026-11-30T12:06:04.868Z",
+    "lastSeen": "2026-12-01T07:29:39.129Z",
     "cooldowns": {
       "topchat": 1794064007423,
       "goblok": 1794066799223,
       "cekfemboy": 1795959490640,
-      "tembak": 1795960282480,
-      "promote": 1796038231867,
+      "tembak": 1796110179200,
+      "promote": 1796110173143,
       "demote": 1796038238234,
       "femboy": 1794232816034,
       "warn": 1796022827081,
@@ -142257,13 +142258,14 @@
       "antikudeta": 1796034258161,
       "afk": 1796040366454
     },
-    "lastActiveDate": "30/11/2026",
-    "activeDays": 13,
+    "lastActiveDate": "1/12/2026",
+    "activeDays": 14,
     "fun": {
-      "tembakCount": 4,
+      "tembakCount": 5,
       "jadiPacar": 1795935847841,
       "terimaCount": 1,
-      "ditolakCount": 1
+      "ditolakCount": 1,
+      "tembakTarget": "6282177728614@s.whatsapp.net"
     },
     "koin": 1607
   },
@@ -146158,7 +146160,7 @@
   "6289667399696": {
     "jid": "6289667399696",
     "rpg": {},
-    "exp": 1260,
+    "exp": 1275,
     "energi": 99999
   },
   "6285361596129": {
@@ -151467,7 +151469,7 @@
   "6285880982988": {
     "jid": "6285880982988",
     "rpg": {},
-    "exp": 1320,
+    "exp": 1305,
     "name": "NOPAL",
     "lastSeen": "2026-12-01T07:14:49.867Z",
     "cooldowns": {
