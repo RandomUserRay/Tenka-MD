@@ -29260,7 +29260,7 @@
     "energi": 99990,
     "isPremium": false,
     "isBanned": false,
-    "exp": 301436,
+    "exp": 301451,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -29470,9 +29470,9 @@
     "access": [],
     "fun": {
       "tembakCount": 3,
-      "jadiPacar": 1782822063008,
-      "terimaCount": 1,
-      "tembakTarget": "6282342809822@s.whatsapp.net"
+      "jadiPacar": 1796135695163,
+      "terimaCount": 2,
+      "pasangan": "6282342809822@s.whatsapp.net"
     },
     "lastStreamer": 1785228390775,
     "saldo": 0,
@@ -150130,17 +150130,21 @@
   "6282342809822": {
     "jid": "6282342809822",
     "rpg": {},
-    "exp": 1950,
+    "exp": 1980,
     "energi": 99999,
     "cooldowns": {
       "ytmp4": 1795923056705,
-      "unmutemember": 1795923418060
+      "unmutemember": 1795923418060,
+      "terima": 1796135695310
     },
-    "lastActiveDate": "29/11/2026",
-    "activeDays": 1,
+    "lastActiveDate": "1/12/2026",
+    "activeDays": 2,
     "name": "raquella´",
-    "lastSeen": "2026-11-29T03:36:57.940Z",
-    "fun": {}
+    "lastSeen": "2026-12-01T14:34:55.160Z",
+    "fun": {
+      "pasangan": "6285187171485@s.whatsapp.net",
+      "jadiPacar": 1796135695163
+    }
   },
   "6282246117433": {
     "jid": "6282246117433",
