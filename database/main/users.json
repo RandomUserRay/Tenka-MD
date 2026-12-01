@@ -29258,7 +29258,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 300356,
+    "exp": 300311,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -29269,7 +29269,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-01T07:48:36.133Z",
+    "lastSeen": "2026-11-29T13:03:42.037Z",
     "cooldowns": {
       "menu": 1788620000470,
       "allmenu": 1786790208296,
@@ -87739,7 +87739,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 8970,
+    "exp": 8955,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -113978,7 +113978,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 7110,
+    "exp": 7020,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -114059,7 +114059,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 10530,
+    "exp": 10515,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -123714,7 +123714,7 @@
   "6285757873904": {
     "jid": "6285757873904",
     "rpg": {},
-    "exp": 4035,
+    "exp": 3975,
     "energi": 99999
   },
   "62887437405128": {
@@ -142175,7 +142175,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 13011,
+    "exp": 13071,
     "energi": 99999,
     "name": "Juice",
     "lastSeen": "2026-11-16T11:45:05.008Z",
@@ -142212,7 +142212,7 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 37117,
+    "exp": 37192,
     "energi": 999998,
     "name": "Finzz Str",
     "lastSeen": "2026-12-01T07:29:39.129Z",
@@ -144450,7 +144450,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 10020,
+    "exp": 10035,
     "name": "Finz cadangan",
     "lastSeen": "2026-11-27T07:47:49.603Z",
     "energi": 99999,
@@ -148647,7 +148647,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 12708,
+    "exp": 12693,
     "name": "NOVA sad boys🥶",
     "lastSeen": "2026-12-01T07:08:43.063Z",
     "cooldowns": {
@@ -150020,7 +150020,7 @@
   "6282342809822": {
     "jid": "6282342809822",
     "rpg": {},
-    "exp": 1350,
+    "exp": 1305,
     "energi": 99999,
     "cooldowns": {
       "ytmp4": 1795923056705,
@@ -151803,7 +151803,7 @@
   "42654008144017": {
     "jid": "42654008144017",
     "rpg": {},
-    "exp": 1950
+    "exp": 1785
   },
   "628812464949": {
     "jid": "628812464949",
@@ -151843,7 +151843,7 @@
   "6282342727695": {
     "jid": "6282342727695",
     "rpg": {},
-    "exp": 45
+    "exp": 30
   },
   "601133095921": {
     "jid": "601133095921",
@@ -151853,11 +151853,6 @@
   "62882007798926": {
     "jid": "62882007798926",
     "rpg": {},
-    "exp": 30
-  },
-  "6283170992694": {
-    "jid": "6283170992694",
-    "rpg": {},
-    "exp": 60
+    "exp": 15
   }
 }
