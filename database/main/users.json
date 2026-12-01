@@ -20790,7 +20790,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 63569,
+    "exp": 63584,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -113980,7 +113980,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 8025,
+    "exp": 8040,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -143618,7 +143618,8 @@
     "cooldowns": {
       "pin": 1796113148304,
       "owner": 1795947024694,
-      "tolol": 1796113627488
+      "tolol": 1796113627488,
+      "ytmp4": 1796113746191
     },
     "lastActiveDate": "1/12/2026",
     "activeDays": 3
@@ -146439,13 +146440,13 @@
   "62895392652421": {
     "jid": "62895392652421",
     "rpg": {},
-    "exp": 3510,
+    "exp": 3525,
     "energi": 99990,
     "name": "zhafranApis",
-    "lastSeen": "2026-12-01T08:26:15.561Z",
+    "lastSeen": "2026-12-01T08:29:05.220Z",
     "cooldowns": {
       "pin": 1795834597911,
-      "menu": 1796105421413,
+      "menu": 1796113748388,
       "menucat": 1795834848452,
       "play": 1796113583864,
       "asah": 1796105442769,
@@ -151596,7 +151597,7 @@
   "6281223919878": {
     "jid": "6281223919878",
     "rpg": {},
-    "exp": 765,
+    "exp": 780,
     "name": "𖣂",
     "lastSeen": "2026-11-30T14:21:45.495Z",
     "cooldowns": {
