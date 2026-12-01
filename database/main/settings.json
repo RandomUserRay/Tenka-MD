@@ -48,6 +48,11 @@
   "errorLog": [
     {
       "cmd": "unknown",
+      "err": "Connection Closed",
+      "at": 1796133932174
+    },
+    {
+      "cmd": "unknown",
       "err": "db.getAllUsers is not a function",
       "at": 1796120860603
     },
@@ -290,11 +295,6 @@
       "cmd": "unknown",
       "err": "rate-overlimit",
       "at": 1793615212340
-    },
-    {
-      "cmd": "unknown",
-      "err": "rate-overlimit",
-      "at": 1793538249895
     }
   ],
   "jpmBlacklist": [],
