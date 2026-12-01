@@ -29260,7 +29260,7 @@
     "energi": 99990,
     "isPremium": false,
     "isBanned": false,
-    "exp": 301481,
+    "exp": 301526,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -29271,7 +29271,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-01T14:35:12.818Z",
+    "lastSeen": "2026-12-01T14:36:08.429Z",
     "cooldowns": {
       "menu": 1788620000470,
       "allmenu": 1786790208296,
@@ -29440,7 +29440,8 @@
       "stiker": 1790924697960,
       "stickerpack": 1793607085825,
       "pin": 1796135516262,
-      "caudiosticker": 1795914546031
+      "caudiosticker": 1795914546031,
+      "marry": 1796135768537
     },
     "clanId": null,
     "isRegistered": false,
@@ -53401,13 +53402,13 @@
   },
   "62882003337904": {
     "name": "Yulzz",
-    "lastSeen": "2026-12-01T04:44:25.685Z",
+    "lastSeen": "2026-12-01T14:36:28.190Z",
     "jid": "62882003337904",
     "number": "62882003337904",
     "energi": 100011,
     "isPremium": false,
     "isBanned": false,
-    "exp": 159108,
+    "exp": 159153,
     "level": 1,
     "koin": 153611,
     "unlockedFeatures": [
@@ -53439,7 +53440,7 @@
       "kerja": 1786165383035,
       "buyenergi": 1784280796782,
       "freelance": 1793620975694,
-      "money": 1796032949077,
+      "money": 1796135775985,
       "slot": 1796032939619,
       "bank": 1796032926478,
       "nabung": 1784094549332,
@@ -53473,7 +53474,7 @@
       "smeme": 1784473180114,
       "top5": 1784456589561,
       "lottery": 1785020019301,
-      "cekhoki": 1796032876128,
+      "cekhoki": 1796135788246,
       "judi": 1786165227971,
       "live": 1785029053695,
       "mancing": 1785037052145,
@@ -150130,7 +150131,7 @@
   "6282342809822": {
     "jid": "6282342809822",
     "rpg": {},
-    "exp": 2040,
+    "exp": 2115,
     "energi": 99999,
     "cooldowns": {
       "ytmp4": 1795923056705,
