@@ -29260,7 +29260,7 @@
     "energi": 99985,
     "isPremium": false,
     "isBanned": false,
-    "exp": 303817,
+    "exp": 303832,
     "level": 1,
     "koin": 23203,
     "unlockedFeatures": [
@@ -29271,7 +29271,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-01T14:45:08.008Z",
+    "lastSeen": "2026-12-01T14:46:09.256Z",
     "cooldowns": {
       "menu": 1796136002761,
       "allmenu": 1786790208296,
@@ -152024,7 +152024,7 @@
     "rpg": {
       "stamina": 55
     },
-    "exp": 652,
+    "exp": 7600,
     "name": "absolute solver",
     "lastSeen": "2026-12-01T14:45:47.110Z",
     "cooldowns": {
@@ -152033,7 +152033,8 @@
       "rampok": 1796136176020,
       "rob": 1796136199558,
       "mining": 1796136284941,
-      "saldo": 1796136319123
+      "saldo": 1796136319123,
+      "freelance": 1796136351407
     },
     "energi": 20,
     "lastActiveDate": "1/12/2026",
@@ -152041,7 +152042,8 @@
     "inventory": {
       "rock": 5,
       "gold": 1
-    }
+    },
+    "koin": 208000
   },
   "6285246460859": {
     "jid": "6285246460859",
