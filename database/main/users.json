@@ -20908,7 +20908,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 6913,
+    "exp": 6943,
     "level": 1,
     "koin": 24367,
     "unlockedFeatures": [],
@@ -91469,7 +91469,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 31639,
+    "exp": 31654,
     "level": 1,
     "koin": 7602,
     "saldo": 0,
@@ -123730,7 +123730,7 @@
   "6285757873904": {
     "jid": "6285757873904",
     "rpg": {},
-    "exp": 6735,
+    "exp": 6750,
     "energi": 99999
   },
   "62887437405128": {
@@ -141851,7 +141851,8 @@
       "s": 1796048079523,
       "tiktokstalk": 1796048556245,
       "wastalk": 1796048250828,
-      "igstalk": 1796048269597
+      "igstalk": 1796048269597,
+      "ttmp4": 1796123906500
     },
     "lastActiveDate": "1/12/2026",
     "activeDays": 6,
@@ -142900,10 +142901,10 @@
   "6282226574368": {
     "jid": "6282226574368",
     "rpg": {},
-    "exp": 3000,
-    "energi": 99999,
+    "exp": 3015,
+    "energi": 99998,
     "name": "Nim",
-    "lastSeen": "2026-12-01T11:09:38.268Z",
+    "lastSeen": "2026-12-01T11:18:24.300Z",
     "cooldowns": {
       "play": 1795947255191,
       "menu": 1795947241155,
