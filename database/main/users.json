@@ -113978,7 +113978,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 6210,
+    "exp": 6255,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -127890,7 +127890,7 @@
     "lastSeen": "2026-09-29T13:38:18.353Z",
     "jid": "6283878944881",
     "rpg": {},
-    "exp": 1605,
+    "exp": 1635,
     "cooldowns": {
       "tenka": 1790688976868,
       "rvo": 1790689059091,
@@ -148686,7 +148686,7 @@
     "cooldowns": {
       "play": 1796107780077,
       "promote": 1796108960879,
-      "demote": 1796108947370,
+      "demote": 1796109060321,
       "bratbahlil": 1795782575751,
       "closegroup": 1796107843062,
       "open": 1795783957927,
@@ -151759,15 +151759,16 @@
   },
   "6285792732857": {
     "name": "Destruction.",
-    "lastSeen": "2026-12-01T07:10:17.617Z",
+    "lastSeen": "2026-12-01T07:11:04.764Z",
     "jid": "6285792732857",
     "rpg": {},
-    "exp": 390,
+    "exp": 405,
     "cooldowns": {
       "play": 1796107841901,
       "cektinggi": 1796109017977,
       "cektsundere": 1796108761868,
-      "cekyandere": 1796108793802
+      "cekyandere": 1796108793802,
+      "cekumur": 1796109065352
     },
     "energi": 22,
     "lastActiveDate": "1/12/2026",
