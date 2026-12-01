@@ -1,13 +1,13 @@
 {
   "6285755379245": {
     "name": "Zay",
-    "lastSeen": "2026-12-01T06:43:24.961Z",
+    "lastSeen": "2026-12-01T09:41:14.034Z",
     "jid": "6285755379245",
     "number": "6285755379245",
-    "energi": 9999,
+    "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9000275484,
+    "exp": 9000275634,
     "level": 1,
     "koin": 90036390,
     "unlockedFeatures": [],
@@ -113981,7 +113981,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 8220,
+    "exp": 8205,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -142229,10 +142229,10 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 38002,
-    "energi": 999998,
+    "exp": 38077,
+    "energi": 999999,
     "name": "Finzz Str",
-    "lastSeen": "2026-12-01T09:40:32.127Z",
+    "lastSeen": "2026-12-01T09:41:58.428Z",
     "cooldowns": {
       "topchat": 1794064007423,
       "goblok": 1794066799223,
@@ -142272,21 +142272,22 @@
       "menucat": 1795937670906,
       "catur": 1795937729950,
       "cektsundere": 1795955592902,
-      "pin": 1795960550216,
+      "pin": 1796118097847,
       "cekganteng": 1795960404600,
       "cekpintar": 1795959623596,
       "open": 1795959687570,
       "antikudeta": 1796034258161,
-      "afk": 1796117586137
+      "afk": 1796117586137,
+      "unmute": 1796118107776,
+      "mutegc": 1796118118476
     },
     "lastActiveDate": "1/12/2026",
     "activeDays": 14,
     "fun": {
       "tembakCount": 6,
-      "jadiPacar": 1796110211827,
-      "terimaCount": 2,
-      "ditolakCount": 1,
-      "tembakTarget": "6285810348037@s.whatsapp.net"
+      "jadiPacar": 1796118053467,
+      "terimaCount": 3,
+      "ditolakCount": 1
     },
     "koin": 1607
   },
@@ -143461,9 +143462,9 @@
       "mana": 130,
       "stamina": 130
     },
-    "exp": 69246,
+    "exp": 69396,
     "name": "ejaa",
-    "lastSeen": "2026-12-01T09:40:34.163Z",
+    "lastSeen": "2026-12-01T09:40:57.536Z",
     "energi": 999999,
     "cooldowns": {
       "cekhoki": 1794067206867,
@@ -143489,8 +143490,8 @@
       "craft": 1795933830849,
       "topexp": 1795933855841,
       "cekfemboy": 1796113687330,
-      "terima": 1795960291471,
-      "putus": 1795937563647,
+      "terima": 1796118053611,
+      "putus": 1796118057620,
       "cektsundere": 1796018056071,
       "cekpintar": 1796050304709,
       "s": 1796107191503,
@@ -143503,7 +143504,7 @@
     "fun": {
       "tembakCount": 4,
       "ditolakCount": 2,
-      "jadiPacar": 1795937491889,
+      "jadiPacar": 1796118053467,
       "terimaCount": 1
     },
     "inventory": {}
@@ -144081,7 +144082,7 @@
       "mana": 155,
       "stamina": 155
     },
-    "exp": 113529,
+    "exp": 113559,
     "name": "ilan",
     "lastSeen": "2026-11-30T11:14:17.462Z",
     "energi": 99999,
@@ -145114,16 +145115,17 @@
   "62895333355197": {
     "jid": "62895333355197",
     "rpg": {},
-    "exp": 180,
-    "energi": 999999,
+    "exp": 210,
+    "energi": 999997,
     "fun": {
       "pasangan": "6289671886267@s.whatsapp.net",
       "jadiPacar": 1796118016650
     },
     "name": "mpruy",
-    "lastSeen": "2026-12-01T09:40:16.649Z",
+    "lastSeen": "2026-12-01T09:40:55.054Z",
     "cooldowns": {
-      "terima": 1796118016739
+      "terima": 1796118016739,
+      "pin": 1796118061180
     },
     "lastActiveDate": "1/12/2026",
     "activeDays": 1
@@ -149908,7 +149910,7 @@
   "6285864808102": {
     "jid": "6285864808102",
     "rpg": {},
-    "exp": 6890,
+    "exp": 6905,
     "energi": 999973,
     "koin": 578,
     "name": "Alvaro 999",
@@ -152062,10 +152064,5 @@
     "jid": "6287736930972",
     "rpg": {},
     "exp": 75
-  },
-  "6282234660789": {
-    "jid": "6282234660789",
-    "rpg": {},
-    "exp": 15
   }
 }
