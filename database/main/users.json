@@ -91478,7 +91478,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 31819,
+    "exp": 31849,
     "level": 1,
     "koin": 7602,
     "saldo": 0,
@@ -148408,8 +148408,15 @@
   "6285183685392": {
     "jid": "6285183685392",
     "rpg": {},
-    "exp": 405,
-    "energi": 99999
+    "exp": 420,
+    "energi": 99999,
+    "name": "Senkunn",
+    "lastSeen": "2026-12-01T15:43:35.145Z",
+    "cooldowns": {
+      "afk": 1796139817563
+    },
+    "lastActiveDate": "1/12/2026",
+    "activeDays": 1
   },
   "6289675546758": {
     "jid": "6289675546758",
