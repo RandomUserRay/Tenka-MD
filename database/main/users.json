@@ -1,13 +1,13 @@
 {
   "6285755379245": {
     "name": "Zay",
-    "lastSeen": "2026-12-01T06:43:24.961Z",
+    "lastSeen": "2026-12-01T06:52:59.047Z",
     "jid": "6285755379245",
     "number": "6285755379245",
-    "energi": 9999,
+    "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9000275484,
+    "exp": 9000275709,
     "level": 1,
     "koin": 90036390,
     "unlockedFeatures": [],
@@ -823,7 +823,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 70398,
+    "exp": 70413,
     "level": 1,
     "koin": 135542,
     "unlockedFeatures": [],
@@ -3018,12 +3018,12 @@
   },
   "6282260724286": {
     "jid": "6282260724286",
-    "name": "Gaga",
+    "name": "🍁TARA SPIRO🍁",
     "number": "6282260724286",
-    "energi": 99999,
+    "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 6870,
+    "exp": 6930,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -3032,7 +3032,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-29T08:17:07.560Z",
+    "lastSeen": "2026-12-01T06:52:24.151Z",
     "cooldowns": {
       "bank": 1780380079016,
       "profile": 1780381098141,
@@ -3044,7 +3044,8 @@
       "top": 1791871049812,
       "pinterest": 1793371428416,
       "afk": 1793874643717,
-      "cekfemboy": 1795940229751
+      "cekfemboy": 1795940229751,
+      "tt": 1796107947874
     },
     "clanId": null,
     "isRegistered": false,
@@ -3063,8 +3064,8 @@
     },
     "inventory": {},
     "access": [],
-    "lastActiveDate": "29/11/2026",
-    "activeDays": 5
+    "lastActiveDate": "1/12/2026",
+    "activeDays": 6
   },
   "6283832232163": {
     "jid": "6283832232163",
@@ -127890,7 +127891,7 @@
     "lastSeen": "2026-09-29T13:38:18.353Z",
     "jid": "6283878944881",
     "rpg": {},
-    "exp": 480,
+    "exp": 390,
     "cooldowns": {
       "tenka": 1790688976868,
       "rvo": 1790689059091,
@@ -151454,14 +151455,13 @@
   "6285880982988": {
     "jid": "6285880982988",
     "rpg": {},
-    "exp": 765,
+    "exp": 735,
     "name": "NOPAL",
-    "lastSeen": "2026-12-01T06:52:07.187Z",
+    "lastSeen": "2026-12-01T06:48:32.150Z",
     "cooldowns": {
       "ytmp4": 1796107675190,
       "owner": 1796103628761,
-      "play": 1796107718378,
-      "cektinggi": 1796107927255
+      "play": 1796107718378
     },
     "energi": 99994,
     "lastActiveDate": "1/12/2026",
@@ -151715,7 +151715,7 @@
   "628976347121": {
     "jid": "628976347121",
     "rpg": {},
-    "exp": 75
+    "exp": 45
   },
   "6282152067773": {
     "jid": "6282152067773",
@@ -151765,6 +151765,6 @@
   "6281217365807": {
     "jid": "6281217365807",
     "rpg": {},
-    "exp": 60
+    "exp": 15
   }
 }
