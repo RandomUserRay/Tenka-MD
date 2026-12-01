@@ -113995,7 +113995,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 10590,
+    "exp": 10605,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -152031,10 +152031,15 @@
   "6285523547393": {
     "jid": "6285523547393",
     "rpg": {},
-    "exp": 540,
+    "exp": 555,
     "name": "natan suka gym",
-    "lastSeen": "2026-12-01T12:37:43.704Z",
-    "cooldowns": {}
+    "lastSeen": "2026-12-01T12:38:04.638Z",
+    "cooldowns": {
+      "menu": 1796128679628,
+      "menucat": 1796128685032
+    },
+    "lastActiveDate": "1/12/2026",
+    "activeDays": 1
   },
   "6281287749298": {
     "jid": "6281287749298",
