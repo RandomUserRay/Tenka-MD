@@ -48,6 +48,11 @@
   "errorLog": [
     {
       "cmd": "unknown",
+      "err": "db.getAllUsers is not a function",
+      "at": 1796120860603
+    },
+    {
+      "cmd": "unknown",
       "err": "Connection Closed",
       "at": 1796112749550
     },
@@ -290,11 +295,6 @@
       "cmd": "unknown",
       "err": "rate-overlimit",
       "at": 1793538249895
-    },
-    {
-      "cmd": "unknown",
-      "err": "sock.sendPreview is not a function",
-      "at": 1793537430162
     }
   ],
   "jpmBlacklist": [],
