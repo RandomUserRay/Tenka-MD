@@ -151517,14 +151517,14 @@
   },
   "6285287896068": {
     "name": "Adhyasta Nirwasita",
-    "lastSeen": "2026-12-01T14:42:32.148Z",
+    "lastSeen": "2026-12-01T14:44:36.834Z",
     "jid": "6285287896068",
     "rpg": {},
-    "exp": 165,
+    "exp": 180,
     "cooldowns": {
-      "bratvid": 1796136154721
+      "bratvid": 1796136280050
     },
-    "energi": 99993,
+    "energi": 99992,
     "lastActiveDate": "1/12/2026",
     "activeDays": 2
   },
@@ -152021,19 +152021,26 @@
   },
   "6285845790965": {
     "jid": "6285845790965",
-    "rpg": {},
-    "exp": 435,
+    "rpg": {
+      "stamina": 80
+    },
+    "exp": 577,
     "name": "absolute solver",
-    "lastSeen": "2026-12-01T14:44:06.277Z",
+    "lastSeen": "2026-12-01T14:44:41.704Z",
     "cooldowns": {
       "ai": 1796135975318,
       "menu": 1796136145705,
       "rampok": 1796136176020,
-      "rob": 1796136199558
+      "rob": 1796136199558,
+      "mining": 1796136284941
     },
-    "energi": 21,
+    "energi": 20,
     "lastActiveDate": "1/12/2026",
-    "activeDays": 1
+    "activeDays": 1,
+    "inventory": {
+      "rock": 5,
+      "gold": 1
+    }
   },
   "6285246460859": {
     "jid": "6285246460859",
