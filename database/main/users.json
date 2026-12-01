@@ -9909,7 +9909,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 63465,
+    "exp": 63540,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -11716,7 +11716,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 44884,
+    "exp": 44914,
     "level": 1,
     "koin": 57945,
     "unlockedFeatures": [],
@@ -20790,7 +20790,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 63719,
+    "exp": 63704,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -55170,7 +55170,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 248246,
+    "exp": 248261,
     "level": 1,
     "koin": 5915501,
     "unlockedFeatures": [],
@@ -87736,10 +87736,10 @@
     "jid": "6289671886267",
     "name": "Lintar Tempest",
     "number": "6289671886267",
-    "energi": 99999,
+    "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9375,
+    "exp": 9435,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -87749,7 +87749,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-01T07:51:41.646Z",
+    "lastSeen": "2026-12-01T09:28:09.156Z",
     "cooldowns": {
       "menu": 1793799196728,
       "kiss": 1793841990016,
@@ -87761,8 +87761,8 @@
       "smeme": 1794129718300,
       "warn": 1794458197975,
       "cekfemboy": 1794817217416,
-      "demote": 1796034376352,
-      "promote": 1796034383361,
+      "demote": 1796117254098,
+      "promote": 1796117248073,
       "ytmp4": 1795857923180,
       "topchat": 1796034922896,
       "konsol": 1796111502777
@@ -113979,7 +113979,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 8220,
+    "exp": 8205,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -123715,7 +123715,7 @@
   "6285757873904": {
     "jid": "6285757873904",
     "rpg": {},
-    "exp": 5580,
+    "exp": 5520,
     "energi": 99999
   },
   "62887437405128": {
@@ -139450,7 +139450,7 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 36668,
+    "exp": 36683,
     "energi": 999998,
     "name": "kenal pot?",
     "lastSeen": "2026-12-01T08:29:05.564Z",
@@ -142220,7 +142220,7 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 37777,
+    "exp": 37807,
     "energi": 999998,
     "name": "Finzz Str",
     "lastSeen": "2026-12-01T08:53:33.661Z",
@@ -143452,7 +143452,7 @@
       "mana": 130,
       "stamina": 130
     },
-    "exp": 68571,
+    "exp": 68601,
     "name": "ejaa",
     "lastSeen": "2026-12-01T08:29:08.824Z",
     "energi": 999999,
@@ -148916,7 +148916,7 @@
   "6288230485095": {
     "jid": "6288230485095",
     "rpg": {},
-    "exp": 270,
+    "exp": 285,
     "energi": 99999
   },
   "6285357189105": {
@@ -151995,10 +151995,10 @@
   },
   "6282144441828": {
     "name": "broken dream",
-    "lastSeen": "2026-12-01T09:27:42.255Z",
+    "lastSeen": "2026-12-01T09:25:38.892Z",
     "jid": "6282144441828",
     "rpg": {},
-    "exp": 480,
+    "exp": 360,
     "cooldowns": {
       "allmenu": 1796113922150,
       "menu": 1796113940910,
@@ -152011,9 +152011,7 @@
       "lesby": 1796117087980,
       "ngentot": 1796117105437,
       "horny": 1796117110622,
-      "jodoh": 1796117139008,
-      "perawan": 1796117175453,
-      "truth": 1796117262372
+      "jodoh": 1796117139008
     },
     "lastActiveDate": "1/12/2026",
     "activeDays": 1,
@@ -152042,6 +152040,6 @@
   "6287736930972": {
     "jid": "6287736930972",
     "rpg": {},
-    "exp": 105
+    "exp": 75
   }
 }
