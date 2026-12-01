@@ -20790,7 +20790,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 63719,
+    "exp": 63704,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -87736,10 +87736,10 @@
     "jid": "6289671886267",
     "name": "Lintar Tempest",
     "number": "6289671886267",
-    "energi": 999999,
+    "energi": 999998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9585,
+    "exp": 9630,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -87749,14 +87749,14 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-01T09:37:55.181Z",
+    "lastSeen": "2026-12-01T09:40:03.962Z",
     "cooldowns": {
       "menu": 1793799196728,
       "kiss": 1793841990016,
       "play": 1795857860235,
       "neko-hentai": 1793841858412,
       "s": 1793842016665,
-      "tembak": 1794129130107,
+      "tembak": 1796118004069,
       "del": 1794400736929,
       "smeme": 1794129718300,
       "warn": 1794458197975,
@@ -87766,7 +87766,8 @@
       "ytmp4": 1795857923180,
       "topchat": 1796034922896,
       "konsol": 1796111502777,
-      "afk": 1796117604805
+      "afk": 1796117604805,
+      "putus": 1796117995899
     },
     "clanId": null,
     "isRegistered": false,
@@ -87779,10 +87780,10 @@
     "lastActiveDate": "1/12/2026",
     "activeDays": 10,
     "fun": {
-      "tembakCount": 1,
-      "pasangan": "6285876361300@s.whatsapp.net",
+      "tembakCount": 2,
       "jadiPacar": 1794129253423,
-      "terimaCount": 1
+      "terimaCount": 1,
+      "tembakTarget": "62895333355197@s.whatsapp.net"
     }
   },
   "6285792126411": {
@@ -106791,7 +106792,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 279785,
+    "exp": 279815,
     "level": 1,
     "koin": 20000,
     "saldo": 0,
@@ -139528,7 +139529,6 @@
     "lastActiveDate": "1/12/2026",
     "activeDays": 4,
     "fun": {
-      "pasangan": "6285196007841@s.whatsapp.net",
       "jadiPacar": 1796110211827
     }
   },
@@ -141458,7 +141458,7 @@
   "6282180270274": {
     "jid": "6282180270274",
     "rpg": {},
-    "exp": 1230,
+    "exp": 1185,
     "name": "jaa",
     "lastSeen": "2026-11-06T14:04:42.448Z",
     "cooldowns": {
@@ -142229,10 +142229,10 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 37882,
+    "exp": 37957,
     "energi": 999999,
     "name": "Finzz Str",
-    "lastSeen": "2026-12-01T09:37:52.556Z",
+    "lastSeen": "2026-12-01T09:40:13.252Z",
     "cooldowns": {
       "topchat": 1794064007423,
       "goblok": 1794066799223,
@@ -142266,7 +142266,7 @@
       "tolak": 1795935166920,
       "play": 1795935389246,
       "terima": 1795935848003,
-      "putus": 1795935853814,
+      "putus": 1796118013322,
       "brat": 1795937303194,
       "game": 1795937681042,
       "menucat": 1795937670906,
@@ -142285,8 +142285,7 @@
       "tembakCount": 5,
       "jadiPacar": 1796110211827,
       "terimaCount": 2,
-      "ditolakCount": 1,
-      "pasangan": "6282177728614@s.whatsapp.net"
+      "ditolakCount": 1
     },
     "koin": 1607
   },
@@ -143461,9 +143460,9 @@
       "mana": 130,
       "stamina": 130
     },
-    "exp": 69126,
+    "exp": 69216,
     "name": "ejaa",
-    "lastSeen": "2026-12-01T09:36:07.849Z",
+    "lastSeen": "2026-12-01T09:40:09.572Z",
     "energi": 999999,
     "cooldowns": {
       "cekhoki": 1794067206867,
@@ -144081,7 +144080,7 @@
       "mana": 155,
       "stamina": 155
     },
-    "exp": 113514,
+    "exp": 113529,
     "name": "ilan",
     "lastSeen": "2026-11-30T11:14:17.462Z",
     "energi": 99999,
@@ -144206,7 +144205,6 @@
     "rpg": {},
     "exp": 360,
     "fun": {
-      "pasangan": "6289671886267@s.whatsapp.net",
       "jadiPacar": 1794129253423
     },
     "name": "萧NoLiars/Liamスキ🤓☝️",
@@ -145116,7 +145114,8 @@
     "jid": "62895333355197",
     "rpg": {},
     "exp": 165,
-    "energi": 99999
+    "energi": 99999,
+    "fun": {}
   },
   "6285609605778": {
     "jid": "6285609605778",
@@ -146449,7 +146448,7 @@
   "62895392652421": {
     "jid": "62895392652421",
     "rpg": {},
-    "exp": 3750,
+    "exp": 3720,
     "energi": 99990,
     "name": "zhafranApis",
     "lastSeen": "2026-12-01T08:33:01.523Z",
@@ -146461,8 +146460,7 @@
       "asah": 1796105442769,
       "brat": 1796113274356,
       "bratimg": 1796113281246,
-      "bratsquidward": 1796113110362,
-      "cekfemboy": 1796117967644
+      "bratsquidward": 1796113110362
     },
     "lastActiveDate": "1/12/2026",
     "activeDays": 3
@@ -152052,11 +152050,6 @@
   "6287736930972": {
     "jid": "6287736930972",
     "rpg": {},
-    "exp": 105
-  },
-  "6282234660789": {
-    "jid": "6282234660789",
-    "rpg": {},
-    "exp": 15
+    "exp": 75
   }
 }
