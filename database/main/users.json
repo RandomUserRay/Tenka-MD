@@ -29260,9 +29260,9 @@
     "energi": 99985,
     "isPremium": false,
     "isBanned": false,
-    "exp": 203847,
+    "exp": 203877,
     "level": 1,
-    "koin": 73203,
+    "koin": 23203,
     "unlockedFeatures": [
       "tools"
     ],
@@ -29271,7 +29271,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-01T14:46:20.577Z",
+    "lastSeen": "2026-12-01T14:46:38.441Z",
     "cooldowns": {
       "menu": 1796136002761,
       "allmenu": 1786790208296,
@@ -29441,7 +29441,7 @@
       "stickerpack": 1793607085825,
       "pin": 1796135516262,
       "caudiosticker": 1795914546031,
-      "marry": 1796135768537,
+      "marry": 1796136398665,
       "menucat": 1796136253180,
       "rampok": 1796136199861,
       "buykoin": 1796136380645
@@ -29460,7 +29460,9 @@
       "mana": 250,
       "stamina": 205,
       "bank": 0,
-      "attack": 10
+      "attack": 10,
+      "spouse": "6282342809822@s.whatsapp.net",
+      "marriedAt": 1796136398442
     },
     "inventory": {
       "stamina": 1,
@@ -150133,7 +150135,10 @@
   },
   "6282342809822": {
     "jid": "6282342809822",
-    "rpg": {},
+    "rpg": {
+      "spouse": "6285187171485@s.whatsapp.net",
+      "marriedAt": 1796136398442
+    },
     "exp": 2160,
     "energi": 99999,
     "cooldowns": {
