@@ -29258,7 +29258,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 300326,
+    "exp": 300341,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -29269,7 +29269,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-29T13:03:42.037Z",
+    "lastSeen": "2026-12-01T07:48:36.133Z",
     "cooldowns": {
       "menu": 1788620000470,
       "allmenu": 1786790208296,
@@ -123714,7 +123714,7 @@
   "6285757873904": {
     "jid": "6285757873904",
     "rpg": {},
-    "exp": 3990,
+    "exp": 4005,
     "energi": 99999
   },
   "62887437405128": {
@@ -151858,6 +151858,6 @@
   "6283170992694": {
     "jid": "6283170992694",
     "rpg": {},
-    "exp": 15
+    "exp": 30
   }
 }
