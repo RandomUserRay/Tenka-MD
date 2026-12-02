@@ -87746,10 +87746,10 @@
     "jid": "6289671886267",
     "name": "Lintar Tempest",
     "number": "6289671886267",
-    "energi": 99999,
+    "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 10215,
+    "exp": 10275,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -87759,7 +87759,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-01T10:26:02.650Z",
+    "lastSeen": "2026-12-02T05:36:33.542Z",
     "cooldowns": {
       "menu": 1793799196728,
       "kiss": 1793841990016,
@@ -87778,7 +87778,8 @@
       "konsol": 1796111502777,
       "afk": 1796117604805,
       "putus": 1796117995899,
-      "antitoxic": 1796120478859
+      "antitoxic": 1796120478859,
+      "cekganteng": 1796189793670
     },
     "clanId": null,
     "isRegistered": false,
@@ -87796,8 +87797,8 @@
     },
     "inventory": {},
     "access": [],
-    "lastActiveDate": "1/12/2026",
-    "activeDays": 10,
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 11,
     "fun": {
       "tembakCount": 2,
       "jadiPacar": 1796118016650,
@@ -139565,13 +139566,13 @@
   "6282177728614": {
     "jid": "6282177728614",
     "rpg": {},
-    "exp": 5340,
+    "exp": 5370,
     "energi": 999999,
     "name": "Manusia",
-    "lastSeen": "2026-12-02T04:39:01.467Z",
+    "lastSeen": "2026-12-02T05:37:11.511Z",
     "cooldowns": {
-      "cekfemboy": 1796050321416,
-      "cekganteng": 1795960418489,
+      "cekfemboy": 1796189834184,
+      "cekganteng": 1796189787222,
       "cektsundere": 1796050343338,
       "terima": 1796110211947,
       "afk": 1796186343111
@@ -152305,6 +152306,21 @@
     "activeDays": 2,
     "energi": 99999
   },
+  "6282147519422": {
+    "jid": "6282147519422",
+    "rpg": {},
+    "exp": 135,
+    "energi": 99999
+  },
+  "6289696446391": {
+    "jid": "6289696446391",
+    "rpg": {},
+    "exp": 345,
+    "name": "just call me felix",
+    "lastSeen": "2026-12-01T10:42:45.407Z",
+    "energi": 99999,
+    "cooldowns": {}
+  },
   "6289525729785": {
     "jid": "6289525729785",
     "rpg": {},
@@ -152328,21 +152344,6 @@
     "rpg": {},
     "exp": 45,
     "energi": 99999
-  },
-  "6282147519422": {
-    "jid": "6282147519422",
-    "rpg": {},
-    "exp": 135,
-    "energi": 99999
-  },
-  "6289696446391": {
-    "jid": "6289696446391",
-    "rpg": {},
-    "exp": 345,
-    "name": "just call me felix",
-    "lastSeen": "2026-12-01T10:42:45.407Z",
-    "energi": 99999,
-    "cooldowns": {}
   },
   "6285712434034": {
     "jid": "6285712434034",
@@ -152597,7 +152598,7 @@
   "6287744691936": {
     "jid": "6287744691936",
     "rpg": {},
-    "exp": 210
+    "exp": 180
   },
   "6283879106657": {
     "jid": "6283879106657",
@@ -152626,11 +152627,6 @@
   },
   "6285837049894": {
     "jid": "6285837049894",
-    "rpg": {},
-    "exp": 15
-  },
-  "6281311081805": {
-    "jid": "6281311081805",
     "rpg": {},
     "exp": 15
   }
