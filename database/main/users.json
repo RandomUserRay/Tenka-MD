@@ -27189,7 +27189,7 @@
     "energi": 999997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 187986,
+    "exp": 188016,
     "level": 1,
     "koin": 1302993,
     "unlockedFeatures": [],
@@ -152890,8 +152890,12 @@
     "exp": 495,
     "name": "acica",
     "lastSeen": "2026-12-02T14:28:21.220Z",
-    "cooldowns": {},
-    "energi": 23
+    "cooldowns": {
+      "ytmp4": 1796221731775
+    },
+    "energi": 23,
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 1
   },
   "6282156973845": {
     "jid": "6282156973845",
