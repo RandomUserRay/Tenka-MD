@@ -114011,7 +114011,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 17085,
+    "exp": 17100,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -151785,7 +151785,7 @@
   "6281223919878": {
     "jid": "6281223919878",
     "rpg": {},
-    "exp": 2415,
+    "exp": 4176,
     "name": "𖣂",
     "lastSeen": "2026-12-02T14:08:12.867Z",
     "cooldowns": {
@@ -151817,11 +151817,12 @@
     },
     "lastActiveDate": "2/12/2026",
     "activeDays": 3,
-    "energi": 99977,
+    "energi": 99984,
     "registeredAt": 1796210266221,
     "settings": {
       "levelupNotif": true
-    }
+    },
+    "koin": 1940
   },
   "6289502644824": {
     "jid": "6289502644824",
