@@ -87746,10 +87746,10 @@
     "jid": "6289671886267",
     "name": "Lintar Tempest",
     "number": "6289671886267",
-    "energi": 99999,
+    "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 10230,
+    "exp": 10275,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -87759,7 +87759,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-01T10:26:02.650Z",
+    "lastSeen": "2026-12-02T05:33:01.193Z",
     "cooldowns": {
       "menu": 1793799196728,
       "kiss": 1793841990016,
@@ -87778,7 +87778,8 @@
       "konsol": 1796111502777,
       "afk": 1796117604805,
       "putus": 1796117995899,
-      "antitoxic": 1796120478859
+      "antitoxic": 1796120478859,
+      "cekganteng": 1796189581279
     },
     "clanId": null,
     "isRegistered": false,
@@ -87796,8 +87797,8 @@
     },
     "inventory": {},
     "access": [],
-    "lastActiveDate": "1/12/2026",
-    "activeDays": 10,
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 11,
     "fun": {
       "tembakCount": 2,
       "jadiPacar": 1796118016650,
