@@ -16765,7 +16765,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 240173,
+    "exp": 240218,
     "level": 1,
     "koin": 20715,
     "unlockedFeatures": [
@@ -20910,7 +20910,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 8638,
+    "exp": 8383,
     "level": 1,
     "koin": 24367,
     "unlockedFeatures": [],
@@ -26742,7 +26742,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 11205,
+    "exp": 11190,
     "level": 1,
     "koin": 3544,
     "unlockedFeatures": [],
@@ -27186,23 +27186,23 @@
     "jid": "6283181407349",
     "name": "Dyo Robben Jowni Nababan",
     "number": "6283181407349",
-    "energi": 999997,
+    "energi": 1000004,
     "isPremium": false,
     "isBanned": false,
-    "exp": 187686,
+    "exp": 190155,
     "level": 1,
-    "koin": 1302993,
+    "koin": 1304443,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-02T11:30:52.295Z",
+    "lastSeen": "2026-12-02T12:49:11.863Z",
     "cooldowns": {
       "afk": 1789121430469,
       "play": 1796210064315,
-      "tebakkata": 1783582134240,
+      "tebakkata": 1796215751951,
       "me": 1782879671146,
       "robloxstalk": 1785388725100,
       "tebakbendera": 1785228431174,
@@ -27313,13 +27313,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "level": 19,
-      "health": 280,
-      "maxHealth": 280,
-      "mana": 190,
-      "maxMana": 190,
-      "stamina": 190,
-      "maxStamina": 190,
+      "level": 20,
+      "health": 290,
+      "maxHealth": 290,
+      "mana": 195,
+      "maxMana": 195,
+      "stamina": 195,
+      "maxStamina": 195,
       "bank": 1706308
     },
     "inventory": {
@@ -53412,15 +53412,15 @@
   },
   "62882003337904": {
     "name": "Yulzz",
-    "lastSeen": "2026-12-02T12:47:50.217Z",
+    "lastSeen": "2026-12-02T12:45:58.649Z",
     "jid": "62882003337904",
     "number": "62882003337904",
-    "energi": 100022,
+    "energi": 100017,
     "isPremium": false,
     "isBanned": false,
-    "exp": 167570,
+    "exp": 167091,
     "level": 1,
-    "koin": 46203,
+    "koin": 7475,
     "unlockedFeatures": [
       "tools",
       "ai",
@@ -53449,8 +53449,8 @@
       "bratimg": 1784430436018,
       "kerja": 1786165383035,
       "buyenergi": 1784280796782,
-      "freelance": 1796215674423,
-      "money": 1796215664009,
+      "freelance": 1793620975694,
+      "money": 1796135775985,
       "slot": 1796135819242,
       "bank": 1796032926478,
       "nabung": 1784094549332,
@@ -53494,7 +53494,7 @@
       "wm": 1794117093772,
       "caudiosticker": 1796031931882,
       "tebakkimia": 1796100266200,
-      "tebaknegara": 1796215648071
+      "tebaknegara": 1796215558783
     },
     "clanId": null,
     "isRegistered": false,
@@ -53502,7 +53502,7 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "stamina": 155,
+      "stamina": 180,
       "level": 17,
       "maxHealth": 260,
       "maxMana": 180,
@@ -53862,7 +53862,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 8814,
+    "exp": 8499,
     "level": 1,
     "koin": 790,
     "unlockedFeatures": [],
@@ -114010,7 +114010,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 16095,
+    "exp": 16080,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -114057,7 +114057,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 22440,
+    "exp": 22350,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -123763,7 +123763,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 14925,
+    "exp": 14745,
     "energi": 99999,
     "name": "yan",
     "lastSeen": "2026-12-02T12:38:19.296Z",
@@ -131444,7 +131444,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 10470,
+    "exp": 10530,
     "name": "Ren🔱",
     "lastSeen": "2026-10-23T19:03:20.617Z",
     "cooldowns": {
@@ -133264,10 +133264,18 @@
   },
   "6281374953937": {
     "name": "Qisthi",
-    "lastSeen": "2026-12-02T12:41:57.792Z",
+    "lastSeen": "2026-12-02T12:52:16.248Z",
     "jid": "6281374953937",
-    "rpg": {},
-    "exp": 5370,
+    "rpg": {
+      "level": 3,
+      "maxHealth": 120,
+      "maxMana": 110,
+      "maxStamina": 110,
+      "health": 120,
+      "mana": 110,
+      "stamina": 110
+    },
+    "exp": 23542,
     "cooldowns": {
       "play": 1793953809931,
       "ytmp4": 1793953727009,
@@ -133286,16 +133294,18 @@
       "tulis": 1793888609170,
       "speedtest": 1793948182663,
       "top": 1793952519576,
-      "level": 1796214253117,
+      "level": 1796215671552,
       "allgame": 1796214290904,
       "tebaklagu": 1796214472255,
       "cinta": 1796214484005,
       "tebaklirik": 1796214643161,
-      "tebaknegara": 1796215317966
+      "tebaknegara": 1796215816089,
+      "tebakkata": 1796215936310
     },
-    "energi": 999999,
+    "energi": 1000005,
     "lastActiveDate": "2/12/2026",
-    "activeDays": 7
+    "activeDays": 7,
+    "koin": 8981
   },
   "628138102226": {
     "name": "-17mirzy'★",
@@ -147604,7 +147614,7 @@
   "6282338638547": {
     "jid": "6282338638547",
     "rpg": {},
-    "exp": 5355,
+    "exp": 5370,
     "name": "ANU • Remonzzz🎟[MRN]",
     "lastSeen": "2026-11-23T12:18:03.392Z",
     "energi": 99999,
@@ -148846,7 +148856,7 @@
   "6287818872530": {
     "jid": "6287818872530",
     "rpg": {},
-    "exp": 5850,
+    "exp": 5790,
     "name": "{𝗚𝗶𝗼𝘃𝗮𝗻 𝗔𝗱𝗺𝗶𝗻 𝗝𝗕}😈✌️",
     "lastSeen": "2026-12-02T07:56:25.969Z",
     "cooldowns": {
@@ -149880,7 +149890,7 @@
   "6288906273486": {
     "jid": "6288906273486",
     "rpg": {},
-    "exp": 300,
+    "exp": 255,
     "energi": 99999
   },
   "6283186075494": {
@@ -151311,7 +151321,7 @@
   "6283832839895": {
     "jid": "6283832839895",
     "rpg": {},
-    "exp": 510,
+    "exp": 495,
     "energi": 99999,
     "name": "jester🃏",
     "lastSeen": "2026-12-02T07:37:43.881Z",
@@ -152088,7 +152098,7 @@
   "628812464949": {
     "jid": "628812464949",
     "rpg": {},
-    "exp": 4170,
+    "exp": 4110,
     "energi": 99999
   },
   "6285286325752": {
@@ -152321,7 +152331,7 @@
   "6287868065843": {
     "jid": "6287868065843",
     "rpg": {},
-    "exp": 3045,
+    "exp": 2955,
     "energi": 99999
   },
   "62895636074271": {
@@ -152333,7 +152343,7 @@
   "6283182966948": {
     "jid": "6283182966948",
     "rpg": {},
-    "exp": 435,
+    "exp": 420,
     "energi": 99999
   },
   "6288213852943": {
@@ -152389,6 +152399,25 @@
     "activeDays": 2,
     "energi": 99983
   },
+  "6282147519422": {
+    "jid": "6282147519422",
+    "rpg": {},
+    "exp": 135,
+    "energi": 99999
+  },
+  "6289696446391": {
+    "jid": "6289696446391",
+    "rpg": {},
+    "exp": 465,
+    "name": "just call me felix",
+    "lastSeen": "2026-12-02T10:44:55.709Z",
+    "energi": 999999,
+    "cooldowns": {
+      "top": 1796208295831
+    },
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 1
+  },
   "6289525729785": {
     "jid": "6289525729785",
     "rpg": {},
@@ -152412,25 +152441,6 @@
     "rpg": {},
     "exp": 45,
     "energi": 99999
-  },
-  "6282147519422": {
-    "jid": "6282147519422",
-    "rpg": {},
-    "exp": 135,
-    "energi": 99999
-  },
-  "6289696446391": {
-    "jid": "6289696446391",
-    "rpg": {},
-    "exp": 465,
-    "name": "just call me felix",
-    "lastSeen": "2026-12-02T10:44:55.709Z",
-    "energi": 999999,
-    "cooldowns": {
-      "top": 1796208295831
-    },
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 1
   },
   "6285712434034": {
     "jid": "6285712434034",
@@ -152932,7 +152942,7 @@
   "6287749501104": {
     "jid": "6287749501104",
     "rpg": {},
-    "exp": 75
+    "exp": 60
   },
   "6289531316208": {
     "jid": "6289531316208",
@@ -152942,7 +152952,7 @@
   "62895364582885": {
     "jid": "62895364582885",
     "rpg": {},
-    "exp": 135
+    "exp": 120
   },
   "628135434896": {
     "jid": "628135434896",
