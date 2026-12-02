@@ -153057,7 +153057,11 @@
     "jid": "6285726353191",
     "rpg": {},
     "exp": 15,
-    "cooldowns": {},
-    "energi": 23
+    "cooldowns": {
+      "pin": 1796223381039
+    },
+    "energi": 23,
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 1
   }
 }
