@@ -29262,7 +29262,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 204177,
+    "exp": 204132,
     "level": 1,
     "koin": 23203,
     "unlockedFeatures": [
@@ -35452,10 +35452,10 @@
     "jid": "62882000733701",
     "name": "🐰",
     "number": "62882000733701",
-    "energi": 99975,
+    "energi": 99985,
     "isPremium": false,
     "isBanned": false,
-    "exp": 3870,
+    "exp": 3855,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -35464,7 +35464,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-02T08:06:33.570Z",
+    "lastSeen": "2026-12-02T08:04:25.614Z",
     "cooldowns": {
       "menu": 1796196683964,
       "stiker": 1796198666454,
@@ -35480,7 +35480,7 @@
       "tts": 1789734881161,
       "brat": 1796196787585,
       "owner": 1796196902454,
-      "saudio": 1796198810380
+      "saudio": 1796198250402
     },
     "clanId": null,
     "isRegistered": false,
@@ -143197,7 +143197,7 @@
   "6282371910720": {
     "jid": "6282371910720",
     "rpg": {},
-    "exp": 2040,
+    "exp": 2070,
     "energi": 999999,
     "name": "Ardi",
     "lastSeen": "2026-12-02T04:12:00.573Z",
@@ -148762,9 +148762,9 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 14973,
+    "exp": 14958,
     "name": "NOVA sad boys🥶",
-    "lastSeen": "2026-12-02T08:07:01.588Z",
+    "lastSeen": "2026-12-02T08:02:35.470Z",
     "cooldowns": {
       "play": 1796198560481,
       "pin": 1796198426428,
@@ -148798,7 +148798,7 @@
       "prabowo": 1796112467594,
       "culikweb": 1796113020389
     },
-    "energi": 99976,
+    "energi": 99978,
     "lastActiveDate": "2/12/2026",
     "activeDays": 6,
     "registeredAt": 1795865803278,
@@ -149990,7 +149990,7 @@
   "6285864808102": {
     "jid": "6285864808102",
     "rpg": {},
-    "exp": 7355,
+    "exp": 7400,
     "energi": 99999,
     "koin": 578,
     "name": "Alvaro 999",
@@ -152324,6 +152324,21 @@
     "activeDays": 2,
     "energi": 99983
   },
+  "6282147519422": {
+    "jid": "6282147519422",
+    "rpg": {},
+    "exp": 135,
+    "energi": 99999
+  },
+  "6289696446391": {
+    "jid": "6289696446391",
+    "rpg": {},
+    "exp": 360,
+    "name": "just call me felix",
+    "lastSeen": "2026-12-01T10:42:45.407Z",
+    "energi": 99999,
+    "cooldowns": {}
+  },
   "6289525729785": {
     "jid": "6289525729785",
     "rpg": {},
@@ -152347,21 +152362,6 @@
     "rpg": {},
     "exp": 45,
     "energi": 99999
-  },
-  "6282147519422": {
-    "jid": "6282147519422",
-    "rpg": {},
-    "exp": 135,
-    "energi": 99999
-  },
-  "6289696446391": {
-    "jid": "6289696446391",
-    "rpg": {},
-    "exp": 345,
-    "name": "just call me felix",
-    "lastSeen": "2026-12-01T10:42:45.407Z",
-    "energi": 99999,
-    "cooldowns": {}
   },
   "6285712434034": {
     "jid": "6285712434034",
