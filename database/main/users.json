@@ -130319,7 +130319,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 23129,
+    "exp": 23144,
     "energi": 999999,
     "name": "ikhsan",
     "lastSeen": "2026-12-02T09:25:37.280Z",
@@ -144144,10 +144144,10 @@
       "mana": 155,
       "stamina": 155
     },
-    "exp": 114954,
+    "exp": 115014,
     "name": "ilan",
-    "lastSeen": "2026-12-01T10:56:27.866Z",
-    "energi": 99999,
+    "lastSeen": "2026-12-02T09:26:45.663Z",
+    "energi": 999999,
     "cooldowns": {
       "menu": 1795958226816,
       "menucat": 1795932773032,
@@ -144164,7 +144164,7 @@
       "tebakgambar": 1794817482015,
       "murottal": 1794468402406,
       "cekimut": 1794713878822,
-      "cekfemboy": 1795959486206,
+      "cekfemboy": 1796203584474,
       "ceklevel": 1795933817781,
       "tebakbendera": 1794801044665,
       "tebakprofesi": 1794749441504,
@@ -144192,10 +144192,11 @@
       "cekganteng": 1795959623932,
       "demote": 1796119583680,
       "rvo": 1796037257465,
-      "afk": 1796122589320
+      "afk": 1796122589320,
+      "cekpintar": 1796203605725
     },
-    "lastActiveDate": "1/12/2026",
-    "activeDays": 9,
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 10,
     "koin": 58740,
     "fun": {
       "tembakCount": 8,
@@ -148673,14 +148674,14 @@
   "6283168882599": {
     "jid": "6283168882599",
     "rpg": {},
-    "exp": 2235,
+    "exp": 2265,
     "energi": 999999,
     "name": "~SiApA?",
-    "lastSeen": "2026-12-02T09:26:06.027Z",
+    "lastSeen": "2026-12-02T09:26:36.308Z",
     "cooldowns": {
       "cekfemboy": 1796203567963,
       "pin": 1795958538777,
-      "cekpintar": 1796018092432
+      "cekpintar": 1796203596376
     },
     "lastActiveDate": "2/12/2026",
     "activeDays": 3
