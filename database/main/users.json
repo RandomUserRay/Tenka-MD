@@ -16765,7 +16765,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 240203,
+    "exp": 240218,
     "level": 1,
     "koin": 20715,
     "unlockedFeatures": [
@@ -133264,18 +133264,18 @@
   },
   "6281374953937": {
     "name": "Qisthi",
-    "lastSeen": "2026-12-02T12:51:50.292Z",
+    "lastSeen": "2026-12-02T12:52:16.248Z",
     "jid": "6281374953937",
     "rpg": {
-      "level": 2,
-      "maxHealth": 110,
-      "maxMana": 105,
-      "maxStamina": 105,
-      "health": 110,
-      "mana": 105,
-      "stamina": 105
+      "level": 3,
+      "maxHealth": 120,
+      "maxMana": 110,
+      "maxStamina": 110,
+      "health": 120,
+      "mana": 110,
+      "stamina": 110
     },
-    "exp": 19067,
+    "exp": 20759,
     "cooldowns": {
       "play": 1793953809931,
       "ytmp4": 1793953727009,
@@ -133300,12 +133300,12 @@
       "cinta": 1796214484005,
       "tebaklirik": 1796214643161,
       "tebaknegara": 1796215816089,
-      "tebakkata": 1796215910390
+      "tebakkata": 1796215936310
     },
     "energi": 999999,
     "lastActiveDate": "2/12/2026",
     "activeDays": 7,
-    "koin": 6410
+    "koin": 8043
   },
   "628138102226": {
     "name": "-17mirzy'★",
