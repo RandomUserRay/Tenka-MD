@@ -146877,7 +146877,7 @@
   "6287813700404": {
     "jid": "6287813700404",
     "rpg": {},
-    "exp": 4080,
+    "exp": 4095,
     "name": "emyu",
     "lastSeen": "2026-12-01T15:42:39.925Z",
     "cooldowns": {
@@ -148804,9 +148804,9 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 15693,
+    "exp": 15708,
     "name": "NOVA PEMAIN FC PEMULA",
-    "lastSeen": "2026-12-02T22:54:55.559Z",
+    "lastSeen": "2026-12-02T22:55:23.476Z",
     "cooldowns": {
       "play": 1796199517251,
       "pin": 1796199520102,
@@ -148839,16 +148839,16 @@
       "bodoh": 1796112245529,
       "prabowo": 1796112467594,
       "culikweb": 1796113020389,
-      "tembak": 1796252059776
+      "tembak": 1796252123888
     },
-    "energi": 99998,
+    "energi": 99997,
     "lastActiveDate": "3/12/2026",
     "activeDays": 7,
     "registeredAt": 1795865803278,
     "koin": 1014,
     "fun": {
-      "tembakTarget": "62895392652421@s.whatsapp.net",
-      "tembakCount": 1
+      "tembakTarget": "6285123960122@s.whatsapp.net",
+      "tembakCount": 2
     }
   },
   "6287818872530": {
@@ -148973,7 +148973,7 @@
   "6285123960122": {
     "jid": "6285123960122",
     "rpg": {},
-    "exp": 3270,
+    "exp": 3285,
     "energi": 99999,
     "name": "Az-Ril +&?!90",
     "lastSeen": "2026-12-01T07:12:31.741Z",
@@ -148990,7 +148990,8 @@
       "play": 1796033365786
     },
     "lastActiveDate": "1/12/2026",
-    "activeDays": 3
+    "activeDays": 3,
+    "fun": {}
   },
   "6287869263368": {
     "jid": "6287869263368",
