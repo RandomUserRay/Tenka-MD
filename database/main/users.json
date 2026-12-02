@@ -26742,7 +26742,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 10845,
+    "exp": 10860,
     "level": 1,
     "koin": 3544,
     "unlockedFeatures": [],
@@ -26751,7 +26751,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-29T13:13:52.076Z",
+    "lastSeen": "2026-12-02T07:36:33.975Z",
     "cooldowns": {
       "afk": 1783672820098,
       "bank": 1783672841115,
@@ -26761,7 +26761,7 @@
       "play": 1785059516535,
       "putihkan": 1783731190853,
       "menu": 1787898971580,
-      "allmenu": 1787574597858,
+      "allmenu": 1796196995905,
       "cekfemboy": 1783675300481,
       "buildml": 1783675360991,
       "spotify": 1783729121738,
@@ -26827,8 +26827,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "29/11/2026",
-    "activeDays": 1
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 2
   },
   "6282280488177": {
     "jid": "6282280488177",
@@ -151277,12 +151277,12 @@
   "6283857823432": {
     "jid": "6283857823432",
     "rpg": {},
-    "exp": 150,
+    "exp": 180,
     "name": "外国人はいない",
-    "lastSeen": "2026-12-02T07:36:10.947Z",
+    "lastSeen": "2026-12-02T07:36:34.001Z",
     "cooldowns": {
-      "menu": 1795951366130,
-      "menucat": 1796196971626
+      "menu": 1796196996144,
+      "menucat": 1796196994379
     },
     "lastActiveDate": "2/12/2026",
     "activeDays": 2,
