@@ -20791,7 +20791,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 65804,
+    "exp": 65819,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -151088,16 +151088,17 @@
   "628987646932": {
     "jid": "628987646932",
     "rpg": {},
-    "exp": 270,
-    "energi": 99999,
+    "exp": 285,
+    "energi": 99998,
     "cooldowns": {
       "menu": 1796137763175,
-      "energi": 1796137794156
+      "energi": 1796137794156,
+      "bratvid": 1796209447493
     },
-    "lastActiveDate": "1/12/2026",
-    "activeDays": 1,
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 2,
     "name": "-spikeyzy",
-    "lastSeen": "2026-12-01T15:09:54.068Z"
+    "lastSeen": "2026-12-02T11:04:02.539Z"
   },
   "6281116615121": {
     "jid": "6281116615121",
