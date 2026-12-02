@@ -35452,10 +35452,10 @@
     "jid": "62882000733701",
     "name": "🐰",
     "number": "62882000733701",
-    "energi": 99935,
+    "energi": 99934,
     "isPremium": false,
     "isBanned": false,
-    "exp": 4080,
+    "exp": 4095,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -35464,7 +35464,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-02T14:49:31.874Z",
+    "lastSeen": "2026-12-02T14:51:34.199Z",
     "cooldowns": {
       "menu": 1796222979142,
       "stiker": 1796198666454,
@@ -35480,7 +35480,8 @@
       "tts": 1789734881161,
       "brat": 1796196787585,
       "owner": 1796196902454,
-      "saudio": 1796199371471
+      "saudio": 1796199371471,
+      "tt2": 1796223094299
     },
     "clanId": null,
     "isRegistered": false,
@@ -151793,7 +151794,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 15330,
+    "exp": 15345,
     "name": "𖣂",
     "lastSeen": "2026-12-02T14:50:13.742Z",
     "cooldowns": {
