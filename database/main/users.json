@@ -87754,10 +87754,10 @@
     "jid": "6289671886267",
     "name": "Lintar Tempest",
     "number": "6289671886267",
-    "energi": 999999,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 10245,
+    "exp": 10230,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -87767,7 +87767,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-02T23:17:30.854Z",
+    "lastSeen": "2026-12-01T10:26:02.650Z",
     "cooldowns": {
       "menu": 1793799196728,
       "kiss": 1793841990016,
@@ -87786,8 +87786,7 @@
       "konsol": 1796111502777,
       "afk": 1796117604805,
       "putus": 1796117995899,
-      "antitoxic": 1796120478859,
-      "top": 1796253451207
+      "antitoxic": 1796120478859
     },
     "clanId": null,
     "isRegistered": false,
@@ -87805,8 +87804,8 @@
     },
     "inventory": {},
     "access": [],
-    "lastActiveDate": "3/12/2026",
-    "activeDays": 11,
+    "lastActiveDate": "1/12/2026",
+    "activeDays": 10,
     "fun": {
       "tembakCount": 2,
       "jadiPacar": 1796118016650,
@@ -152413,25 +152412,6 @@
     "activeDays": 3,
     "energi": 99999
   },
-  "6282147519422": {
-    "jid": "6282147519422",
-    "rpg": {},
-    "exp": 135,
-    "energi": 99999
-  },
-  "6289696446391": {
-    "jid": "6289696446391",
-    "rpg": {},
-    "exp": 465,
-    "name": "just call me felix",
-    "lastSeen": "2026-12-02T10:44:55.709Z",
-    "energi": 99999,
-    "cooldowns": {
-      "top": 1796208295831
-    },
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 1
-  },
   "6289525729785": {
     "jid": "6289525729785",
     "rpg": {},
@@ -152455,6 +152435,25 @@
     "rpg": {},
     "exp": 45,
     "energi": 99999
+  },
+  "6282147519422": {
+    "jid": "6282147519422",
+    "rpg": {},
+    "exp": 135,
+    "energi": 99999
+  },
+  "6289696446391": {
+    "jid": "6289696446391",
+    "rpg": {},
+    "exp": 465,
+    "name": "just call me felix",
+    "lastSeen": "2026-12-02T10:44:55.709Z",
+    "energi": 99999,
+    "cooldowns": {
+      "top": 1796208295831
+    },
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 1
   },
   "6285712434034": {
     "jid": "6285712434034",
@@ -152912,7 +152911,7 @@
   "6285129976571": {
     "jid": "6285129976571",
     "rpg": {},
-    "exp": 900,
+    "exp": 915,
     "energi": 99999
   },
   "62895615810002": {
@@ -153063,16 +153062,16 @@
     "exp": 15,
     "energi": 99999
   },
-  "628217882496": {
-    "jid": "628217882496",
-    "rpg": {},
-    "exp": 45,
-    "energi": 99999
-  },
   "628136676806": {
     "jid": "628136676806",
     "rpg": {},
     "exp": 105,
+    "energi": 99999
+  },
+  "628217882496": {
+    "jid": "628217882496",
+    "rpg": {},
+    "exp": 45,
     "energi": 99999
   },
   "6283890883797": {
