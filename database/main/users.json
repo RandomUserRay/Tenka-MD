@@ -27186,19 +27186,19 @@
     "jid": "6283181407349",
     "name": "Dyo Robben Jowni Nababan",
     "number": "6283181407349",
-    "energi": 1000003,
+    "energi": 999997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 189690,
+    "exp": 187686,
     "level": 1,
-    "koin": 1304341,
+    "koin": 1302993,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-02T12:45:28.485Z",
+    "lastSeen": "2026-12-02T11:30:52.295Z",
     "cooldowns": {
       "afk": 1789121430469,
       "play": 1796210064315,
@@ -27213,7 +27213,7 @@
       "d": 1796206046961,
       "cekhoki": 1783269818738,
       "menu": 1790150372108,
-      "tebaknegara": 1796215528639,
+      "tebaknegara": 1785228313783,
       "allmenu": 1785228839198,
       "bodoh": 1783582426228,
       "hitamkan": 1784803609864,
@@ -53412,15 +53412,15 @@
   },
   "62882003337904": {
     "name": "Yulzz",
-    "lastSeen": "2026-12-01T14:36:56.419Z",
+    "lastSeen": "2026-12-02T12:45:41.125Z",
     "jid": "62882003337904",
     "number": "62882003337904",
-    "energi": 99999,
+    "energi": 100003,
     "isPremium": false,
     "isBanned": false,
-    "exp": 159198,
+    "exp": 161207,
     "level": 1,
-    "koin": 3611,
+    "koin": 5272,
     "unlockedFeatures": [
       "tools",
       "ai",
@@ -53493,7 +53493,8 @@
       "bratvid2": 1794116163830,
       "wm": 1794117093772,
       "caudiosticker": 1796031931882,
-      "tebakkimia": 1796100266200
+      "tebakkimia": 1796100266200,
+      "tebaknegara": 1796215541243
     },
     "clanId": null,
     "isRegistered": false,
@@ -53501,13 +53502,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "stamina": 115,
-      "level": 16,
-      "maxHealth": 250,
-      "maxMana": 175,
-      "maxStamina": 175,
-      "health": 250,
-      "mana": 175,
+      "stamina": 180,
+      "level": 17,
+      "maxHealth": 260,
+      "maxMana": 180,
+      "maxStamina": 180,
+      "health": 260,
+      "mana": 180,
       "bank": 0
     },
     "inventory": {
@@ -53516,8 +53517,8 @@
     "access": [],
     "fun": {},
     "saldo": 0,
-    "lastActiveDate": "1/12/2026",
-    "activeDays": 6
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 7
   },
   "6285716607835": {
     "jid": "6285716607835",
@@ -53861,7 +53862,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 8439,
+    "exp": 8499,
     "level": 1,
     "koin": 790,
     "unlockedFeatures": [],
@@ -123762,7 +123763,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 14655,
+    "exp": 14700,
     "energi": 99999,
     "name": "yan",
     "lastSeen": "2026-12-02T12:38:19.296Z",
@@ -152388,25 +152389,6 @@
     "activeDays": 2,
     "energi": 99983
   },
-  "6282147519422": {
-    "jid": "6282147519422",
-    "rpg": {},
-    "exp": 135,
-    "energi": 99999
-  },
-  "6289696446391": {
-    "jid": "6289696446391",
-    "rpg": {},
-    "exp": 465,
-    "name": "just call me felix",
-    "lastSeen": "2026-12-02T10:44:55.709Z",
-    "energi": 999999,
-    "cooldowns": {
-      "top": 1796208295831
-    },
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 1
-  },
   "6289525729785": {
     "jid": "6289525729785",
     "rpg": {},
@@ -152430,6 +152412,25 @@
     "rpg": {},
     "exp": 45,
     "energi": 99999
+  },
+  "6282147519422": {
+    "jid": "6282147519422",
+    "rpg": {},
+    "exp": 135,
+    "energi": 99999
+  },
+  "6289696446391": {
+    "jid": "6289696446391",
+    "rpg": {},
+    "exp": 465,
+    "name": "just call me felix",
+    "lastSeen": "2026-12-02T10:44:55.709Z",
+    "energi": 999999,
+    "cooldowns": {
+      "top": 1796208295831
+    },
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 1
   },
   "6285712434034": {
     "jid": "6285712434034",
