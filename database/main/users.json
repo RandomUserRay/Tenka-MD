@@ -1607,7 +1607,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 331331,
+    "exp": 331346,
     "level": 1,
     "koin": 44507,
     "unlockedFeatures": [],
@@ -11713,10 +11713,10 @@
     "jid": "6283867242353",
     "name": "Zhao Fey",
     "number": "6283867242353",
-    "energi": 999998,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 44959,
+    "exp": 44929,
     "level": 1,
     "koin": 57945,
     "unlockedFeatures": [],
@@ -11725,7 +11725,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-02T04:21:20.297Z",
+    "lastSeen": "2026-11-29T16:59:03.561Z",
     "cooldowns": {
       "ww": 1780828288017,
       "femboy": 1795762768944,
@@ -11773,8 +11773,7 @@
       "toimg": 1790685481294,
       "allmenu": 1791108243922,
       "ytmp4": 1795280202007,
-      "hitamkan": 1795689070425,
-      "sticker": 1796185284978
+      "hitamkan": 1795689070425
     },
     "clanId": null,
     "isRegistered": false,
@@ -11799,8 +11798,8 @@
     },
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 21,
+    "lastActiveDate": "29/11/2026",
+    "activeDays": 20,
     "fun": {
       "tembakTarget": "628981194866@s.whatsapp.net",
       "tembakCount": 1
@@ -20791,7 +20790,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 65159,
+    "exp": 65174,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -22876,7 +22875,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 30292,
+    "exp": 30262,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -152304,21 +152303,6 @@
     "activeDays": 2,
     "energi": 99999
   },
-  "6282147519422": {
-    "jid": "6282147519422",
-    "rpg": {},
-    "exp": 135,
-    "energi": 99999
-  },
-  "6289696446391": {
-    "jid": "6289696446391",
-    "rpg": {},
-    "exp": 345,
-    "name": "just call me felix",
-    "lastSeen": "2026-12-01T10:42:45.407Z",
-    "energi": 99999,
-    "cooldowns": {}
-  },
   "6289525729785": {
     "jid": "6289525729785",
     "rpg": {},
@@ -152342,6 +152326,21 @@
     "rpg": {},
     "exp": 45,
     "energi": 99999
+  },
+  "6282147519422": {
+    "jid": "6282147519422",
+    "rpg": {},
+    "exp": 135,
+    "energi": 99999
+  },
+  "6289696446391": {
+    "jid": "6289696446391",
+    "rpg": {},
+    "exp": 345,
+    "name": "just call me felix",
+    "lastSeen": "2026-12-01T10:42:45.407Z",
+    "energi": 99999,
+    "cooldowns": {}
   },
   "6285712434034": {
     "jid": "6285712434034",
