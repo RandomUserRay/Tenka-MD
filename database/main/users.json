@@ -16765,7 +16765,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 240353,
+    "exp": 240383,
     "level": 1,
     "koin": 20715,
     "unlockedFeatures": [
@@ -114010,7 +114010,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 16125,
+    "exp": 16095,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -131444,7 +131444,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 10680,
+    "exp": 10710,
     "name": "Ren🔱",
     "lastSeen": "2026-10-23T19:03:20.617Z",
     "cooldowns": {
@@ -139530,7 +139530,7 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 37673,
+    "exp": 37688,
     "energi": 999999,
     "name": "kenal pot?",
     "lastSeen": "2026-12-02T11:03:26.856Z",
@@ -151135,7 +151135,7 @@
   "6285253946639": {
     "jid": "6285253946639",
     "rpg": {},
-    "exp": 330,
+    "exp": 300,
     "energi": 99999
   },
   "6285792416444": {
@@ -152389,6 +152389,25 @@
     "activeDays": 2,
     "energi": 99983
   },
+  "6282147519422": {
+    "jid": "6282147519422",
+    "rpg": {},
+    "exp": 135,
+    "energi": 99999
+  },
+  "6289696446391": {
+    "jid": "6289696446391",
+    "rpg": {},
+    "exp": 465,
+    "name": "just call me felix",
+    "lastSeen": "2026-12-02T10:44:55.709Z",
+    "energi": 999999,
+    "cooldowns": {
+      "top": 1796208295831
+    },
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 1
+  },
   "6289525729785": {
     "jid": "6289525729785",
     "rpg": {},
@@ -152412,25 +152431,6 @@
     "rpg": {},
     "exp": 45,
     "energi": 99999
-  },
-  "6282147519422": {
-    "jid": "6282147519422",
-    "rpg": {},
-    "exp": 135,
-    "energi": 99999
-  },
-  "6289696446391": {
-    "jid": "6289696446391",
-    "rpg": {},
-    "exp": 465,
-    "name": "just call me felix",
-    "lastSeen": "2026-12-02T10:44:55.709Z",
-    "energi": 999999,
-    "cooldowns": {
-      "top": 1796208295831
-    },
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 1
   },
   "6285712434034": {
     "jid": "6285712434034",
