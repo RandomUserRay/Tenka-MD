@@ -20791,7 +20791,7 @@
     "energi": 999998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 65969,
+    "exp": 65954,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -53862,7 +53862,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 8859,
+    "exp": 8829,
     "level": 1,
     "koin": 790,
     "unlockedFeatures": [],
@@ -55185,7 +55185,7 @@
     "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 248591,
+    "exp": 248636,
     "level": 1,
     "koin": 5915501,
     "unlockedFeatures": [],
@@ -114010,7 +114010,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 16245,
+    "exp": 16215,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -123763,7 +123763,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 14985,
+    "exp": 14955,
     "energi": 99999,
     "name": "yan",
     "lastSeen": "2026-12-02T12:38:19.296Z",
@@ -126902,7 +126902,7 @@
       "mana": 120,
       "stamina": 105
     },
-    "exp": 44248,
+    "exp": 44293,
     "name": "aiko",
     "lastSeen": "2026-11-07T15:26:15.609Z",
     "cooldowns": {
@@ -151135,7 +151135,7 @@
   "6285253946639": {
     "jid": "6285253946639",
     "rpg": {},
-    "exp": 375,
+    "exp": 360,
     "energi": 99999
   },
   "6285792416444": {
@@ -152088,7 +152088,7 @@
   "628812464949": {
     "jid": "628812464949",
     "rpg": {},
-    "exp": 4200,
+    "exp": 4185,
     "energi": 99999
   },
   "6285286325752": {
@@ -152389,6 +152389,25 @@
     "activeDays": 2,
     "energi": 99983
   },
+  "6282147519422": {
+    "jid": "6282147519422",
+    "rpg": {},
+    "exp": 135,
+    "energi": 99999
+  },
+  "6289696446391": {
+    "jid": "6289696446391",
+    "rpg": {},
+    "exp": 465,
+    "name": "just call me felix",
+    "lastSeen": "2026-12-02T10:44:55.709Z",
+    "energi": 999999,
+    "cooldowns": {
+      "top": 1796208295831
+    },
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 1
+  },
   "6289525729785": {
     "jid": "6289525729785",
     "rpg": {},
@@ -152412,25 +152431,6 @@
     "rpg": {},
     "exp": 45,
     "energi": 99999
-  },
-  "6282147519422": {
-    "jid": "6282147519422",
-    "rpg": {},
-    "exp": 135,
-    "energi": 99999
-  },
-  "6289696446391": {
-    "jid": "6289696446391",
-    "rpg": {},
-    "exp": 465,
-    "name": "just call me felix",
-    "lastSeen": "2026-12-02T10:44:55.709Z",
-    "energi": 999999,
-    "cooldowns": {
-      "top": 1796208295831
-    },
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 1
   },
   "6285712434034": {
     "jid": "6285712434034",
