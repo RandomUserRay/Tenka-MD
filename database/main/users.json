@@ -72121,12 +72121,12 @@
   },
   "6287811930699": {
     "jid": "6287811930699",
-    "name": "SONy",
+    "name": "P",
     "number": "6287811930699",
-    "energi": 99999,
+    "energi": 999997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 74461,
+    "exp": 74476,
     "level": 1,
     "koin": 18768,
     "unlockedFeatures": [],
@@ -72135,7 +72135,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-28T18:23:34.011Z",
+    "lastSeen": "2026-12-02T02:06:49.576Z",
     "cooldowns": {
       "allmenu": 1785158983555,
       "carbon": 1784895972889,
@@ -72182,7 +72182,7 @@
       "brat": 1794226002426,
       "bratimg": 1794226010919,
       "bratvideo": 1786884921431,
-      "tt": 1795785285144,
+      "tt": 1796177213549,
       "stiker": 1787741309187,
       "menu": 1795890028375,
       "menucat": 1795890033655,
@@ -72230,8 +72230,8 @@
     },
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "29/11/2026",
-    "activeDays": 35,
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 36,
     "lastStreamer": 1788181523137
   },
   "6287793883633": {
@@ -152300,6 +152300,21 @@
     "activeDays": 2,
     "energi": 99999
   },
+  "6282147519422": {
+    "jid": "6282147519422",
+    "rpg": {},
+    "exp": 120,
+    "energi": 99999
+  },
+  "6289696446391": {
+    "jid": "6289696446391",
+    "rpg": {},
+    "exp": 345,
+    "name": "just call me felix",
+    "lastSeen": "2026-12-01T10:42:45.407Z",
+    "energi": 99999,
+    "cooldowns": {}
+  },
   "6289525729785": {
     "jid": "6289525729785",
     "rpg": {},
@@ -152323,21 +152338,6 @@
     "rpg": {},
     "exp": 45,
     "energi": 99999
-  },
-  "6282147519422": {
-    "jid": "6282147519422",
-    "rpg": {},
-    "exp": 120,
-    "energi": 99999
-  },
-  "6289696446391": {
-    "jid": "6289696446391",
-    "rpg": {},
-    "exp": 345,
-    "name": "just call me felix",
-    "lastSeen": "2026-12-01T10:42:45.407Z",
-    "energi": 99999,
-    "cooldowns": {}
   },
   "6285712434034": {
     "jid": "6285712434034",
@@ -152487,7 +152487,7 @@
   "6281283391845": {
     "jid": "6281283391845",
     "rpg": {},
-    "exp": 585,
+    "exp": 570,
     "name": "𝐜𝐢𝐥𝐥𝐢𝐜𝐬 𝐥𝐢𝐚𝐧𝐧𝐧",
     "lastSeen": "2026-12-02T00:19:39.760Z",
     "cooldowns": {
