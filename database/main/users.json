@@ -9637,7 +9637,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 28161,
+    "exp": 28146,
     "level": 1,
     "koin": 6595,
     "unlockedFeatures": [],
@@ -9646,7 +9646,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-02T08:53:39.789Z",
+    "lastSeen": "2026-12-02T08:52:32.713Z",
     "cooldowns": {
       "femboy": 1784123179790,
       "menu": 1783494246579,
@@ -57267,7 +57267,7 @@
     "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 19563,
+    "exp": 19578,
     "level": 1,
     "koin": 49982,
     "unlockedFeatures": [],
@@ -57276,7 +57276,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-02T06:47:46.017Z",
+    "lastSeen": "2026-12-02T08:54:12.743Z",
     "cooldowns": {
       "siapa": 1796031256566,
       "tidur": 1783953896752,
@@ -57322,7 +57322,7 @@
       "pinpack": 1784202214917,
       "kapan": 1785025110136,
       "owner": 1787616410003,
-      "menucat": 1796031303585,
+      "menucat": 1796201653352,
       "ulartangga": 1796031333576,
       "ut": 1796031350828,
       "tanyaustad": 1795603584752,
@@ -152324,21 +152324,6 @@
     "activeDays": 2,
     "energi": 99983
   },
-  "6282147519422": {
-    "jid": "6282147519422",
-    "rpg": {},
-    "exp": 135,
-    "energi": 99999
-  },
-  "6289696446391": {
-    "jid": "6289696446391",
-    "rpg": {},
-    "exp": 345,
-    "name": "just call me felix",
-    "lastSeen": "2026-12-01T10:42:45.407Z",
-    "energi": 99999,
-    "cooldowns": {}
-  },
   "6289525729785": {
     "jid": "6289525729785",
     "rpg": {},
@@ -152362,6 +152347,21 @@
     "rpg": {},
     "exp": 45,
     "energi": 99999
+  },
+  "6282147519422": {
+    "jid": "6282147519422",
+    "rpg": {},
+    "exp": 135,
+    "energi": 99999
+  },
+  "6289696446391": {
+    "jid": "6289696446391",
+    "rpg": {},
+    "exp": 345,
+    "name": "just call me felix",
+    "lastSeen": "2026-12-01T10:42:45.407Z",
+    "energi": 99999,
+    "cooldowns": {}
   },
   "6285712434034": {
     "jid": "6285712434034",
