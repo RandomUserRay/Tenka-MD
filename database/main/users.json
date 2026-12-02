@@ -26742,7 +26742,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 10920,
+    "exp": 10950,
     "level": 1,
     "koin": 3544,
     "unlockedFeatures": [],
@@ -26751,7 +26751,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-02T07:37:17.448Z",
+    "lastSeen": "2026-12-02T07:37:43.815Z",
     "cooldowns": {
       "afk": 1783672820098,
       "bank": 1783672841115,
@@ -26767,7 +26767,7 @@
       "spotify": 1783729121738,
       "spdl": 1783729160748,
       "movieku": 1783675682442,
-      "menucat": 1796197017299,
+      "menucat": 1796197053720,
       "ai-chat": 1783729453783,
       "ai": 1784033431718,
       "hytamkan": 1783729806161,
@@ -26807,7 +26807,8 @@
       "bratimg": 1787574812986,
       "wormgpt": 1787575125007,
       "waifutoputih": 1787627263150,
-      "caudiostiker": 1795957936925
+      "caudiostiker": 1795957936925,
+      "janda": 1796197063892
     },
     "clanId": null,
     "isRegistered": false,
@@ -151264,15 +151265,16 @@
   "6283832839895": {
     "jid": "6283832839895",
     "rpg": {},
-    "exp": 315,
+    "exp": 360,
     "energi": 99999,
     "name": "jester🃏",
-    "lastSeen": "2026-12-01T10:41:31.293Z",
+    "lastSeen": "2026-12-02T07:37:43.881Z",
     "cooldowns": {
-      "menu": 1796121693089
+      "menu": 1796121693089,
+      "menucat": 1796197063961
     },
-    "lastActiveDate": "1/12/2026",
-    "activeDays": 1
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 2
   },
   "6283857823432": {
     "jid": "6283857823432",
