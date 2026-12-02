@@ -20791,7 +20791,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 65849,
+    "exp": 65834,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -36000,10 +36000,10 @@
     "jid": "6282131144804",
     "name": "r.maendr",
     "number": "6282131144804",
-    "energi": 99999,
+    "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1093167,
+    "exp": 1093197,
     "level": 1,
     "koin": 5888550,
     "unlockedFeatures": [],
@@ -36012,7 +36012,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-01T10:42:45.547Z",
+    "lastSeen": "2026-12-02T11:05:43.181Z",
     "cooldowns": {
       "toimg": 1784896295473,
       "tovideo": 1783750078239,
@@ -36085,7 +36085,7 @@
       "tebaktebakan": 1791362855531,
       "warn": 1794720054002,
       "ceklevel": 1783827040516,
-      "open": 1796034969485,
+      "open": 1796209543689,
       "buildml": 1783779937186,
       "tebaklirik": 1783780020469,
       "bratvid": 1794139986992,
@@ -36340,8 +36340,8 @@
     "settings": {},
     "lastStreamer": 1788077179017,
     "saldo": 0,
-    "lastActiveDate": "1/12/2026",
-    "activeDays": 41
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 42
   },
   "6285752659355": {
     "jid": "6285752659355",
@@ -114009,7 +114009,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 15960,
+    "exp": 15945,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -125902,9 +125902,9 @@
       "health": 120,
       "mana": 110
     },
-    "exp": 28356,
+    "exp": 28401,
     "name": "paduka riyy",
-    "lastSeen": "2026-12-02T11:03:11.717Z",
+    "lastSeen": "2026-12-02T11:06:06.482Z",
     "cooldowns": {
       "qc": 1789548022323,
       "brat": 1789917087888,
@@ -125946,7 +125946,7 @@
       "bego": 1793799678247,
       "tendang": 1793800300284,
       "kick": 1795865176336,
-      "antikudeta": 1794017641718,
+      "antikudeta": 1796209541288,
       "ht": 1796208771863,
       "d": 1794751384472,
       "leaderboard": 1794751530360,
@@ -125955,7 +125955,7 @@
       "h": 1795429961235,
       "buka": 1795429690504,
       "autoreply": 1795429783109,
-      "promote": 1796209277349,
+      "promote": 1796209567185,
       "putus": 1796115227497,
       "top": 1796209391925,
       "jancok": 1796209097377,
@@ -132116,7 +132116,7 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 6660,
+    "exp": 6705,
     "energi": 999999,
     "name": "zangetsu",
     "lastSeen": "2026-12-02T11:02:22.449Z",
@@ -144160,7 +144160,7 @@
       "mana": 155,
       "stamina": 155
     },
-    "exp": 116784,
+    "exp": 116844,
     "name": "ilan",
     "lastSeen": "2026-12-02T10:59:10.632Z",
     "energi": 999999,
@@ -151766,13 +151766,13 @@
   "6281223919878": {
     "jid": "6281223919878",
     "rpg": {},
-    "exp": 1380,
+    "exp": 1365,
     "name": "𖣂",
-    "lastSeen": "2026-12-02T11:05:17.909Z",
+    "lastSeen": "2026-12-02T09:21:46.794Z",
     "cooldowns": {
       "femboy": 1796039808155,
       "gay": 1796039823170,
-      "bratvid2": 1796209526736,
+      "bratvid2": 1796203313656,
       "robloxstalk": 1796132421342,
       "mlstalk": 1796040118944,
       "stalkml": 1796040137021,
@@ -151783,7 +151783,7 @@
     },
     "lastActiveDate": "2/12/2026",
     "activeDays": 3,
-    "energi": 99986
+    "energi": 99987
   },
   "6289502644824": {
     "jid": "6289502644824",
@@ -152352,6 +152352,25 @@
     "activeDays": 2,
     "energi": 99983
   },
+  "6282147519422": {
+    "jid": "6282147519422",
+    "rpg": {},
+    "exp": 135,
+    "energi": 99999
+  },
+  "6289696446391": {
+    "jid": "6289696446391",
+    "rpg": {},
+    "exp": 465,
+    "name": "just call me felix",
+    "lastSeen": "2026-12-02T10:44:55.709Z",
+    "energi": 999999,
+    "cooldowns": {
+      "top": 1796208295831
+    },
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 1
+  },
   "6289525729785": {
     "jid": "6289525729785",
     "rpg": {},
@@ -152375,25 +152394,6 @@
     "rpg": {},
     "exp": 45,
     "energi": 99999
-  },
-  "6282147519422": {
-    "jid": "6282147519422",
-    "rpg": {},
-    "exp": 135,
-    "energi": 99999
-  },
-  "6289696446391": {
-    "jid": "6289696446391",
-    "rpg": {},
-    "exp": 465,
-    "name": "just call me felix",
-    "lastSeen": "2026-12-02T10:44:55.709Z",
-    "energi": 999999,
-    "cooldowns": {
-      "top": 1796208295831
-    },
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 1
   },
   "6285712434034": {
     "jid": "6285712434034",
