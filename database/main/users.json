@@ -35454,7 +35454,7 @@
     "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 3645,
+    "exp": 3660,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -35463,7 +35463,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-02T07:33:07.396Z",
+    "lastSeen": "2026-12-02T07:35:01.081Z",
     "cooldowns": {
       "menu": 1796196683964,
       "stiker": 1783020339427,
@@ -35477,7 +35477,8 @@
       "pin": 1789239519944,
       "cektsundere": 1789405148508,
       "tts": 1789734881161,
-      "brat": 1796196787585
+      "brat": 1796196787585,
+      "owner": 1796196902454
     },
     "clanId": null,
     "isRegistered": false,
@@ -151263,7 +151264,7 @@
   "6283832839895": {
     "jid": "6283832839895",
     "rpg": {},
-    "exp": 285,
+    "exp": 300,
     "energi": 99999,
     "name": "jester🃏",
     "lastSeen": "2026-12-01T10:41:31.293Z",
