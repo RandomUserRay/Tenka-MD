@@ -20791,7 +20791,7 @@
     "energi": 999998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 65969,
+    "exp": 65954,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -53412,13 +53412,13 @@
   },
   "62882003337904": {
     "name": "Yulzz",
-    "lastSeen": "2026-12-02T13:16:56.917Z",
+    "lastSeen": "2026-12-02T12:47:50.217Z",
     "jid": "62882003337904",
     "number": "62882003337904",
     "energi": 100022,
     "isPremium": false,
     "isBanned": false,
-    "exp": 167585,
+    "exp": 167570,
     "level": 1,
     "koin": 46203,
     "unlockedFeatures": [
@@ -53494,8 +53494,7 @@
       "wm": 1794117093772,
       "caudiosticker": 1796031931882,
       "tebakkimia": 1796100266200,
-      "tebaknegara": 1796215648071,
-      "tebakkata": 1796217418064
+      "tebaknegara": 1796215648071
     },
     "clanId": null,
     "isRegistered": false,
@@ -53863,7 +53862,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 8874,
+    "exp": 8829,
     "level": 1,
     "koin": 790,
     "unlockedFeatures": [],
@@ -55186,7 +55185,7 @@
     "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 248591,
+    "exp": 248636,
     "level": 1,
     "koin": 5915501,
     "unlockedFeatures": [],
@@ -114011,7 +114010,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 16245,
+    "exp": 16215,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -123764,7 +123763,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 15060,
+    "exp": 14955,
     "energi": 99999,
     "name": "yan",
     "lastSeen": "2026-12-02T12:38:19.296Z",
@@ -126903,7 +126902,7 @@
       "mana": 120,
       "stamina": 105
     },
-    "exp": 44248,
+    "exp": 44293,
     "name": "aiko",
     "lastSeen": "2026-11-07T15:26:15.609Z",
     "cooldowns": {
@@ -131445,7 +131444,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 10725,
+    "exp": 10740,
     "name": "Ren🔱",
     "lastSeen": "2026-10-23T19:03:20.617Z",
     "cooldowns": {
@@ -151136,7 +151135,7 @@
   "6285253946639": {
     "jid": "6285253946639",
     "rpg": {},
-    "exp": 375,
+    "exp": 360,
     "energi": 99999
   },
   "6285792416444": {
@@ -152089,7 +152088,7 @@
   "628812464949": {
     "jid": "628812464949",
     "rpg": {},
-    "exp": 4200,
+    "exp": 4185,
     "energi": 99999
   },
   "6285286325752": {
@@ -152390,6 +152389,25 @@
     "activeDays": 2,
     "energi": 99983
   },
+  "6282147519422": {
+    "jid": "6282147519422",
+    "rpg": {},
+    "exp": 135,
+    "energi": 99999
+  },
+  "6289696446391": {
+    "jid": "6289696446391",
+    "rpg": {},
+    "exp": 465,
+    "name": "just call me felix",
+    "lastSeen": "2026-12-02T10:44:55.709Z",
+    "energi": 999999,
+    "cooldowns": {
+      "top": 1796208295831
+    },
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 1
+  },
   "6289525729785": {
     "jid": "6289525729785",
     "rpg": {},
@@ -152413,25 +152431,6 @@
     "rpg": {},
     "exp": 45,
     "energi": 99999
-  },
-  "6282147519422": {
-    "jid": "6282147519422",
-    "rpg": {},
-    "exp": 135,
-    "energi": 99999
-  },
-  "6289696446391": {
-    "jid": "6289696446391",
-    "rpg": {},
-    "exp": 465,
-    "name": "just call me felix",
-    "lastSeen": "2026-12-02T10:44:55.709Z",
-    "energi": 999999,
-    "cooldowns": {
-      "top": 1796208295831
-    },
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 1
   },
   "6285712434034": {
     "jid": "6285712434034",
