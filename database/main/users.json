@@ -3100,7 +3100,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 754295,
+    "exp": 754325,
     "level": 1,
     "koin": 4090405,
     "unlockedFeatures": [],
@@ -7586,7 +7586,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 30430,
+    "exp": 30445,
     "level": 1,
     "koin": 91533740,
     "unlockedFeatures": [],
@@ -16765,7 +16765,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 240038,
+    "exp": 240068,
     "level": 1,
     "koin": 20715,
     "unlockedFeatures": [
@@ -123762,16 +123762,16 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 14430,
+    "exp": 14295,
     "energi": 99999,
     "name": "yan",
-    "lastSeen": "2026-12-02T11:54:03.535Z",
+    "lastSeen": "2026-12-01T12:47:23.604Z",
     "cooldowns": {
       "menu": 1796129317245,
-      "totalchat": 1796212443641
+      "totalchat": 1796129243739
     },
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 2
+    "lastActiveDate": "1/12/2026",
+    "activeDays": 1
   },
   "62887437405128": {
     "jid": "62887437405128",
@@ -124561,15 +124561,8 @@
   "6287858261546": {
     "jid": "6287858261546",
     "rpg": {},
-    "exp": 675,
-    "energi": 99999,
-    "name": "iniloh aku ken",
-    "lastSeen": "2026-12-02T11:53:36.292Z",
-    "cooldowns": {
-      "m": 1796212423226
-    },
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 1
+    "exp": 570,
+    "energi": 99999
   },
   "628137867382": {
     "jid": "628137867382",
@@ -125909,9 +125902,9 @@
       "health": 120,
       "mana": 110
     },
-    "exp": 28746,
+    "exp": 29031,
     "name": "paduka riyy",
-    "lastSeen": "2026-12-02T11:40:40.270Z",
+    "lastSeen": "2026-12-02T11:48:54.873Z",
     "cooldowns": {
       "qc": 1789548022323,
       "brat": 1789917087888,
@@ -126132,7 +126125,7 @@
   "6285647182540": {
     "jid": "6285647182540",
     "rpg": {},
-    "exp": 675,
+    "exp": 750,
     "energi": 99999
   },
   "6289507494539": {
@@ -131450,7 +131443,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 10185,
+    "exp": 10215,
     "name": "Ren🔱",
     "lastSeen": "2026-10-23T19:03:20.617Z",
     "cooldowns": {
@@ -141401,7 +141394,7 @@
   "60146734682": {
     "jid": "60146734682",
     "rpg": {},
-    "exp": 8745,
+    "exp": 8820,
     "energi": 999998,
     "name": "milky Tiger",
     "lastSeen": "2026-12-02T02:31:39.765Z",
@@ -143547,7 +143540,7 @@
       "mana": 135,
       "stamina": 135
     },
-    "exp": 71076,
+    "exp": 71196,
     "name": "ejaa",
     "lastSeen": "2026-12-02T11:42:09.737Z",
     "energi": 999999,
@@ -144169,7 +144162,7 @@
       "mana": 155,
       "stamina": 155
     },
-    "exp": 116934,
+    "exp": 117009,
     "name": "ilan",
     "lastSeen": "2026-12-02T10:59:10.632Z",
     "energi": 999999,
@@ -147600,7 +147593,7 @@
   "6282338638547": {
     "jid": "6282338638547",
     "rpg": {},
-    "exp": 5175,
+    "exp": 5295,
     "name": "ANU • Remonzzz🎟[MRN]",
     "lastSeen": "2026-11-23T12:18:03.392Z",
     "energi": 99999,
@@ -147625,7 +147618,7 @@
   "6287865448939": {
     "jid": "6287865448939",
     "rpg": {},
-    "exp": 390,
+    "exp": 405,
     "energi": 99999
   },
   "6287732811344": {
@@ -151780,9 +151773,9 @@
   "6281223919878": {
     "jid": "6281223919878",
     "rpg": {},
-    "exp": 3684,
+    "exp": 2250,
     "name": "𖣂",
-    "lastSeen": "2026-12-02T11:52:18.564Z",
+    "lastSeen": "2026-12-02T11:35:29.969Z",
     "cooldowns": {
       "femboy": 1796039808155,
       "gay": 1796039823170,
@@ -151808,17 +151801,15 @@
       "catur": 1796210568049,
       "tebakff": 1796210589620,
       "levelup": 1796210904263,
-      "tebakmakanan": 1796211001592,
-      "tebakbendera": 1796212339543
+      "tebakmakanan": 1796211001592
     },
     "lastActiveDate": "2/12/2026",
     "activeDays": 3,
-    "energi": 99982,
+    "energi": 99977,
     "registeredAt": 1796210266221,
     "settings": {
       "levelupNotif": true
-    },
-    "koin": 1423
+    }
   },
   "6289502644824": {
     "jid": "6289502644824",
@@ -152387,6 +152378,25 @@
     "activeDays": 2,
     "energi": 99983
   },
+  "6282147519422": {
+    "jid": "6282147519422",
+    "rpg": {},
+    "exp": 135,
+    "energi": 99999
+  },
+  "6289696446391": {
+    "jid": "6289696446391",
+    "rpg": {},
+    "exp": 465,
+    "name": "just call me felix",
+    "lastSeen": "2026-12-02T10:44:55.709Z",
+    "energi": 999999,
+    "cooldowns": {
+      "top": 1796208295831
+    },
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 1
+  },
   "6289525729785": {
     "jid": "6289525729785",
     "rpg": {},
@@ -152410,25 +152420,6 @@
     "rpg": {},
     "exp": 45,
     "energi": 99999
-  },
-  "6282147519422": {
-    "jid": "6282147519422",
-    "rpg": {},
-    "exp": 135,
-    "energi": 99999
-  },
-  "6289696446391": {
-    "jid": "6289696446391",
-    "rpg": {},
-    "exp": 465,
-    "name": "just call me felix",
-    "lastSeen": "2026-12-02T10:44:55.709Z",
-    "energi": 999999,
-    "cooldowns": {
-      "top": 1796208295831
-    },
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 1
   },
   "6285712434034": {
     "jid": "6285712434034",
@@ -152578,17 +152569,17 @@
   "6281283391845": {
     "jid": "6281283391845",
     "rpg": {
-      "level": 3,
-      "maxHealth": 120,
-      "maxMana": 110,
-      "maxStamina": 110,
-      "health": 120,
-      "mana": 110,
-      "stamina": 110
+      "level": 2,
+      "maxHealth": 110,
+      "maxMana": 105,
+      "maxStamina": 105,
+      "health": 110,
+      "mana": 105,
+      "stamina": 105
     },
-    "exp": 23893,
+    "exp": 15705,
     "name": "𝐜𝐢𝐥𝐥𝐢𝐜𝐬 𝐥𝐢𝐚𝐧𝐧𝐧",
-    "lastSeen": "2026-12-02T11:53:27.830Z",
+    "lastSeen": "2026-12-02T11:35:31.755Z",
     "cooldowns": {
       "menu": 1796210554309,
       "menucat": 1796210617557,
@@ -152601,17 +152592,15 @@
       "swm": 1796209791961,
       "sticker": 1796170440965,
       "brat": 1796209692992,
-      "koin": 1796212407998,
+      "koin": 1796210849535,
       "levelup": 1796210889480,
       "tebaknegara": 1796210908836,
-      "tebakmakanan": 1796211333814,
-      "tebakbendera": 1796212377228,
-      "level": 1796212395300
+      "tebakmakanan": 1796211333814
     },
     "lastActiveDate": "2/12/2026",
     "activeDays": 2,
-    "energi": 100044,
-    "koin": 12759,
+    "energi": 100021,
+    "koin": 8987,
     "settings": {}
   },
   "6285258713289": {
@@ -152913,15 +152902,5 @@
     "energi": 23,
     "lastActiveDate": "2/12/2026",
     "activeDays": 1
-  },
-  "62882007794322": {
-    "jid": "62882007794322",
-    "rpg": {},
-    "exp": 45
-  },
-  "6287858386522": {
-    "jid": "6287858386522",
-    "rpg": {},
-    "exp": 15
   }
 }
