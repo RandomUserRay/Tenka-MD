@@ -26742,7 +26742,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 10875,
+    "exp": 10845,
     "level": 1,
     "koin": 3544,
     "unlockedFeatures": [],
@@ -26751,7 +26751,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-02T07:36:49.423Z",
+    "lastSeen": "2026-11-29T13:13:52.076Z",
     "cooldowns": {
       "afk": 1783672820098,
       "bank": 1783672841115,
@@ -26760,8 +26760,8 @@
       "divorce": 1783673279390,
       "play": 1785059516535,
       "putihkan": 1783731190853,
-      "menu": 1796197011127,
-      "allmenu": 1796196995905,
+      "menu": 1787898971580,
+      "allmenu": 1787574597858,
       "cekfemboy": 1783675300481,
       "buildml": 1783675360991,
       "spotify": 1783729121738,
@@ -26827,8 +26827,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 2
+    "lastActiveDate": "29/11/2026",
+    "activeDays": 1
   },
   "6282280488177": {
     "jid": "6282280488177",
@@ -143520,7 +143520,7 @@
       "mana": 135,
       "stamina": 135
     },
-    "exp": 70311,
+    "exp": 70326,
     "name": "ejaa",
     "lastSeen": "2026-12-01T09:43:37.886Z",
     "energi": 99999,
@@ -151277,15 +151277,15 @@
   "6283857823432": {
     "jid": "6283857823432",
     "rpg": {},
-    "exp": 180,
+    "exp": 135,
     "name": "外国人はいない",
-    "lastSeen": "2026-12-02T07:36:34.001Z",
+    "lastSeen": "2026-11-29T13:02:48.285Z",
     "cooldowns": {
-      "menu": 1796196996144,
-      "menucat": 1796196994379
+      "menu": 1795951366130,
+      "menucat": 1795957368363
     },
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 2,
+    "lastActiveDate": "29/11/2026",
+    "activeDays": 1,
     "energi": 99999
   },
   "6288219439696": {
@@ -152321,6 +152321,21 @@
     "activeDays": 2,
     "energi": 99983
   },
+  "6282147519422": {
+    "jid": "6282147519422",
+    "rpg": {},
+    "exp": 135,
+    "energi": 99999
+  },
+  "6289696446391": {
+    "jid": "6289696446391",
+    "rpg": {},
+    "exp": 345,
+    "name": "just call me felix",
+    "lastSeen": "2026-12-01T10:42:45.407Z",
+    "energi": 99999,
+    "cooldowns": {}
+  },
   "6289525729785": {
     "jid": "6289525729785",
     "rpg": {},
@@ -152344,21 +152359,6 @@
     "rpg": {},
     "exp": 45,
     "energi": 99999
-  },
-  "6282147519422": {
-    "jid": "6282147519422",
-    "rpg": {},
-    "exp": 135,
-    "energi": 99999
-  },
-  "6289696446391": {
-    "jid": "6289696446391",
-    "rpg": {},
-    "exp": 345,
-    "name": "just call me felix",
-    "lastSeen": "2026-12-01T10:42:45.407Z",
-    "energi": 99999,
-    "cooldowns": {}
   },
   "6285712434034": {
     "jid": "6285712434034",
