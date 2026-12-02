@@ -114009,7 +114009,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 15870,
+    "exp": 15915,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -114019,7 +114019,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-09-17T10:27:35.669Z",
+    "lastSeen": "2026-12-02T09:40:55.545Z",
     "cooldowns": {
       "menu": 1789640648876,
       "kenapa": 1789640684576,
@@ -114027,7 +114027,8 @@
       "cekcantik": 1789640733311,
       "cekbaik": 1789640754021,
       "cekjahat": 1789640793077,
-      "cekpintar": 1789640812772
+      "cekpintar": 1789640812772,
+      "allmenu": 1796204458856
     },
     "clanId": null,
     "isRegistered": false,
@@ -114045,8 +114046,8 @@
     },
     "inventory": {},
     "access": [],
-    "lastActiveDate": "17/9/2026",
-    "activeDays": 1
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 2
   },
   "62895402935967": {
     "jid": "62895402935967",
@@ -123761,7 +123762,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 14130,
+    "exp": 14145,
     "energi": 99999,
     "name": "yan",
     "lastSeen": "2026-12-01T12:47:23.604Z",
@@ -130319,7 +130320,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 23519,
+    "exp": 23489,
     "energi": 999999,
     "name": "ikhsan",
     "lastSeen": "2026-12-02T09:29:45.032Z",
@@ -139317,9 +139318,9 @@
   "6285727211276": {
     "jid": "6285727211276",
     "rpg": {},
-    "exp": 2505,
+    "exp": 2475,
     "name": "a.",
-    "lastSeen": "2026-12-02T09:40:41.704Z",
+    "lastSeen": "2026-11-29T00:19:32.708Z",
     "energi": 99999,
     "cooldowns": {
       "owner": 1794468389436,
@@ -143125,7 +143126,7 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 37527,
+    "exp": 37512,
     "energi": 999999,
     "koin": 11071,
     "name": "all",
@@ -149918,7 +149919,7 @@
   "6282326528522": {
     "jid": "6282326528522",
     "rpg": {},
-    "exp": 525,
+    "exp": 495,
     "energi": 99999
   },
   "6285761120005": {
@@ -152329,21 +152330,6 @@
     "activeDays": 2,
     "energi": 99983
   },
-  "6282147519422": {
-    "jid": "6282147519422",
-    "rpg": {},
-    "exp": 135,
-    "energi": 99999
-  },
-  "6289696446391": {
-    "jid": "6289696446391",
-    "rpg": {},
-    "exp": 345,
-    "name": "just call me felix",
-    "lastSeen": "2026-12-01T10:42:45.407Z",
-    "energi": 99999,
-    "cooldowns": {}
-  },
   "6289525729785": {
     "jid": "6289525729785",
     "rpg": {},
@@ -152367,6 +152353,21 @@
     "rpg": {},
     "exp": 45,
     "energi": 99999
+  },
+  "6282147519422": {
+    "jid": "6282147519422",
+    "rpg": {},
+    "exp": 135,
+    "energi": 99999
+  },
+  "6289696446391": {
+    "jid": "6289696446391",
+    "rpg": {},
+    "exp": 345,
+    "name": "just call me felix",
+    "lastSeen": "2026-12-01T10:42:45.407Z",
+    "energi": 99999,
+    "cooldowns": {}
   },
   "6285712434034": {
     "jid": "6285712434034",
@@ -152702,10 +152703,10 @@
   },
   "6282315856737": {
     "name": "Said",
-    "lastSeen": "2026-12-02T08:25:01.213Z",
+    "lastSeen": "2026-12-02T09:41:09.389Z",
     "jid": "6282315856737",
     "rpg": {},
-    "exp": 135,
+    "exp": 150,
     "cooldowns": {
       "caudiostiker": 1796195303727,
       "menu": 1796195489158,
@@ -152715,7 +152716,7 @@
       "dare": 1796199861192,
       "tebakgambar": 1796199902547
     },
-    "energi": 15,
+    "energi": 5,
     "lastActiveDate": "2/12/2026",
     "activeDays": 1
   },
