@@ -1,8 +1,8 @@
 {
-  "commandErrors": 724,
-  "commandsExecuted": 152362,
+  "commandErrors": 725,
+  "commandsExecuted": 152365,
   "command_totalchat": 30,
-  "command_menu": 3054,
+  "command_menu": 3055,
   "command_fb": 22,
   "command_brat": 1551,
   "command_antidocument": 2,
@@ -551,7 +551,7 @@
   "command_createnewsletter": 1,
   "command_susunkata": 843,
   "command_emojitoanimasi": 6,
-  "command_topchat": 151,
+  "command_topchat": 150,
   "command_cerai": 43,
   "command_tutup": 86,
   "command_buka": 79,
@@ -1030,7 +1030,7 @@
   "command_freefire": 1,
   "command_ss": 7,
   "command_kece": 2,
-  "command_tebakff": 11,
+  "command_tebakff": 12,
   "command_stalkff": 4,
   "command_pixiv": 41,
   "command_afinitasml": 15,
@@ -1460,7 +1460,7 @@
   "command_2048": 2,
   "command_register": 3,
   "command_burung": 3,
-  "command_catur": 16,
+  "command_catur": 17,
   "command_comix": 48,
   "command_addbl": 1,
   "command_nh": 6,
@@ -1523,5 +1523,6 @@
   "command_culikweb": 1,
   "command_fakedev3": 3,
   "command_mengkane37": 1,
-  "command_chess": 1
+  "command_chess": 1,
+  "command_gamehub": 1
 }
