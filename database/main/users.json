@@ -35454,7 +35454,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 3615,
+    "exp": 3630,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -35463,9 +35463,9 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-02T07:30:52.438Z",
+    "lastSeen": "2026-12-02T07:31:21.322Z",
     "cooldowns": {
-      "menu": 1796196658919,
+      "menu": 1796196683964,
       "stiker": 1783020339427,
       "s": 1788623062185,
       "play": 1789025624038,
@@ -142497,8 +142497,7 @@
       "menu": 1795164195349,
       "brat": 1796110315916,
       "brathd": 1796110347469,
-      "iqc": 1796110367610,
-      "bratvermeil": 1796196672691
+      "iqc": 1796110367610
     },
     "energi": 99999,
     "lastActiveDate": "1/12/2026",
@@ -152320,21 +152319,6 @@
     "activeDays": 2,
     "energi": 99983
   },
-  "6282147519422": {
-    "jid": "6282147519422",
-    "rpg": {},
-    "exp": 135,
-    "energi": 99999
-  },
-  "6289696446391": {
-    "jid": "6289696446391",
-    "rpg": {},
-    "exp": 345,
-    "name": "just call me felix",
-    "lastSeen": "2026-12-01T10:42:45.407Z",
-    "energi": 99999,
-    "cooldowns": {}
-  },
   "6289525729785": {
     "jid": "6289525729785",
     "rpg": {},
@@ -152358,6 +152342,21 @@
     "rpg": {},
     "exp": 45,
     "energi": 99999
+  },
+  "6282147519422": {
+    "jid": "6282147519422",
+    "rpg": {},
+    "exp": 135,
+    "energi": 99999
+  },
+  "6289696446391": {
+    "jid": "6289696446391",
+    "rpg": {},
+    "exp": 345,
+    "name": "just call me felix",
+    "lastSeen": "2026-12-01T10:42:45.407Z",
+    "energi": 99999,
+    "cooldowns": {}
   },
   "6285712434034": {
     "jid": "6285712434034",
