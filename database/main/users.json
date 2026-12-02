@@ -3100,7 +3100,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 754250,
+    "exp": 754265,
     "level": 1,
     "koin": 4090405,
     "unlockedFeatures": [],
@@ -16765,7 +16765,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 239993,
+    "exp": 240023,
     "level": 1,
     "koin": 20715,
     "unlockedFeatures": [
@@ -16871,13 +16871,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "level": 24,
-      "health": 290,
-      "maxHealth": 330,
-      "mana": 215,
-      "maxMana": 215,
-      "stamina": 145,
-      "maxStamina": 215,
+      "level": 25,
+      "health": 340,
+      "maxHealth": 340,
+      "mana": 220,
+      "maxMana": 220,
+      "stamina": 220,
+      "maxStamina": 220,
       "bank": 0,
       "spouse": null,
       "marriedAt": null,
@@ -125902,7 +125902,7 @@
       "health": 120,
       "mana": 110
     },
-    "exp": 28656,
+    "exp": 28671,
     "name": "paduka riyy",
     "lastSeen": "2026-12-02T11:40:40.270Z",
     "cooldowns": {
@@ -131443,7 +131443,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 10125,
+    "exp": 10185,
     "name": "Ren🔱",
     "lastSeen": "2026-10-23T19:03:20.617Z",
     "cooldowns": {
@@ -141394,7 +141394,7 @@
   "60146734682": {
     "jid": "60146734682",
     "rpg": {},
-    "exp": 8640,
+    "exp": 8655,
     "energi": 999998,
     "name": "milky Tiger",
     "lastSeen": "2026-12-02T02:31:39.765Z",
@@ -143540,7 +143540,7 @@
       "mana": 135,
       "stamina": 135
     },
-    "exp": 71001,
+    "exp": 71061,
     "name": "ejaa",
     "lastSeen": "2026-12-02T11:42:09.737Z",
     "energi": 999999,
@@ -144162,7 +144162,7 @@
       "mana": 155,
       "stamina": 155
     },
-    "exp": 116859,
+    "exp": 116904,
     "name": "ilan",
     "lastSeen": "2026-12-02T10:59:10.632Z",
     "energi": 999999,
@@ -147593,7 +147593,7 @@
   "6282338638547": {
     "jid": "6282338638547",
     "rpg": {},
-    "exp": 5100,
+    "exp": 5145,
     "name": "ANU • Remonzzz🎟[MRN]",
     "lastSeen": "2026-11-23T12:18:03.392Z",
     "energi": 99999,
@@ -152378,6 +152378,25 @@
     "activeDays": 2,
     "energi": 99983
   },
+  "6282147519422": {
+    "jid": "6282147519422",
+    "rpg": {},
+    "exp": 135,
+    "energi": 99999
+  },
+  "6289696446391": {
+    "jid": "6289696446391",
+    "rpg": {},
+    "exp": 465,
+    "name": "just call me felix",
+    "lastSeen": "2026-12-02T10:44:55.709Z",
+    "energi": 999999,
+    "cooldowns": {
+      "top": 1796208295831
+    },
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 1
+  },
   "6289525729785": {
     "jid": "6289525729785",
     "rpg": {},
@@ -152401,25 +152420,6 @@
     "rpg": {},
     "exp": 45,
     "energi": 99999
-  },
-  "6282147519422": {
-    "jid": "6282147519422",
-    "rpg": {},
-    "exp": 135,
-    "energi": 99999
-  },
-  "6289696446391": {
-    "jid": "6289696446391",
-    "rpg": {},
-    "exp": 465,
-    "name": "just call me felix",
-    "lastSeen": "2026-12-02T10:44:55.709Z",
-    "energi": 999999,
-    "cooldowns": {
-      "top": 1796208295831
-    },
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 1
   },
   "6285712434034": {
     "jid": "6285712434034",
@@ -152577,9 +152577,9 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 17439,
+    "exp": 15705,
     "name": "𝐜𝐢𝐥𝐥𝐢𝐜𝐬 𝐥𝐢𝐚𝐧𝐧𝐧",
-    "lastSeen": "2026-12-02T11:46:21.449Z",
+    "lastSeen": "2026-12-02T11:35:31.755Z",
     "cooldowns": {
       "menu": 1796210554309,
       "menucat": 1796210617557,
@@ -152595,14 +152595,12 @@
       "koin": 1796210849535,
       "levelup": 1796210889480,
       "tebaknegara": 1796210908836,
-      "tebakmakanan": 1796211333814,
-      "tebakbendera": 1796211963957,
-      "level": 1796211981709
+      "tebakmakanan": 1796211333814
     },
     "lastActiveDate": "2/12/2026",
     "activeDays": 2,
-    "energi": 100027,
-    "koin": 9540,
+    "energi": 100021,
+    "koin": 8987,
     "settings": {}
   },
   "6285258713289": {
@@ -152904,15 +152902,5 @@
     "energi": 23,
     "lastActiveDate": "2/12/2026",
     "activeDays": 1
-  },
-  "62882007794322": {
-    "jid": "62882007794322",
-    "rpg": {},
-    "exp": 45
-  },
-  "6287858386522": {
-    "jid": "6287858386522",
-    "rpg": {},
-    "exp": 15
   }
 }
