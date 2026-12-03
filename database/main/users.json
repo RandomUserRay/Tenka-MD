@@ -29263,7 +29263,7 @@
     "energi": 99996,
     "isPremium": false,
     "isBanned": false,
-    "exp": 205497,
+    "exp": 205512,
     "level": 1,
     "koin": 18203,
     "unlockedFeatures": [
@@ -114028,7 +114028,7 @@
     "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 22755,
+    "exp": 22770,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -152368,9 +152368,9 @@
       "maxStamina": 110,
       "bank": 32215
     },
-    "exp": 21533,
+    "exp": 21563,
     "name": "absolute solver",
-    "lastSeen": "2026-12-03T12:13:47.170Z",
+    "lastSeen": "2026-12-03T12:15:28.749Z",
     "cooldowns": {
       "ai": 1796135975318,
       "menu": 1796298973631,
@@ -152399,7 +152399,7 @@
       "profile": 1796297535649,
       "stamina": 1796298096580,
       "level": 1796298352169,
-      "shop": 1796299951452,
+      "shop": 1796300129043,
       "sell": 1796299851488,
       "bank": 1796299081389,
       "jual": 1796299691580,
@@ -152421,9 +152421,9 @@
       "legendary": 0,
       "trash": 1,
       "stamina": 1,
-      "common": 0
+      "common": 2
     },
-    "koin": 28011,
+    "koin": 24011,
     "unlockedFeatures": [
       "game"
     ],
@@ -153536,7 +153536,7 @@
     "rpg": {
       "lastHourly": 1796277601596
     },
-    "exp": 2105,
+    "exp": 2120,
     "cooldowns": {
       "owner": 1796276976089,
       "pin": 1796278355827,
@@ -153757,7 +153757,7 @@
   "6283136102998": {
     "jid": "6283136102998",
     "rpg": {},
-    "exp": 1905
+    "exp": 1920
   },
   "6285178327614": {
     "jid": "6285178327614",
