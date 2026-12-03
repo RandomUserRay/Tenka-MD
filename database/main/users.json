@@ -107495,7 +107495,7 @@
     "energi": 99969,
     "isPremium": false,
     "isBanned": false,
-    "exp": 5790,
+    "exp": 5805,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -107505,11 +107505,11 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-03T12:04:49.621Z",
+    "lastSeen": "2026-12-03T12:06:30.475Z",
     "cooldowns": {
       "allmenu": 1789179589330,
       "owner": 1789563015526,
-      "menu": 1796299273133,
+      "menu": 1796299594314,
       "play": 1791418649224,
       "antispam": 1790253781442,
       "antitagsw": 1790255414729,
@@ -114028,7 +114028,7 @@
     "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 22275,
+    "exp": 22290,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -152366,9 +152366,9 @@
       "maxStamina": 105,
       "bank": 32215
     },
-    "exp": 18816,
+    "exp": 18831,
     "name": "absolute solver",
-    "lastSeen": "2026-12-03T12:05:59.872Z",
+    "lastSeen": "2026-12-03T12:06:31.393Z",
     "cooldowns": {
       "ai": 1796135975318,
       "menu": 1796298973631,
@@ -152378,7 +152378,7 @@
       "saldo": 1796136319123,
       "freelance": 1796136351407,
       "coin": 1796299561896,
-      "buyfitur": 1796296099207,
+      "buyfitur": 1796299592378,
       "craft": 1796298022579,
       "maling": 1796296423510,
       "copet": 1796299509592,
@@ -152549,7 +152549,7 @@
   "6287868065843": {
     "jid": "6287868065843",
     "rpg": {},
-    "exp": 4665,
+    "exp": 4680,
     "energi": 99999
   },
   "62895636074271": {
@@ -153531,7 +153531,7 @@
     "rpg": {
       "lastHourly": 1796277601596
     },
-    "exp": 1700,
+    "exp": 1715,
     "cooldowns": {
       "owner": 1796276976089,
       "pin": 1796278355827,
