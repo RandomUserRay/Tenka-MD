@@ -29263,7 +29263,7 @@
     "energi": 99996,
     "isPremium": false,
     "isBanned": false,
-    "exp": 204942,
+    "exp": 204972,
     "level": 1,
     "koin": 18203,
     "unlockedFeatures": [
@@ -152982,13 +152982,14 @@
   "6282229280621": {
     "jid": "6282229280621",
     "rpg": {},
-    "exp": 60,
+    "exp": 75,
     "energi": 99999,
     "fun": {},
     "name": "—Nath",
-    "lastSeen": "2026-12-03T08:02:20.152Z",
+    "lastSeen": "2026-12-03T08:02:53.466Z",
     "cooldowns": {
-      "menu": 1796284904943
+      "menu": 1796284904943,
+      "demote": 1796284974111
     },
     "lastActiveDate": "3/12/2026",
     "activeDays": 1
