@@ -97698,10 +97698,10 @@
     "jid": "6283139380069",
     "name": "shiro",
     "number": "6283139380069",
-    "energi": 99999,
+    "energi": 999998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 67759,
+    "exp": 67774,
     "level": 1,
     "koin": 4018,
     "saldo": 0,
@@ -97711,12 +97711,12 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-02T12:03:04.883Z",
+    "lastSeen": "2026-12-03T08:17:43.284Z",
     "cooldowns": {
       "afk": 1795761278564,
       "play": 1796212989857,
       "smeme": 1796173463965,
-      "s": 1796212911729,
+      "s": 1796285863862,
       "menu": 1795429835254,
       "menucat": 1795429828624,
       "cekfemboy": 1790085994641,
@@ -97785,8 +97785,8 @@
     },
     "inventory": {},
     "access": [],
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 61
+    "lastActiveDate": "3/12/2026",
+    "activeDays": 62
   },
   "6285814414356": {
     "jid": "6285814414356",
