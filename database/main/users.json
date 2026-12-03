@@ -26742,7 +26742,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 11745,
+    "exp": 11760,
     "level": 1,
     "koin": 3544,
     "unlockedFeatures": [],
@@ -148857,9 +148857,9 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 19293,
+    "exp": 19323,
     "name": "NOVA PEMAIN FC PEMULA",
-    "lastSeen": "2026-12-03T12:52:47.868Z",
+    "lastSeen": "2026-12-03T12:54:19.130Z",
     "cooldowns": {
       "play": 1796278392587,
       "pin": 1796300915603,
@@ -148893,7 +148893,7 @@
       "prabowo": 1796112467594,
       "culikweb": 1796113020389,
       "tembak": 1796302368257,
-      "terima": 1796252218266,
+      "terima": 1796302459862,
       "putus": 1796302102081,
       "tolol": 1796277210995,
       "bego": 1796277232413,
@@ -148908,7 +148908,7 @@
     "koin": 1014,
     "fun": {
       "tembakCount": 12,
-      "jadiPacar": 1796302086325,
+      "jadiPacar": 1796302459132,
       "terimaCount": 1,
       "tembakTarget": "6287818872530@s.whatsapp.net",
       "pasangan": "6287818872530@s.whatsapp.net"
@@ -148951,9 +148951,10 @@
     "activeDays": 7,
     "registeredAt": 1795865845455,
     "fun": {
-      "tembakTarget": "6283140460210@s.whatsapp.net",
       "tembakCount": 3,
-      "pasangan": "628212850131@s.whatsapp.net"
+      "pasangan": "628212850131@s.whatsapp.net",
+      "jadiPacar": 1796302459132,
+      "terimaCount": 1
     }
   },
   "6283183331963": {
@@ -151483,7 +151484,7 @@
   "6283832839895": {
     "jid": "6283832839895",
     "rpg": {},
-    "exp": 990,
+    "exp": 1005,
     "energi": 99999,
     "name": "jester🃏",
     "lastSeen": "2026-12-02T07:37:43.881Z",
@@ -153518,18 +153519,18 @@
   },
   "6289688946200": {
     "name": "Al Ghifari",
-    "lastSeen": "2026-12-03T12:53:15.881Z",
+    "lastSeen": "2026-12-03T12:54:17.839Z",
     "jid": "6289688946200",
     "rpg": {},
-    "exp": 435,
+    "exp": 450,
     "cooldowns": {
       "tetris": 1796256525229,
-      "bratvid": 1796302397794,
+      "bratvid": 1796302463697,
       "ut": 1796290132378
     },
     "lastActiveDate": "3/12/2026",
     "activeDays": 1,
-    "energi": 17
+    "energi": 16
   },
   "628216051667": {
     "jid": "628216051667",
@@ -153992,7 +153993,7 @@
   "6285283539596": {
     "jid": "6285283539596",
     "rpg": {},
-    "exp": 120
+    "exp": 135
   },
   "6285199116542": {
     "jid": "6285199116542",
@@ -154039,6 +154040,6 @@
   "6289636315352": {
     "jid": "6289636315352",
     "rpg": {},
-    "exp": 30
+    "exp": 45
   }
 }
