@@ -150244,9 +150244,9 @@
   "6281373334023": {
     "jid": "6281373334023",
     "rpg": {},
-    "exp": 8301,
+    "exp": 9579,
     "name": "Kids Udah Punya Pacar | Off Sementara",
-    "lastSeen": "2026-12-03T11:31:33.473Z",
+    "lastSeen": "2026-12-03T11:32:10.538Z",
     "cooldowns": {
       "brat": 1795881717177,
       "bratimg": 1796296295167,
@@ -150296,12 +150296,12 @@
       "tebakmakanan": 1796296712536,
       "profil": 1796297273550,
       "qr": 1796297436562,
-      "tebakkata": 1796297494169
+      "tebakkata": 1796297531013
     },
-    "energi": 99939,
+    "energi": 99943,
     "lastActiveDate": "3/12/2026",
     "activeDays": 6,
-    "koin": 1868,
+    "koin": 3807,
     "registeredAt": 1796297271918
   },
   "6282342809822": {
@@ -151223,7 +151223,7 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 31599,
+    "exp": 31614,
     "energi": 100068,
     "cooldowns": {
       "menu": 1796210201557,
@@ -152341,9 +152341,9 @@
       "maxMana": 105,
       "maxStamina": 105
     },
-    "exp": 14485,
+    "exp": 14500,
     "name": "absolute solver",
-    "lastSeen": "2026-12-03T11:31:47.305Z",
+    "lastSeen": "2026-12-03T11:32:12.083Z",
     "cooldowns": {
       "ai": 1796135975318,
       "menu": 1796297447392,
@@ -152368,7 +152368,8 @@
       "kerja": 1796297358349,
       "job": 1796297409906,
       "makan": 1796297420516,
-      "owner": 1796297468154
+      "owner": 1796297468154,
+      "profile": 1796297535649
     },
     "energi": 99984,
     "lastActiveDate": "3/12/2026",
@@ -152383,7 +152384,8 @@
     "koin": 243215,
     "unlockedFeatures": [
       "game"
-    ]
+    ],
+    "registeredAt": 1796297534591
   },
   "6285246460859": {
     "jid": "6285246460859",
@@ -153105,13 +153107,13 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 15873,
+    "exp": 15903,
     "name": "ash ketchum",
-    "lastSeen": "2026-12-03T11:31:34.448Z",
+    "lastSeen": "2026-12-03T11:32:11.304Z",
     "cooldowns": {
       "bratvid2": 1796203015748,
       "bratvid": 1796297178267,
-      "tebakkata": 1796297494763,
+      "tebakkata": 1796297531777,
       "buyfitur": 1796295846892,
       "profile": 1796297455841
     },
