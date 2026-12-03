@@ -107497,7 +107497,7 @@
     "energi": 99972,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9190,
+    "exp": 9205,
     "level": 1,
     "koin": 1228,
     "saldo": 0,
@@ -107507,7 +107507,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-03T12:28:49.473Z",
+    "lastSeen": "2026-12-03T12:28:59.308Z",
     "cooldowns": {
       "allmenu": 1789179589330,
       "owner": 1796299748780,
@@ -107541,7 +107541,8 @@
       "tebakkata": 1796300332326,
       "menucat": 1796300823224,
       "antilinkgc": 1796300799124,
-      "notifmakan": 1796300929556
+      "notifmakan": 1796300929556,
+      "notiftidur": 1796300939376
     },
     "clanId": null,
     "isRegistered": false,
@@ -148855,7 +148856,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 18708,
+    "exp": 18723,
     "name": "NOVA PEMAIN FC PEMULA",
     "lastSeen": "2026-12-03T12:28:52.809Z",
     "cooldowns": {
@@ -153631,7 +153632,7 @@
   "6281990756429": {
     "jid": "6281990756429",
     "rpg": {},
-    "exp": 765,
+    "exp": 780,
     "name": "ALVY!!",
     "lastSeen": "2026-12-03T12:16:44.521Z",
     "cooldowns": {
@@ -153819,7 +153820,7 @@
   "6285754151316": {
     "jid": "6285754151316",
     "rpg": {},
-    "exp": 135,
+    "exp": 150,
     "name": "ZAKY",
     "lastSeen": "2026-12-03T12:15:14.442Z"
   },
@@ -153831,7 +153832,7 @@
   "6282229460199": {
     "jid": "6282229460199",
     "rpg": {},
-    "exp": 75
+    "exp": 90
   },
   "6289524916174": {
     "jid": "6289524916174",
@@ -153873,12 +153874,13 @@
   },
   "628990089952": {
     "name": "yoru",
-    "lastSeen": "2026-12-03T12:27:08.246Z",
+    "lastSeen": "2026-12-03T12:29:01.495Z",
     "jid": "628990089952",
     "rpg": {},
-    "exp": 45,
+    "exp": 60,
     "cooldowns": {
-      "menu": 1796300829977
+      "menu": 1796300829977,
+      "tebaknegara": 1796300941632
     },
     "lastActiveDate": "3/12/2026",
     "activeDays": 1
