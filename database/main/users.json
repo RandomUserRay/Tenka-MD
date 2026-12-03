@@ -29263,7 +29263,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 204297,
+    "exp": 204312,
     "level": 1,
     "koin": 23203,
     "unlockedFeatures": [
@@ -29274,7 +29274,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-02T09:41:31.859Z",
+    "lastSeen": "2026-12-03T05:52:47.566Z",
     "cooldowns": {
       "menu": 1796136002761,
       "allmenu": 1786790208296,
@@ -29315,7 +29315,7 @@
       "unmute": 1782850221870,
       "opengroup": 1782850250105,
       "mutegrup": 1782850269848,
-      "unmutegc": 1793351498195,
+      "unmutegc": 1796277168452,
       "status": 1782885638567,
       "mutegc": 1796136599188,
       "owner": 1782889869099,
@@ -29485,8 +29485,8 @@
     },
     "lastStreamer": 1785228390775,
     "saldo": 0,
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 38
+    "lastActiveDate": "3/12/2026",
+    "activeDays": 39
   },
   "6285810482980": {
     "jid": "6285810482980",
@@ -148829,9 +148829,9 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 16983,
+    "exp": 16998,
     "name": "NOVA PEMAIN FC PEMULA",
-    "lastSeen": "2026-12-03T05:52:29.269Z",
+    "lastSeen": "2026-12-03T05:52:42.962Z",
     "cooldowns": {
       "play": 1796276757377,
       "pin": 1796277122393,
@@ -148856,7 +148856,7 @@
       "opengroup": 1796113275617,
       "closegroup": 1796020516801,
       "quran": 1796019444432,
-      "asahotak": 1796030085385,
+      "asahotak": 1796277163436,
       "tebaknegara": 1796030169846,
       "cekumur": 1796031178927,
       "demote": 1796112647797,
@@ -151155,7 +151155,7 @@
   "628987646932": {
     "jid": "628987646932",
     "rpg": {},
-    "exp": 7403,
+    "exp": 7418,
     "energi": 100015,
     "cooldowns": {
       "menu": 1796210201557,
@@ -151171,7 +151171,7 @@
     "lastActiveDate": "3/12/2026",
     "activeDays": 3,
     "name": "-spikeyzy",
-    "lastSeen": "2026-12-03T05:52:22.437Z",
+    "lastSeen": "2026-12-03T05:52:51.665Z",
     "registeredAt": 1796210242710,
     "koin": 3943
   },
@@ -153266,7 +153266,8 @@
     "rpg": {},
     "exp": 225,
     "cooldowns": {
-      "owner": 1796276976089
+      "owner": 1796276976089,
+      "pin": 1796277160418
     },
     "lastActiveDate": "3/12/2026",
     "activeDays": 1,
