@@ -151166,7 +151166,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 28518,
+    "exp": 28548,
     "energi": 100064,
     "cooldowns": {
       "menu": 1796210201557,
@@ -151177,12 +151177,12 @@
       "koin": 1796210878719,
       "bratvid": 1796243549117,
       "tebakbendera": 1796276990203,
-      "tebakkata": 1796277563014
+      "tebakkata": 1796277574370
     },
     "lastActiveDate": "3/12/2026",
     "activeDays": 3,
     "name": "-spikeyzy",
-    "lastSeen": "2026-12-03T05:59:22.722Z",
+    "lastSeen": "2026-12-03T05:59:34.118Z",
     "registeredAt": 1796210242710,
     "koin": 13968
   },
@@ -152947,8 +152947,16 @@
   },
   "6288980420641": {
     "jid": "6288980420641",
-    "rpg": {},
-    "exp": 9997,
+    "rpg": {
+      "level": 2,
+      "maxHealth": 110,
+      "maxMana": 105,
+      "maxStamina": 105,
+      "health": 110,
+      "mana": 105,
+      "stamina": 105
+    },
+    "exp": 10012,
     "name": "jhila gk cka jhila bnci.",
     "lastSeen": "2026-12-03T05:51:49.185Z",
     "cooldowns": {
@@ -153272,16 +153280,17 @@
   },
   "6287713740118": {
     "name": "Ahmad Azril Ilham",
-    "lastSeen": "2026-12-03T05:59:30.211Z",
+    "lastSeen": "2026-12-03T05:59:44.958Z",
     "jid": "6287713740118",
     "rpg": {},
-    "exp": 615,
+    "exp": 630,
     "cooldowns": {
       "owner": 1796276976089,
       "pin": 1796277263102,
       "menu": 1796277344031,
       "bego": 1796277372965,
-      "apakah": 1796277570305
+      "apakah": 1796277570305,
+      "coba": 1796277585057
     },
     "lastActiveDate": "3/12/2026",
     "activeDays": 1,
