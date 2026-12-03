@@ -29263,7 +29263,7 @@
     "energi": 99996,
     "isPremium": false,
     "isBanned": false,
-    "exp": 206052,
+    "exp": 206067,
     "level": 1,
     "koin": 18203,
     "unlockedFeatures": [
@@ -150279,9 +150279,9 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 26646,
+    "exp": 26661,
     "name": "Kids Udah Punya Pacar | Off Sementara",
-    "lastSeen": "2026-12-03T12:37:37.190Z",
+    "lastSeen": "2026-12-03T12:38:44.167Z",
     "cooldowns": {
       "brat": 1795881717177,
       "bratimg": 1796296295167,
@@ -151487,7 +151487,7 @@
   "6283857823432": {
     "jid": "6283857823432",
     "rpg": {},
-    "exp": 240,
+    "exp": 255,
     "name": "外国人はいない",
     "lastSeen": "2026-12-02T07:36:34.001Z",
     "cooldowns": {
@@ -153846,7 +153846,15 @@
   "6289524916174": {
     "jid": "6289524916174",
     "rpg": {},
-    "exp": 45
+    "exp": 60,
+    "name": "Yagami",
+    "lastSeen": "2026-12-03T12:38:52.637Z",
+    "cooldowns": {
+      "brat": 1796301532828
+    },
+    "energi": 24,
+    "lastActiveDate": "3/12/2026",
+    "activeDays": 1
   },
   "60148508034": {
     "jid": "60148508034",
