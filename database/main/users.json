@@ -27189,7 +27189,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 189621,
+    "exp": 189636,
     "level": 1,
     "koin": 1302993,
     "unlockedFeatures": [],
@@ -142569,9 +142569,9 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 20555,
+    "exp": 20570,
     "name": "ZIKK",
-    "lastSeen": "2026-12-03T08:21:23.289Z",
+    "lastSeen": "2026-12-03T13:08:33.256Z",
     "cooldowns": {
       "bratvid": 1793960012239,
       "menu": 1796212793102,
@@ -142582,9 +142582,10 @@
       "menucat": 1796212805372,
       "siapakahaku": 1796212870274,
       "tebaknegara": 1796286071172,
-      "tebaklagu": 1796286083537
+      "tebaklagu": 1796286083537,
+      "tebakkata": 1796303313984
     },
-    "energi": 1000018,
+    "energi": 9999,
     "lastActiveDate": "3/12/2026",
     "activeDays": 5,
     "koin": 12116
@@ -153992,15 +153993,15 @@
   },
   "6283161988555": {
     "name": "qwasdetzxcvf",
-    "lastSeen": "2026-12-03T13:07:51.792Z",
+    "lastSeen": "2026-12-03T13:08:35.472Z",
     "jid": "6283161988555",
     "rpg": {},
-    "exp": 270,
+    "exp": 285,
     "cooldowns": {
-      "brat": 1796303266418,
+      "brat": 1796303316317,
       "bratimg": 1796303273435
     },
-    "energi": 17,
+    "energi": 16,
     "lastActiveDate": "3/12/2026",
     "activeDays": 1
   },
