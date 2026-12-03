@@ -29263,7 +29263,7 @@
     "energi": 99996,
     "isPremium": false,
     "isBanned": false,
-    "exp": 205602,
+    "exp": 205677,
     "level": 1,
     "koin": 18203,
     "unlockedFeatures": [
@@ -29274,7 +29274,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-03T12:16:45.424Z",
+    "lastSeen": "2026-12-03T12:23:56.164Z",
     "cooldowns": {
       "menu": 1796136002761,
       "allmenu": 1786790208296,
@@ -29282,7 +29282,7 @@
       "brat": 1783160134077,
       "brathd": 1782800037546,
       "bratimg": 1795878893315,
-      "close": 1796136649740,
+      "close": 1796300637712,
       "open": 1790154851284,
       "bratvid": 1782929796745,
       "bratanime": 1782808622034,
@@ -55199,7 +55199,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 248951,
+    "exp": 248921,
     "level": 1,
     "koin": 5915501,
     "unlockedFeatures": [],
@@ -87766,10 +87766,10 @@
     "jid": "6289671886267",
     "name": "Lintar Tempest",
     "number": "6289671886267",
-    "energi": 999999,
+    "energi": 9999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 10320,
+    "exp": 10380,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -87779,7 +87779,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-03T11:52:02.701Z",
+    "lastSeen": "2026-12-03T12:22:03.397Z",
     "cooldowns": {
       "menu": 1793799196728,
       "kiss": 1793841990016,
@@ -87798,7 +87798,9 @@
       "konsol": 1796111502777,
       "afk": 1796117604805,
       "putus": 1796117995899,
-      "antitoxic": 1796120478859
+      "antitoxic": 1796120478859,
+      "cektinggi": 1796300508739,
+      "cekumur": 1796300524009
     },
     "clanId": null,
     "isRegistered": false,
@@ -91657,7 +91659,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 76245,
+    "exp": 76200,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -107495,7 +107497,7 @@
     "energi": 99972,
     "isPremium": false,
     "isBanned": false,
-    "exp": 8725,
+    "exp": 8905,
     "level": 1,
     "koin": 1228,
     "saldo": 0,
@@ -107505,18 +107507,18 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-03T12:20:53.615Z",
+    "lastSeen": "2026-12-03T12:23:52.900Z",
     "cooldowns": {
       "allmenu": 1789179589330,
       "owner": 1796299748780,
-      "menu": 1796299594314,
+      "menu": 1796300634796,
       "play": 1791418649224,
-      "antispam": 1790253781442,
+      "antispam": 1796300467998,
       "antitagsw": 1790255414729,
       "antitoxic": 1790253774380,
       "h": 1789564730690,
       "antisticker": 1796300453795,
-      "warn": 1789566339974,
+      "warn": 1796300483149,
       "resetwarn": 1789565347398,
       "antiswgc": 1790253792421,
       "afk": 1790509365569,
@@ -114030,7 +114032,7 @@
     "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 22905,
+    "exp": 22935,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -133286,18 +133288,18 @@
   },
   "6281374953937": {
     "name": "Qisthi",
-    "lastSeen": "2026-12-03T12:20:51.585Z",
+    "lastSeen": "2026-12-03T12:23:59.571Z",
     "jid": "6281374953937",
     "rpg": {
-      "level": 2,
-      "maxHealth": 110,
-      "maxMana": 105,
-      "maxStamina": 105,
-      "health": 110,
-      "mana": 105,
-      "stamina": 105
+      "level": 3,
+      "maxHealth": 120,
+      "maxMana": 110,
+      "maxStamina": 110,
+      "health": 120,
+      "mana": 110,
+      "stamina": 110
     },
-    "exp": 18903,
+    "exp": 27796,
     "cooldowns": {
       "play": 1793953809931,
       "ytmp4": 1793953727009,
@@ -133316,18 +133318,18 @@
       "tulis": 1793888609170,
       "speedtest": 1793948182663,
       "top": 1793952519576,
-      "level": 1796272643116,
+      "level": 1796300639748,
       "allgame": 1796214290904,
       "tebaklagu": 1796214472255,
       "cinta": 1796214484005,
       "tebaklirik": 1796214643161,
-      "tebaknegara": 1796300451978,
-      "tebakkata": 1796300424950
+      "tebaknegara": 1796300580930,
+      "tebakkata": 1796300624709
     },
-    "energi": 10016,
+    "energi": 10045,
     "lastActiveDate": "3/12/2026",
     "activeDays": 8,
-    "koin": 5695
+    "koin": 12245
   },
   "628138102226": {
     "name": "-17mirzy'★",
@@ -139562,7 +139564,7 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 37958,
+    "exp": 37928,
     "energi": 999999,
     "name": "kenal pot?",
     "lastSeen": "2026-12-03T01:17:42.503Z",
@@ -141433,7 +141435,7 @@
   "60146734682": {
     "jid": "60146734682",
     "rpg": {},
-    "exp": 8925,
+    "exp": 8910,
     "energi": 99999,
     "name": "milky Tiger",
     "lastSeen": "2026-12-02T02:31:39.765Z",
@@ -142436,10 +142438,10 @@
   "6285185706441": {
     "jid": "6285185706441",
     "rpg": {},
-    "exp": 750,
+    "exp": 795,
     "energi": 99999,
     "name": "irsul muta'affif",
-    "lastSeen": "2026-12-03T12:20:46.363Z",
+    "lastSeen": "2026-12-03T12:21:16.349Z",
     "cooldowns": {
       "owner": 1796300426187,
       "ytmp4": 1795006738712,
@@ -143594,7 +143596,7 @@
       "mana": 135,
       "stamina": 135
     },
-    "exp": 71466,
+    "exp": 71451,
     "name": "ejaa",
     "lastSeen": "2026-12-03T09:17:41.995Z",
     "energi": 999999,
@@ -144217,7 +144219,7 @@
       "mana": 155,
       "stamina": 155
     },
-    "exp": 117099,
+    "exp": 117084,
     "name": "ilan",
     "lastSeen": "2026-12-02T10:59:10.632Z",
     "energi": 99999,
@@ -144817,7 +144819,7 @@
   "6281586516622": {
     "jid": "6281586516622",
     "rpg": {},
-    "exp": 2715,
+    "exp": 2700,
     "energi": 99999,
     "name": "bread",
     "lastSeen": "2026-11-26T16:51:37.904Z",
@@ -147652,7 +147654,7 @@
   "6282338638547": {
     "jid": "6282338638547",
     "rpg": {},
-    "exp": 5520,
+    "exp": 5490,
     "name": "ANU • Remonzzz🎟[MRN]",
     "lastSeen": "2026-11-23T12:18:03.392Z",
     "energi": 99999,
@@ -147862,7 +147864,7 @@
   "6285139615605": {
     "jid": "6285139615605",
     "rpg": {},
-    "exp": 2085,
+    "exp": 2040,
     "energi": 99999,
     "name": "iky",
     "lastSeen": "2026-11-30T11:29:24.746Z",
@@ -149040,16 +149042,16 @@
       "mana": 120,
       "stamina": 120
     },
-    "exp": 40298,
+    "exp": 40373,
     "energi": 100082,
     "name": "Az-Ril +&?!90",
-    "lastSeen": "2026-12-03T12:20:36.955Z",
+    "lastSeen": "2026-12-03T12:23:59.936Z",
     "cooldowns": {
       "pin": 1795936567922,
       "ganteng": 1795930186047,
       "jelek": 1795930267074,
       "cekfemboy": 1796252647323,
-      "cektsundere": 1796300266375,
+      "cektsundere": 1796300533708,
       "cekyandere": 1796300135766,
       "cektinggi": 1796300355769,
       "cekjodoh": 1795947867269,
@@ -149060,8 +149062,8 @@
       "level": 1796298828923,
       "tebakmakanan": 1796282787709,
       "tembak": 1796288155052,
-      "promote": 1796300399251,
-      "demote": 1796300387349,
+      "promote": 1796300618002,
+      "demote": 1796300641542,
       "menu": 1796300366585,
       "close": 1796300425758,
       "open": 1796300437640
@@ -149165,7 +149167,7 @@
   "6288740380319": {
     "jid": "6288740380319",
     "rpg": {},
-    "exp": 930,
+    "exp": 945,
     "name": "[Tikus nak fruit]",
     "lastSeen": "2026-12-03T07:11:25.296Z",
     "cooldowns": {
@@ -150001,7 +150003,7 @@
   "6289679392808": {
     "jid": "6289679392808",
     "rpg": {},
-    "exp": 105,
+    "exp": 90,
     "energi": 99999
   },
   "6285183054883": {
@@ -150328,7 +150330,7 @@
       "spouse": "6285187171485@s.whatsapp.net",
       "marriedAt": 1796136398442
     },
-    "exp": 3600,
+    "exp": 3720,
     "energi": 99999,
     "cooldowns": {
       "ytmp4": 1795923056705,
@@ -152561,7 +152563,7 @@
   "6287868065843": {
     "jid": "6287868065843",
     "rpg": {},
-    "exp": 5010,
+    "exp": 5040,
     "energi": 99999
   },
   "62895636074271": {
@@ -152630,25 +152632,6 @@
     "activeDays": 3,
     "energi": 99999
   },
-  "6282147519422": {
-    "jid": "6282147519422",
-    "rpg": {},
-    "exp": 135,
-    "energi": 99999
-  },
-  "6289696446391": {
-    "jid": "6289696446391",
-    "rpg": {},
-    "exp": 465,
-    "name": "just call me felix",
-    "lastSeen": "2026-12-02T10:44:55.709Z",
-    "energi": 99999,
-    "cooldowns": {
-      "top": 1796208295831
-    },
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 1
-  },
   "6289525729785": {
     "jid": "6289525729785",
     "rpg": {},
@@ -152672,6 +152655,25 @@
     "rpg": {},
     "exp": 45,
     "energi": 99999
+  },
+  "6282147519422": {
+    "jid": "6282147519422",
+    "rpg": {},
+    "exp": 135,
+    "energi": 99999
+  },
+  "6289696446391": {
+    "jid": "6289696446391",
+    "rpg": {},
+    "exp": 465,
+    "name": "just call me felix",
+    "lastSeen": "2026-12-02T10:44:55.709Z",
+    "energi": 99999,
+    "cooldowns": {
+      "top": 1796208295831
+    },
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 1
   },
   "6285712434034": {
     "jid": "6285712434034",
@@ -153369,16 +153371,16 @@
     "exp": 15,
     "energi": 99999
   },
-  "628217882496": {
-    "jid": "628217882496",
-    "rpg": {},
-    "exp": 60,
-    "energi": 99999
-  },
   "628136676806": {
     "jid": "628136676806",
     "rpg": {},
     "exp": 375,
+    "energi": 99999
+  },
+  "628217882496": {
+    "jid": "628217882496",
+    "rpg": {},
+    "exp": 60,
     "energi": 99999
   },
   "6283890883797": {
@@ -153538,12 +153540,12 @@
   },
   "6287713740118": {
     "name": "Ahmad Azril Ilham",
-    "lastSeen": "2026-12-03T12:14:58.627Z",
+    "lastSeen": "2026-12-03T12:21:11.702Z",
     "jid": "6287713740118",
     "rpg": {
       "lastHourly": 1796277601596
     },
-    "exp": 2120,
+    "exp": 2150,
     "cooldowns": {
       "owner": 1796276976089,
       "pin": 1796278355827,
@@ -153788,10 +153790,10 @@
   },
   "62882007808800": {
     "name": "orang aring",
-    "lastSeen": "2026-12-03T12:21:05.057Z",
+    "lastSeen": "2026-12-03T12:23:32.978Z",
     "jid": "62882007808800",
     "rpg": {},
-    "exp": 4564,
+    "exp": 4729,
     "cooldowns": {
       "menu": 1796299676099,
       "caudiostiker": 1796299863674,
@@ -153842,6 +153844,11 @@
   "6281348023370": {
     "jid": "6281348023370",
     "rpg": {},
-    "exp": 30
+    "exp": 45
+  },
+  "6285849734912": {
+    "jid": "6285849734912",
+    "rpg": {},
+    "exp": 90
   }
 }
