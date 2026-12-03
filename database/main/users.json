@@ -29263,7 +29263,7 @@
     "energi": 99996,
     "isPremium": false,
     "isBanned": false,
-    "exp": 205377,
+    "exp": 205407,
     "level": 1,
     "koin": 18203,
     "unlockedFeatures": [
@@ -97698,10 +97698,10 @@
     "jid": "6283139380069",
     "name": "shiro",
     "number": "6283139380069",
-    "energi": 999998,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 67774,
+    "exp": 67759,
     "level": 1,
     "koin": 4018,
     "saldo": 0,
@@ -97711,12 +97711,12 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-03T08:17:43.284Z",
+    "lastSeen": "2026-12-02T12:03:04.883Z",
     "cooldowns": {
       "afk": 1795761278564,
       "play": 1796212989857,
       "smeme": 1796173463965,
-      "s": 1796285863862,
+      "s": 1796212911729,
       "menu": 1795429835254,
       "menucat": 1795429828624,
       "cekfemboy": 1790085994641,
@@ -97785,8 +97785,8 @@
     },
     "inventory": {},
     "access": [],
-    "lastActiveDate": "3/12/2026",
-    "activeDays": 62
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 61
   },
   "6285814414356": {
     "jid": "6285814414356",
@@ -107493,7 +107493,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 5580,
+    "exp": 5565,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -142538,18 +142538,10 @@
   },
   "6282121238563": {
     "jid": "6282121238563",
-    "rpg": {
-      "level": 2,
-      "maxHealth": 110,
-      "maxMana": 105,
-      "maxStamina": 105,
-      "health": 110,
-      "mana": 105,
-      "stamina": 105
-    },
-    "exp": 13944,
+    "rpg": {},
+    "exp": 4447,
     "name": "ZIKK",
-    "lastSeen": "2026-12-03T08:18:22.447Z",
+    "lastSeen": "2026-12-03T08:16:07.517Z",
     "cooldowns": {
       "bratvid": 1793960012239,
       "menu": 1796212793102,
@@ -142558,14 +142550,12 @@
       "iqc": 1796110367610,
       "level": 1796212779755,
       "menucat": 1796212805372,
-      "siapakahaku": 1796212870274,
-      "tebaknegara": 1796285842617,
-      "tebaklagu": 1796285870060
+      "siapakahaku": 1796212870274
     },
-    "energi": 1000002,
-    "lastActiveDate": "3/12/2026",
-    "activeDays": 5,
-    "koin": 7712
+    "energi": 999999,
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 4,
+    "koin": 3343
   },
   "628135366019": {
     "jid": "628135366019",
@@ -152523,25 +152513,6 @@
     "activeDays": 3,
     "energi": 99999
   },
-  "6282147519422": {
-    "jid": "6282147519422",
-    "rpg": {},
-    "exp": 135,
-    "energi": 99999
-  },
-  "6289696446391": {
-    "jid": "6289696446391",
-    "rpg": {},
-    "exp": 465,
-    "name": "just call me felix",
-    "lastSeen": "2026-12-02T10:44:55.709Z",
-    "energi": 99999,
-    "cooldowns": {
-      "top": 1796208295831
-    },
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 1
-  },
   "6289525729785": {
     "jid": "6289525729785",
     "rpg": {},
@@ -152565,6 +152536,25 @@
     "rpg": {},
     "exp": 45,
     "energi": 99999
+  },
+  "6282147519422": {
+    "jid": "6282147519422",
+    "rpg": {},
+    "exp": 135,
+    "energi": 99999
+  },
+  "6289696446391": {
+    "jid": "6289696446391",
+    "rpg": {},
+    "exp": 465,
+    "name": "just call me felix",
+    "lastSeen": "2026-12-02T10:44:55.709Z",
+    "energi": 99999,
+    "cooldowns": {
+      "top": 1796208295831
+    },
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 1
   },
   "6285712434034": {
     "jid": "6285712434034",
@@ -152992,18 +152982,19 @@
   "6282229280621": {
     "jid": "6282229280621",
     "rpg": {},
-    "exp": 375,
+    "exp": 435,
     "energi": 99999,
     "fun": {},
     "name": "—Nath",
-    "lastSeen": "2026-12-03T08:14:44.227Z",
+    "lastSeen": "2026-12-03T08:18:32.541Z",
     "cooldowns": {
       "menu": 1796285686724,
       "demote": 1796284974111,
       "buat": 1796285033631,
       "craft": 1796285075845,
       "tebakhewan": 1796285204818,
-      "owner": 1796285373948
+      "owner": 1796285373948,
+      "antikudeta": 1796285913177
     },
     "lastActiveDate": "3/12/2026",
     "activeDays": 1,
@@ -153215,16 +153206,16 @@
     "exp": 15,
     "energi": 99999
   },
-  "628217882496": {
-    "jid": "628217882496",
-    "rpg": {},
-    "exp": 60,
-    "energi": 99999
-  },
   "628136676806": {
     "jid": "628136676806",
     "rpg": {},
     "exp": 135,
+    "energi": 99999
+  },
+  "628217882496": {
+    "jid": "628217882496",
+    "rpg": {},
+    "exp": 60,
     "energi": 99999
   },
   "6283890883797": {
