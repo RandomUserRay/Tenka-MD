@@ -35456,7 +35456,7 @@
     "energi": 100018,
     "isPremium": false,
     "isBanned": false,
-    "exp": 18061,
+    "exp": 18076,
     "level": 1,
     "koin": 8310,
     "unlockedFeatures": [],
@@ -35465,7 +35465,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-03T04:49:14.550Z",
+    "lastSeen": "2026-12-03T08:26:17.152Z",
     "cooldowns": {
       "menu": 1796269729589,
       "stiker": 1796198666454,
@@ -35491,7 +35491,8 @@
       "help": 1796269532682,
       "cekwa": 1796269668019,
       "meme": 1796269784042,
-      "tebakkata": 1796273354933
+      "tebakkata": 1796273354933,
+      "tebaknegara": 1796286378038
     },
     "clanId": null,
     "isRegistered": false,
@@ -152992,11 +152993,11 @@
   "6282229280621": {
     "jid": "6282229280621",
     "rpg": {},
-    "exp": 465,
+    "exp": 480,
     "energi": 99999,
     "fun": {},
     "name": "—Nath",
-    "lastSeen": "2026-12-03T08:26:03.645Z",
+    "lastSeen": "2026-12-03T08:26:19.211Z",
     "cooldowns": {
       "menu": 1796285686724,
       "demote": 1796286293580,
@@ -153005,7 +153006,7 @@
       "tebakhewan": 1796285204818,
       "owner": 1796285373948,
       "tebaknegara": 1796286343359,
-      "admin": 1796286363823
+      "admin": 1796286380303
     },
     "lastActiveDate": "3/12/2026",
     "activeDays": 1,
@@ -153056,7 +153057,7 @@
   "6285129976571": {
     "jid": "6285129976571",
     "rpg": {},
-    "exp": 1410,
+    "exp": 1425,
     "energi": 99999
   },
   "62895615810002": {
@@ -153294,7 +153295,7 @@
   "62882017168016": {
     "jid": "62882017168016",
     "rpg": {},
-    "exp": 90
+    "exp": 105
   },
   "6289688946200": {
     "name": "Al Ghifari",
