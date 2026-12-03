@@ -114028,7 +114028,7 @@
     "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 22110,
+    "exp": 22125,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -152183,7 +152183,7 @@
       "health": 70,
       "bank": 0
     },
-    "exp": 990,
+    "exp": 1005,
     "energi": 99998,
     "name": "Tillepuh",
     "lastSeen": "2026-12-03T11:57:49.500Z",
@@ -152366,9 +152366,9 @@
       "maxStamina": 105,
       "bank": 32215
     },
-    "exp": 17509,
+    "exp": 18381,
     "name": "absolute solver",
-    "lastSeen": "2026-12-03T12:02:49.271Z",
+    "lastSeen": "2026-12-03T12:03:14.868Z",
     "cooldowns": {
       "ai": 1796135975318,
       "menu": 1796298973631,
@@ -152413,9 +152413,9 @@
       "iron": 4,
       "diamond": 1,
       "emerald": 1,
-      "legendary": 1
+      "legendary": 0
     },
-    "koin": 0,
+    "koin": 5400,
     "unlockedFeatures": [
       "game"
     ],
