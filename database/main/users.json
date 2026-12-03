@@ -107495,7 +107495,7 @@
     "energi": 99969,
     "isPremium": false,
     "isBanned": false,
-    "exp": 5880,
+    "exp": 5895,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -114028,7 +114028,7 @@
     "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 22425,
+    "exp": 22440,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -153612,11 +153612,15 @@
   "6281990756429": {
     "jid": "6281990756429",
     "rpg": {},
-    "exp": 405,
+    "exp": 420,
     "name": "ALVY!!",
     "lastSeen": "2026-12-03T12:09:31.319Z",
-    "cooldowns": {},
-    "energi": 23
+    "cooldowns": {
+      "pin": 1796299788675
+    },
+    "energi": 23,
+    "lastActiveDate": "3/12/2026",
+    "activeDays": 1
   },
   "6285353946451": {
     "jid": "6285353946451",
