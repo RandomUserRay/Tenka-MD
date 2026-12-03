@@ -153143,14 +153143,16 @@
   },
   "6289688946200": {
     "name": "Al Ghifari",
-    "lastSeen": "2026-12-03T00:12:06.223Z",
+    "lastSeen": "2026-12-03T00:13:03.432Z",
     "jid": "6289688946200",
     "rpg": {},
-    "exp": 30,
+    "exp": 45,
     "cooldowns": {
-      "tetris": 1796256525229
+      "tetris": 1796256525229,
+      "bratvid": 1796256785497
     },
     "lastActiveDate": "3/12/2026",
-    "activeDays": 1
+    "activeDays": 1,
+    "energi": 24
   }
 }
