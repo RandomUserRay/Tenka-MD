@@ -29263,7 +29263,7 @@
     "energi": 99996,
     "isPremium": false,
     "isBanned": false,
-    "exp": 205422,
+    "exp": 205437,
     "level": 1,
     "koin": 18203,
     "unlockedFeatures": [
@@ -29274,7 +29274,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-03T10:16:30.713Z",
+    "lastSeen": "2026-12-03T10:20:03.162Z",
     "cooldowns": {
       "menu": 1796136002761,
       "allmenu": 1786790208296,
@@ -29289,7 +29289,7 @@
       "wm": 1793599362641,
       "autoreply": 1785061310347,
       "tembak": 1796135612431,
-      "h": 1796283815623,
+      "h": 1796293203243,
       "susunkata": 1782842179124,
       "tebakkata": 1782820849961,
       "siapakahaku": 1782820923484,
@@ -153562,5 +153562,10 @@
     "jid": "6283143476792",
     "rpg": {},
     "exp": 60
+  },
+  "628134704889": {
+    "jid": "628134704889",
+    "rpg": {},
+    "exp": 15
   }
 }
