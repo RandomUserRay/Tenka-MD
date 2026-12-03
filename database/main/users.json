@@ -26742,7 +26742,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 11835,
+    "exp": 11850,
     "level": 1,
     "koin": 3544,
     "unlockedFeatures": [],
@@ -26760,7 +26760,7 @@
       "divorce": 1783673279390,
       "play": 1785059516535,
       "putihkan": 1783731190853,
-      "menu": 1796197039291,
+      "menu": 1796302872817,
       "allmenu": 1796196995905,
       "cekfemboy": 1783675300481,
       "buildml": 1783675360991,
@@ -26828,8 +26828,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 2
+    "lastActiveDate": "3/12/2026",
+    "activeDays": 3
   },
   "6282280488177": {
     "jid": "6282280488177",
@@ -148919,7 +148919,7 @@
   "6287818872530": {
     "jid": "6287818872530",
     "rpg": {},
-    "exp": 6765,
+    "exp": 6780,
     "name": "{𝗚𝗶𝗼𝘃𝗮𝗻 𝗔𝗱𝗺𝗶𝗻 𝗝𝗕}😈✌️",
     "lastSeen": "2026-12-03T12:54:04.523Z",
     "cooldowns": {
@@ -151513,16 +151513,17 @@
   },
   "6288219439696": {
     "name": "Z1R",
-    "lastSeen": "2026-11-29T11:21:40.820Z",
+    "lastSeen": "2026-12-03T13:01:10.275Z",
     "jid": "6288219439696",
     "rpg": {},
-    "exp": 195,
+    "exp": 210,
     "cooldowns": {
       "menu": 1795951251508,
-      "menucat": 1795951301078
+      "menucat": 1795951301078,
+      "owner": 1796302871949
     },
-    "lastActiveDate": "29/11/2026",
-    "activeDays": 1,
+    "lastActiveDate": "3/12/2026",
+    "activeDays": 2,
     "energi": 99999
   },
   "6281919734330": {
