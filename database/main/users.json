@@ -148829,9 +148829,9 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 16878,
+    "exp": 16908,
     "name": "NOVA PEMAIN FC PEMULA",
-    "lastSeen": "2026-12-03T05:50:59.033Z",
+    "lastSeen": "2026-12-03T05:51:32.479Z",
     "cooldowns": {
       "play": 1796276757377,
       "pin": 1796277069095,
@@ -148864,18 +148864,18 @@
       "bodoh": 1796112245529,
       "prabowo": 1796112467594,
       "culikweb": 1796113020389,
-      "tembak": 1796276636001,
+      "tembak": 1796277092593,
       "terima": 1796252218266,
       "putus": 1796276225172
     },
-    "energi": 99980,
+    "energi": 99979,
     "lastActiveDate": "3/12/2026",
     "activeDays": 7,
     "registeredAt": 1795865803278,
     "koin": 1014,
     "fun": {
-      "tembakTarget": "62895392652421@s.whatsapp.net",
-      "tembakCount": 8
+      "tembakTarget": "6287713740118@s.whatsapp.net",
+      "tembakCount": 9
     }
   },
   "6287818872530": {
@@ -151155,8 +151155,8 @@
   "628987646932": {
     "jid": "628987646932",
     "rpg": {},
-    "exp": 870,
-    "energi": 99997,
+    "exp": 2942,
+    "energi": 100002,
     "cooldowns": {
       "menu": 1796210201557,
       "energi": 1796210296477,
@@ -151171,8 +151171,9 @@
     "lastActiveDate": "3/12/2026",
     "activeDays": 3,
     "name": "-spikeyzy",
-    "lastSeen": "2026-12-03T05:51:30.204Z",
-    "registeredAt": 1796210242710
+    "lastSeen": "2026-12-03T05:51:36.481Z",
+    "registeredAt": 1796210242710,
+    "koin": 1270
   },
   "6281116615121": {
     "jid": "6281116615121",
@@ -153263,11 +153264,12 @@
     "lastSeen": "2026-12-03T05:51:31.711Z",
     "jid": "6287713740118",
     "rpg": {},
-    "exp": 120,
+    "exp": 135,
     "cooldowns": {
       "owner": 1796276976089
     },
     "lastActiveDate": "3/12/2026",
-    "activeDays": 1
+    "activeDays": 1,
+    "fun": {}
   }
 }
