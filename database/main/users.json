@@ -123782,7 +123782,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 18525,
+    "exp": 18540,
     "energi": 99999,
     "name": "yan",
     "lastSeen": "2026-12-03T07:37:29.945Z",
@@ -150243,8 +150243,16 @@
   },
   "6281373334023": {
     "jid": "6281373334023",
-    "rpg": {},
-    "exp": 9594,
+    "rpg": {
+      "level": 2,
+      "maxHealth": 110,
+      "maxMana": 105,
+      "maxStamina": 105,
+      "health": 110,
+      "mana": 105,
+      "stamina": 105
+    },
+    "exp": 12128,
     "name": "Kids Udah Punya Pacar | Off Sementara",
     "lastSeen": "2026-12-03T11:32:44.385Z",
     "cooldowns": {
@@ -150298,10 +150306,10 @@
       "qr": 1796297436562,
       "tebakkata": 1796297564845
     },
-    "energi": 99943,
+    "energi": 99950,
     "lastActiveDate": "3/12/2026",
     "activeDays": 6,
-    "koin": 3807,
+    "koin": 4985,
     "registeredAt": 1796297271918
   },
   "6282342809822": {
@@ -152341,9 +152349,9 @@
       "maxMana": 105,
       "maxStamina": 105
     },
-    "exp": 14545,
+    "exp": 14590,
     "name": "absolute solver",
-    "lastSeen": "2026-12-03T11:32:49.728Z",
+    "lastSeen": "2026-12-03T11:33:03.172Z",
     "cooldowns": {
       "ai": 1796135975318,
       "menu": 1796297447392,
@@ -152589,7 +152597,7 @@
   "6285262640845": {
     "jid": "6285262640845",
     "rpg": {},
-    "exp": 225,
+    "exp": 240,
     "energi": 99999
   },
   "6285143763273": {
@@ -153107,7 +153115,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 17864,
+    "exp": 17894,
     "name": "ash ketchum",
     "lastSeen": "2026-12-03T11:32:11.304Z",
     "cooldowns": {
