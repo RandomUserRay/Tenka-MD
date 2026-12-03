@@ -149031,10 +149031,10 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 29467,
-    "energi": 100061,
+    "exp": 29482,
+    "energi": 100060,
     "name": "Az-Ril +&?!90",
-    "lastSeen": "2026-12-03T08:55:35.007Z",
+    "lastSeen": "2026-12-03T08:55:54.766Z",
     "cooldowns": {
       "pin": 1795936567922,
       "ganteng": 1795930186047,
@@ -149050,13 +149050,13 @@
       "tebakhewan": 1796287971283,
       "level": 1796282846338,
       "tebakmakanan": 1796282787709,
-      "tembak": 1796288111270
+      "tembak": 1796288155052
     },
     "lastActiveDate": "3/12/2026",
     "activeDays": 4,
     "fun": {
-      "tembakTarget": "6283140460210@s.whatsapp.net",
-      "tembakCount": 1
+      "tembakTarget": "62882017168016@s.whatsapp.net",
+      "tembakCount": 2
     },
     "koin": 15453
   },
@@ -153011,11 +153011,11 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 24624,
+    "exp": 24639,
     "energi": 100057,
     "fun": {},
     "name": "—Nath",
-    "lastSeen": "2026-12-03T08:55:13.168Z",
+    "lastSeen": "2026-12-03T08:55:44.587Z",
     "cooldowns": {
       "menu": 1796285686724,
       "demote": 1796287874293,
@@ -153028,7 +153028,7 @@
       "promote": 1796287859175,
       "kick": 1796287517437,
       "cektsundere": 1796288097488,
-      "cekyandere": 1796288113302
+      "cekyandere": 1796288144705
     },
     "lastActiveDate": "3/12/2026",
     "activeDays": 1,
@@ -153080,7 +153080,7 @@
   "6285129976571": {
     "jid": "6285129976571",
     "rpg": {},
-    "exp": 1770,
+    "exp": 1785,
     "energi": 99999
   },
   "62895615810002": {
@@ -153349,7 +153349,8 @@
       "tebakhewan": 1796287318958
     },
     "lastActiveDate": "3/12/2026",
-    "activeDays": 1
+    "activeDays": 1,
+    "fun": {}
   },
   "6289688946200": {
     "name": "Al Ghifari",
