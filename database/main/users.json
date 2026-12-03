@@ -26742,7 +26742,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 11520,
+    "exp": 11535,
     "level": 1,
     "koin": 3544,
     "unlockedFeatures": [],
@@ -27189,7 +27189,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 189201,
+    "exp": 189216,
     "level": 1,
     "koin": 1302993,
     "unlockedFeatures": [],
@@ -29263,7 +29263,7 @@
     "energi": 99996,
     "isPremium": false,
     "isBanned": false,
-    "exp": 206172,
+    "exp": 206187,
     "level": 1,
     "koin": 18203,
     "unlockedFeatures": [
@@ -148856,7 +148856,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 18918,
+    "exp": 18933,
     "name": "NOVA PEMAIN FC PEMULA",
     "lastSeen": "2026-12-03T12:28:52.809Z",
     "cooldowns": {
@@ -150347,7 +150347,7 @@
       "spouse": "6285187171485@s.whatsapp.net",
       "marriedAt": 1796136398442
     },
-    "exp": 4140,
+    "exp": 4155,
     "energi": 99999,
     "cooldowns": {
       "ytmp4": 1795923056705,
@@ -151698,7 +151698,7 @@
   "6285177570653": {
     "jid": "6285177570653",
     "rpg": {},
-    "exp": 2985,
+    "exp": 3015,
     "energi": 99999,
     "koin": 20
   },
@@ -153237,7 +153237,7 @@
   "628134456242": {
     "jid": "628134456242",
     "rpg": {},
-    "exp": 1275,
+    "exp": 1305,
     "name": "acica",
     "lastSeen": "2026-12-02T14:28:21.220Z",
     "cooldowns": {
@@ -153941,7 +153941,7 @@
   "6285737654855": {
     "jid": "6285737654855",
     "rpg": {},
-    "exp": 105
+    "exp": 120
   },
   "6288212264795": {
     "jid": "6288212264795",
@@ -153957,5 +153957,10 @@
     "energi": 22,
     "lastActiveDate": "3/12/2026",
     "activeDays": 1
+  },
+  "6281343082427": {
+    "jid": "6281343082427",
+    "rpg": {},
+    "exp": 45
   }
 }
