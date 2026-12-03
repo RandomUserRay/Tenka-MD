@@ -148829,9 +148829,9 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 16713,
+    "exp": 16728,
     "name": "NOVA PEMAIN FC PEMULA",
-    "lastSeen": "2026-12-03T05:47:44.999Z",
+    "lastSeen": "2026-12-03T05:49:27.626Z",
     "cooldowns": {
       "play": 1796276757377,
       "pin": 1796276844910,
@@ -148868,7 +148868,7 @@
       "terima": 1796252218266,
       "putus": 1796276225172
     },
-    "energi": 99986,
+    "energi": 99984,
     "lastActiveDate": "3/12/2026",
     "activeDays": 7,
     "registeredAt": 1795865803278,
@@ -151155,7 +151155,7 @@
   "628987646932": {
     "jid": "628987646932",
     "rpg": {},
-    "exp": 750,
+    "exp": 765,
     "energi": 99997,
     "cooldowns": {
       "menu": 1796210201557,
@@ -153255,5 +153255,17 @@
     "jid": "6285731288600",
     "rpg": {},
     "exp": 15
+  },
+  "6287713740118": {
+    "name": "Ahmad Azril Ilham",
+    "lastSeen": "2026-12-03T05:49:34.769Z",
+    "jid": "6287713740118",
+    "rpg": {},
+    "exp": 15,
+    "cooldowns": {
+      "owner": 1796276976089
+    },
+    "lastActiveDate": "3/12/2026",
+    "activeDays": 1
   }
 }
