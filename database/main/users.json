@@ -150252,9 +150252,9 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 22272,
+    "exp": 23643,
     "name": "Kids Udah Punya Pacar | Off Sementara",
-    "lastSeen": "2026-12-03T11:36:48.222Z",
+    "lastSeen": "2026-12-03T11:37:09.367Z",
     "cooldowns": {
       "brat": 1795881717177,
       "bratimg": 1796296295167,
@@ -150304,12 +150304,12 @@
       "tebakmakanan": 1796296712536,
       "profil": 1796297273550,
       "qr": 1796297436562,
-      "tebakkata": 1796297808872
+      "tebakkata": 1796297829782
     },
-    "energi": 99975,
+    "energi": 99982,
     "lastActiveDate": "3/12/2026",
     "activeDays": 6,
-    "koin": 11642,
+    "koin": 13506,
     "registeredAt": 1796297271918
   },
   "6282342809822": {
@@ -152349,7 +152349,7 @@
       "maxMana": 105,
       "maxStamina": 105
     },
-    "exp": 15306,
+    "exp": 15724,
     "name": "absolute solver",
     "lastSeen": "2026-12-03T11:37:04.499Z",
     "cooldowns": {
@@ -152357,7 +152357,7 @@
       "menu": 1796297447392,
       "rampok": 1796136176020,
       "rob": 1796136199558,
-      "mining": 1796297721772,
+      "mining": 1796297828490,
       "saldo": 1796136319123,
       "freelance": 1796136351407,
       "coin": 1796295999896,
@@ -152383,11 +152383,12 @@
     "lastActiveDate": "3/12/2026",
     "activeDays": 2,
     "inventory": {
-      "rock": 23,
-      "gold": 1,
+      "rock": 26,
+      "gold": 2,
       "coal": 6,
       "iron": 3,
-      "diamond": 1
+      "diamond": 1,
+      "emerald": 1
     },
     "koin": 245215,
     "unlockedFeatures": [
@@ -153152,7 +153153,7 @@
   "6285129976571": {
     "jid": "6285129976571",
     "rpg": {},
-    "exp": 3000,
+    "exp": 3015,
     "energi": 99999
   },
   "62895615810002": {
