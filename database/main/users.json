@@ -35456,7 +35456,7 @@
     "energi": 100027,
     "isPremium": false,
     "isBanned": false,
-    "exp": 22274,
+    "exp": 22304,
     "level": 1,
     "koin": 11975,
     "unlockedFeatures": [],
@@ -35465,7 +35465,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-03T08:28:33.050Z",
+    "lastSeen": "2026-12-03T08:29:25.670Z",
     "cooldowns": {
       "menu": 1796269729589,
       "stiker": 1796198666454,
@@ -35492,7 +35492,7 @@
       "cekwa": 1796269668019,
       "meme": 1796269784042,
       "tebakkata": 1796273354933,
-      "tebaknegara": 1796286513349,
+      "tebaknegara": 1796286566434,
       "level": 1796286451479
     },
     "clanId": null,
@@ -51163,7 +51163,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 22050,
+    "exp": 22065,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -152995,8 +152995,8 @@
   "6282229280621": {
     "jid": "6282229280621",
     "rpg": {},
-    "exp": 660,
-    "energi": 99999,
+    "exp": 3639,
+    "energi": 100004,
     "fun": {},
     "name": "—Nath",
     "lastSeen": "2026-12-03T08:28:48.755Z",
@@ -153013,7 +153013,8 @@
     },
     "lastActiveDate": "3/12/2026",
     "activeDays": 1,
-    "inventory": {}
+    "inventory": {},
+    "koin": 1494
   },
   "6288980420641": {
     "jid": "6288980420641",
@@ -153274,7 +153275,7 @@
   "6285123816304": {
     "jid": "6285123816304",
     "rpg": {},
-    "exp": 465,
+    "exp": 480,
     "energi": 99999
   },
   "6285726353191": {
