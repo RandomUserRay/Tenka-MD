@@ -149011,17 +149011,17 @@
   "6285123960122": {
     "jid": "6285123960122",
     "rpg": {},
-    "exp": 3885,
+    "exp": 3900,
     "energi": 99997,
     "name": "Az-Ril +&?!90",
-    "lastSeen": "2026-12-03T06:53:45.752Z",
+    "lastSeen": "2026-12-03T06:54:20.405Z",
     "cooldowns": {
       "pin": 1795936567922,
       "ganteng": 1795930186047,
       "jelek": 1795930267074,
       "cekfemboy": 1796252647323,
       "cektsundere": 1796280498656,
-      "cekyandere": 1796270604942,
+      "cekyandere": 1796280860610,
       "cektinggi": 1796109056062,
       "cekjodoh": 1795947867269,
       "cekumur": 1796280421398,
@@ -153353,7 +153353,11 @@
     "jid": "6285822491750",
     "rpg": {},
     "exp": 15,
-    "cooldowns": {},
-    "energi": 23
+    "cooldowns": {
+      "ytmp4": 1796280863486
+    },
+    "energi": 23,
+    "lastActiveDate": "3/12/2026",
+    "activeDays": 1
   }
 }
