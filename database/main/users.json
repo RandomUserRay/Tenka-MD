@@ -153342,8 +153342,12 @@
     "exp": 150,
     "name": "🥰DYURIYAYA🥰",
     "lastSeen": "2026-12-03T09:54:23.691Z",
-    "cooldowns": {},
-    "energi": 23
+    "cooldowns": {
+      "ytmp4": 1796291694348
+    },
+    "energi": 23,
+    "lastActiveDate": "3/12/2026",
+    "activeDays": 1
   },
   "62882017168016": {
     "jid": "62882017168016",
