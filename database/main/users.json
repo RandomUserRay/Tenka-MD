@@ -55187,7 +55187,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 248891,
+    "exp": 248906,
     "level": 1,
     "koin": 5915501,
     "unlockedFeatures": [],
@@ -55196,7 +55196,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-02T12:09:18.060Z",
+    "lastSeen": "2026-12-03T02:56:36.825Z",
     "cooldowns": {
       "afk": 1791302016736,
       "bot": 1785306210435,
@@ -55234,7 +55234,7 @@
       "ship": 1793537290627,
       "cekjodoh": 1790321611645,
       "unmute": 1790322136000,
-      "d": 1793601005812,
+      "d": 1796266597068,
       "femboy": 1793537314839,
       "ganteng": 1790684950647,
       "cekimut": 1790685001410,
@@ -55271,8 +55271,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 21,
+    "lastActiveDate": "3/12/2026",
+    "activeDays": 22,
     "customBio": "tsundere waras, juragan femboy",
     "bgUrl": "https://files.catbox.moe/m9ljkw.jpg",
     "profileColor": "blue"
@@ -151645,7 +151645,7 @@
     "exp": 495,
     "cooldowns": {
       "bratvid": 1796189057360,
-      "ut": 1796266572280
+      "ut": 1796266532407
     },
     "energi": 99999,
     "lastActiveDate": "3/12/2026",
@@ -152435,6 +152435,25 @@
     "activeDays": 3,
     "energi": 99999
   },
+  "6282147519422": {
+    "jid": "6282147519422",
+    "rpg": {},
+    "exp": 135,
+    "energi": 99999
+  },
+  "6289696446391": {
+    "jid": "6289696446391",
+    "rpg": {},
+    "exp": 465,
+    "name": "just call me felix",
+    "lastSeen": "2026-12-02T10:44:55.709Z",
+    "energi": 99999,
+    "cooldowns": {
+      "top": 1796208295831
+    },
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 1
+  },
   "6289525729785": {
     "jid": "6289525729785",
     "rpg": {},
@@ -152458,25 +152477,6 @@
     "rpg": {},
     "exp": 45,
     "energi": 99999
-  },
-  "6282147519422": {
-    "jid": "6282147519422",
-    "rpg": {},
-    "exp": 135,
-    "energi": 99999
-  },
-  "6289696446391": {
-    "jid": "6289696446391",
-    "rpg": {},
-    "exp": 465,
-    "name": "just call me felix",
-    "lastSeen": "2026-12-02T10:44:55.709Z",
-    "energi": 99999,
-    "cooldowns": {
-      "top": 1796208295831
-    },
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 1
   },
   "6285712434034": {
     "jid": "6285712434034",
@@ -153097,16 +153097,16 @@
     "exp": 15,
     "energi": 99999
   },
-  "628136676806": {
-    "jid": "628136676806",
-    "rpg": {},
-    "exp": 105,
-    "energi": 99999
-  },
   "628217882496": {
     "jid": "628217882496",
     "rpg": {},
     "exp": 45,
+    "energi": 99999
+  },
+  "628136676806": {
+    "jid": "628136676806",
+    "rpg": {},
+    "exp": 105,
     "energi": 99999
   },
   "6283890883797": {
