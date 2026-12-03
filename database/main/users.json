@@ -152359,7 +152359,7 @@
   "6285845790965": {
     "jid": "6285845790965",
     "rpg": {
-      "stamina": 65,
+      "stamina": 50,
       "health": 100,
       "mana": 105,
       "level": 2,
@@ -152368,9 +152368,9 @@
       "maxStamina": 105,
       "attack": 10
     },
-    "exp": 17476,
+    "exp": 17501,
     "name": "absolute solver",
-    "lastSeen": "2026-12-03T11:51:38.162Z",
+    "lastSeen": "2026-12-03T11:52:14.124Z",
     "cooldowns": {
       "ai": 1796135975318,
       "menu": 1796297447392,
@@ -152403,7 +152403,7 @@
       "use": 1796298668412,
       "jual": 1796298698336
     },
-    "energi": 99974,
+    "energi": 99973,
     "lastActiveDate": "3/12/2026",
     "activeDays": 2,
     "inventory": {
@@ -152413,7 +152413,8 @@
       "iron": 0,
       "diamond": 1,
       "emerald": 1,
-      "sword": 1
+      "sword": 1,
+      "trash": 1
     },
     "koin": 207215,
     "unlockedFeatures": [
@@ -153179,7 +153180,7 @@
   "6285129976571": {
     "jid": "6285129976571",
     "rpg": {},
-    "exp": 3030,
+    "exp": 3045,
     "energi": 99999
   },
   "62895615810002": {
