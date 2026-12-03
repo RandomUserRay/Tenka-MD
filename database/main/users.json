@@ -153323,10 +153323,14 @@
   },
   "6283897883820": {
     "name": "-17Kiydooo`",
-    "lastSeen": "2026-12-03T06:35:18.819Z",
+    "lastSeen": "2026-12-03T06:35:36.127Z",
     "jid": "6283897883820",
     "rpg": {},
-    "exp": 30,
-    "cooldowns": {}
+    "exp": 45,
+    "cooldowns": {
+      "allmenu": 1796279738265
+    },
+    "lastActiveDate": "3/12/2026",
+    "activeDays": 1
   }
 }
