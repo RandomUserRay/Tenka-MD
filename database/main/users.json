@@ -29263,7 +29263,7 @@
     "energi": 99996,
     "isPremium": false,
     "isBanned": false,
-    "exp": 205392,
+    "exp": 205407,
     "level": 1,
     "koin": 18203,
     "unlockedFeatures": [
@@ -29274,7 +29274,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-03T08:10:39.669Z",
+    "lastSeen": "2026-12-03T10:16:30.713Z",
     "cooldowns": {
       "menu": 1796136002761,
       "allmenu": 1786790208296,
@@ -29369,7 +29369,7 @@
       "bass": 1788689119937,
       "me": 1785072359996,
       "setwelcome": 1790579728385,
-      "welcome": 1790579738268,
+      "welcome": 1796292991425,
       "psikopat": 1784200255665,
       "acc": 1784203303815,
       "claninvite": 1784203461082,
@@ -149959,7 +149959,7 @@
   "6288906273486": {
     "jid": "6288906273486",
     "rpg": {},
-    "exp": 360,
+    "exp": 375,
     "energi": 99999
   },
   "6283186075494": {
@@ -150242,9 +150242,9 @@
   "6281373334023": {
     "jid": "6281373334023",
     "rpg": {},
-    "exp": 4455,
+    "exp": 4470,
     "name": "Kids Udah Punya Pacar | Off Sementara",
-    "lastSeen": "2026-12-03T09:30:35.606Z",
+    "lastSeen": "2026-12-03T10:16:32.553Z",
     "cooldowns": {
       "brat": 1795881717177,
       "bratimg": 1796255092904,
@@ -150286,9 +150286,10 @@
       "smeme": 1796259887322,
       "pantex": 1796259930637,
       "afk": 1796283667950,
-      "stalktt": 1796290239106
+      "stalktt": 1796290239106,
+      "fakeml": 1796292999038
     },
-    "energi": 99942,
+    "energi": 99941,
     "lastActiveDate": "3/12/2026",
     "activeDays": 6
   },
