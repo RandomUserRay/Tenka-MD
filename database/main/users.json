@@ -152339,9 +152339,9 @@
       "maxMana": 105,
       "maxStamina": 105
     },
-    "exp": 11800,
+    "exp": 11830,
     "name": "absolute solver",
-    "lastSeen": "2026-12-03T11:29:14.757Z",
+    "lastSeen": "2026-12-03T11:29:44.665Z",
     "cooldowns": {
       "ai": 1796135975318,
       "menu": 1796296692210,
@@ -153100,19 +153100,21 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 15813,
+    "exp": 15828,
     "name": "ash ketchum",
-    "lastSeen": "2026-12-03T11:26:12.137Z",
+    "lastSeen": "2026-12-03T11:29:44.070Z",
     "cooldowns": {
       "bratvid2": 1796203015748,
       "bratvid": 1796297178267,
       "tebakkata": 1796277009096,
-      "buyfitur": 1796295846892
+      "buyfitur": 1796295846892,
+      "profile": 1796297386709
     },
     "energi": 100035,
     "lastActiveDate": "3/12/2026",
     "activeDays": 2,
-    "koin": 9900
+    "koin": 9900,
+    "registeredAt": 1796297385424
   },
   "6283879350629": {
     "jid": "6283879350629",
