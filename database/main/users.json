@@ -153237,7 +153237,11 @@
     "jid": "6285847592187",
     "rpg": {},
     "exp": 15,
-    "cooldowns": {},
-    "energi": 23
+    "cooldowns": {
+      "ytmp4": 1796273873087
+    },
+    "energi": 23,
+    "lastActiveDate": "3/12/2026",
+    "activeDays": 1
   }
 }
