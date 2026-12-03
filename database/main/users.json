@@ -107495,7 +107495,7 @@
     "energi": 99969,
     "isPremium": false,
     "isBanned": false,
-    "exp": 5940,
+    "exp": 5955,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -146692,15 +146692,16 @@
   "628218618409": {
     "jid": "628218618409",
     "rpg": {},
-    "exp": 1365,
+    "exp": 1380,
     "energi": 99999,
     "name": "Volcano",
-    "lastSeen": "2026-11-25T12:37:46.351Z",
+    "lastSeen": "2026-12-03T12:16:48.401Z",
     "cooldowns": {
-      "absen": 1794905346761
+      "absen": 1794905346761,
+      "p": 1796300209646
     },
-    "lastActiveDate": "17/11/2026",
-    "activeDays": 1
+    "lastActiveDate": "3/12/2026",
+    "activeDays": 2
   },
   "628137233793": {
     "jid": "628137233793",
