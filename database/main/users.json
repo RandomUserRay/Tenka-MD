@@ -27189,7 +27189,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 188181,
+    "exp": 188211,
     "level": 1,
     "koin": 1302993,
     "unlockedFeatures": [],
@@ -153003,16 +153003,16 @@
   "6282229280621": {
     "jid": "6282229280621",
     "rpg": {
-      "level": 3,
-      "maxHealth": 120,
-      "maxMana": 110,
-      "maxStamina": 110,
-      "health": 120,
-      "mana": 110,
-      "stamina": 110
+      "level": 4,
+      "maxHealth": 130,
+      "maxMana": 115,
+      "maxStamina": 115,
+      "health": 130,
+      "mana": 115,
+      "stamina": 115
     },
-    "exp": 28692,
-    "energi": 100066,
+    "exp": 30882,
+    "energi": 100069,
     "fun": {},
     "name": "—Nath",
     "lastSeen": "2026-12-03T09:00:42.392Z",
@@ -153035,7 +153035,7 @@
     "lastActiveDate": "3/12/2026",
     "activeDays": 1,
     "inventory": {},
-    "koin": 17312
+    "koin": 18193
   },
   "6288980420641": {
     "jid": "6288980420641",
@@ -153309,7 +153309,7 @@
   "6285123816304": {
     "jid": "6285123816304",
     "rpg": {},
-    "exp": 765,
+    "exp": 780,
     "energi": 99999
   },
   "6285726353191": {
