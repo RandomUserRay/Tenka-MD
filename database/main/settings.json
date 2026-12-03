@@ -48,6 +48,11 @@
   "errorLog": [
     {
       "cmd": "unknown",
+      "err": "forbidden",
+      "at": 1796288360757
+    },
+    {
+      "cmd": "unknown",
       "err": "Connection Closed",
       "at": 1796277096675
     },
@@ -290,11 +295,6 @@
       "cmd": "unknown",
       "err": "AIRich is not a constructor",
       "at": 1793886724944
-    },
-    {
-      "cmd": "unknown",
-      "err": "AIRich is not a constructor",
-      "at": 1793883781767
     }
   ],
   "jpmBlacklist": [],
