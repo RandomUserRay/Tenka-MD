@@ -107495,7 +107495,7 @@
     "energi": 99972,
     "isPremium": false,
     "isBanned": false,
-    "exp": 8560,
+    "exp": 8590,
     "level": 1,
     "koin": 1228,
     "saldo": 0,
@@ -107505,7 +107505,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-03T12:18:20.709Z",
+    "lastSeen": "2026-12-03T12:18:51.953Z",
     "cooldowns": {
       "allmenu": 1789179589330,
       "owner": 1796299748780,
@@ -107535,7 +107535,8 @@
       "tt": 1793790137666,
       "me": 1796300303370,
       "caudiostiker": 1796299608710,
-      "tebaknegara": 1796300252546
+      "tebaknegara": 1796300252546,
+      "tebakkata": 1796300332326
     },
     "clanId": null,
     "isRegistered": false,
@@ -153786,7 +153787,7 @@
     "lastSeen": "2026-12-03T12:18:35.286Z",
     "jid": "62882007808800",
     "rpg": {},
-    "exp": 2774,
+    "exp": 4444,
     "cooldowns": {
       "menu": 1796299676099,
       "caudiostiker": 1796299863674,
@@ -153794,8 +153795,8 @@
     },
     "lastActiveDate": "3/12/2026",
     "activeDays": 1,
-    "energi": 22,
-    "koin": 1262
+    "energi": 28,
+    "koin": 2032
   },
   "62895428768618": {
     "jid": "62895428768618",
@@ -153828,5 +153829,10 @@
     "jid": "60148508034",
     "rpg": {},
     "exp": 15
+  },
+  "6283164347569": {
+    "jid": "6283164347569",
+    "rpg": {},
+    "exp": 30
   }
 }
