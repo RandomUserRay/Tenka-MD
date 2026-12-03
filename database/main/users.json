@@ -91660,7 +91660,7 @@
     "energi": 999998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 76725,
+    "exp": 76740,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -93893,7 +93893,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 17610,
+    "exp": 17625,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -153562,7 +153562,15 @@
   "6285138905154": {
     "jid": "6285138905154",
     "rpg": {},
-    "exp": 30
+    "exp": 45,
+    "name": "bee",
+    "lastSeen": "2026-12-03T16:11:22.239Z",
+    "energi": 999999,
+    "cooldowns": {
+      "afk": 1796314283913
+    },
+    "lastActiveDate": "3/12/2026",
+    "activeDays": 1
   },
   "6285847592187": {
     "name": "EL GATO",
