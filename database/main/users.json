@@ -51163,7 +51163,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 22110,
+    "exp": 22125,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -51172,7 +51172,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-03T09:27:42.355Z",
+    "lastSeen": "2026-12-03T09:27:56.501Z",
     "cooldowns": {
       "s": 1793764106661,
       "d": 1796290062426,
@@ -51199,7 +51199,7 @@
       "tekateki": 1791549192677,
       "play": 1791640393206,
       "notiftidur": 1791642021675,
-      "p": 1795782927241
+      "p": 1796290077910
     },
     "clanId": null,
     "isRegistered": false,
@@ -153088,7 +153088,7 @@
   "6285129976571": {
     "jid": "6285129976571",
     "rpg": {},
-    "exp": 2190,
+    "exp": 2205,
     "energi": 99999
   },
   "62895615810002": {
@@ -153362,14 +153362,14 @@
   },
   "6289688946200": {
     "name": "Al Ghifari",
-    "lastSeen": "2026-12-03T09:26:43.718Z",
+    "lastSeen": "2026-12-03T09:27:59.462Z",
     "jid": "6289688946200",
     "rpg": {},
-    "exp": 375,
+    "exp": 390,
     "cooldowns": {
       "tetris": 1796256525229,
       "bratvid": 1796290006570,
-      "ut": 1796257207710
+      "ut": 1796290079720
     },
     "lastActiveDate": "3/12/2026",
     "activeDays": 1,
