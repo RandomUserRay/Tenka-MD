@@ -149010,11 +149010,19 @@
   },
   "6285123960122": {
     "jid": "6285123960122",
-    "rpg": {},
-    "exp": 8667,
-    "energi": 100003,
+    "rpg": {
+      "level": 2,
+      "maxHealth": 110,
+      "maxMana": 105,
+      "maxStamina": 105,
+      "health": 110,
+      "mana": 105,
+      "stamina": 105
+    },
+    "exp": 11371,
+    "energi": 100011,
     "name": "Az-Ril +&?!90",
-    "lastSeen": "2026-12-03T07:14:54.178Z",
+    "lastSeen": "2026-12-03T07:15:51.466Z",
     "cooldowns": {
       "pin": 1795936567922,
       "ganteng": 1795930186047,
@@ -149027,12 +149035,12 @@
       "cekumur": 1796280421398,
       "play": 1796281536871,
       "tebaknegara": 1796281885622,
-      "tebakhewan": 1796282094355
+      "tebakhewan": 1796282151979
     },
     "lastActiveDate": "3/12/2026",
     "activeDays": 4,
     "fun": {},
-    "koin": 3343
+    "koin": 4441
   },
   "6287869263368": {
     "jid": "6287869263368",
