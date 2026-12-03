@@ -150244,7 +150244,7 @@
   "6281373334023": {
     "jid": "6281373334023",
     "rpg": {},
-    "exp": 5040,
+    "exp": 7926,
     "name": "Kids Udah Punya Pacar | Off Sementara",
     "lastSeen": "2026-12-03T11:21:41.146Z",
     "cooldowns": {
@@ -150295,9 +150295,10 @@
       "tebakbendera": 1796296902206,
       "tebakmakanan": 1796296712536
     },
-    "energi": 99937,
+    "energi": 99940,
     "lastActiveDate": "3/12/2026",
-    "activeDays": 6
+    "activeDays": 6,
+    "koin": 1868
   },
   "6282342809822": {
     "jid": "6282342809822",
@@ -152332,9 +152333,9 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 9653,
+    "exp": 9683,
     "name": "absolute solver",
-    "lastSeen": "2026-12-03T11:21:46.410Z",
+    "lastSeen": "2026-12-03T11:22:13.152Z",
     "cooldowns": {
       "ai": 1796135975318,
       "menu": 1796296692210,
@@ -152352,7 +152353,8 @@
       "kill": 1796296777654,
       "how": 1796296818804,
       "tf": 1796296858560,
-      "transfer": 1796296887438
+      "transfer": 1796296887438,
+      "koin": 1796296933308
     },
     "energi": 99992,
     "lastActiveDate": "3/12/2026",
@@ -153087,16 +153089,16 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 15783,
+    "exp": 15798,
     "name": "ash ketchum",
-    "lastSeen": "2026-12-03T11:04:05.981Z",
+    "lastSeen": "2026-12-03T11:22:05.856Z",
     "cooldowns": {
       "bratvid2": 1796203015748,
-      "bratvid": 1796277926134,
+      "bratvid": 1796296928781,
       "tebakkata": 1796277009096,
       "buyfitur": 1796295846892
     },
-    "energi": 100037,
+    "energi": 100036,
     "lastActiveDate": "3/12/2026",
     "activeDays": 2,
     "koin": 9900
