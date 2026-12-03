@@ -149011,16 +149011,16 @@
   "6285123960122": {
     "jid": "6285123960122",
     "rpg": {
-      "level": 2,
-      "maxHealth": 110,
-      "maxMana": 105,
-      "maxStamina": 105,
-      "health": 110,
-      "mana": 105,
-      "stamina": 105
+      "level": 3,
+      "maxHealth": 120,
+      "maxMana": 110,
+      "maxStamina": 110,
+      "health": 120,
+      "mana": 110,
+      "stamina": 110
     },
-    "exp": 19192,
-    "energi": 100031,
+    "exp": 20489,
+    "energi": 100036,
     "name": "Az-Ril +&?!90",
     "lastSeen": "2026-12-03T07:22:53.894Z",
     "cooldowns": {
@@ -149040,7 +149040,7 @@
     "lastActiveDate": "3/12/2026",
     "activeDays": 4,
     "fun": {},
-    "koin": 8537
+    "koin": 9276
   },
   "6287869263368": {
     "jid": "6287869263368",
@@ -151800,7 +151800,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 18348,
+    "exp": 18363,
     "name": "NOPAL SI ADMIN👻👻👻👻",
     "lastSeen": "2026-12-03T07:20:11.268Z",
     "cooldowns": {
@@ -153396,6 +153396,6 @@
   "6281990756429": {
     "jid": "6281990756429",
     "rpg": {},
-    "exp": 15
+    "exp": 45
   }
 }
