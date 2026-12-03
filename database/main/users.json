@@ -91660,7 +91660,7 @@
     "energi": 999998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 76590,
+    "exp": 76605,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -147405,17 +147405,18 @@
   "6288228853696": {
     "jid": "6288228853696",
     "rpg": {},
-    "exp": 2235,
-    "energi": 99999,
+    "exp": 2250,
+    "energi": 999998,
     "name": "enigma",
-    "lastSeen": "2026-11-30T10:27:43.776Z",
+    "lastSeen": "2026-12-03T16:06:39.406Z",
     "cooldowns": {
       "s": 1795312434031,
       "smeme": 1795312379323,
-      "pp": 1796034465119
+      "pp": 1796034465119,
+      "play": 1796314004609
     },
-    "lastActiveDate": "30/11/2026",
-    "activeDays": 2
+    "lastActiveDate": "3/12/2026",
+    "activeDays": 3
   },
   "6282190248766": {
     "jid": "6282190248766",
