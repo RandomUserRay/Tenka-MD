@@ -151669,7 +151669,7 @@
   "6285177570653": {
     "jid": "6285177570653",
     "rpg": {},
-    "exp": 2535,
+    "exp": 2580,
     "energi": 99999,
     "koin": 20
   },
@@ -152181,7 +152181,7 @@
     "rpg": {
       "health": 70
     },
-    "exp": 645,
+    "exp": 720,
     "energi": 99998,
     "name": "Tillepuh",
     "lastSeen": "2026-12-03T11:46:11.382Z",
@@ -152360,11 +152360,12 @@
       "level": 2,
       "maxHealth": 110,
       "maxMana": 105,
-      "maxStamina": 105
+      "maxStamina": 105,
+      "attack": 10
     },
-    "exp": 17266,
+    "exp": 17296,
     "name": "absolute solver",
-    "lastSeen": "2026-12-03T11:48:51.012Z",
+    "lastSeen": "2026-12-03T11:49:04.214Z",
     "cooldowns": {
       "ai": 1796135975318,
       "menu": 1796297447392,
@@ -152375,7 +152376,7 @@
       "freelance": 1796136351407,
       "coin": 1796295999896,
       "buyfitur": 1796296099207,
-      "craft": 1796298487398,
+      "craft": 1796298533472,
       "maling": 1796296423510,
       "copet": 1796298317202,
       "istirahat": 1796296654457,
@@ -152400,10 +152401,11 @@
     "inventory": {
       "rock": 35,
       "gold": 2,
-      "coal": 11,
-      "iron": 5,
+      "coal": 8,
+      "iron": 0,
       "diamond": 1,
-      "emerald": 1
+      "emerald": 1,
+      "sword": 1
     },
     "koin": 232215,
     "unlockedFeatures": [
