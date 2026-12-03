@@ -114027,7 +114027,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 19140,
+    "exp": 19155,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -114037,7 +114037,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-02T09:40:55.545Z",
+    "lastSeen": "2026-12-03T10:55:08.502Z",
     "cooldowns": {
       "menu": 1789640648876,
       "kenapa": 1789640684576,
@@ -114046,7 +114046,7 @@
       "cekbaik": 1789640754021,
       "cekjahat": 1789640793077,
       "cekpintar": 1789640812772,
-      "allmenu": 1796204458856
+      "allmenu": 1796295310538
     },
     "clanId": null,
     "isRegistered": false,
@@ -114064,8 +114064,8 @@
     },
     "inventory": {},
     "access": [],
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 2
+    "lastActiveDate": "3/12/2026",
+    "activeDays": 3
   },
   "62895402935967": {
     "jid": "62895402935967",
@@ -152468,7 +152468,7 @@
   "6287868065843": {
     "jid": "6287868065843",
     "rpg": {},
-    "exp": 3990,
+    "exp": 4005,
     "energi": 99999
   },
   "62895636074271": {
