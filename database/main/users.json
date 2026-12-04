@@ -153777,7 +153777,11 @@
     "energi": 99997,
     "name": "Albanjari",
     "lastSeen": "2026-12-04T04:12:52.236Z",
-    "cooldowns": {}
+    "cooldowns": {
+      "pin": 1796357582842
+    },
+    "lastActiveDate": "4/12/2026",
+    "activeDays": 1
   },
   "628134704889": {
     "jid": "628134704889",
@@ -154239,7 +154243,7 @@
   "6287738874783": {
     "jid": "6287738874783",
     "rpg": {},
-    "exp": 390,
+    "exp": 405,
     "name": "nijam udh ready",
     "lastSeen": "2026-12-04T04:12:55.769Z",
     "cooldowns": {
