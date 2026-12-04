@@ -35453,10 +35453,10 @@
     "jid": "62882000733701",
     "name": "🐰",
     "number": "62882000733701",
-    "energi": 100007,
+    "energi": 999997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 36293,
+    "exp": 36308,
     "level": 1,
     "koin": 18279,
     "unlockedFeatures": [],
@@ -35465,7 +35465,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-04T03:37:39.402Z",
+    "lastSeen": "2026-12-04T06:36:50.067Z",
     "cooldowns": {
       "menu": 1796355407786,
       "stiker": 1796198666454,
@@ -35493,7 +35493,8 @@
       "meme": 1796269784042,
       "tebakkata": 1796286635329,
       "tebaknegara": 1796286566434,
-      "level": 1796355459564
+      "level": 1796355459564,
+      "iqc": 1796366212256
     },
     "clanId": null,
     "isRegistered": false,
@@ -130244,7 +130245,7 @@
   "60173850654": {
     "jid": "60173850654",
     "rpg": {},
-    "exp": 9690,
+    "exp": 9705,
     "energi": 99999,
     "name": "𝑟𝑖𝑙𝑙",
     "lastSeen": "2026-11-30T10:37:35.879Z",
