@@ -27306,7 +27306,8 @@
       "hapusabsen": 1791538903688,
       "netflix": 1791624361399,
       "caudiosticker": 1796124022031,
-      "saudio": 1796307863416
+      "saudio": 1796307863416,
+      "iqc": 1796366999843
     },
     "clanId": null,
     "isRegistered": false,
@@ -27330,8 +27331,8 @@
     "access": [],
     "birthday": "02-10",
     "saldo": 0,
-    "lastActiveDate": "3/12/2026",
-    "activeDays": 31
+    "lastActiveDate": "4/12/2026",
+    "activeDays": 32
   },
   "6285643414265": {
     "jid": "6285643414265",
@@ -142358,7 +142359,7 @@
       "mana": 120,
       "stamina": 120
     },
-    "exp": 40057,
+    "exp": 40072,
     "energi": 99999,
     "name": "Finzz Str",
     "lastSeen": "2026-12-03T02:44:00.932Z",
