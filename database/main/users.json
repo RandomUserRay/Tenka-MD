@@ -153459,31 +153459,31 @@
   "6283135746498": {
     "jid": "6283135746498",
     "rpg": {
-      "level": 2,
-      "maxHealth": 110,
-      "maxMana": 105,
-      "maxStamina": 105,
-      "health": 110,
-      "mana": 105,
-      "stamina": 105
+      "level": 3,
+      "maxHealth": 120,
+      "maxMana": 110,
+      "maxStamina": 110,
+      "health": 120,
+      "mana": 110,
+      "stamina": 110
     },
-    "exp": 18133,
+    "exp": 20897,
     "name": "Gilang",
-    "lastSeen": "2026-12-04T03:36:51.326Z",
+    "lastSeen": "2026-12-04T03:38:20.901Z",
     "cooldowns": {
       "menu": 1796284054333,
       "stiker": 1796221311027,
       "afk": 1796287683032,
       "tebakkata": 1796286711884,
       "tebaknegara": 1796287575866,
-      "tebakbendera": 1796287623594,
+      "tebakbendera": 1796355502320,
       "level": 1796287065678,
       "me": 1796355414608
     },
     "lastActiveDate": "4/12/2026",
     "activeDays": 3,
-    "energi": 99999,
-    "koin": 8874,
+    "energi": 100005,
+    "koin": 9612,
     "registeredAt": 1796355413325
   },
   "6285123816304": {
