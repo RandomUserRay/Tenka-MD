@@ -91663,10 +91663,10 @@
     "jid": "6281262657079",
     "name": "Leon Bethel",
     "number": "6281262657079",
-    "energi": 999998,
+    "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 78945,
+    "exp": 78960,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -91676,7 +91676,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-04T12:49:50.988Z",
+    "lastSeen": "2026-12-04T13:00:58.036Z",
     "cooldowns": {
       "play": 1796382328908,
       "toimg": 1790829435907,
@@ -91717,7 +91717,8 @@
       "unmutegc": 1793530674905,
       "pin": 1793813497860,
       "antispam": 1795619511480,
-      "antilinkall": 1795594603359
+      "antilinkall": 1795594603359,
+      "afk": 1796389261179
     },
     "clanId": null,
     "isRegistered": false,
