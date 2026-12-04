@@ -25978,12 +25978,12 @@
   },
   "6285752851847": {
     "jid": "6285752851847",
-    "name": "dexter Morgan",
+    "name": "Nazriel the Fischer",
     "number": "6285752851847",
-    "energi": 99999,
+    "energi": 999997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 104594,
+    "exp": 104624,
     "level": 1,
     "koin": 938,
     "unlockedFeatures": [],
@@ -25992,7 +25992,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-10-10T06:13:18.801Z",
+    "lastSeen": "2026-12-04T11:40:45.064Z",
     "cooldowns": {
       "kind": 1782744953366,
       "femboy": 1786877110068,
@@ -26077,7 +26077,8 @@
       "playvideo": 1789049608978,
       "ship": 1789051725396,
       "h": 1789197034838,
-      "ttmp3": 1789644547803
+      "ttmp3": 1789644547803,
+      "pin": 1796384445862
     },
     "clanId": null,
     "isRegistered": false,
@@ -26116,8 +26117,8 @@
       "terimaCount": 1
     },
     "saldo": 0,
-    "lastActiveDate": "10/10/2026",
-    "activeDays": 8
+    "lastActiveDate": "4/12/2026",
+    "activeDays": 9
   },
   "6289524780280": {
     "jid": "6289524780280",
@@ -101130,7 +101131,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1530,
+    "exp": 1545,
     "level": 1,
     "koin": 0,
     "saldo": 0,
