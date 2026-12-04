@@ -107496,10 +107496,10 @@
     "jid": "6283121900324",
     "name": "YANZTY",
     "number": "6283121900324",
-    "energi": 99999,
+    "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9325,
+    "exp": 9340,
     "level": 1,
     "koin": 1228,
     "saldo": 0,
@@ -107509,11 +107509,11 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-03T12:40:27.973Z",
+    "lastSeen": "2026-12-04T00:13:55.021Z",
     "cooldowns": {
       "allmenu": 1789179589330,
       "owner": 1796299748780,
-      "menu": 1796301620771,
+      "menu": 1796343239746,
       "play": 1791418649224,
       "antispam": 1796300979978,
       "antitagsw": 1790255414729,
@@ -107554,8 +107554,8 @@
     "rpg": {},
     "inventory": {},
     "access": [],
-    "lastActiveDate": "3/12/2026",
-    "activeDays": 15
+    "lastActiveDate": "4/12/2026",
+    "activeDays": 16
   },
   "6283829647574": {
     "jid": "6283829647574",
