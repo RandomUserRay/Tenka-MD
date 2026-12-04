@@ -97708,10 +97708,10 @@
     "jid": "6283139380069",
     "name": "shiro",
     "number": "6283139380069",
-    "energi": 999998,
+    "energi": 999997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 67969,
+    "exp": 67984,
     "level": 1,
     "koin": 4018,
     "saldo": 0,
@@ -97721,7 +97721,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-04T06:32:40.428Z",
+    "lastSeen": "2026-12-04T07:44:26.703Z",
     "cooldowns": {
       "afk": 1795761278564,
       "play": 1796313807906,
@@ -97743,7 +97743,7 @@
       "cekimut": 1795761010404,
       "d": 1795501527922,
       "mutegc": 1795762823827,
-      "pin": 1795429749050,
+      "pin": 1796370274089,
       "pat": 1789909412342,
       "unmute": 1789936512011,
       "slap": 1790084016014,
@@ -150334,9 +150334,9 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 37806,
+    "exp": 37821,
     "name": "Kids Udah Punya Pacar | Off Sementara",
-    "lastSeen": "2026-12-04T07:44:08.227Z",
+    "lastSeen": "2026-12-04T07:44:30.989Z",
     "cooldowns": {
       "brat": 1795881717177,
       "bratimg": 1796358465317,
@@ -150397,13 +150397,18 @@
       "music6": 1796358640853,
       "iqc": 1796366935479,
       "pin": 1796367655746,
-      "cekpacar": 1796370248382
+      "cekpacar": 1796370248382,
+      "tembak": 1796370271211
     },
-    "energi": 999999,
+    "energi": 999998,
     "lastActiveDate": "4/12/2026",
     "activeDays": 7,
     "koin": 21259,
-    "registeredAt": 1796297271918
+    "registeredAt": 1796297271918,
+    "fun": {
+      "tembakTarget": "6283167062831@s.whatsapp.net",
+      "tembakCount": 1
+    }
   },
   "6282342809822": {
     "jid": "6282342809822",
