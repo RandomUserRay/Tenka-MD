@@ -72149,10 +72149,10 @@
     "jid": "6287811930699",
     "name": "P",
     "number": "6287811930699",
-    "energi": 999998,
+    "energi": 999997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 77156,
+    "exp": 77171,
     "level": 1,
     "koin": 20106,
     "unlockedFeatures": [],
@@ -72161,7 +72161,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-04T10:57:13.371Z",
+    "lastSeen": "2026-12-04T11:09:52.514Z",
     "cooldowns": {
       "allmenu": 1785158983555,
       "carbon": 1784895972889,
@@ -72208,7 +72208,7 @@
       "brat": 1796381829658,
       "bratimg": 1796381833610,
       "bratvideo": 1786884921431,
-      "tt": 1796177213549,
+      "tt": 1796382597440,
       "stiker": 1787741309187,
       "menu": 1795890028375,
       "menucat": 1795890033655,
@@ -154531,6 +154531,13 @@
   "6288298483977": {
     "jid": "6288298483977",
     "rpg": {},
-    "exp": 75
+    "exp": 90,
+    "name": "彼流行",
+    "lastSeen": "2026-12-04T11:09:55.289Z",
+    "cooldowns": {
+      "afk": 1796382597474
+    },
+    "lastActiveDate": "4/12/2026",
+    "activeDays": 1
   }
 }
