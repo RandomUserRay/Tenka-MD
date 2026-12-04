@@ -72151,7 +72151,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 74506,
+    "exp": 74521,
     "level": 1,
     "koin": 18768,
     "unlockedFeatures": [],
@@ -142570,17 +142570,17 @@
   "6282121238563": {
     "jid": "6282121238563",
     "rpg": {
-      "level": 5,
-      "maxHealth": 140,
-      "maxMana": 120,
-      "maxStamina": 120,
-      "health": 140,
-      "mana": 120,
-      "stamina": 120
+      "level": 6,
+      "maxHealth": 150,
+      "maxMana": 125,
+      "maxStamina": 125,
+      "health": 150,
+      "mana": 125,
+      "stamina": 125
     },
-    "exp": 48501,
+    "exp": 52628,
     "name": "ZIKCIHUY",
-    "lastSeen": "2026-12-04T07:33:14.004Z",
+    "lastSeen": "2026-12-04T07:33:43.298Z",
     "cooldowns": {
       "bratvid": 1793960012239,
       "menu": 1796365372252,
@@ -142592,14 +142592,14 @@
       "siapakahaku": 1796212870274,
       "tebaknegara": 1796286071172,
       "tebaklagu": 1796286083537,
-      "tebakkata": 1796369594106,
+      "tebakkata": 1796369623416,
       "bratimg": 1796361125013,
       "pin": 1796369534805
     },
-    "energi": 999999,
+    "energi": 1000004,
     "lastActiveDate": "4/12/2026",
     "activeDays": 6,
-    "koin": 27259
+    "koin": 29904
   },
   "628135366019": {
     "jid": "628135366019",
