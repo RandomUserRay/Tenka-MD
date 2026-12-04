@@ -149058,18 +149058,18 @@
   "6285123960122": {
     "jid": "6285123960122",
     "rpg": {
-      "level": 5,
-      "maxHealth": 140,
-      "maxMana": 120,
-      "maxStamina": 120,
-      "health": 140,
-      "mana": 120,
-      "stamina": 120
+      "level": 6,
+      "maxHealth": 150,
+      "maxMana": 125,
+      "maxStamina": 125,
+      "health": 150,
+      "mana": 125,
+      "stamina": 125
     },
-    "exp": 48202,
-    "energi": 99999,
+    "exp": 50979,
+    "energi": 100005,
     "name": "Az-Ril +&?!90",
-    "lastSeen": "2026-12-03T13:09:58.077Z",
+    "lastSeen": "2026-12-04T03:28:01.059Z",
     "cooldowns": {
       "pin": 1795936567922,
       "ganteng": 1795930186047,
@@ -149082,7 +149082,7 @@
       "cekumur": 1796280421398,
       "play": 1796300167011,
       "tebaknegara": 1796301153616,
-      "tebakhewan": 1796303398498,
+      "tebakhewan": 1796354882000,
       "level": 1796298828923,
       "tebakmakanan": 1796282787709,
       "tembak": 1796288155052,
@@ -149092,13 +149092,13 @@
       "close": 1796301141363,
       "open": 1796301173418
     },
-    "lastActiveDate": "3/12/2026",
-    "activeDays": 4,
+    "lastActiveDate": "4/12/2026",
+    "activeDays": 5,
     "fun": {
       "tembakTarget": "62882017168016@s.whatsapp.net",
       "tembakCount": 2
     },
-    "koin": 27211
+    "koin": 29181
   },
   "6287869263368": {
     "jid": "6287869263368",
@@ -154241,6 +154241,11 @@
   },
   "6282330601810": {
     "jid": "6282330601810",
+    "rpg": {},
+    "exp": 15
+  },
+  "62881037411561": {
+    "jid": "62881037411561",
     "rpg": {},
     "exp": 15
   }
