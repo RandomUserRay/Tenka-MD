@@ -87771,7 +87771,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 10545,
+    "exp": 10560,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -142350,15 +142350,15 @@
   "6285196007841": {
     "jid": "6285196007841",
     "rpg": {
-      "level": 4,
-      "maxHealth": 130,
-      "maxMana": 115,
-      "maxStamina": 115,
-      "health": 130,
-      "mana": 115,
-      "stamina": 115
+      "level": 5,
+      "maxHealth": 140,
+      "maxMana": 120,
+      "maxStamina": 120,
+      "health": 140,
+      "mana": 120,
+      "stamina": 120
     },
-    "exp": 39967,
+    "exp": 40012,
     "energi": 99999,
     "name": "Finzz Str",
     "lastSeen": "2026-12-03T02:44:00.932Z",
