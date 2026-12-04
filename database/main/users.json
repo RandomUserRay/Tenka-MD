@@ -101130,7 +101130,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1185,
+    "exp": 1215,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -101140,9 +101140,10 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-30T11:45:06.722Z",
+    "lastSeen": "2026-12-04T11:09:20.649Z",
     "cooldowns": {
-      "s": 1796039107330
+      "s": 1796039107330,
+      "afk": 1796382563165
     },
     "clanId": null,
     "isRegistered": false,
@@ -101152,8 +101153,8 @@
     "rpg": {},
     "inventory": {},
     "access": [],
-    "lastActiveDate": "30/11/2026",
-    "activeDays": 1
+    "lastActiveDate": "4/12/2026",
+    "activeDays": 2
   },
   "6282264316614": {
     "jid": "6282264316614",
