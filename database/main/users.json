@@ -153495,15 +153495,15 @@
   "6283135746498": {
     "jid": "6283135746498",
     "rpg": {
-      "level": 4,
-      "maxHealth": 130,
-      "maxMana": 115,
-      "maxStamina": 115,
-      "health": 130,
-      "mana": 115,
-      "stamina": 115
+      "level": 5,
+      "maxHealth": 140,
+      "maxMana": 120,
+      "maxStamina": 120,
+      "health": 140,
+      "mana": 120,
+      "stamina": 120
     },
-    "exp": 39222,
+    "exp": 40255,
     "name": "Gilang",
     "lastSeen": "2026-12-04T05:21:05.077Z",
     "cooldowns": {
@@ -153518,8 +153518,8 @@
     },
     "lastActiveDate": "4/12/2026",
     "activeDays": 3,
-    "energi": 100055,
-    "koin": 20225,
+    "energi": 100058,
+    "koin": 21430,
     "registeredAt": 1796355413325
   },
   "6285123816304": {
@@ -153961,7 +153961,7 @@
   "6285754151316": {
     "jid": "6285754151316",
     "rpg": {},
-    "exp": 150,
+    "exp": 165,
     "name": "ZAKY",
     "lastSeen": "2026-12-03T12:15:14.442Z",
     "energi": 99999
