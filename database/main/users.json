@@ -150311,15 +150311,15 @@
   "6281373334023": {
     "jid": "6281373334023",
     "rpg": {
-      "level": 3,
-      "maxHealth": 120,
-      "maxMana": 110,
-      "maxStamina": 110,
-      "health": 120,
-      "mana": 110,
-      "stamina": 110
+      "level": 4,
+      "maxHealth": 130,
+      "maxMana": 115,
+      "maxStamina": 115,
+      "health": 130,
+      "mana": 115,
+      "stamina": 115
     },
-    "exp": 29954,
+    "exp": 32229,
     "name": "Kids Udah Punya Pacar | Off Sementara",
     "lastSeen": "2026-12-04T04:32:49.418Z",
     "cooldowns": {
@@ -150381,10 +150381,10 @@
       "music5": 1796358637283,
       "music6": 1796358640853
     },
-    "energi": 100001,
+    "energi": 100008,
     "lastActiveDate": "4/12/2026",
     "activeDays": 7,
-    "koin": 15946,
+    "koin": 17563,
     "registeredAt": 1796297271918
   },
   "6282342809822": {
@@ -154219,7 +154219,7 @@
   "62895603045554": {
     "jid": "62895603045554",
     "rpg": {},
-    "exp": 75
+    "exp": 90
   },
   "6285142755125": {
     "jid": "6285142755125",
@@ -154236,7 +154236,7 @@
     "lastSeen": "2026-12-04T04:27:17.157Z",
     "jid": "6283172076269",
     "rpg": {},
-    "exp": 2954,
+    "exp": 2969,
     "cooldowns": {
       "owner": 1796357768272,
       "s": 1796358458798,
