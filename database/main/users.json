@@ -35456,7 +35456,7 @@
     "energi": 100007,
     "isPremium": false,
     "isBanned": false,
-    "exp": 36278,
+    "exp": 36293,
     "level": 1,
     "koin": 18279,
     "unlockedFeatures": [],
@@ -149197,7 +149197,7 @@
   "6288740380319": {
     "jid": "6288740380319",
     "rpg": {},
-    "exp": 1590,
+    "exp": 1605,
     "name": "[Tikus nak fruit]",
     "lastSeen": "2026-12-03T13:09:09.107Z",
     "cooldowns": {
@@ -154435,16 +154435,16 @@
   },
   "6285191992956": {
     "name": "Raja",
-    "lastSeen": "2026-12-04T06:11:44.120Z",
+    "lastSeen": "2026-12-04T06:12:40.349Z",
     "jid": "6285191992956",
     "rpg": {},
-    "exp": 60,
+    "exp": 75,
     "cooldowns": {
       "ceksexy": 1796364547334,
-      "play": 1796364710682
+      "play": 1796364762201
     },
     "lastActiveDate": "4/12/2026",
     "activeDays": 1,
-    "energi": 24
+    "energi": 23
   }
 }
