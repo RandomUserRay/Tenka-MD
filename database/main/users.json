@@ -154221,6 +154221,10 @@
     "exp": 30,
     "name": "Nizam Akmal Rusydi",
     "lastSeen": "2026-12-04T02:30:34.191Z",
-    "cooldowns": {}
+    "cooldowns": {
+      "menu": 1796351442209
+    },
+    "lastActiveDate": "4/12/2026",
+    "activeDays": 1
   }
 }
