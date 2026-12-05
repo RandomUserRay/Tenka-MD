@@ -144262,10 +144262,10 @@
       "mana": 160,
       "stamina": 160
     },
-    "exp": 122499,
+    "exp": 122514,
     "name": "ilan",
-    "lastSeen": "2026-12-05T14:41:59.706Z",
-    "energi": 99999,
+    "lastSeen": "2026-12-05T17:36:09.678Z",
+    "energi": 999999,
     "cooldowns": {
       "menu": 1795958226816,
       "menucat": 1795932773032,
@@ -144313,10 +144313,11 @@
       "afk": 1796122589320,
       "cekpintar": 1796203605725,
       "top": 1796209150723,
-      "kaya": 1796205512314
+      "kaya": 1796205512314,
+      "close": 1796492170816
     },
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 10,
+    "lastActiveDate": "6/12/2026",
+    "activeDays": 11,
     "koin": 58740,
     "fun": {
       "tembakCount": 8,
