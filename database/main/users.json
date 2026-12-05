@@ -133315,15 +133315,15 @@
     "lastSeen": "2026-12-05T07:51:45.522Z",
     "jid": "6281374953937",
     "rpg": {
-      "level": 4,
-      "maxHealth": 130,
-      "maxMana": 115,
-      "maxStamina": 115,
-      "health": 130,
-      "mana": 115,
-      "stamina": 115
+      "level": 5,
+      "maxHealth": 140,
+      "maxMana": 120,
+      "maxStamina": 120,
+      "health": 140,
+      "mana": 120,
+      "stamina": 120
     },
-    "exp": 39974,
+    "exp": 42175,
     "cooldowns": {
       "play": 1796457081001,
       "ytmp4": 1793953727009,
@@ -133352,10 +133352,10 @@
       "ulartangga": 1796309285918,
       "sticker": 1796375124198
     },
-    "energi": 1000021,
+    "energi": 1000029,
     "lastActiveDate": "5/12/2026",
     "activeDays": 10,
-    "koin": 20944
+    "koin": 22073
   },
   "628138102226": {
     "name": "-17mirzy'★",
@@ -144260,7 +144260,7 @@
       "mana": 160,
       "stamina": 160
     },
-    "exp": 121809,
+    "exp": 121824,
     "name": "ilan",
     "lastSeen": "2026-12-02T10:59:10.632Z",
     "energi": 99999,
