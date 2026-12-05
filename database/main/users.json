@@ -35463,10 +35463,10 @@
     "jid": "62882000733701",
     "name": "🐰",
     "number": "62882000733701",
-    "energi": 100003,
+    "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 39338,
+    "exp": 39353,
     "level": 1,
     "koin": 18829,
     "unlockedFeatures": [],
@@ -35475,7 +35475,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-04T07:10:51.585Z",
+    "lastSeen": "2026-12-05T14:37:47.081Z",
     "cooldowns": {
       "menu": 1796368241558,
       "stiker": 1796198666454,
@@ -35501,7 +35501,7 @@
       "help": 1796269532682,
       "cekwa": 1796269668019,
       "meme": 1796269784042,
-      "tebakkata": 1796286635329,
+      "tebakkata": 1796481467232,
       "tebaknegara": 1796286566434,
       "level": 1796355459564,
       "iqc": 1796367095710
@@ -35525,8 +35525,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "4/12/2026",
-    "activeDays": 14
+    "lastActiveDate": "5/12/2026",
+    "activeDays": 15
   },
   "6285187743901": {
     "jid": "6285187743901",
@@ -133323,7 +133323,7 @@
       "mana": 125,
       "stamina": 125
     },
-    "exp": 50182,
+    "exp": 50212,
     "cooldowns": {
       "play": 1796457081001,
       "ytmp4": 1793953727009,
@@ -150358,7 +150358,7 @@
       "mana": 125,
       "stamina": 125
     },
-    "exp": 54197,
+    "exp": 54212,
     "name": "Kids Udah Immortal",
     "lastSeen": "2026-12-05T14:37:13.896Z",
     "cooldowns": {
