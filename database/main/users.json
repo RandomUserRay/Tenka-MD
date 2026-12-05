@@ -8141,7 +8141,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 133943,
+    "exp": 133958,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -130623,7 +130623,7 @@
   "62895602789802": {
     "jid": "62895602789802",
     "rpg": {},
-    "exp": 1500,
+    "exp": 1515,
     "energi": 99999
   },
   "6285821433928": {
@@ -133350,7 +133350,8 @@
       "tebaknegara": 1796300580930,
       "tebakkata": 1796309094011,
       "ulartangga": 1796309285918,
-      "sticker": 1796375124198
+      "sticker": 1796375124198,
+      "pin": 1796481789391
     },
     "energi": 999997,
     "lastActiveDate": "5/12/2026",
@@ -142373,7 +142374,7 @@
       "mana": 120,
       "stamina": 120
     },
-    "exp": 42112,
+    "exp": 42127,
     "energi": 999999,
     "name": "Finzz Str",
     "lastSeen": "2026-12-05T09:52:46.881Z",
@@ -150358,9 +150359,9 @@
       "mana": 125,
       "stamina": 125
     },
-    "exp": 55650,
+    "exp": 55665,
     "name": "Kids Udah Immortal",
-    "lastSeen": "2026-12-05T14:43:05.110Z",
+    "lastSeen": "2026-12-05T14:43:14.839Z",
     "cooldowns": {
       "brat": 1796473987934,
       "bratimg": 1796473979822,
@@ -153273,11 +153274,11 @@
       "mana": 130,
       "stamina": 130
     },
-    "exp": 64560,
-    "energi": 1000005,
+    "exp": 64575,
+    "energi": 999997,
     "fun": {},
     "name": "—Nath",
-    "lastSeen": "2026-12-05T13:47:11.343Z",
+    "lastSeen": "2026-12-05T14:43:12.563Z",
     "cooldowns": {
       "menu": 1796285686724,
       "demote": 1796299432471,
@@ -153300,7 +153301,8 @@
       "play": 1796296772622,
       "ytmp4": 1796296775929,
       "open": 1796299146991,
-      "welcome": 1796299193373
+      "welcome": 1796299193373,
+      "pin": 1796481799445
     },
     "lastActiveDate": "5/12/2026",
     "activeDays": 2,
