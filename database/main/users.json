@@ -16227,7 +16227,7 @@
     "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9407072,
+    "exp": 9407087,
     "level": 1,
     "koin": 3314102,
     "unlockedFeatures": [],
@@ -53889,7 +53889,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 8874,
+    "exp": 8934,
     "level": 1,
     "koin": 790,
     "unlockedFeatures": [],
@@ -91199,7 +91199,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 13365,
+    "exp": 13380,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -91209,7 +91209,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-01T09:53:06.262Z",
+    "lastSeen": "2026-12-06T05:19:27.787Z",
     "cooldowns": {
       "rvo": 1796026601099,
       "toimg": 1796118696422,
@@ -91243,7 +91243,7 @@
       "tt": 1791527355712,
       "pixiv": 1791087937918,
       "limit": 1790393643935,
-      "p": 1795995095837,
+      "p": 1796534369073,
       "x": 1791863977149,
       "pp": 1796118569647,
       "h": 1790564070451,
@@ -91281,8 +91281,8 @@
     "inventory": {},
     "access": [],
     "fun": {},
-    "lastActiveDate": "1/12/2026",
-    "activeDays": 28
+    "lastActiveDate": "6/12/2026",
+    "activeDays": 29
   },
   "6282229809440": {
     "jid": "6282229809440",
@@ -111150,7 +111150,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 11700,
+    "exp": 11715,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -111160,7 +111160,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-05T12:29:04.389Z",
+    "lastSeen": "2026-12-06T05:19:45.923Z",
     "cooldowns": {
       "absen": 1790993067728,
       "warn": 1791707057328,
@@ -111168,7 +111168,8 @@
       "play": 1791594004854,
       "ytmp4": 1791594001481,
       "smeme": 1791616251491,
-      "level": 1793881744477
+      "level": 1793881744477,
+      "p": 1796534386994
     },
     "clanId": null,
     "isRegistered": false,
@@ -111186,8 +111187,8 @@
     },
     "inventory": {},
     "access": [],
-    "lastActiveDate": "5/11/2026",
-    "activeDays": 7
+    "lastActiveDate": "6/12/2026",
+    "activeDays": 8
   },
   "6285645047395": {
     "jid": "6285645047395",
@@ -114055,7 +114056,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 23400,
+    "exp": 23415,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -123811,7 +123812,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 19200,
+    "exp": 19260,
     "energi": 99999,
     "name": "yan",
     "lastSeen": "2026-12-03T07:37:29.945Z",
@@ -154124,7 +154125,7 @@
   "6288231337484": {
     "jid": "6288231337484",
     "rpg": {},
-    "exp": 210,
+    "exp": 225,
     "name": "Skyy",
     "lastSeen": "2026-12-03T12:27:44.613Z",
     "cooldowns": {
@@ -154608,7 +154609,7 @@
   "6285785844719": {
     "jid": "6285785844719",
     "rpg": {},
-    "exp": 75
+    "exp": 90
   },
   "6285113632194": {
     "jid": "6285113632194",
