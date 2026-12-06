@@ -35487,7 +35487,7 @@
       "tiktok": 1788686364010,
       "playvid": 1789083071005,
       "anichin": 1789219313177,
-      "pin": 1796539824360,
+      "pin": 1796540005800,
       "cektsundere": 1789405148508,
       "tts": 1789734881161,
       "brat": 1796269164621,
@@ -53890,7 +53890,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9519,
+    "exp": 9534,
     "level": 1,
     "koin": 790,
     "unlockedFeatures": [],
@@ -114059,7 +114059,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 23925,
+    "exp": 23970,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -114069,7 +114069,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-03T10:56:15.352Z",
+    "lastSeen": "2026-12-06T06:53:44.287Z",
     "cooldowns": {
       "menu": 1789640648876,
       "kenapa": 1789640684576,
@@ -114080,7 +114080,8 @@
       "cekpintar": 1789640812772,
       "allmenu": 1796295310538,
       "owner": 1796295349601,
-      "sticker": 1796295375506
+      "sticker": 1796295375506,
+      "level": 1796540024361
     },
     "clanId": null,
     "isRegistered": false,
@@ -114098,8 +114099,8 @@
     },
     "inventory": {},
     "access": [],
-    "lastActiveDate": "3/12/2026",
-    "activeDays": 3
+    "lastActiveDate": "6/12/2026",
+    "activeDays": 4
   },
   "62895402935967": {
     "jid": "62895402935967",
@@ -144268,7 +144269,7 @@
       "mana": 160,
       "stamina": 160
     },
-    "exp": 123384,
+    "exp": 123354,
     "name": "ilan",
     "lastSeen": "2026-12-06T01:16:07.779Z",
     "energi": 999999,
