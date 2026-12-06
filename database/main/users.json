@@ -114059,7 +114059,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 23880,
+    "exp": 23925,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -123807,15 +123807,15 @@
   "6285757873904": {
     "jid": "6285757873904",
     "rpg": {
-      "level": 2,
-      "maxHealth": 110,
-      "maxMana": 105,
-      "maxStamina": 105,
-      "health": 110,
-      "mana": 105,
-      "stamina": 105
+      "level": 3,
+      "maxHealth": 120,
+      "maxMana": 110,
+      "maxStamina": 110,
+      "health": 120,
+      "mana": 110,
+      "stamina": 110
     },
-    "exp": 19980,
+    "exp": 20010,
     "energi": 99999,
     "name": "yan",
     "lastSeen": "2026-12-03T07:37:29.945Z",
