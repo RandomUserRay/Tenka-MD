@@ -114110,7 +114110,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 24780,
+    "exp": 24840,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -149103,18 +149103,18 @@
   "6285123960122": {
     "jid": "6285123960122",
     "rpg": {
-      "level": 6,
-      "maxHealth": 150,
-      "maxMana": 125,
-      "maxStamina": 125,
-      "health": 150,
-      "mana": 125,
-      "stamina": 125
+      "level": 7,
+      "maxHealth": 160,
+      "maxMana": 130,
+      "maxStamina": 130,
+      "health": 160,
+      "mana": 130,
+      "stamina": 130
     },
-    "exp": 59933,
-    "energi": 99998,
+    "exp": 62839,
+    "energi": 100005,
     "name": "Az-Ril +&?!90",
-    "lastSeen": "2026-12-06T10:06:29.516Z",
+    "lastSeen": "2026-12-06T10:17:38.749Z",
     "cooldowns": {
       "pin": 1796551600432,
       "ganteng": 1795930186047,
@@ -149127,7 +149127,7 @@
       "cekumur": 1796280421398,
       "play": 1796551343726,
       "tebaknegara": 1796301153616,
-      "tebakhewan": 1796551399198,
+      "tebakhewan": 1796552259798,
       "level": 1796298828923,
       "tebakmakanan": 1796282787709,
       "tembak": 1796545581261,
@@ -149145,7 +149145,7 @@
       "tembakTarget": "6281348023370@s.whatsapp.net",
       "tembakCount": 3
     },
-    "koin": 35017
+    "koin": 35566
   },
   "6287869263368": {
     "jid": "6287869263368",
@@ -150831,9 +150831,9 @@
       "mana": 170,
       "stamina": 170
     },
-    "exp": 145110,
+    "exp": 145125,
     "name": "~ekal",
-    "lastSeen": "2026-12-06T10:16:55.388Z",
+    "lastSeen": "2026-12-06T10:17:42.618Z",
     "cooldowns": {
       "hapus": 1795902516218,
       "kick": 1795902609620,
@@ -150882,7 +150882,7 @@
     },
     "lastActiveDate": "6/12/2026",
     "activeDays": 5,
-    "energi": 99977,
+    "energi": 99975,
     "koin": 82718,
     "registeredAt": 1795962273367,
     "fun": {
@@ -153304,11 +153304,11 @@
       "mana": 155,
       "stamina": 155
     },
-    "exp": 110012,
+    "exp": 110027,
     "energi": 100134,
     "fun": {},
     "name": "—Nath",
-    "lastSeen": "2026-12-06T06:31:30.966Z",
+    "lastSeen": "2026-12-06T10:17:37.975Z",
     "cooldowns": {
       "menu": 1796285686724,
       "demote": 1796299432471,
@@ -153322,7 +153322,7 @@
       "kick": 1796287517437,
       "cektsundere": 1796288097488,
       "cekyandere": 1796288144705,
-      "close": 1796538060303,
+      "close": 1796552259229,
       "buka": 1796298944175,
       "tebaklagu": 1796296466442,
       "tebakbendera": 1796289223184,
@@ -154867,6 +154867,6 @@
   "6282349685176": {
     "jid": "6282349685176",
     "rpg": {},
-    "exp": 30
+    "exp": 45
   }
 }
