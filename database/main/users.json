@@ -36029,7 +36029,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1093317,
+    "exp": 1093332,
     "level": 1,
     "koin": 5888550,
     "unlockedFeatures": [],
@@ -51561,7 +51561,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 607682,
+    "exp": 607712,
     "level": 1,
     "koin": 2591722,
     "unlockedFeatures": [
@@ -53890,7 +53890,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 10614,
+    "exp": 10629,
     "level": 1,
     "koin": 790,
     "unlockedFeatures": [],
@@ -91675,7 +91675,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 80490,
+    "exp": 80475,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -123816,7 +123816,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 20550,
+    "exp": 20595,
     "energi": 99999,
     "name": "dei",
     "lastSeen": "2026-12-06T06:54:17.326Z",
@@ -142382,7 +142382,7 @@
       "mana": 120,
       "stamina": 120
     },
-    "exp": 43537,
+    "exp": 43522,
     "energi": 999998,
     "name": "Finzz Str",
     "lastSeen": "2026-12-06T07:16:40.664Z",
@@ -144269,7 +144269,7 @@
       "mana": 160,
       "stamina": 160
     },
-    "exp": 123939,
+    "exp": 123924,
     "name": "ilan",
     "lastSeen": "2026-12-06T07:17:01.043Z",
     "energi": 999999,
@@ -154684,5 +154684,10 @@
     "jid": "6285191068328",
     "rpg": {},
     "exp": 30
+  },
+  "6288980908490": {
+    "jid": "6288980908490",
+    "rpg": {},
+    "exp": 15
   }
 }
