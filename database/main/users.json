@@ -36029,7 +36029,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1093332,
+    "exp": 1093317,
     "level": 1,
     "koin": 5888550,
     "unlockedFeatures": [],
@@ -51561,7 +51561,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 607727,
+    "exp": 607682,
     "level": 1,
     "koin": 2591722,
     "unlockedFeatures": [
@@ -53890,7 +53890,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 10719,
+    "exp": 10614,
     "level": 1,
     "koin": 790,
     "unlockedFeatures": [],
@@ -91675,7 +91675,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 80475,
+    "exp": 80490,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -123816,7 +123816,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 20700,
+    "exp": 20550,
     "energi": 99999,
     "name": "dei",
     "lastSeen": "2026-12-06T06:54:17.326Z",
@@ -125956,7 +125956,7 @@
       "health": 120,
       "mana": 110
     },
-    "exp": 29181,
+    "exp": 29121,
     "name": "paduka riyy",
     "lastSeen": "2026-12-02T11:48:54.873Z",
     "cooldowns": {
@@ -142382,10 +142382,10 @@
       "mana": 120,
       "stamina": 120
     },
-    "exp": 43522,
+    "exp": 43642,
     "energi": 999998,
     "name": "Finzz Str",
-    "lastSeen": "2026-12-06T07:16:40.664Z",
+    "lastSeen": "2026-12-06T07:20:31.004Z",
     "cooldowns": {
       "topchat": 1794064007423,
       "goblok": 1794066799223,
@@ -143645,7 +143645,7 @@
       "mana": 135,
       "stamina": 135
     },
-    "exp": 74946,
+    "exp": 75081,
     "name": "ejaa",
     "lastSeen": "2026-12-06T07:16:48.865Z",
     "energi": 999999,
@@ -144269,9 +144269,9 @@
       "mana": 160,
       "stamina": 160
     },
-    "exp": 123924,
+    "exp": 124044,
     "name": "ilan",
-    "lastSeen": "2026-12-06T07:17:01.043Z",
+    "lastSeen": "2026-12-06T07:22:02.318Z",
     "energi": 999999,
     "cooldowns": {
       "menu": 1795958226816,
@@ -154678,26 +154678,11 @@
   "6283117522939": {
     "jid": "6283117522939",
     "rpg": {},
-    "exp": 75
+    "exp": 60
   },
   "6285191068328": {
     "jid": "6285191068328",
     "rpg": {},
     "exp": 30
-  },
-  "6288980908490": {
-    "jid": "6288980908490",
-    "rpg": {},
-    "exp": 15
-  },
-  "6289529383141": {
-    "jid": "6289529383141",
-    "rpg": {},
-    "exp": 30
-  },
-  "6283856679048": {
-    "jid": "6283856679048",
-    "rpg": {},
-    "exp": 15
   }
 }
