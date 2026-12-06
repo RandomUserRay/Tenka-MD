@@ -16224,10 +16224,10 @@
     "jid": "6285753061976",
     "name": "bct",
     "number": "6285753061976",
-    "energi": 99999,
+    "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9407057,
+    "exp": 9407072,
     "level": 1,
     "koin": 3314102,
     "unlockedFeatures": [],
@@ -16236,7 +16236,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-03T03:49:25.984Z",
+    "lastSeen": "2026-12-06T05:19:19.085Z",
     "cooldowns": {
       "spotify": 1785217333353,
       "stopjadibot": 1781511201058,
@@ -154608,7 +154608,7 @@
   "6285785844719": {
     "jid": "6285785844719",
     "rpg": {},
-    "exp": 60
+    "exp": 75
   },
   "6285113632194": {
     "jid": "6285113632194",
