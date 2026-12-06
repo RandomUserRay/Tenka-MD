@@ -44555,7 +44555,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 2715,
+    "exp": 2730,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -140646,9 +140646,15 @@
     "jid": "6285284369141",
     "rpg": {
       "bank": 0,
-      "stamina": 75
+      "stamina": 105,
+      "level": 2,
+      "maxHealth": 110,
+      "maxMana": 105,
+      "maxStamina": 105,
+      "health": 110,
+      "mana": 105
     },
-    "exp": 9977,
+    "exp": 10007,
     "energi": 99999,
     "name": "P",
     "lastSeen": "2026-11-07T01:53:25.284Z",
