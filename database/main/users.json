@@ -111150,7 +111150,7 @@
     "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 11850,
+    "exp": 11865,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -111160,7 +111160,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-06T05:20:30.066Z",
+    "lastSeen": "2026-12-06T05:25:46.438Z",
     "cooldowns": {
       "absen": 1790993067728,
       "warn": 1791707057328,
@@ -111170,7 +111170,8 @@
       "smeme": 1791616251491,
       "level": 1793881744477,
       "p": 1796534386994,
-      "bratanime": 1796534432045
+      "bratanime": 1796534432045,
+      "afk": 1796534748407
     },
     "clanId": null,
     "isRegistered": false,
@@ -128055,17 +128056,17 @@
   "6285188774905": {
     "jid": "6285188774905",
     "rpg": {},
-    "exp": 1545,
+    "exp": 1560,
     "energi": 99999,
     "name": "Ella💢💥",
-    "lastSeen": "2026-12-04T06:29:04.368Z",
+    "lastSeen": "2026-12-06T05:25:39.723Z",
     "cooldowns": {
       "d": 1795957230077,
-      "afk": 1796365767346,
+      "afk": 1796534741777,
       "lvl": 1796302676170
     },
-    "lastActiveDate": "4/12/2026",
-    "activeDays": 3
+    "lastActiveDate": "6/12/2026",
+    "activeDays": 4
   },
   "6285231478059": {
     "jid": "6285231478059",
