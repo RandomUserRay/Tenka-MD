@@ -51175,7 +51175,7 @@
     "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 22350,
+    "exp": 22365,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -51184,7 +51184,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-06T05:20:19.807Z",
+    "lastSeen": "2026-12-06T05:24:18.328Z",
     "cooldowns": {
       "s": 1793764106661,
       "d": 1796290062426,
@@ -51212,7 +51212,7 @@
       "play": 1791640393206,
       "notiftidur": 1791642021675,
       "p": 1796534309160,
-      "afk": 1796365056727
+      "afk": 1796534660229
     },
     "clanId": null,
     "isRegistered": false,
@@ -128055,7 +128055,7 @@
   "6285188774905": {
     "jid": "6285188774905",
     "rpg": {},
-    "exp": 1515,
+    "exp": 1530,
     "energi": 99999,
     "name": "Ella💢💥",
     "lastSeen": "2026-12-04T06:29:04.368Z",
@@ -154626,5 +154626,10 @@
     "jid": "62882020550717",
     "rpg": {},
     "exp": 90
+  },
+  "6285860378251": {
+    "jid": "6285860378251",
+    "rpg": {},
+    "exp": 15
   }
 }
