@@ -154157,16 +154157,16 @@
   "6285849734912": {
     "jid": "6285849734912",
     "rpg": {
-      "level": 2,
-      "maxHealth": 110,
-      "maxMana": 105,
-      "maxStamina": 105,
-      "health": 110,
-      "mana": 105,
-      "stamina": 105
+      "level": 3,
+      "maxHealth": 120,
+      "maxMana": 110,
+      "maxStamina": 110,
+      "health": 120,
+      "mana": 110,
+      "stamina": 110
     },
-    "exp": 19848,
-    "energi": 100030,
+    "exp": 22085,
+    "energi": 100036,
     "name": "Reyy",
     "lastSeen": "2026-12-06T14:44:18.744Z",
     "cooldowns": {
@@ -154181,7 +154181,7 @@
     },
     "lastActiveDate": "6/12/2026",
     "activeDays": 1,
-    "koin": 12054
+    "koin": 13880
   },
   "6288231337484": {
     "jid": "6288231337484",
