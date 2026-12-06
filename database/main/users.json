@@ -3100,10 +3100,10 @@
     "jid": "6285240302212",
     "name": "ajull",
     "number": "6285240302212",
-    "energi": 99998,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 754415,
+    "exp": 754400,
     "level": 1,
     "koin": 4090405,
     "unlockedFeatures": [],
@@ -3112,7 +3112,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-06T13:00:38.745Z",
+    "lastSeen": "2026-11-29T09:59:32.350Z",
     "cooldowns": {
       "iqc": 1780115533418,
       "cektsundere": 1795935121226,
@@ -51178,7 +51178,7 @@
     "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 22455,
+    "exp": 22485,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -111153,7 +111153,7 @@
     "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 12615,
+    "exp": 12660,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -151749,7 +151749,7 @@
   "628216935359": {
     "jid": "628216935359",
     "rpg": {},
-    "exp": 1170,
+    "exp": 1185,
     "energi": 99999
   },
   "6283144156909": {
@@ -154129,7 +154129,7 @@
   "6283164347569": {
     "jid": "6283164347569",
     "rpg": {},
-    "exp": 900,
+    "exp": 915,
     "name": "SPAM = NO RESPON",
     "lastSeen": "2026-12-03T13:10:05.467Z",
     "cooldowns": {
@@ -154211,7 +154211,7 @@
     "lastSeen": "2026-12-03T12:27:35.675Z",
     "jid": "6285285771321",
     "rpg": {},
-    "exp": 240,
+    "exp": 255,
     "cooldowns": {
       "owner": 1796300858460
     },
@@ -154621,7 +154621,7 @@
   "6281292460454": {
     "jid": "6281292460454",
     "rpg": {},
-    "exp": 75,
+    "exp": 90,
     "energi": 99999
   },
   "6285759054957": {
@@ -154809,15 +154809,15 @@
     "rpg": {},
     "exp": 90
   },
-  "6282297193843": {
-    "jid": "6282297193843",
-    "rpg": {},
-    "exp": 30
-  },
   "6283854516287": {
     "jid": "6283854516287",
     "rpg": {},
     "exp": 15
+  },
+  "6282297193843": {
+    "jid": "6282297193843",
+    "rpg": {},
+    "exp": 30
   },
   "6285867006314": {
     "jid": "6285867006314",
