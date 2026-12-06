@@ -154921,11 +154921,12 @@
     "name": "FHAZZ",
     "lastSeen": "2026-12-06T10:01:21.191Z",
     "cooldowns": {
-      "bratgif": 1796551284736
+      "bratgif": 1796551284736,
+      "brat": 1796599099037
     },
     "energi": 99999,
-    "lastActiveDate": "6/12/2026",
-    "activeDays": 1
+    "lastActiveDate": "7/12/2026",
+    "activeDays": 2
   },
   "6283151857183": {
     "jid": "6283151857183",
