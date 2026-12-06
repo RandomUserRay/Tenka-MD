@@ -36921,7 +36921,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 235010,
+    "exp": 235025,
     "level": 1,
     "koin": 223,
     "unlockedFeatures": [],
@@ -87792,10 +87792,10 @@
     "jid": "6289671886267",
     "name": "Lintar Tempest",
     "number": "6289671886267",
-    "energi": 999999,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 11325,
+    "exp": 11295,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -87805,7 +87805,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-06T22:16:36.538Z",
+    "lastSeen": "2026-12-06T09:29:54.283Z",
     "cooldowns": {
       "menu": 1793799196728,
       "kiss": 1793841990016,
@@ -87827,7 +87827,7 @@
       "antitoxic": 1796120478859,
       "cektinggi": 1796300508739,
       "cekumur": 1796300524009,
-      "open": 1796595397256
+      "open": 1796418100416
     },
     "clanId": null,
     "isRegistered": false,
@@ -87845,8 +87845,8 @@
     },
     "inventory": {},
     "access": [],
-    "lastActiveDate": "7/12/2026",
-    "activeDays": 14,
+    "lastActiveDate": "5/12/2026",
+    "activeDays": 13,
     "fun": {
       "tembakCount": 2,
       "jadiPacar": 1796118016650,
@@ -140648,7 +140648,7 @@
       "bank": 0,
       "stamina": 75
     },
-    "exp": 9812,
+    "exp": 9857,
     "energi": 99999,
     "name": "P",
     "lastSeen": "2026-11-07T01:53:25.284Z",
@@ -154859,14 +154859,14 @@
     "exp": 150,
     "energi": 99999
   },
-  "6282297193843": {
-    "jid": "6282297193843",
+  "6283854516287": {
+    "jid": "6283854516287",
     "rpg": {},
     "exp": 30,
     "energi": 99999
   },
-  "6283854516287": {
-    "jid": "6283854516287",
+  "6282297193843": {
+    "jid": "6282297193843",
     "rpg": {},
     "exp": 30,
     "energi": 99999
@@ -155153,16 +155153,16 @@
     "exp": 420,
     "energi": 99999
   },
-  "6288225721472": {
-    "jid": "6288225721472",
-    "rpg": {},
-    "exp": 15,
-    "energi": 99999
-  },
   "6285825391314": {
     "jid": "6285825391314",
     "rpg": {},
     "exp": 105,
+    "energi": 99999
+  },
+  "6288225721472": {
+    "jid": "6288225721472",
+    "rpg": {},
+    "exp": 15,
     "energi": 99999
   },
   "6282295652567": {
