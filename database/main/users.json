@@ -26749,7 +26749,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 12060,
+    "exp": 12090,
     "level": 1,
     "koin": 3544,
     "unlockedFeatures": [],
@@ -26758,7 +26758,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-03T13:03:01.096Z",
+    "lastSeen": "2026-12-06T06:41:35.607Z",
     "cooldowns": {
       "afk": 1783672820098,
       "bank": 1783672841115,
@@ -35467,7 +35467,7 @@
     "energi": 100005,
     "isPremium": false,
     "isBanned": false,
-    "exp": 58046,
+    "exp": 58061,
     "level": 1,
     "koin": 32726,
     "unlockedFeatures": [],
@@ -151619,17 +151619,17 @@
   },
   "6288219439696": {
     "name": "Z1R",
-    "lastSeen": "2026-12-03T13:02:38.731Z",
+    "lastSeen": "2026-12-06T06:41:33.999Z",
     "jid": "6288219439696",
     "rpg": {},
-    "exp": 315,
+    "exp": 330,
     "cooldowns": {
-      "menu": 1796302932453,
+      "menu": 1796539296241,
       "menucat": 1796302956067,
       "owner": 1796302871949
     },
-    "lastActiveDate": "3/12/2026",
-    "activeDays": 2,
+    "lastActiveDate": "6/12/2026",
+    "activeDays": 3,
     "energi": 99999
   },
   "6281919734330": {
@@ -152097,7 +152097,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 16125,
+    "exp": 16140,
     "name": "𖣂",
     "lastSeen": "2026-12-04T05:22:34.989Z",
     "cooldowns": {
@@ -154671,6 +154671,11 @@
   },
   "62895343116260": {
     "jid": "62895343116260",
+    "rpg": {},
+    "exp": 15
+  },
+  "6283117522939": {
+    "jid": "6283117522939",
     "rpg": {},
     "exp": 15
   }
