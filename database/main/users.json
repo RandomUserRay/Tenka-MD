@@ -152637,7 +152637,7 @@
   "6285845790965": {
     "jid": "6285845790965",
     "rpg": {
-      "stamina": 67,
+      "stamina": 49,
       "health": 90,
       "mana": 110,
       "level": 3,
@@ -152646,9 +152646,9 @@
       "maxStamina": 110,
       "bank": 32215
     },
-    "exp": 25091,
+    "exp": 26716,
     "name": "absolute solver",
-    "lastSeen": "2026-12-07T13:16:26.287Z",
+    "lastSeen": "2026-12-07T13:17:03.600Z",
     "cooldowns": {
       "ai": 1796135975318,
       "menu": 1796649024564,
@@ -152688,7 +152688,7 @@
       "play": 1796648890116,
       "tembak": 1796649189364,
       "berburu": 1796649226794,
-      "jualan": 1796649238385
+      "jualan": 1796649426784
     },
     "energi": 99990,
     "lastActiveDate": "7/12/2026",
@@ -152706,7 +152706,7 @@
       "common": 0,
       "daging_kelinci": 3
     },
-    "koin": 63986,
+    "koin": 96190,
     "unlockedFeatures": [
       "game"
     ],
