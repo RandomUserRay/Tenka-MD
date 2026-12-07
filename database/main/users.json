@@ -37389,7 +37389,7 @@
     "energi": 99877,
     "isPremium": false,
     "isBanned": false,
-    "exp": 610728,
+    "exp": 610758,
     "level": 1,
     "koin": 4021758,
     "unlockedFeatures": [],
@@ -37398,7 +37398,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-07T09:02:00.730Z",
+    "lastSeen": "2026-12-07T09:02:30.273Z",
     "cooldowns": {
       "play": 1796632133039,
       "bratanime": 1783056739259,
@@ -154272,7 +154272,7 @@
     "lastSeen": "2026-12-03T12:27:35.675Z",
     "jid": "6285285771321",
     "rpg": {},
-    "exp": 480,
+    "exp": 510,
     "cooldowns": {
       "owner": 1796300858460
     },
@@ -155315,11 +155315,12 @@
   "62895705555665": {
     "jid": "62895705555665",
     "rpg": {
-      "bank": 0
+      "bank": 0,
+      "stamina": 75
     },
-    "exp": 480,
+    "exp": 525,
     "name": "n3x4rd",
-    "lastSeen": "2026-12-07T09:02:15.155Z",
+    "lastSeen": "2026-12-07T09:02:36.903Z",
     "cooldowns": {
       "femboy": 1796634028841,
       "tsundere": 1796634076770,
@@ -155377,7 +155378,7 @@
   "6283829999501": {
     "jid": "6283829999501",
     "rpg": {},
-    "exp": 2115
+    "exp": 2130
   },
   "6281539314228": {
     "jid": "6281539314228",
