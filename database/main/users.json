@@ -51195,7 +51195,7 @@
     "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 23715,
+    "exp": 23730,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -152117,7 +152117,7 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 37613,
+    "exp": 37628,
     "name": "NOPAL SI ADMIN👻👻👻👻",
     "lastSeen": "2026-12-06T08:54:13.256Z",
     "cooldowns": {
@@ -152646,9 +152646,9 @@
       "maxStamina": 110,
       "bank": 32215
     },
-    "exp": 23857,
+    "exp": 23887,
     "name": "absolute solver",
-    "lastSeen": "2026-12-07T13:12:43.438Z",
+    "lastSeen": "2026-12-07T13:13:08.724Z",
     "cooldowns": {
       "ai": 1796135975318,
       "menu": 1796649024564,
@@ -152685,9 +152685,10 @@
       "use": 1796649151757,
       "mancing": 1796299487742,
       "buyenergi": 1796299667554,
-      "play": 1796648890116
+      "play": 1796648890116,
+      "tembak": 1796649189364
     },
-    "energi": 99996,
+    "energi": 99995,
     "lastActiveDate": "7/12/2026",
     "activeDays": 3,
     "inventory": {
