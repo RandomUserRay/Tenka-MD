@@ -37386,10 +37386,10 @@
     "jid": "6285113230801",
     "name": "✧ 𝒅𝒂𝒎𝒂𝒓𝒓𝒂𝒘𝒑𝒂 ✧",
     "number": "6285113230801",
-    "energi": 99971,
+    "energi": 99961,
     "isPremium": false,
     "isBanned": false,
-    "exp": 610113,
+    "exp": 610128,
     "level": 1,
     "koin": 4021758,
     "unlockedFeatures": [],
@@ -37398,7 +37398,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-07T08:42:58.878Z",
+    "lastSeen": "2026-12-07T08:43:04.558Z",
     "cooldowns": {
       "play": 1796632133039,
       "bratanime": 1783056739259,
@@ -37516,7 +37516,9 @@
       "lesbian": 1796631966120,
       "yaoi": 1796632387126,
       "hentai": 1796632345344,
-      "sticker": 1796632601171
+      "sticker": 1796632601171,
+      "caudiosticker": 1796632985010,
+      "caudiostiker": 1796632988944
     },
     "clanId": null,
     "isRegistered": false,
@@ -150621,7 +150623,7 @@
     "cooldowns": {
       "antikudeta": 1795880799799,
       "settema": 1795880855640,
-      "pin": 1796620446829,
+      "pin": 1796632984199,
       "caudiosticker": 1795884283687,
       "daily": 1796548071355,
       "me": 1796548091444,
@@ -154871,7 +154873,7 @@
   "6283112245779": {
     "jid": "6283112245779",
     "rpg": {},
-    "exp": 1875,
+    "exp": 1890,
     "energi": 99999
   },
   "6283173116489": {
