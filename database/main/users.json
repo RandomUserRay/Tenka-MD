@@ -52540,7 +52540,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1064425,
+    "exp": 1064440,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -55244,7 +55244,7 @@
     "energi": 99989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 250481,
+    "exp": 250451,
     "level": 1,
     "koin": 5915501,
     "unlockedFeatures": [],
@@ -123865,7 +123865,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 24615,
+    "exp": 24630,
     "energi": 99999,
     "name": "dei",
     "lastSeen": "2026-12-07T11:16:56.668Z",
@@ -150553,7 +150553,7 @@
       "spouse": "6285187171485@s.whatsapp.net",
       "marriedAt": 1796136398442
     },
-    "exp": 4785,
+    "exp": 4800,
     "energi": 99999,
     "cooldowns": {
       "ytmp4": 1795923056705,
@@ -150561,12 +150561,13 @@
       "terima": 1796135695310,
       "menu": 1796272826679,
       "game": 1796295896452,
-      "close": 1796649809591
+      "close": 1796649809591,
+      "open": 1796649857001
     },
     "lastActiveDate": "7/12/2026",
     "activeDays": 4,
     "name": "raquella´",
-    "lastSeen": "2026-12-07T13:23:28.784Z",
+    "lastSeen": "2026-12-07T13:24:16.285Z",
     "fun": {
       "pasangan": "6285187171485@s.whatsapp.net",
       "jadiPacar": 1796135695163
@@ -155557,18 +155558,5 @@
     "jid": "6283173388370",
     "rpg": {},
     "exp": 15
-  },
-  "6281255594295": {
-    "name": "Omegastore a.k.a YUPI (99%)",
-    "lastSeen": "2026-12-07T13:22:44.529Z",
-    "jid": "6281255594295",
-    "rpg": {},
-    "exp": 30,
-    "cooldowns": {
-      "temagc": 1796649764729
-    },
-    "energi": 15,
-    "lastActiveDate": "7/12/2026",
-    "activeDays": 1
   }
 }
