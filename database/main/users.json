@@ -51195,7 +51195,7 @@
     "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 23865,
+    "exp": 23880,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -51580,7 +51580,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 608222,
+    "exp": 608237,
     "level": 1,
     "koin": 2591722,
     "unlockedFeatures": [
@@ -152637,7 +152637,7 @@
   "6285845790965": {
     "jid": "6285845790965",
     "rpg": {
-      "stamina": 49,
+      "stamina": 24,
       "health": 90,
       "mana": 110,
       "level": 3,
@@ -152646,9 +152646,9 @@
       "maxStamina": 110,
       "bank": 32215
     },
-    "exp": 26821,
+    "exp": 26836,
     "name": "absolute solver",
-    "lastSeen": "2026-12-07T13:19:55.527Z",
+    "lastSeen": "2026-12-07T13:20:26.091Z",
     "cooldowns": {
       "ai": 1796135975318,
       "menu": 1796649024564,
@@ -152690,7 +152690,7 @@
       "berburu": 1796649226794,
       "jualan": 1796649426784
     },
-    "energi": 99990,
+    "energi": 99989,
     "lastActiveDate": "7/12/2026",
     "activeDays": 3,
     "inventory": {
