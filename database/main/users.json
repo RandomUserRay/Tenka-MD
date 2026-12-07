@@ -37389,7 +37389,7 @@
     "energi": 99992,
     "isPremium": false,
     "isBanned": false,
-    "exp": 607823,
+    "exp": 607853,
     "level": 1,
     "koin": 4020353,
     "unlockedFeatures": [],
@@ -37398,7 +37398,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-07T08:25:26.286Z",
+    "lastSeen": "2026-12-07T08:25:38.821Z",
     "cooldowns": {
       "play": 1796631206544,
       "bratanime": 1783056739259,
@@ -155404,6 +155404,6 @@
   "6285850830238": {
     "jid": "6285850830238",
     "rpg": {},
-    "exp": 45
+    "exp": 60
   }
 }
