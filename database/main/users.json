@@ -152646,9 +152646,9 @@
       "maxStamina": 110,
       "bank": 32215
     },
-    "exp": 23120,
+    "exp": 23692,
     "name": "absolute solver",
-    "lastSeen": "2026-12-07T13:10:22.331Z",
+    "lastSeen": "2026-12-07T13:12:31.397Z",
     "cooldowns": {
       "ai": 1796135975318,
       "menu": 1796649024564,
@@ -152682,7 +152682,7 @@
       "bank": 1796299081389,
       "jual": 1796299691580,
       "inv": 1796299968405,
-      "use": 1796300205154,
+      "use": 1796649151757,
       "mancing": 1796299487742,
       "buyenergi": 1796299667554,
       "play": 1796648890116
@@ -152700,9 +152700,9 @@
       "legendary": 0,
       "trash": 1,
       "stamina": 1,
-      "common": 1
+      "common": 0
     },
-    "koin": 40763,
+    "koin": 46696,
     "unlockedFeatures": [
       "game"
     ],
