@@ -97504,13 +97504,13 @@
   },
   "6285817724197": {
     "name": "fael larp",
-    "lastSeen": "2026-12-07T10:13:36.951Z",
+    "lastSeen": "2026-12-07T10:13:52.170Z",
     "jid": "6285817724197",
     "number": "6285817724197",
-    "energi": 99990,
+    "energi": 99989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 8280,
+    "exp": 8295,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -97596,7 +97596,8 @@
       "autoreply": 1796638144137,
       "autosticker": 1796638312885,
       "meow": 1796638408552,
-      "lick": 1796638421148
+      "lick": 1796638421148,
+      "kill": 1796638438655
     },
     "clanId": null,
     "isRegistered": false,
@@ -123863,7 +123864,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 24285,
+    "exp": 24300,
     "energi": 99999,
     "name": "dei",
     "lastSeen": "2026-12-06T20:43:53.072Z",
