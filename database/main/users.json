@@ -114106,7 +114106,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 28770,
+    "exp": 28800,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -152540,12 +152540,13 @@
   "6281818934077": {
     "jid": "6281818934077",
     "rpg": {},
-    "exp": 240,
+    "exp": 255,
     "energi": 99989,
     "name": "Al jawier",
-    "lastSeen": "2026-12-07T11:21:51.552Z",
+    "lastSeen": "2026-12-07T11:23:10.284Z",
     "cooldowns": {
-      "iqc": 1796642515806
+      "iqc": 1796642515806,
+      "menu": 1796642600659
     },
     "lastActiveDate": "7/12/2026",
     "activeDays": 2
