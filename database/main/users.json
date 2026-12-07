@@ -349,7 +349,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 54460,
+    "exp": 54475,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -16771,7 +16771,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 240563,
+    "exp": 240578,
     "level": 1,
     "koin": 20715,
     "unlockedFeatures": [
@@ -131311,7 +131311,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 12884,
+    "exp": 12869,
     "name": "Baim/Leo/zar",
     "lastSeen": "2026-11-28T15:22:26.097Z",
     "cooldowns": {
@@ -143724,9 +143724,9 @@
       "mana": 135,
       "stamina": 135
     },
-    "exp": 77751,
+    "exp": 77916,
     "name": "ejaa",
-    "lastSeen": "2026-12-07T14:16:45.325Z",
+    "lastSeen": "2026-12-07T14:37:11.066Z",
     "energi": 999999,
     "cooldowns": {
       "cekhoki": 1794067206867,
@@ -144350,7 +144350,7 @@
       "mana": 165,
       "stamina": 165
     },
-    "exp": 131282,
+    "exp": 131492,
     "name": "ilan",
     "lastSeen": "2026-12-07T13:50:04.822Z",
     "energi": 999999,
@@ -151139,7 +151139,7 @@
   "6281386661990": {
     "jid": "6281386661990",
     "rpg": {},
-    "exp": 2265,
+    "exp": 2250,
     "name": "mimsy imyah!",
     "lastSeen": "2026-12-01T14:22:13.611Z",
     "cooldowns": {
@@ -152217,7 +152217,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 28548,
+    "exp": 28533,
     "name": "tidak diletahui",
     "lastSeen": "2026-12-07T14:31:39.994Z",
     "cooldowns": {
@@ -155551,7 +155551,7 @@
   "6289508108347": {
     "jid": "6289508108347",
     "rpg": {},
-    "exp": 120
+    "exp": 90
   },
   "6281511840540": {
     "jid": "6281511840540",
@@ -155590,10 +155590,5 @@
     "jid": "6285814741362",
     "rpg": {},
     "exp": 30
-  },
-  "6289699339670": {
-    "jid": "6289699339670",
-    "rpg": {},
-    "exp": 15
   }
 }
