@@ -97763,10 +97763,10 @@
     "jid": "6283139380069",
     "name": "shiro",
     "number": "6283139380069",
-    "energi": 99999,
+    "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 69004,
+    "exp": 69019,
     "level": 1,
     "koin": 4018,
     "saldo": 0,
@@ -97776,7 +97776,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-06T23:53:42.320Z",
+    "lastSeen": "2026-12-07T11:38:44.938Z",
     "cooldowns": {
       "afk": 1795761278564,
       "play": 1796313807906,
@@ -97832,7 +97832,8 @@
       "pindl": 1795429949785,
       "saudio": 1796524899222,
       "kick": 1795684353050,
-      "hd": 1796365964759
+      "hd": 1796365964759,
+      "sleep": 1796643526827
     },
     "clanId": null,
     "isRegistered": false,
