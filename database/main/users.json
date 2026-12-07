@@ -35469,7 +35469,7 @@
     "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 58316,
+    "exp": 58301,
     "level": 1,
     "koin": 32726,
     "unlockedFeatures": [],
@@ -35478,7 +35478,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-07T01:57:50.934Z",
+    "lastSeen": "2026-12-07T01:55:27.921Z",
     "cooldowns": {
       "menu": 1796608500719,
       "stiker": 1796198666454,
@@ -35498,7 +35498,7 @@
       "tt2": 1796223094299,
       "toimg": 1796269095185,
       "cekkhodam": 1796269934125,
-      "kick": 1796608672295,
+      "kick": 1796269347197,
       "ai": 1796608531279,
       "truth": 1796269460482,
       "help": 1796269532682,
@@ -72170,10 +72170,10 @@
     "jid": "6287811930699",
     "name": "P",
     "number": "6287811930699",
-    "energi": 99999,
+    "energi": 999997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 77261,
+    "exp": 77276,
     "level": 1,
     "koin": 20106,
     "unlockedFeatures": [],
@@ -72182,7 +72182,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-06T12:24:05.927Z",
+    "lastSeen": "2026-12-07T01:57:47.587Z",
     "cooldowns": {
       "allmenu": 1785158983555,
       "carbon": 1784895972889,
@@ -72229,7 +72229,7 @@
       "brat": 1796381829658,
       "bratimg": 1796381833610,
       "bratvideo": 1786884921431,
-      "tt": 1796549960164,
+      "tt": 1796608672873,
       "stiker": 1787741309187,
       "menu": 1795890028375,
       "menucat": 1795890033655,
@@ -72277,8 +72277,8 @@
     },
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "6/12/2026",
-    "activeDays": 39,
+    "lastActiveDate": "7/12/2026",
+    "activeDays": 40,
     "lastStreamer": 1788181523137
   },
   "6287793883633": {
@@ -152850,7 +152850,7 @@
   "6289696446391": {
     "jid": "6289696446391",
     "rpg": {},
-    "exp": 600,
+    "exp": 615,
     "name": "just call me felix",
     "lastSeen": "2026-12-06T07:32:28.014Z",
     "energi": 99999,
@@ -154888,14 +154888,14 @@
     "exp": 150,
     "energi": 99999
   },
-  "6283854516287": {
-    "jid": "6283854516287",
+  "6282297193843": {
+    "jid": "6282297193843",
     "rpg": {},
     "exp": 30,
     "energi": 99999
   },
-  "6282297193843": {
-    "jid": "6282297193843",
+  "6283854516287": {
+    "jid": "6283854516287",
     "rpg": {},
     "exp": 30,
     "energi": 99999
@@ -155183,16 +155183,16 @@
     "exp": 420,
     "energi": 99999
   },
-  "6285825391314": {
-    "jid": "6285825391314",
-    "rpg": {},
-    "exp": 105,
-    "energi": 99999
-  },
   "6288225721472": {
     "jid": "6288225721472",
     "rpg": {},
     "exp": 15,
+    "energi": 99999
+  },
+  "6285825391314": {
+    "jid": "6285825391314",
+    "rpg": {},
+    "exp": 105,
     "energi": 99999
   },
   "6282295652567": {
