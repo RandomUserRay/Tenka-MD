@@ -32566,8 +32566,8 @@
   "120363412236889237@g.us": {
     "chatStats": {
       "6285817724197@s.whatsapp.net": {
-        "count": 436,
-        "lastChat": 1796637306282,
+        "count": 438,
+        "lastChat": 1796637478021,
         "name": "fael larp"
       },
       "120363412236889237@g.us": {
@@ -32600,7 +32600,8 @@
     "chat": {},
     "onlynsfw": true,
     "welcomeMsg": "well well well {user}\nselamat di grup pada day date",
-    "antimedia": true
+    "antimedia": true,
+    "antiremove": "on"
   },
   "120363411558911497@g.us": {
     "chatStats": {
