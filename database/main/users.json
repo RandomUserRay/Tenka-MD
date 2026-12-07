@@ -50731,7 +50731,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 2775,
+    "exp": 2790,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -152638,7 +152638,7 @@
     "jid": "6285845790965",
     "rpg": {
       "stamina": 67,
-      "health": 120,
+      "health": 90,
       "mana": 110,
       "level": 3,
       "maxHealth": 120,
@@ -152646,9 +152646,9 @@
       "maxStamina": 110,
       "bank": 32215
     },
-    "exp": 25061,
+    "exp": 25076,
     "name": "absolute solver",
-    "lastSeen": "2026-12-07T13:16:05.725Z",
+    "lastSeen": "2026-12-07T13:16:26.287Z",
     "cooldowns": {
       "ai": 1796135975318,
       "menu": 1796649024564,
@@ -152661,7 +152661,7 @@
       "buyfitur": 1796299617418,
       "craft": 1796298022579,
       "maling": 1796296423510,
-      "copet": 1796299509592,
+      "copet": 1796649388919,
       "istirahat": 1796296654457,
       "kill": 1796296777654,
       "how": 1796296818804,
@@ -152690,7 +152690,7 @@
       "berburu": 1796649226794,
       "jualan": 1796649238385
     },
-    "energi": 99991,
+    "energi": 99990,
     "lastActiveDate": "7/12/2026",
     "activeDays": 3,
     "inventory": {
@@ -152706,7 +152706,7 @@
       "common": 0,
       "daging_kelinci": 3
     },
-    "koin": 78986,
+    "koin": 63986,
     "unlockedFeatures": [
       "game"
     ],
