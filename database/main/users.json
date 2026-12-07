@@ -20797,7 +20797,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 66974,
+    "exp": 67169,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -20806,7 +20806,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-05T13:22:46.514Z",
+    "lastSeen": "2026-12-07T13:37:53.441Z",
     "cooldowns": {
       "ganteng": 1782489455913,
       "gay": 1782489411107,
@@ -114108,7 +114108,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 29790,
+    "exp": 29925,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -123865,7 +123865,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 25425,
+    "exp": 25515,
     "energi": 99999,
     "name": "dei",
     "lastSeen": "2026-12-07T11:16:56.668Z",
@@ -142423,7 +142423,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 15411,
+    "exp": 15396,
     "energi": 99999,
     "name": "Juice",
     "lastSeen": "2026-11-16T11:45:05.008Z",
@@ -155558,18 +155558,5 @@
     "jid": "6283173388370",
     "rpg": {},
     "exp": 15
-  },
-  "6281255594295": {
-    "name": "Omegastore a.k.a YUPI (99%)",
-    "lastSeen": "2026-12-07T13:22:44.529Z",
-    "jid": "6281255594295",
-    "rpg": {},
-    "exp": 30,
-    "cooldowns": {
-      "temagc": 1796649764729
-    },
-    "energi": 15,
-    "lastActiveDate": "7/12/2026",
-    "activeDays": 1
   }
 }
