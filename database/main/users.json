@@ -154479,17 +154479,17 @@
   "6287738874783": {
     "jid": "6287738874783",
     "rpg": {
-      "level": 2,
-      "maxHealth": 110,
-      "maxMana": 105,
-      "maxStamina": 105,
-      "health": 110,
-      "mana": 105,
-      "stamina": 105
+      "level": 3,
+      "maxHealth": 120,
+      "maxMana": 110,
+      "maxStamina": 110,
+      "health": 120,
+      "mana": 110,
+      "stamina": 110
     },
-    "exp": 18430,
+    "exp": 20423,
     "name": "nijam udh ready",
-    "lastSeen": "2026-12-07T00:00:03.046Z",
+    "lastSeen": "2026-12-07T00:00:27.695Z",
     "cooldowns": {
       "menu": 1796358594950,
       "menucat": 1796358630885,
@@ -154506,12 +154506,12 @@
       "quiz": 1796358289619,
       "bratwhite": 1796358565827,
       "play": 1796570684676,
-      "tebakhewan": 1796601605400
+      "tebakhewan": 1796601628069
     },
     "lastActiveDate": "7/12/2026",
     "activeDays": 3,
-    "energi": 100029,
-    "koin": 8751
+    "energi": 100034,
+    "koin": 9370
   },
   "6289686216462": {
     "jid": "6289686216462",
