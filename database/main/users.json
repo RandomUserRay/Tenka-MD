@@ -35469,7 +35469,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 58256,
+    "exp": 58271,
     "level": 1,
     "koin": 32726,
     "unlockedFeatures": [],
@@ -35478,9 +35478,9 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-06T06:58:15.934Z",
+    "lastSeen": "2026-12-07T01:54:52.275Z",
     "cooldowns": {
-      "menu": 1796539257340,
+      "menu": 1796608500719,
       "stiker": 1796198666454,
       "s": 1788623062185,
       "play": 1789025624038,
@@ -35529,8 +35529,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "6/12/2026",
-    "activeDays": 16
+    "lastActiveDate": "7/12/2026",
+    "activeDays": 17
   },
   "6285187743901": {
     "jid": "6285187743901",
@@ -121578,7 +121578,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 75,
+    "exp": 90,
     "level": 1,
     "koin": 0,
     "saldo": 0,
