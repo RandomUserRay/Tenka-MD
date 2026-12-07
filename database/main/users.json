@@ -1,13 +1,13 @@
 {
   "6285755379245": {
     "name": "Zay",
-    "lastSeen": "2026-12-07T11:27:51.554Z",
+    "lastSeen": "2026-12-07T11:26:06.047Z",
     "jid": "6285755379245",
     "number": "6285755379245",
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9000278559,
+    "exp": 9000278409,
     "level": 1,
     "koin": 90036390,
     "unlockedFeatures": [],
@@ -53921,7 +53921,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 11244,
+    "exp": 11259,
     "level": 1,
     "koin": 790,
     "unlockedFeatures": [],
@@ -55244,7 +55244,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 250451,
+    "exp": 250436,
     "level": 1,
     "koin": 5915501,
     "unlockedFeatures": [],
@@ -126003,7 +126003,7 @@
       "health": 120,
       "mana": 110
     },
-    "exp": 29241,
+    "exp": 29271,
     "name": "paduka riyy",
     "lastSeen": "2026-12-02T11:48:54.873Z",
     "cooldowns": {
@@ -149038,9 +149038,9 @@
   "6287818872530": {
     "jid": "6287818872530",
     "rpg": {},
-    "exp": 7380,
+    "exp": 7395,
     "name": "{𝗚𝗶𝗼𝘃𝗮𝗻 CEO 𝗝𝗕}😈✌️",
-    "lastSeen": "2026-12-04T04:49:27.787Z",
+    "lastSeen": "2026-12-07T11:28:08.275Z",
     "cooldowns": {
       "play": 1796357701741,
       "promote": 1796109761037,
@@ -149066,11 +149066,12 @@
       "tembak": 1796302444942,
       "terima": 1796302383805,
       "cektsundere": 1796280598756,
-      "owner": 1796359768853
+      "owner": 1796359768853,
+      "tolak": 1796642888471
     },
     "energi": 99999,
-    "lastActiveDate": "4/12/2026",
-    "activeDays": 8,
+    "lastActiveDate": "7/12/2026",
+    "activeDays": 9,
     "registeredAt": 1795865845455,
     "fun": {
       "tembakCount": 3,
@@ -149174,10 +149175,10 @@
       "mana": 135,
       "stamina": 135
     },
-    "exp": 75855,
-    "energi": 99995,
+    "exp": 75870,
+    "energi": 99994,
     "name": "Az-Ril +&?!90",
-    "lastSeen": "2026-12-07T11:11:12.949Z",
+    "lastSeen": "2026-12-07T11:27:19.992Z",
     "cooldowns": {
       "pin": 1796551600432,
       "ganteng": 1795930186047,
@@ -149193,7 +149194,7 @@
       "tebakhewan": 1796552490810,
       "level": 1796552538644,
       "tebakmakanan": 1796552622106,
-      "tembak": 1796545581261,
+      "tembak": 1796642840867,
       "promote": 1796300618002,
       "demote": 1796300641542,
       "menu": 1796300366585,
@@ -149206,8 +149207,8 @@
     "lastActiveDate": "7/12/2026",
     "activeDays": 7,
     "fun": {
-      "tembakTarget": "6281348023370@s.whatsapp.net",
-      "tembakCount": 3
+      "tembakTarget": "6283140460210@s.whatsapp.net",
+      "tembakCount": 4
     },
     "koin": 41119
   },
@@ -155496,6 +155497,11 @@
   },
   "6283142382324": {
     "jid": "6283142382324",
+    "rpg": {},
+    "exp": 15
+  },
+  "6285246014037": {
+    "jid": "6285246014037",
     "rpg": {},
     "exp": 15
   }
