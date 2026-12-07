@@ -60665,8 +60665,8 @@
     "jid": "120363432592483438@g.us",
     "chatStats": {
       "6287882147016@s.whatsapp.net": {
-        "count": 1779,
-        "lastChat": 1796647597580,
+        "count": 1780,
+        "lastChat": 1796648671955,
         "name": "‎"
       },
       "6285126515982@s.whatsapp.net": {
@@ -62730,12 +62730,13 @@
   "120363413304621555@g.us": {
     "chatStats": {
       "62895392652421@s.whatsapp.net": {
-        "count": 3,
-        "lastChat": 1796648667565,
+        "count": 4,
+        "lastChat": 1796648681223,
         "name": "zhafranApis"
       }
     },
     "jid": "120363413304621555@g.us",
-    "name": "Khusus aplikasi bot"
+    "name": "Khusus aplikasi bot",
+    "onlynsfw": true
   }
 }
