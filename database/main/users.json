@@ -152446,18 +152446,19 @@
       "health": 70,
       "bank": 0
     },
-    "exp": 1170,
-    "energi": 99998,
+    "exp": 1200,
+    "energi": 99997,
     "name": "Tillepuh",
-    "lastSeen": "2026-12-07T12:30:17.594Z",
+    "lastSeen": "2026-12-07T12:31:17.632Z",
     "cooldowns": {
       "no": 1796298302158,
       "tolak": 1796298316031,
       "copet": 1796298374066,
-      "bank": 1796299069650
+      "bank": 1796299069650,
+      "play": 1796646683738
     },
-    "lastActiveDate": "3/12/2026",
-    "activeDays": 1,
+    "lastActiveDate": "7/12/2026",
+    "activeDays": 2,
     "fun": {},
     "koin": 0
   },
