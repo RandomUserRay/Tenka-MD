@@ -152637,7 +152637,7 @@
   "6285845790965": {
     "jid": "6285845790965",
     "rpg": {
-      "stamina": 110,
+      "stamina": 85,
       "health": 120,
       "mana": 110,
       "level": 3,
@@ -152646,9 +152646,9 @@
       "maxStamina": 110,
       "bank": 32215
     },
-    "exp": 23692,
+    "exp": 23857,
     "name": "absolute solver",
-    "lastSeen": "2026-12-07T13:12:31.397Z",
+    "lastSeen": "2026-12-07T13:12:43.438Z",
     "cooldowns": {
       "ai": 1796135975318,
       "menu": 1796649024564,
@@ -152687,7 +152687,7 @@
       "buyenergi": 1796299667554,
       "play": 1796648890116
     },
-    "energi": 99997,
+    "energi": 99996,
     "lastActiveDate": "7/12/2026",
     "activeDays": 3,
     "inventory": {
@@ -152700,9 +152700,10 @@
       "legendary": 0,
       "trash": 1,
       "stamina": 1,
-      "common": 0
+      "common": 0,
+      "daging_kelinci": 3
     },
-    "koin": 46696,
+    "koin": 48196,
     "unlockedFeatures": [
       "game"
     ],
