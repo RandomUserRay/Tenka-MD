@@ -155557,5 +155557,18 @@
     "jid": "6283173388370",
     "rpg": {},
     "exp": 15
+  },
+  "6281255594295": {
+    "name": "Omegastore a.k.a YUPI (99%)",
+    "lastSeen": "2026-12-07T13:22:44.529Z",
+    "jid": "6281255594295",
+    "rpg": {},
+    "exp": 30,
+    "cooldowns": {
+      "temagc": 1796649764729
+    },
+    "energi": 15,
+    "lastActiveDate": "7/12/2026",
+    "activeDays": 1
   }
 }
