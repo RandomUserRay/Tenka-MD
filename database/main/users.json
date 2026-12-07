@@ -16227,7 +16227,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9407252,
+    "exp": 9407267,
     "level": 1,
     "koin": 3314102,
     "unlockedFeatures": [],
@@ -151282,10 +151282,11 @@
     "cooldowns": {
       "p": 1795932004762,
       "play": 1796557568069,
-      "menu": 1796112164948
+      "menu": 1796112164948,
+      "ytmp4": 1796624493782
     },
-    "lastActiveDate": "6/12/2026",
-    "activeDays": 4,
+    "lastActiveDate": "7/12/2026",
+    "activeDays": 5,
     "energi": 99997
   },
   "6285714494070": {
@@ -153670,7 +153671,7 @@
       "mana": 120,
       "stamina": 120
     },
-    "exp": 44945,
+    "exp": 44960,
     "name": "Gilang",
     "lastSeen": "2026-12-07T01:26:37.007Z",
     "cooldowns": {
@@ -154139,7 +154140,7 @@
   "6285196656950": {
     "jid": "6285196656950",
     "rpg": {},
-    "exp": 810,
+    "exp": 825,
     "energi": 99999
   },
   "6282229460199": {
