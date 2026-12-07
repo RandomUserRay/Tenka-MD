@@ -55244,7 +55244,7 @@
     "energi": 99989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 250496,
+    "exp": 250451,
     "level": 1,
     "koin": 5915501,
     "unlockedFeatures": [],
@@ -144350,7 +144350,7 @@
       "mana": 160,
       "stamina": 160
     },
-    "exp": 128462,
+    "exp": 128447,
     "name": "ilan",
     "lastSeen": "2026-12-07T10:46:17.985Z",
     "energi": 999999,
@@ -150220,7 +150220,7 @@
   "6282326528522": {
     "jid": "6282326528522",
     "rpg": {},
-    "exp": 1200,
+    "exp": 1185,
     "energi": 99999
   },
   "6285761120005": {
@@ -150553,7 +150553,7 @@
       "spouse": "6285187171485@s.whatsapp.net",
       "marriedAt": 1796136398442
     },
-    "exp": 4725,
+    "exp": 4770,
     "energi": 99999,
     "cooldowns": {
       "ytmp4": 1795923056705,
@@ -150565,7 +150565,7 @@
     "lastActiveDate": "3/12/2026",
     "activeDays": 3,
     "name": "raquella´",
-    "lastSeen": "2026-12-07T13:18:26.056Z",
+    "lastSeen": "2026-12-07T13:23:00.794Z",
     "fun": {
       "pasangan": "6285187171485@s.whatsapp.net",
       "jadiPacar": 1796135695163
@@ -152647,9 +152647,9 @@
       "maxStamina": 110,
       "bank": 32215
     },
-    "exp": 27411,
+    "exp": 27641,
     "name": "absolute solver",
-    "lastSeen": "2026-12-07T13:21:27.064Z",
+    "lastSeen": "2026-12-07T13:22:45.589Z",
     "cooldowns": {
       "ai": 1796135975318,
       "menu": 1796649024564,
@@ -152662,7 +152662,7 @@
       "buyfitur": 1796299617418,
       "craft": 1796649687212,
       "maling": 1796296423510,
-      "copet": 1796649388919,
+      "copet": 1796649768236,
       "istirahat": 1796296654457,
       "kill": 1796296777654,
       "how": 1796296818804,
@@ -152691,7 +152691,7 @@
       "berburu": 1796649629314,
       "jualan": 1796649426784
     },
-    "energi": 99989,
+    "energi": 99988,
     "lastActiveDate": "7/12/2026",
     "activeDays": 3,
     "inventory": {
@@ -152709,7 +152709,7 @@
       "daging_rusa": 2,
       "bulu_rubah": 1
     },
-    "koin": 103190,
+    "koin": 111190,
     "unlockedFeatures": [
       "game"
     ],
@@ -155556,18 +155556,5 @@
     "jid": "6283173388370",
     "rpg": {},
     "exp": 15
-  },
-  "6281255594295": {
-    "name": "Omegastore a.k.a YUPI (99%)",
-    "lastSeen": "2026-12-07T13:22:44.529Z",
-    "jid": "6281255594295",
-    "rpg": {},
-    "exp": 30,
-    "cooldowns": {
-      "temagc": 1796649764729
-    },
-    "energi": 15,
-    "lastActiveDate": "7/12/2026",
-    "activeDays": 1
   }
 }
