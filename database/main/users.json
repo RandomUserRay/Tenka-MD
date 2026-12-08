@@ -96473,7 +96473,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1500,
+    "exp": 1530,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -143276,10 +143276,10 @@
       "mana": 145,
       "stamina": 145
     },
-    "exp": 94951,
+    "exp": 94981,
     "energi": 999999,
     "name": "Aby",
-    "lastSeen": "2026-12-08T12:00:18.682Z",
+    "lastSeen": "2026-12-08T15:53:41.237Z",
     "cooldowns": {
       "afk": 1794122423850,
       "menu": 1796103663061,
@@ -143320,10 +143320,11 @@
       "pin": 1796113396376,
       "pinpack": 1796044423229,
       "tendang": 1796048125808,
-      "cektinggi": 1796103857823
+      "cektinggi": 1796103857823,
+      "level": 1796745221968
     },
-    "lastActiveDate": "1/12/2026",
-    "activeDays": 8,
+    "lastActiveDate": "8/12/2026",
+    "activeDays": 9,
     "koin": 52054,
     "registeredAt": 1795865842510
   },
@@ -147405,7 +147406,7 @@
   "6283114662019": {
     "jid": "6283114662019",
     "rpg": {},
-    "exp": 4560,
+    "exp": 4575,
     "name": "Chandra",
     "lastSeen": "2026-11-22T01:37:04.587Z",
     "energi": 99999,
