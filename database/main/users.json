@@ -36028,10 +36028,10 @@
     "jid": "6282131144804",
     "name": "r.maendr",
     "number": "6282131144804",
-    "energi": 99991,
+    "energi": 99990,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1094262,
+    "exp": 1094277,
     "level": 1,
     "koin": 5888550,
     "unlockedFeatures": [],
@@ -36040,7 +36040,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-08T01:01:09.744Z",
+    "lastSeen": "2026-12-08T01:01:32.326Z",
     "cooldowns": {
       "toimg": 1784896295473,
       "tovideo": 1783750078239,
@@ -36296,7 +36296,8 @@
       "ar": 1795787541765,
       "antiremove": 1795868365705,
       "listowner": 1795903343263,
-      "swm": 1796691397738
+      "swm": 1796691397738,
+      "royaltext": 1796691694694
     },
     "clanId": null,
     "isRegistered": false,
