@@ -91711,10 +91711,10 @@
     "jid": "6281262657079",
     "name": "Leon Bethel",
     "number": "6281262657079",
-    "energi": 99999,
+    "energi": 999998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 81105,
+    "exp": 81120,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -91724,9 +91724,9 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-07T03:28:20.370Z",
+    "lastSeen": "2026-12-08T13:40:35.671Z",
     "cooldowns": {
-      "play": 1796482661591,
+      "play": 1796737240153,
       "toimg": 1790829435907,
       "hitamkan": 1793745509270,
       "benefitpremium": 1786929820395,
@@ -91784,8 +91784,8 @@
     },
     "inventory": {},
     "access": [],
-    "lastActiveDate": "7/12/2026",
-    "activeDays": 48
+    "lastActiveDate": "8/12/2026",
+    "activeDays": 49
   },
   "6287780573884": {
     "jid": "6287780573884",
@@ -143745,7 +143745,7 @@
       "mana": 135,
       "stamina": 135
     },
-    "exp": 78126,
+    "exp": 78156,
     "name": "ejaa",
     "lastSeen": "2026-12-08T06:55:36.270Z",
     "energi": 999999,
