@@ -61246,8 +61246,8 @@
         "name": "jellup, jelin imup"
       },
       "6285187171485@s.whatsapp.net": {
-        "count": 358,
-        "lastChat": 1796693193981,
+        "count": 359,
+        "lastChat": 1796693206734,
         "name": "i'm not your bro"
       },
       "6285274862424@s.whatsapp.net": {
@@ -61307,7 +61307,10 @@
     "goodbye": true,
     "leave": true,
     "mutegc": false,
-    "game": true
+    "game": true,
+    "mutedMembers": [
+      "6285845790965@s.whatsapp.net"
+    ]
   },
   "120363430743159722@g.us": {
     "welcome": false,
