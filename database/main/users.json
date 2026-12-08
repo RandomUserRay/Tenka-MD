@@ -55248,7 +55248,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 250736,
+    "exp": 250751,
     "level": 1,
     "koin": 5915501,
     "unlockedFeatures": [],
@@ -155623,16 +155623,17 @@
   },
   "6281255594295": {
     "name": "Omegastore a.k.a YUPI (99%)",
-    "lastSeen": "2026-12-07T13:22:44.529Z",
+    "lastSeen": "2026-12-08T09:15:55.352Z",
     "jid": "6281255594295",
     "rpg": {},
-    "exp": 270,
+    "exp": 285,
     "cooldowns": {
-      "temagc": 1796649764729
+      "temagc": 1796649764729,
+      "unmute": 1796721355506
     },
     "energi": 99999,
-    "lastActiveDate": "7/12/2026",
-    "activeDays": 1
+    "lastActiveDate": "8/12/2026",
+    "activeDays": 2
   },
   "6281215752287": {
     "jid": "6281215752287",
