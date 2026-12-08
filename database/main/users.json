@@ -9914,7 +9914,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 64440,
+    "exp": 64455,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -55248,7 +55248,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 250766,
+    "exp": 250796,
     "level": 1,
     "koin": 5915501,
     "unlockedFeatures": [],
@@ -55257,7 +55257,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-08T09:13:43.687Z",
+    "lastSeen": "2026-12-08T09:16:26.192Z",
     "cooldowns": {
       "afk": 1791302016736,
       "bot": 1785306210435,
@@ -55312,7 +55312,8 @@
       "p": 1795854378771,
       "saudio": 1796518392237,
       "temagc": 1796649716865,
-      "mutemember": 1796721224159
+      "mutemember": 1796721224159,
+      "unmutemember": 1796721386318
     },
     "clanId": null,
     "isRegistered": false,
@@ -137951,7 +137952,7 @@
   "62882000447917": {
     "jid": "62882000447917",
     "rpg": {},
-    "exp": 90,
+    "exp": 120,
     "energi": 99998,
     "name": "fley lynee小さい...≧⁠▽⁠≦...",
     "lastSeen": "2026-12-08T09:13:24.592Z",
@@ -155623,13 +155624,14 @@
   },
   "6281255594295": {
     "name": "Omegastore a.k.a YUPI (99%)",
-    "lastSeen": "2026-12-08T09:15:55.352Z",
+    "lastSeen": "2026-12-08T09:16:25.000Z",
     "jid": "6281255594295",
     "rpg": {},
-    "exp": 285,
+    "exp": 300,
     "cooldowns": {
       "temagc": 1796649764729,
-      "unmute": 1796721355506
+      "unmute": 1796721355506,
+      "unmutemember": 1796721385108
     },
     "energi": 99999,
     "lastActiveDate": "8/12/2026",
