@@ -132261,10 +132261,10 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 8160,
-    "energi": 99999,
+    "exp": 8175,
+    "energi": 999999,
     "name": "zangetsu",
-    "lastSeen": "2026-12-09T13:23:38.707Z",
+    "lastSeen": "2026-12-09T22:29:31.318Z",
     "cooldowns": {
       "top": 1796209342666,
       "cekfemboy": 1796033887896,
@@ -132274,10 +132274,11 @@
       "topchat": 1796034852531,
       "promote": 1796035223652,
       "list": 1796209324017,
-      "close": 1796209615060
+      "close": 1796209615060,
+      "open": 1796855371989
     },
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 5
+    "lastActiveDate": "10/12/2026",
+    "activeDays": 6
   },
   "6289514871890": {
     "name": "Christ",
