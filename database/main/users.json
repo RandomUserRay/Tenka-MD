@@ -107575,7 +107575,7 @@
     "energi": 999998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9910,
+    "exp": 9925,
     "level": 1,
     "koin": 1228,
     "saldo": 0,
@@ -107585,7 +107585,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-09T04:22:11.073Z",
+    "lastSeen": "2026-12-09T04:23:05.247Z",
     "cooldowns": {
       "allmenu": 1789179589330,
       "owner": 1796299748780,
@@ -107622,7 +107622,8 @@
       "notifmakan": 1796300929556,
       "notiftidur": 1796300939376,
       "brathd": 1796790053400,
-      "asupan": 1796790133839
+      "asupan": 1796790133839,
+      "brat": 1796790185648
     },
     "clanId": null,
     "isRegistered": false,
