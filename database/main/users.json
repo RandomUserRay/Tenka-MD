@@ -123252,7 +123252,7 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 39840,
+    "exp": 39855,
     "energi": 99999,
     "name": "Noah",
     "lastSeen": "2026-11-29T07:01:24.820Z",
@@ -150344,7 +150344,11 @@
     "energi": 999999,
     "name": "💢 kotak",
     "lastSeen": "2026-12-09T10:38:12.932Z",
-    "cooldowns": {}
+    "cooldowns": {
+      "menu": 1796812696747
+    },
+    "lastActiveDate": "9/12/2026",
+    "activeDays": 1
   },
   "6285231493527": {
     "jid": "6285231493527",
