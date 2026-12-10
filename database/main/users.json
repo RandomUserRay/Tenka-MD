@@ -130459,10 +130459,10 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 23969,
-    "energi": 99999,
+    "exp": 23984,
+    "energi": 999999,
     "name": "ikhsan",
-    "lastSeen": "2026-12-07T14:04:31.042Z",
+    "lastSeen": "2026-12-10T11:55:06.074Z",
     "cooldowns": {
       "level": 1795932211103,
       "asahotak": 1795932233942,
@@ -130471,10 +130471,11 @@
       "play": 1795932868395,
       "buat": 1795933819245,
       "cekfemboy": 1796203540132,
-      "cekpintar": 1796203624251
+      "cekpintar": 1796203624251,
+      "cekganteng": 1796903706234
     },
-    "lastActiveDate": "2/12/2026",
-    "activeDays": 5,
+    "lastActiveDate": "10/12/2026",
+    "activeDays": 6,
     "koin": 10387,
     "inventory": {}
   },
@@ -144400,7 +144401,7 @@
       "mana": 165,
       "stamina": 165
     },
-    "exp": 132572,
+    "exp": 132587,
     "name": "ilan",
     "lastSeen": "2026-12-10T11:54:18.802Z",
     "energi": 999999,
