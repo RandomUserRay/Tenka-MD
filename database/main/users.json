@@ -142497,16 +142497,16 @@
   "6285196007841": {
     "jid": "6285196007841",
     "rpg": {
-      "level": 5,
-      "maxHealth": 140,
-      "maxMana": 120,
-      "maxStamina": 120,
-      "health": 140,
-      "mana": 120,
-      "stamina": 120
+      "level": 6,
+      "maxHealth": 150,
+      "maxMana": 125,
+      "maxStamina": 125,
+      "health": 150,
+      "mana": 125,
+      "stamina": 125
     },
-    "exp": 49837,
-    "energi": 999999,
+    "exp": 51426,
+    "energi": 1000005,
     "name": "Finzz Str",
     "lastSeen": "2026-12-10T15:10:40.959Z",
     "cooldowns": {
@@ -142573,7 +142573,7 @@
       "ditolakCount": 3,
       "tembakTarget": "6282177728614@s.whatsapp.net"
     },
-    "koin": 1607
+    "koin": 2111
   },
   "6283198669202": {
     "jid": "6283198669202",
