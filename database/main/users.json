@@ -142503,15 +142503,15 @@
       "mana": 120,
       "stamina": 120
     },
-    "exp": 49282,
+    "exp": 49312,
     "energi": 999998,
     "name": "Finzz Str",
-    "lastSeen": "2026-12-10T11:48:01.045Z",
+    "lastSeen": "2026-12-10T11:48:32.675Z",
     "cooldowns": {
       "topchat": 1794064007423,
       "goblok": 1794066799223,
       "cekfemboy": 1795959490640,
-      "tembak": 1796903281989,
+      "tembak": 1796903312890,
       "promote": 1796652116571,
       "demote": 1796897017234,
       "femboy": 1794232816034,
@@ -142559,10 +142559,11 @@
     "lastActiveDate": "10/12/2026",
     "activeDays": 21,
     "fun": {
-      "tembakCount": 9,
+      "tembakCount": 10,
       "jadiPacar": 1796118053467,
       "terimaCount": 3,
-      "ditolakCount": 3
+      "ditolakCount": 3,
+      "tembakTarget": "6282177728614@s.whatsapp.net"
     },
     "koin": 1607
   },
@@ -144398,7 +144399,7 @@
       "mana": 165,
       "stamina": 165
     },
-    "exp": 132407,
+    "exp": 132422,
     "name": "ilan",
     "lastSeen": "2026-12-10T11:48:08.220Z",
     "energi": 999999,
