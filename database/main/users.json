@@ -142505,10 +142505,10 @@
       "mana": 120,
       "stamina": 120
     },
-    "exp": 49747,
+    "exp": 49777,
     "energi": 999999,
     "name": "Finzz Str",
-    "lastSeen": "2026-12-10T15:09:23.852Z",
+    "lastSeen": "2026-12-10T15:09:51.936Z",
     "cooldowns": {
       "topchat": 1796903600587,
       "goblok": 1794066799223,
@@ -142539,7 +142539,7 @@
       "tebaknegara": 1795917990531,
       "h": 1795918707712,
       "ceklevel": 1795933828862,
-      "tolak": 1795935166920,
+      "tolak": 1796915392193,
       "play": 1795935389246,
       "terima": 1795935848003,
       "putus": 1796542397414,
@@ -144405,9 +144405,9 @@
       "mana": 165,
       "stamina": 165
     },
-    "exp": 134387,
+    "exp": 134402,
     "name": "ilan",
-    "lastSeen": "2026-12-10T15:09:24.622Z",
+    "lastSeen": "2026-12-10T15:09:46.218Z",
     "energi": 999999,
     "cooldowns": {
       "menu": 1795958226816,
@@ -144459,7 +144459,8 @@
       "kaya": 1796205512314,
       "close": 1796492170816,
       "mutebot": 1796904359485,
-      "money": 1796915364799
+      "money": 1796915364799,
+      "buyfitur": 1796915386345
     },
     "lastActiveDate": "10/12/2026",
     "activeDays": 13,
@@ -144468,8 +144469,7 @@
       "tembakCount": 9,
       "jadiPacar": 1794462951003,
       "terimaCount": 1,
-      "ditolakCount": 3,
-      "tembakTarget": "6285196007841@s.whatsapp.net"
+      "ditolakCount": 4
     }
   },
   "6282240032890": {
