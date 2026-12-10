@@ -25990,7 +25990,7 @@
     "energi": 999997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 105134,
+    "exp": 105149,
     "level": 1,
     "koin": 938,
     "unlockedFeatures": [],
@@ -25999,7 +25999,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-10T11:51:17.423Z",
+    "lastSeen": "2026-12-10T11:51:59.398Z",
     "cooldowns": {
       "kind": 1782744953366,
       "femboy": 1786877110068,
@@ -26085,7 +26085,7 @@
       "ship": 1789051725396,
       "h": 1789197034838,
       "ttmp3": 1789644547803,
-      "pin": 1796903482228
+      "pin": 1796903524062
     },
     "clanId": null,
     "isRegistered": false,
@@ -132262,10 +132262,10 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 8625,
+    "exp": 8640,
     "energi": 999999,
     "name": "zangetsu",
-    "lastSeen": "2026-12-09T22:29:31.318Z",
+    "lastSeen": "2026-12-10T11:52:00.909Z",
     "cooldowns": {
       "top": 1796209342666,
       "cekfemboy": 1796033887896,
@@ -132276,7 +132276,8 @@
       "promote": 1796035223652,
       "list": 1796209324017,
       "close": 1796209615060,
-      "open": 1796855371989
+      "open": 1796855371989,
+      "kick": 1796903521799
     },
     "lastActiveDate": "10/12/2026",
     "activeDays": 6
