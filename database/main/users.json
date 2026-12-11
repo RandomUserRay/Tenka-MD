@@ -151420,19 +151420,20 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-07T06:26:18.446Z",
+    "lastSeen": "2026-12-11T14:13:28.754Z",
     "jid": "6285220336923",
     "rpg": {},
-    "exp": 330,
+    "exp": 345,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1796557568069,
       "menu": 1796112164948,
-      "caudiosticker": 1796624835824
+      "caudiosticker": 1796624835824,
+      "menucat": 1796998409676
     },
-    "lastActiveDate": "7/12/2026",
-    "activeDays": 5,
-    "energi": 99999
+    "lastActiveDate": "11/12/2026",
+    "activeDays": 6,
+    "energi": 999999
   },
   "6285714494070": {
     "jid": "6285714494070",
