@@ -91557,7 +91557,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 32599,
+    "exp": 32614,
     "level": 1,
     "koin": 7602,
     "saldo": 0,
@@ -91715,7 +91715,7 @@
     "energi": 999998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 83880,
+    "exp": 83955,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -155835,6 +155835,11 @@
   },
   "6285823042605": {
     "jid": "6285823042605",
+    "rpg": {},
+    "exp": 60
+  },
+  "76657264181257": {
+    "jid": "76657264181257",
     "rpg": {},
     "exp": 60
   }
