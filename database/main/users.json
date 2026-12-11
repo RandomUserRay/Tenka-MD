@@ -29273,10 +29273,10 @@
     "jid": "6285187171485",
     "name": "i'm not your bro",
     "number": "6285187171485",
-    "energi": 99999,
+    "energi": 999998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 208647,
+    "exp": 208662,
     "level": 1,
     "koin": 18203,
     "unlockedFeatures": [
@@ -29287,7 +29287,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-10T12:38:19.613Z",
+    "lastSeen": "2026-12-11T14:24:47.890Z",
     "cooldowns": {
       "menu": 1796136002761,
       "allmenu": 1786790208296,
@@ -29349,7 +29349,7 @@
       "antitoxic": 1788265043285,
       "listtoxic": 1788264826840,
       "tt": 1796204495111,
-      "ttmp3": 1791364132366,
+      "ttmp3": 1796999092379,
       "hd": 1784640271962,
       "remini": 1782985011101,
       "jadwalsholat": 1782985761080,
@@ -147598,7 +147598,7 @@
   "6288228853696": {
     "jid": "6288228853696",
     "rpg": {},
-    "exp": 3405,
+    "exp": 3465,
     "energi": 99999,
     "name": "enigma",
     "lastSeen": "2026-12-08T14:19:02.290Z",
@@ -155849,6 +155849,6 @@
   "6285119509687": {
     "jid": "6285119509687",
     "rpg": {},
-    "exp": 120
+    "exp": 135
   }
 }
