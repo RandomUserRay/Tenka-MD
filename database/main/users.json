@@ -106915,10 +106915,10 @@
     "jid": "6285717515172",
     "name": "Thiryzty X Wanzty",
     "number": "6285717515172",
-    "energi": 99999,
+    "energi": 999998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 280220,
+    "exp": 280235,
     "level": 1,
     "koin": 20000,
     "saldo": 0,
@@ -106928,7 +106928,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-08T02:55:08.704Z",
+    "lastSeen": "2026-12-11T00:42:24.218Z",
     "cooldowns": {
       "menu": 1795877217560,
       "owner": 1793769454839,
@@ -106952,7 +106952,7 @@
       "sticker": 1788678158238,
       "antispam": 1793764756522,
       "admin": 1788766651427,
-      "play": 1796525812447,
+      "play": 1796949749958,
       "ytmp4": 1788627231962,
       "allmenu": 1788627345699,
       "mutemember": 1788627494400,
@@ -107027,8 +107027,8 @@
     },
     "inventory": {},
     "access": [],
-    "lastActiveDate": "8/12/2026",
-    "activeDays": 37
+    "lastActiveDate": "11/12/2026",
+    "activeDays": 38
   },
   "6285859080403": {
     "jid": "6285859080403",
