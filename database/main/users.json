@@ -27197,10 +27197,10 @@
     "jid": "6283181407349",
     "name": "Robben",
     "number": "6283181407349",
-    "energi": 99999,
+    "energi": 999997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 193806,
+    "exp": 193836,
     "level": 1,
     "koin": 1302993,
     "unlockedFeatures": [],
@@ -27209,7 +27209,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-11T14:50:18.021Z",
+    "lastSeen": "2026-12-12T00:37:50.901Z",
     "cooldowns": {
       "afk": 1796653854963,
       "play": 1796895211117,
@@ -27296,7 +27296,7 @@
       "hd": 1791461413902,
       "setwelcome": 1796301874857,
       "warning": 1786619383632,
-      "tohd": 1796211053654,
+      "tohd": 1797035872314,
       "berita": 1786840871374,
       "toimg": 1787625923050,
       "topixel": 1787923256234,
@@ -27345,8 +27345,8 @@
     "access": [],
     "birthday": "02-10",
     "saldo": 0,
-    "lastActiveDate": "10/12/2026",
-    "activeDays": 38
+    "lastActiveDate": "12/12/2026",
+    "activeDays": 39
   },
   "6285643414265": {
     "jid": "6285643414265",
@@ -143788,7 +143788,7 @@
       "mana": 135,
       "stamina": 135
     },
-    "exp": 79176,
+    "exp": 79191,
     "name": "ejaa",
     "lastSeen": "2026-12-08T22:21:41.653Z",
     "energi": 99999,
