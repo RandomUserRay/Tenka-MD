@@ -92986,7 +92986,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1185,
+    "exp": 1200,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -143780,15 +143780,15 @@
   "6285810348037": {
     "jid": "6285810348037",
     "rpg": {
-      "level": 8,
-      "maxHealth": 170,
-      "maxMana": 135,
-      "maxStamina": 135,
-      "health": 170,
-      "mana": 135,
-      "stamina": 135
+      "level": 9,
+      "maxHealth": 180,
+      "maxMana": 140,
+      "maxStamina": 140,
+      "health": 180,
+      "mana": 140,
+      "stamina": 140
     },
-    "exp": 79986,
+    "exp": 80001,
     "name": "ejaa",
     "lastSeen": "2026-12-12T06:03:11.245Z",
     "energi": 999999,
