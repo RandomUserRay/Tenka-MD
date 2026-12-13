@@ -132271,10 +132271,10 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 9855,
-    "energi": 99999,
+    "exp": 9870,
+    "energi": 999999,
     "name": "zangetsu",
-    "lastSeen": "2026-12-10T11:55:54.978Z",
+    "lastSeen": "2026-12-13T04:56:06.348Z",
     "cooldowns": {
       "top": 1796903755140,
       "cekfemboy": 1796033887896,
@@ -132286,10 +132286,11 @@
       "list": 1796209324017,
       "close": 1796209615060,
       "open": 1796855371989,
-      "kick": 1796903521799
+      "kick": 1796903521799,
+      "apa": 1797137766756
     },
-    "lastActiveDate": "10/12/2026",
-    "activeDays": 6
+    "lastActiveDate": "13/12/2026",
+    "activeDays": 7
   },
   "6289514871890": {
     "name": "Christ",
@@ -142514,7 +142515,7 @@
       "mana": 135,
       "stamina": 135
     },
-    "exp": 70798,
+    "exp": 70813,
     "energi": 99999,
     "name": "Finzz Str",
     "lastSeen": "2026-12-12T13:45:03.628Z",
