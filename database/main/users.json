@@ -147805,11 +147805,15 @@
   "6285165965994": {
     "jid": "6285165965994",
     "rpg": {},
-    "exp": 180,
-    "energi": 99999,
+    "exp": 195,
+    "energi": 999999,
     "name": "cucu nyα rαjα iblis><",
-    "lastSeen": "2026-12-13T11:54:55.694Z",
-    "cooldowns": {}
+    "lastSeen": "2026-12-13T23:48:55.936Z",
+    "cooldowns": {
+      "afk": 1797205738389
+    },
+    "lastActiveDate": "14/12/2026",
+    "activeDays": 1
   },
   "6285972566556": {
     "name": "Nikcu",
