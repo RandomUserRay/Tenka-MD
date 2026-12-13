@@ -132267,11 +132267,15 @@
   "6285701106957": {
     "jid": "6285701106957",
     "rpg": {
-      "stamina": 100,
-      "health": 105,
-      "mana": 53
+      "stamina": 105,
+      "health": 110,
+      "mana": 105,
+      "level": 2,
+      "maxHealth": 110,
+      "maxMana": 105,
+      "maxStamina": 105
     },
-    "exp": 9990,
+    "exp": 10005,
     "energi": 999999,
     "name": "zangetsu",
     "lastSeen": "2026-12-13T04:56:06.348Z",
