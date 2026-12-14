@@ -1604,7 +1604,7 @@
     "jid": "6285811674575",
     "name": "kirafkasuw",
     "number": "6285811674575",
-    "energi": 999997,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 331886,
@@ -4531,7 +4531,7 @@
     "jid": "628565071625",
     "name": "FizzMom",
     "number": "628565071625",
-    "energi": 999997,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 238445,
@@ -29275,7 +29275,7 @@
     "jid": "6285187171485",
     "name": "i'm not your bro",
     "number": "6285187171485",
-    "energi": 999997,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 209007,
@@ -35469,7 +35469,7 @@
     "jid": "62882000733701",
     "name": "🐰",
     "number": "62882000733701",
-    "energi": 999998,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 58451,
@@ -97779,7 +97779,7 @@
     "jid": "6283139380069",
     "name": "shiro",
     "number": "6283139380069",
-    "energi": 999998,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 70384,
@@ -132280,7 +132280,7 @@
       "maxStamina": 105
     },
     "exp": 10290,
-    "energi": 999999,
+    "energi": 99999,
     "name": "zangetsu",
     "lastSeen": "2026-12-13T22:27:17.553Z",
     "cooldowns": {
@@ -139719,7 +139719,7 @@
       "stamina": 120
     },
     "exp": 43778,
-    "energi": 999999,
+    "energi": 99999,
     "name": "pot?",
     "lastSeen": "2026-12-14T15:01:05.277Z",
     "cooldowns": {
@@ -142525,7 +142525,7 @@
       "stamina": 135
     },
     "exp": 77263,
-    "energi": 999999,
+    "energi": 99999,
     "name": "Finzz Str",
     "lastSeen": "2026-12-14T14:57:26.653Z",
     "cooldowns": {
@@ -143805,7 +143805,7 @@
     "exp": 92526,
     "name": "ejaa",
     "lastSeen": "2026-12-14T15:06:27.292Z",
-    "energi": 999998,
+    "energi": 99999,
     "cooldowns": {
       "cekhoki": 1794067206867,
       "afk": 1794708030891,
@@ -147813,7 +147813,7 @@
     "jid": "6285165965994",
     "rpg": {},
     "exp": 195,
-    "energi": 999999,
+    "energi": 99999,
     "name": "cucu nyα rαjα iblis><",
     "lastSeen": "2026-12-13T23:48:55.936Z",
     "cooldowns": {
@@ -150435,7 +150435,7 @@
       "stamina": 110
     },
     "exp": 22004,
-    "energi": 999999,
+    "energi": 99999,
     "koin": 7126,
     "name": "Alvaro 999",
     "lastSeen": "2026-12-14T07:48:35.131Z",
@@ -150665,7 +150665,7 @@
       "asupantiktok": 1797234431727,
       "hentaivid": 1797234442740
     },
-    "energi": 999997,
+    "energi": 99999,
     "lastActiveDate": "14/12/2026",
     "activeDays": 16,
     "koin": 48937,
@@ -150826,7 +150826,7 @@
     },
     "lastActiveDate": "14/12/2026",
     "activeDays": 7,
-    "energi": 999998,
+    "energi": 99999,
     "registeredAt": 1795881337802,
     "koin": 10400
   },
@@ -151475,7 +151475,7 @@
     },
     "lastActiveDate": "14/12/2026",
     "activeDays": 8,
-    "energi": 999998
+    "energi": 99999
   },
   "6285714494070": {
     "jid": "6285714494070",
@@ -155955,11 +155955,13 @@
   "6281371916080": {
     "jid": "6281371916080",
     "rpg": {},
-    "exp": 15
+    "exp": 15,
+    "energi": 99999
   },
   "6285141564258": {
     "jid": "6285141564258",
     "rpg": {},
-    "exp": 30
+    "exp": 30,
+    "energi": 99999
   }
 }
