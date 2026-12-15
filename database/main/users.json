@@ -147436,8 +147436,16 @@
     "name": "Yui Hirasawa",
     "lastSeen": "2026-11-22T16:34:10.661Z",
     "jid": "6283167062831",
-    "rpg": {},
-    "exp": 9975,
+    "rpg": {
+      "level": 2,
+      "maxHealth": 110,
+      "maxMana": 105,
+      "maxStamina": 105,
+      "health": 110,
+      "mana": 105,
+      "stamina": 105
+    },
+    "exp": 10050,
     "lastActiveDate": "22/11/2026",
     "activeDays": 2,
     "energi": 99999,
