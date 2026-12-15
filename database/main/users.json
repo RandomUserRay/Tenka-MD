@@ -91720,7 +91720,7 @@
     "energi": 999997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 89250,
+    "exp": 89265,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -91730,7 +91730,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-15T17:00:18.124Z",
+    "lastSeen": "2026-12-15T17:00:49.315Z",
     "cooldowns": {
       "play": 1797353468811,
       "toimg": 1790829435907,
@@ -93001,7 +93001,8 @@
     "unregisteredAt": null,
     "lastSeen": "2026-12-15T17:00:40.935Z",
     "cooldowns": {
-      "play": 1786869942161
+      "play": 1786869942161,
+      "pin": 1797354046974
     },
     "clanId": null,
     "isRegistered": false,
@@ -93010,7 +93011,9 @@
     "regGender": null,
     "rpg": {},
     "inventory": {},
-    "access": []
+    "access": [],
+    "lastActiveDate": "16/12/2026",
+    "activeDays": 1
   },
   "6285822026248": {
     "jid": "6285822026248",
