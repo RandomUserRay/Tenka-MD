@@ -99988,7 +99988,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 60600,
+    "exp": 60615,
     "level": 1,
     "koin": 1000000,
     "saldo": 0,
@@ -99998,11 +99998,11 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-16T10:44:40.114Z",
+    "lastSeen": "2026-12-16T10:44:56.913Z",
     "cooldowns": {
       "play": 1795280158555,
-      "menu": 1795916821533,
-      "menucat": 1795916828916,
+      "menu": 1797417889461,
+      "menucat": 1797417897170,
       "cekfemboy": 1795588773134,
       "femboy": 1795916805625,
       "s": 1795266364715,
@@ -100060,8 +100060,8 @@
     },
     "inventory": {},
     "access": [],
-    "lastActiveDate": "29/11/2026",
-    "activeDays": 29
+    "lastActiveDate": "16/12/2026",
+    "activeDays": 30
   },
   "6283139500330": {
     "jid": "6283139500330",
@@ -148130,15 +148130,16 @@
   "6285139615605": {
     "jid": "6285139615605",
     "rpg": {},
-    "exp": 5010,
-    "energi": 99999,
+    "exp": 5040,
+    "energi": 999999,
     "name": "iky",
-    "lastSeen": "2026-12-09T02:39:44.634Z",
+    "lastSeen": "2026-12-16T10:44:51.236Z",
     "cooldowns": {
-      "pp": 1796038165274
+      "pp": 1796038165274,
+      "menu": 1797417891870
     },
-    "lastActiveDate": "30/11/2026",
-    "activeDays": 1
+    "lastActiveDate": "16/12/2026",
+    "activeDays": 2
   },
   "6282255070728": {
     "jid": "6282255070728",
