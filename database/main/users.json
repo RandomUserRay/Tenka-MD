@@ -22881,7 +22881,7 @@
     "jid": "6289677467174",
     "name": "lixxya :3",
     "number": "6289677467174",
-    "energi": 999997,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 30862,
@@ -27197,7 +27197,7 @@
     "jid": "6283181407349",
     "name": "Robben",
     "number": "6283181407349",
-    "energi": 999998,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 193941,
@@ -29275,7 +29275,7 @@
     "jid": "6285187171485",
     "name": "i'm not your bro",
     "number": "6285187171485",
-    "energi": 999998,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 209187,
@@ -68121,7 +68121,7 @@
     "jid": "6283135864303",
     "name": "_",
     "number": "6283135864303",
-    "energi": 999997,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 183486,
@@ -91718,10 +91718,10 @@
     "jid": "6281262657079",
     "name": "Leon Bethel",
     "number": "6281262657079",
-    "energi": 999999,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 91275,
+    "exp": 91260,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -97784,7 +97784,7 @@
     "jid": "6283139380069",
     "name": "shiro",
     "number": "6283139380069",
-    "energi": 999998,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 70534,
@@ -106926,7 +106926,7 @@
     "jid": "6285717515172",
     "name": "Thiryzty X Wanzty",
     "number": "6285717515172",
-    "energi": 999998,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 280310,
@@ -130363,7 +130363,7 @@
       "stamina": 105
     },
     "exp": 13620,
-    "energi": 999999,
+    "energi": 99999,
     "name": "𝑟𝑖𝑙𝑙",
     "lastSeen": "2026-12-17T13:46:07.368Z",
     "cooldowns": {
@@ -132295,7 +132295,7 @@
       "maxStamina": 105
     },
     "exp": 10410,
-    "energi": 999999,
+    "energi": 99999,
     "name": "zangetsu",
     "lastSeen": "2026-12-16T22:44:26.566Z",
     "cooldowns": {
@@ -147840,7 +147840,7 @@
     "jid": "6285165965994",
     "rpg": {},
     "exp": 285,
-    "energi": 999999,
+    "energi": 99999,
     "name": "cucu nyα rαjα iblis><",
     "lastSeen": "2026-12-17T14:17:39.628Z",
     "cooldowns": {
@@ -151507,7 +151507,7 @@
     },
     "lastActiveDate": "17/12/2026",
     "activeDays": 10,
-    "energi": 999998
+    "energi": 99999
   },
   "6285714494070": {
     "jid": "6285714494070",
@@ -156017,11 +156017,13 @@
   "6289678026729": {
     "jid": "6289678026729",
     "rpg": {},
-    "exp": 240
+    "exp": 240,
+    "energi": 99999
   },
   "6289525841132": {
     "jid": "6289525841132",
     "rpg": {},
-    "exp": 60
+    "exp": 45,
+    "energi": 99999
   }
 }
