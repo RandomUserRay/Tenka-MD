@@ -1604,7 +1604,7 @@
     "jid": "6285811674575",
     "name": "kirafkasuw",
     "number": "6285811674575",
-    "energi": 999997,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 331916,
@@ -4098,7 +4098,7 @@
     "jid": "62881023861379",
     "name": "𝐒",
     "number": "62881023861379",
-    "energi": 999997,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 104565,
@@ -22881,7 +22881,7 @@
     "jid": "6289677467174",
     "name": "lixxya :3",
     "number": "6289677467174",
-    "energi": 999989,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 30907,
@@ -53470,7 +53470,7 @@
     "lastSeen": "2026-12-18T12:21:06.767Z",
     "jid": "62882003337904",
     "number": "62882003337904",
-    "energi": 999989,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 176714,
@@ -68121,7 +68121,7 @@
     "jid": "6283135864303",
     "name": "_",
     "number": "6283135864303",
-    "energi": 999997,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 183546,
@@ -72204,7 +72204,7 @@
     "jid": "6287811930699",
     "name": "P",
     "number": "6287811930699",
-    "energi": 999997,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 77366,
@@ -91560,7 +91560,7 @@
     "lastSeen": "2026-12-18T16:50:05.996Z",
     "jid": "6282168671203",
     "number": "6282168671203",
-    "energi": 999999,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 35389,
@@ -91718,7 +91718,7 @@
     "jid": "6281262657079",
     "name": "Leon Bethel",
     "number": "6281262657079",
-    "energi": 999997,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 93210,
@@ -97784,7 +97784,7 @@
     "jid": "6283139380069",
     "name": "shiro",
     "number": "6283139380069",
-    "energi": 999998,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 70654,
@@ -130416,7 +130416,7 @@
       "videy": 1797418476240,
       "afk": 1797342967279
     },
-    "energi": 999997,
+    "energi": 99999,
     "lastActiveDate": "18/12/2026",
     "activeDays": 15
   },
@@ -132295,7 +132295,7 @@
       "maxStamina": 105
     },
     "exp": 10440,
-    "energi": 999999,
+    "energi": 99999,
     "name": "zangetsu",
     "lastSeen": "2026-12-17T22:26:26.799Z",
     "cooldowns": {
@@ -141626,7 +141626,7 @@
       "stamina": 105
     },
     "exp": 13275,
-    "energi": 999998,
+    "energi": 99999,
     "name": "milky Tiger",
     "lastSeen": "2026-12-18T14:05:15.781Z",
     "cooldowns": {
@@ -147508,7 +147508,7 @@
     "jid": "6281527446588",
     "rpg": {},
     "exp": 2385,
-    "energi": 999998,
+    "energi": 99999,
     "cooldowns": {
       "p": 1795173097269,
       "s": 1797600611636,
@@ -150465,7 +150465,7 @@
       "stamina": 110
     },
     "exp": 22079,
-    "energi": 999998,
+    "energi": 99999,
     "koin": 7126,
     "name": "Alvaro 999",
     "lastSeen": "2026-12-18T12:19:59.411Z",
@@ -151507,7 +151507,7 @@
     },
     "lastActiveDate": "18/12/2026",
     "activeDays": 11,
-    "energi": 999998
+    "energi": 99999
   },
   "6285714494070": {
     "jid": "6285714494070",
@@ -156029,23 +156029,27 @@
   "6289526189841": {
     "jid": "6289526189841",
     "rpg": {},
-    "exp": 270
+    "exp": 270,
+    "energi": 99999
   },
   "6283188509315": {
     "jid": "6283188509315",
     "rpg": {},
-    "exp": 45
+    "exp": 45,
+    "energi": 99999
   },
   "6283170603749": {
     "jid": "6283170603749",
     "rpg": {},
     "exp": 45,
     "name": "Kiana",
-    "lastSeen": "2026-12-18T14:54:13.948Z"
+    "lastSeen": "2026-12-18T14:54:13.948Z",
+    "energi": 99999
   },
   "6282282299081": {
     "jid": "6282282299081",
     "rpg": {},
-    "exp": 15
+    "exp": 15,
+    "energi": 99999
   }
 }
