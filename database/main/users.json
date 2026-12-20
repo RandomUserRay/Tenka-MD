@@ -4,7 +4,7 @@
     "lastSeen": "2026-12-20T12:39:34.160Z",
     "jid": "6285755379245",
     "number": "6285755379245",
-    "energi": 999999,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 9000281559,
@@ -1604,7 +1604,7 @@
     "jid": "6285811674575",
     "name": "kirafkasuw",
     "number": "6285811674575",
-    "energi": 999998,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 332261,
@@ -4100,7 +4100,7 @@
     "jid": "62881023861379",
     "name": "𝐒",
     "number": "62881023861379",
-    "energi": 999997,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 104685,
@@ -16921,7 +16921,7 @@
     "jid": "60146540094",
     "name": "Haris♡",
     "number": "60146540094",
-    "energi": 999997,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 5100,
@@ -22886,7 +22886,7 @@
     "jid": "6289677467174",
     "name": "lixxya :3",
     "number": "6289677467174",
-    "energi": 999997,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 31087,
@@ -29280,7 +29280,7 @@
     "jid": "6285187171485",
     "name": "i'm not your bro",
     "number": "6285187171485",
-    "energi": 999997,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 209217,
@@ -36038,7 +36038,7 @@
     "jid": "6282131144804",
     "name": "maendraqt",
     "number": "6282131144804",
-    "energi": 999998,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 1095162,
@@ -72209,7 +72209,7 @@
     "jid": "6287811930699",
     "name": "P",
     "number": "6287811930699",
-    "energi": 999997,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 77456,
@@ -97789,7 +97789,7 @@
     "jid": "6283139380069",
     "name": "shiro",
     "number": "6283139380069",
-    "energi": 999997,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 70744,
@@ -106931,7 +106931,7 @@
     "jid": "6285717515172",
     "name": "Thiryzty X Wanzty",
     "number": "6285717515172",
-    "energi": 999998,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 280325,
@@ -130421,7 +130421,7 @@
       "videy": 1797418476240,
       "afk": 1797342967279
     },
-    "energi": 999997,
+    "energi": 99999,
     "lastActiveDate": "20/12/2026",
     "activeDays": 16
   },
@@ -143827,7 +143827,7 @@
     "exp": 93576,
     "name": "ejaa",
     "lastSeen": "2026-12-20T13:20:06.949Z",
-    "energi": 999999,
+    "energi": 99999,
     "cooldowns": {
       "cekhoki": 1794067206867,
       "afk": 1794708030891,
@@ -150863,7 +150863,7 @@
     },
     "lastActiveDate": "20/12/2026",
     "activeDays": 9,
-    "energi": 999997,
+    "energi": 99999,
     "registeredAt": 1795881337802,
     "koin": 10400
   },
@@ -151513,7 +151513,7 @@
     },
     "lastActiveDate": "20/12/2026",
     "activeDays": 13,
-    "energi": 999997
+    "energi": 99999
   },
   "6285714494070": {
     "jid": "6285714494070",
@@ -156075,6 +156075,7 @@
   "6283852328063": {
     "jid": "6283852328063",
     "rpg": {},
-    "exp": 300
+    "exp": 300,
+    "energi": 99999
   }
 }
