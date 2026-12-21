@@ -53472,13 +53472,13 @@
   },
   "62882003337904": {
     "name": "Yulzz",
-    "lastSeen": "2026-12-21T10:25:04.003Z",
+    "lastSeen": "2026-12-21T10:25:29.601Z",
     "jid": "62882003337904",
     "number": "62882003337904",
     "energi": 99993,
     "isPremium": false,
     "isBanned": false,
-    "exp": 177129,
+    "exp": 177159,
     "level": 1,
     "koin": 50767,
     "unlockedFeatures": [
@@ -155584,11 +155584,11 @@
     "jid": "62895705555665",
     "rpg": {
       "bank": 0,
-      "stamina": 40
+      "stamina": 25
     },
-    "exp": 2785,
+    "exp": 2825,
     "name": "n3x4rd",
-    "lastSeen": "2026-12-21T10:24:52.638Z",
+    "lastSeen": "2026-12-21T10:25:23.893Z",
     "cooldowns": {
       "femboy": 1796634028841,
       "tsundere": 1796634076770,
@@ -155603,12 +155603,16 @@
       "pussy": 1796634263142,
       "menu": 1797848304539,
       "owner": 1797848467491,
-      "play": 1797848634887
+      "play": 1797848634887,
+      "mancing": 1797848728337
     },
     "lastActiveDate": "21/12/2026",
     "activeDays": 2,
     "koin": 34407,
-    "energi": 99997
+    "energi": 99996,
+    "inventory": {
+      "trash": 1
+    }
   },
   "6281252172685": {
     "jid": "6281252172685",
