@@ -53573,7 +53573,8 @@
       "mencuri": 1797848934639,
       "cerai": 1797849024172,
       "marry": 1797849047163,
-      "status": 1797849111323
+      "status": 1797849111323,
+      "kill": 1797849142204
     },
     "clanId": null,
     "isRegistered": false,
@@ -155601,9 +155602,9 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 12937,
+    "exp": 12952,
     "name": "n3x4rd",
-    "lastSeen": "2026-12-21T10:32:04.531Z",
+    "lastSeen": "2026-12-21T10:32:30.484Z",
     "cooldowns": {
       "femboy": 1796634028841,
       "tsundere": 1796634076770,
@@ -155624,12 +155625,13 @@
       "mencuri": 1797848915811,
       "saldo": 1797848992063,
       "status": 1797849098022,
-      "kill": 1797849129391
+      "kill": 1797849129391,
+      "hug": 1797849152499
     },
     "lastActiveDate": "21/12/2026",
     "activeDays": 2,
     "koin": 55568,
-    "energi": 100003,
+    "energi": 100002,
     "inventory": {
       "trash": 2
     }
