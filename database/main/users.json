@@ -1,13 +1,13 @@
 {
   "6285755379245": {
     "name": "Zay",
-    "lastSeen": "2026-12-21T10:36:55.596Z",
+    "lastSeen": "2026-12-21T10:22:20.461Z",
     "jid": "6285755379245",
     "number": "6285755379245",
     "energi": 9999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9000285009,
+    "exp": 9000284859,
     "level": 1,
     "koin": 90036390,
     "unlockedFeatures": [],
@@ -53472,15 +53472,15 @@
   },
   "62882003337904": {
     "name": "Yulzz",
-    "lastSeen": "2026-12-21T10:35:48.803Z",
+    "lastSeen": "2026-12-21T10:36:47.863Z",
     "jid": "62882003337904",
     "number": "62882003337904",
     "energi": 99991,
     "isPremium": false,
     "isBanned": false,
-    "exp": 180700,
+    "exp": 182425,
     "level": 1,
-    "koin": 30050,
+    "koin": 63664,
     "unlockedFeatures": [
       "tools",
       "ai",
@@ -53509,7 +53509,7 @@
       "bratimg": 1784430436018,
       "kerja": 1797848743711,
       "buyenergi": 1784280796782,
-      "freelance": 1797848699670,
+      "freelance": 1797849412187,
       "money": 1796215664009,
       "slot": 1796135819242,
       "bank": 1796032926478,
@@ -53572,7 +53572,7 @@
       "inspect": 1797848594866,
       "mencuri": 1797848934639,
       "cerai": 1797849024172,
-      "marry": 1797849047163,
+      "marry": 1797849390807,
       "status": 1797849111323,
       "kill": 1797849142204,
       "kiss": 1797849167546,
@@ -53584,7 +53584,7 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "stamina": 160,
+      "stamina": 135,
       "level": 19,
       "maxHealth": 280,
       "maxMana": 190,
@@ -53592,8 +53592,8 @@
       "health": 280,
       "mana": 190,
       "bank": 0,
-      "spouse": null,
-      "marriedAt": null
+      "spouse": "62895705555665@s.whatsapp.net",
+      "marriedAt": 1797849414543
     },
     "inventory": {
       "goldchest": 1,
@@ -155595,25 +155595,25 @@
     "jid": "62895705555665",
     "rpg": {
       "bank": 0,
-      "stamina": 95,
+      "stamina": 70,
       "level": 2,
       "maxHealth": 110,
       "maxMana": 105,
       "maxStamina": 105,
       "health": 110,
       "mana": 105,
-      "spouse": null,
-      "marriedAt": null
+      "spouse": "62882003337904@s.whatsapp.net",
+      "marriedAt": 1797849414543
     },
-    "exp": 13282,
+    "exp": 13327,
     "name": "n3x4rd",
-    "lastSeen": "2026-12-21T10:36:17.220Z",
+    "lastSeen": "2026-12-21T10:37:11.972Z",
     "cooldowns": {
       "femboy": 1797849244997,
       "tsundere": 1797849336230,
       "yandere": 1797849278341,
       "gay": 1797849355079,
-      "marry": 1797849074304,
+      "marry": 1797849414836,
       "bank": 1797848692812,
       "freelance": 1797848968895,
       "kerja": 1797848974199,
@@ -155635,7 +155635,7 @@
     },
     "lastActiveDate": "21/12/2026",
     "activeDays": 2,
-    "koin": 55568,
+    "koin": 5568,
     "energi": 99999,
     "inventory": {
       "trash": 2
