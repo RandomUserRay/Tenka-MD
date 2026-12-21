@@ -59950,13 +59950,14 @@
   "120363432392880462@g.us": {
     "chatStats": {
       "6285147275767@s.whatsapp.net": {
-        "count": 37,
-        "lastChat": 1797847750203,
+        "count": 38,
+        "lastChat": 1797847765725,
         "name": "Laufey"
       }
     },
     "jid": "120363432392880462@g.us",
-    "name": "Bot"
+    "name": "Bot",
+    "onlynsfw": true
   },
   "120363427842716283@g.us": {
     "chatStats": {
