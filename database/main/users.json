@@ -155585,9 +155585,15 @@
     "jid": "62895705555665",
     "rpg": {
       "bank": 0,
-      "stamina": 60
+      "stamina": 105,
+      "level": 2,
+      "maxHealth": 110,
+      "maxMana": 105,
+      "maxStamina": 105,
+      "health": 110,
+      "mana": 105
     },
-    "exp": 9665,
+    "exp": 11439,
     "name": "n3x4rd",
     "lastSeen": "2026-12-21T10:29:22.349Z",
     "cooldowns": {
@@ -155611,7 +155617,7 @@
     },
     "lastActiveDate": "21/12/2026",
     "activeDays": 2,
-    "koin": 57038,
+    "koin": 92534,
     "energi": 100004,
     "inventory": {
       "trash": 2
