@@ -63189,8 +63189,8 @@
   "120363415047061648@g.us": {
     "chatStats": {
       "62895425005352@s.whatsapp.net": {
-        "count": 9,
-        "lastChat": 1797885915250,
+        "count": 10,
+        "lastChat": 1797885932350,
         "name": "~ digidaw"
       }
     },
@@ -63199,6 +63199,7 @@
     "antispam": "on",
     "spamLimitCount": 5,
     "spamLimitTime": 20,
-    "spamTimeoutTime": 60
+    "spamTimeoutTime": 60,
+    "spamAction": "warn"
   }
 }
