@@ -53472,13 +53472,13 @@
   },
   "62882003337904": {
     "name": "Yulzz",
-    "lastSeen": "2026-12-21T10:29:39.521Z",
+    "lastSeen": "2026-12-21T10:29:58.879Z",
     "jid": "62882003337904",
     "number": "62882003337904",
-    "energi": 99994,
+    "energi": 99993,
     "isPremium": false,
     "isBanned": false,
-    "exp": 180300,
+    "exp": 180315,
     "level": 1,
     "koin": 55050,
     "unlockedFeatures": [
@@ -53578,14 +53578,16 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "stamina": 175,
+      "stamina": 160,
       "level": 19,
       "maxHealth": 280,
       "maxMana": 190,
       "maxStamina": 190,
       "health": 280,
       "mana": 190,
-      "bank": 0
+      "bank": 0,
+      "spouse": "62895705555665@s.whatsapp.net",
+      "marriedAt": 1797849001696
     },
     "inventory": {
       "goldchest": 1,
@@ -150823,7 +150825,7 @@
   },
   "6282191679904": {
     "name": "kleinn moretti",
-    "lastSeen": "2026-12-21T10:29:17.223Z",
+    "lastSeen": "2026-12-21T10:29:56.202Z",
     "jid": "6282191679904",
     "rpg": {
       "level": 4,
@@ -150834,7 +150836,7 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 35628,
+    "exp": 35643,
     "cooldowns": {
       "antikudeta": 1795880799799,
       "settema": 1795880855640,
@@ -150879,7 +150881,7 @@
     },
     "lastActiveDate": "21/12/2026",
     "activeDays": 10,
-    "energi": 99993,
+    "energi": 99991,
     "registeredAt": 1795881337802,
     "koin": 10400
   },
@@ -155591,11 +155593,13 @@
       "maxMana": 105,
       "maxStamina": 105,
       "health": 110,
-      "mana": 105
+      "mana": 105,
+      "spouse": "62882003337904@s.whatsapp.net",
+      "marriedAt": 1797849001695
     },
-    "exp": 12787,
+    "exp": 12802,
     "name": "n3x4rd",
-    "lastSeen": "2026-12-21T10:29:51.942Z",
+    "lastSeen": "2026-12-21T10:30:01.685Z",
     "cooldowns": {
       "femboy": 1796634028841,
       "tsundere": 1796634076770,
@@ -155618,7 +155622,7 @@
     },
     "lastActiveDate": "21/12/2026",
     "activeDays": 2,
-    "koin": 105568,
+    "koin": 55568,
     "energi": 100004,
     "inventory": {
       "trash": 2
