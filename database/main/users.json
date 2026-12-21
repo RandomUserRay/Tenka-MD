@@ -37403,16 +37403,16 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 611043,
+    "exp": 611058,
     "level": 1,
-    "koin": 4021758,
+    "koin": 3996758,
     "unlockedFeatures": [],
     "registeredAt": 1797849096712,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-21T11:53:06.263Z",
+    "lastSeen": "2026-12-21T11:54:02.896Z",
     "cooldowns": {
       "play": 1796632133039,
       "bratanime": 1783056739259,
@@ -37538,7 +37538,8 @@
       "futa": 1796634187773,
       "cuntboy": 1796634327950,
       "nsfwloli": 1796634393441,
-      "neko-nsfw": 1796634431988
+      "neko-nsfw": 1796634431988,
+      "cerai": 1797854043276
     },
     "clanId": null,
     "isRegistered": false,
@@ -37553,8 +37554,8 @@
       "health": 710,
       "mana": 405,
       "stamina": 405,
-      "spouse": "6283804538908@s.whatsapp.net",
-      "marriedAt": 1784033869381,
+      "spouse": null,
+      "marriedAt": null,
       "bank": 0
     },
     "inventory": {
@@ -37569,8 +37570,8 @@
       "terimaCount": 1
     },
     "saldo": 0,
-    "lastActiveDate": "7/12/2026",
-    "activeDays": 1
+    "lastActiveDate": "21/12/2026",
+    "activeDays": 2
   },
   "60103351258": {
     "jid": "60103351258",
@@ -40163,8 +40164,8 @@
       "health": 390,
       "mana": 245,
       "stamina": 185,
-      "spouse": "6285113230801@s.whatsapp.net",
-      "marriedAt": 1784033869381,
+      "spouse": null,
+      "marriedAt": null,
       "bank": 889865
     },
     "inventory": {},
@@ -155608,7 +155609,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 16391,
+    "exp": 16406,
     "name": "n3x4rd",
     "lastSeen": "2026-12-21T11:53:15.390Z",
     "cooldowns": {
