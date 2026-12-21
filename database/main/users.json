@@ -41208,7 +41208,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 70575,
+    "exp": 70590,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -41217,9 +41217,9 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-10-11T10:15:01.227Z",
+    "lastSeen": "2026-12-21T09:49:00.572Z",
     "cooldowns": {
-      "allmenu": 1787978058894,
+      "allmenu": 1797846543514,
       "rob": 1784628880390,
       "jadibot": 1786817410360,
       "kick": 1791713701680,
@@ -41259,8 +41259,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "11/10/2026",
-    "activeDays": 12
+    "lastActiveDate": "21/12/2026",
+    "activeDays": 13
   },
   "6285640264137": {
     "jid": "6285640264137",
