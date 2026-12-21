@@ -1604,10 +1604,10 @@
     "jid": "6285811674575",
     "name": "kirafkasuw",
     "number": "6285811674575",
-    "energi": 99999,
+    "energi": 999998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 332291,
+    "exp": 332306,
     "level": 1,
     "koin": 44507,
     "unlockedFeatures": [],
@@ -1616,7 +1616,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-21T16:07:48.515Z",
+    "lastSeen": "2026-12-21T16:08:05.681Z",
     "cooldowns": {
       "menu": 1797764762864,
       "allmenu": 1793877494778,
@@ -1634,7 +1634,7 @@
       "jodoh": 1780235036441,
       "smeme": 1794662201574,
       "kill": 1780404847290,
-      "s": 1797765677397,
+      "s": 1797869286769,
       "bank": 1790499461443,
       "me": 1794827375384,
       "menucat": 1797764782057,
@@ -1834,8 +1834,8 @@
       }
     },
     "saldo": 0,
-    "lastActiveDate": "20/12/2026",
-    "activeDays": 28
+    "lastActiveDate": "21/12/2026",
+    "activeDays": 29
   },
   "6283174193922": {
     "jid": "6283174193922",
@@ -131159,7 +131159,7 @@
     "lastSeen": "2026-12-21T16:07:08.508Z",
     "jid": "6285168650186",
     "rpg": {},
-    "exp": 1620,
+    "exp": 1635,
     "cooldowns": {
       "play": 1791898047216,
       "s": 1793549908673,
