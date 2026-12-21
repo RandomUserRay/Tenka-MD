@@ -1,13 +1,13 @@
 {
   "6285755379245": {
     "name": "Zay",
-    "lastSeen": "2026-12-21T10:43:17.802Z",
+    "lastSeen": "2026-12-21T10:42:12.674Z",
     "jid": "6285755379245",
     "number": "6285755379245",
     "energi": 9999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9000285609,
+    "exp": 9000285459,
     "level": 1,
     "koin": 90036390,
     "unlockedFeatures": [],
@@ -41208,7 +41208,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 70650,
+    "exp": 70665,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -156126,5 +156126,10 @@
     "rpg": {},
     "exp": 675,
     "energi": 99999
+  },
+  "144366836392133": {
+    "jid": "144366836392133",
+    "rpg": {},
+    "exp": 15
   }
 }
