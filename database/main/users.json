@@ -36419,7 +36419,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 306283,
+    "exp": 306298,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -36428,7 +36428,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-21T12:48:29.488Z",
+    "lastSeen": "2026-12-21T12:48:55.370Z",
     "cooldowns": {
       "close": 1797857310356,
       "open": 1797857097679,
@@ -36474,7 +36474,8 @@
       "stiker": 1785232330879,
       "s": 1791871090464,
       "smeme": 1786966254400,
-      "menu": 1786966332152
+      "menu": 1786966332152,
+      "deltoxic": 1797857335517
     },
     "clanId": null,
     "isRegistered": false,
@@ -41210,7 +41211,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 73365,
+    "exp": 73380,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -151890,10 +151891,11 @@
       "cekpacar": 1795962829787,
       "siapakahaku": 1796030435987,
       "bego": 1796044198821,
-      "femboy": 1796127244641
+      "femboy": 1796127244641,
+      "pin": 1797857334439
     },
-    "lastActiveDate": "1/12/2026",
-    "activeDays": 3,
+    "lastActiveDate": "21/12/2026",
+    "activeDays": 4,
     "energi": 99997,
     "koin": 29819,
     "registeredAt": 1795962293987
