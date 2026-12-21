@@ -68149,7 +68149,7 @@
     "energi": 999989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 183966,
+    "exp": 183951,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -91589,7 +91589,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 36544,
+    "exp": 36529,
     "level": 1,
     "koin": 7602,
     "saldo": 0,
@@ -147687,7 +147687,7 @@
   "6288228853696": {
     "jid": "6288228853696",
     "rpg": {},
-    "exp": 6105,
+    "exp": 6090,
     "energi": 99999,
     "name": "enigma",
     "lastSeen": "2026-12-11T14:28:34.320Z",
@@ -150840,7 +150840,7 @@
   },
   "6282191679904": {
     "name": "kleinn moretti",
-    "lastSeen": "2026-12-21T15:06:13.718Z",
+    "lastSeen": "2026-12-21T15:20:02.547Z",
     "jid": "6282191679904",
     "rpg": {
       "level": 4,
@@ -150851,7 +150851,7 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 43929,
+    "exp": 43959,
     "cooldowns": {
       "antikudeta": 1795880799799,
       "settema": 1795880855640,
@@ -150893,7 +150893,9 @@
       "s": 1797343168774,
       "ytmp4": 1797309989663,
       "menu": 1797865582691,
-      "top": 1797859287599
+      "top": 1797859287599,
+      "menucat": 1797866391416,
+      "sc": 1797866403603
     },
     "lastActiveDate": "21/12/2026",
     "activeDays": 10,
