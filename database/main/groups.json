@@ -3438,8 +3438,8 @@
         "name": "rangga🛜"
       },
       "6287712755893@s.whatsapp.net": {
-        "count": 7200,
-        "lastChat": 1797942507606,
+        "count": 7202,
+        "lastChat": 1797942515388,
         "name": "̶n ̶f̶o̶r miwt"
       },
       "6281214102780@s.whatsapp.net": {
@@ -63169,13 +63169,13 @@
   "120363415756983667@g.us": {
     "chatStats": {
       "62882003337904@s.whatsapp.net": {
-        "count": 228,
-        "lastChat": 1797942475534,
+        "count": 229,
+        "lastChat": 1797942519002,
         "name": "Yulzz"
       },
       "62895705555665@s.whatsapp.net": {
-        "count": 310,
-        "lastChat": 1797942498351,
+        "count": 312,
+        "lastChat": 1797942518744,
         "name": "ñ3ꁝ4я𝚍"
       },
       "6285113230801@s.whatsapp.net": {
@@ -63190,7 +63190,9 @@
     "welcomeMsg": "selamat datang para bajingan {user}",
     "welcome": true,
     "mutegc": true,
-    "antisticker": true
+    "antisticker": true,
+    "antiphising": "on",
+    "antiphisingMode": "kick"
   },
   "120363431335160188@g.us": {
     "chatStats": {
