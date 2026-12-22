@@ -53496,7 +53496,7 @@
     "energi": 100008,
     "isPremium": false,
     "isBanned": false,
-    "exp": 197191,
+    "exp": 197221,
     "level": 1,
     "koin": 30034,
     "unlockedFeatures": [
@@ -155642,17 +155642,17 @@
     "jid": "62895705555665",
     "rpg": {
       "bank": 0,
-      "stamina": 35,
-      "level": 2,
-      "maxHealth": 110,
-      "maxMana": 105,
-      "maxStamina": 105,
-      "health": 110,
-      "mana": 105,
+      "stamina": 110,
+      "level": 3,
+      "maxHealth": 120,
+      "maxMana": 110,
+      "maxStamina": 110,
+      "health": 120,
+      "mana": 110,
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 18281,
+    "exp": 20201,
     "name": "ñ3ꁝ4я𝚍",
     "lastSeen": "2026-12-22T12:35:29.989Z",
     "cooldowns": {
@@ -155699,8 +155699,8 @@
     },
     "lastActiveDate": "22/12/2026",
     "activeDays": 3,
-    "koin": 10362,
-    "energi": 99994,
+    "koin": 11055,
+    "energi": 99997,
     "inventory": {
       "trash": 2
     },
