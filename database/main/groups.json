@@ -23563,8 +23563,8 @@
         "name": "Unknown"
       },
       "6287712755893@s.whatsapp.net": {
-        "count": 8,
-        "lastChat": 1797928342679,
+        "count": 9,
+        "lastChat": 1797928426280,
         "name": "̶n ̶f̶o̶r miwt"
       },
       "6283155688631@s.whatsapp.net": {
@@ -23586,7 +23586,15 @@
     "game": true,
     "rpg": true,
     "warnings": [],
-    "chat": {}
+    "chat": {},
+    "customReplies": [
+      {
+        "trigger": "min",
+        "reply": "sabar yaa nanti dibales",
+        "image": null,
+        "createdAt": 1797928426283
+      }
+    ]
   },
   "120363427712434248@g.us": {
     "chatStats": {
