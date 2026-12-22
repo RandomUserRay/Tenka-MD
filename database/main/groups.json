@@ -63236,6 +63236,15 @@
     "welcome": false,
     "goodbye": false,
     "leave": false,
-    "jid": "120363417831370962@g.us"
+    "jid": "120363417831370962@g.us",
+    "chatStats": {
+      "6282142632981@s.whatsapp.net": {
+        "count": 2,
+        "lastChat": 1797944600855,
+        "name": "na"
+      }
+    },
+    "name": "Main bot",
+    "onlynsfw": true
   }
 }
