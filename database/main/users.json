@@ -48608,13 +48608,13 @@
   },
   "6282142632981": {
     "name": "na",
-    "lastSeen": "2026-12-22T22:02:36.220Z",
+    "lastSeen": "2026-12-22T22:03:21.480Z",
     "jid": "6282142632981",
     "number": "6282142632981",
-    "energi": 99999,
+    "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 588293,
+    "exp": 588308,
     "level": 1,
     "koin": 906994,
     "unlockedFeatures": [],
@@ -48747,7 +48747,8 @@
       "cool": 1791693194702,
       "stopjadibot": 1793255782719,
       "hentai": 1797944612583,
-      "onlynsfw": 1797944601236
+      "onlynsfw": 1797944601236,
+      "qr": 1797977001747
     },
     "clanId": null,
     "isRegistered": false,
@@ -150892,7 +150893,7 @@
     "cooldowns": {
       "antikudeta": 1795880799799,
       "settema": 1795880855640,
-      "pin": 1797950132219,
+      "pin": 1797976977500,
       "caudiosticker": 1795884283687,
       "daily": 1797947276598,
       "me": 1796548091444,
@@ -150938,8 +150939,8 @@
       "play": 1797947436405,
       "bandingkan-hp": 1797950718926
     },
-    "lastActiveDate": "22/12/2026",
-    "activeDays": 11,
+    "lastActiveDate": "23/12/2026",
+    "activeDays": 12,
     "energi": 99997,
     "registeredAt": 1795881337802,
     "koin": 11646
