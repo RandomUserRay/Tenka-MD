@@ -41212,7 +41212,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 76080,
+    "exp": 76095,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -41221,7 +41221,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-22T04:23:42.125Z",
+    "lastSeen": "2026-12-22T08:32:22.679Z",
     "cooldowns": {
       "allmenu": 1797846543514,
       "rob": 1784628880390,
@@ -41246,7 +41246,8 @@
       "mutegc": 1789213167425,
       "netflix": 1790599504034,
       "deltoxic": 1797850327366,
-      "menucat": 1797913317391
+      "menucat": 1797913317391,
+      "autoreply": 1797928343879
     },
     "clanId": null,
     "isRegistered": false,
