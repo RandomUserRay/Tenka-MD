@@ -53477,13 +53477,13 @@
   },
   "62882003337904": {
     "name": "Yulzz",
-    "lastSeen": "2026-12-22T02:56:49.795Z",
+    "lastSeen": "2026-12-22T02:57:08.276Z",
     "jid": "62882003337904",
     "number": "62882003337904",
     "energi": 99995,
     "isPremium": false,
     "isBanned": false,
-    "exp": 189240,
+    "exp": 189255,
     "level": 1,
     "koin": 26083,
     "unlockedFeatures": [
@@ -53590,7 +53590,9 @@
       "setwelcome": 1797907794338,
       "mutegc": 1797907825751,
       "deltoxic": 1797908095984,
-      "antisticker": 1797908160690
+      "antisticker": 1797908160690,
+      "kick": 1797908210275,
+      "unadmin": 1797908229517
     },
     "clanId": null,
     "isRegistered": false,
