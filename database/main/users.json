@@ -41217,7 +41217,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 81345,
+    "exp": 81360,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -130025,14 +130025,14 @@
       "attack": 10,
       "luck": 20
     },
-    "exp": 193954,
+    "exp": 193984,
     "name": "🤖",
-    "lastSeen": "2026-12-23T05:19:39.795Z",
+    "lastSeen": "2026-12-23T05:20:09.212Z",
     "cooldowns": {
       "top": 1791706959466,
-      "menu": 1791706020122,
+      "menu": 1798003197439,
       "owner": 1791624520793,
-      "menucat": 1791706023150,
+      "menucat": 1798003197310,
       "jadibot": 1791698106101,
       "gay": 1791689587363,
       "intro": 1791523445547,
@@ -130109,10 +130109,11 @@
       "putus": 1791691628428,
       "istirahat": 1791692528588,
       "playvideo": 1791706068433,
-      "meditation": 1791708580064
+      "meditation": 1791708580064,
+      "rules": 1798003209963
     },
-    "lastActiveDate": "11/10/2026",
-    "activeDays": 3,
+    "lastActiveDate": "23/12/2026",
+    "activeDays": 4,
     "koin": 0,
     "energi": 99999,
     "inventory": {
