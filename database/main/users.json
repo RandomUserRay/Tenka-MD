@@ -37405,16 +37405,16 @@
     "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 647522,
+    "exp": 647537,
     "level": 1,
-    "koin": 4476765,
+    "koin": 0,
     "unlockedFeatures": [],
     "registeredAt": 1797849096712,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-23T03:38:36.039Z",
+    "lastSeen": "2026-12-23T03:38:51.911Z",
     "cooldowns": {
       "play": 1797950264116,
       "bratanime": 1783056739259,
@@ -37492,7 +37492,7 @@
       "buyenergi": 1784184722594,
       "slot": 1784637968695,
       "nabung": 1784037262078,
-      "bank": 1797997116349,
+      "bank": 1797997137970,
       "pins": 1784037555358,
       "saldo": 1784637935257,
       "jual": 1784038587975,
@@ -37564,7 +37564,7 @@
       "stamina": 370,
       "spouse": null,
       "marriedAt": null,
-      "bank": 0
+      "bank": 4476765
     },
     "inventory": {
       "stamina": 1
