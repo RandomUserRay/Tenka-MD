@@ -129345,7 +129345,7 @@
       "defense": 16,
       "bank": 403810
     },
-    "exp": 63581,
+    "exp": 63596,
     "energi": 99999,
     "name": "kairo xaviera -vib",
     "lastSeen": "2026-12-23T03:24:05.063Z",
@@ -156270,6 +156270,13 @@
   "6282343296540": {
     "jid": "6282343296540",
     "rpg": {},
-    "exp": 60
+    "exp": 90,
+    "name": "Guntur",
+    "lastSeen": "2026-12-23T03:25:58.256Z",
+    "cooldowns": {
+      "menu": 1797996360568
+    },
+    "lastActiveDate": "23/12/2026",
+    "activeDays": 1
   }
 }
