@@ -41217,7 +41217,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 81030,
+    "exp": 81045,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -41226,13 +41226,13 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-23T03:36:44.390Z",
+    "lastSeen": "2026-12-23T03:37:39.519Z",
     "cooldowns": {
       "allmenu": 1797996947593,
       "rob": 1784628880390,
       "jadibot": 1786817410360,
       "kick": 1791713701680,
-      "antispam": 1797997004622,
+      "antispam": 1797997059920,
       "antitoxic": 1797850171274,
       "listtoxic": 1797857316768,
       "open": 1797850472322,
@@ -156250,7 +156250,7 @@
     "lastSeen": "2026-12-22T22:55:58.766Z",
     "jid": "6285861064263",
     "rpg": {},
-    "exp": 540
+    "exp": 555
   },
   "62895638516622": {
     "jid": "62895638516622",
