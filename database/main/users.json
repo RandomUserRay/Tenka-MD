@@ -129632,11 +129632,11 @@
       "maxStamina": 100,
       "mana": 53
     },
-    "exp": 1270,
+    "exp": 1285,
     "name": "AJO GS ☠️",
-    "lastSeen": "2026-10-08T14:45:04.710Z",
+    "lastSeen": "2026-12-23T03:26:16.809Z",
     "cooldowns": {
-      "love": 1791468042515,
+      "love": 1797996376875,
       "afk": 1791468627415,
       "p": 1791470695250,
       "dungeon": 1791468909094,
@@ -129659,8 +129659,8 @@
       "cekkepribadian": 1791470612701,
       "tidur": 1791470707971
     },
-    "lastActiveDate": "8/10/2026",
-    "activeDays": 1,
+    "lastActiveDate": "23/12/2026",
+    "activeDays": 2,
     "inventory": {
       "gold": 2,
       "herb": 6,
@@ -156278,5 +156278,10 @@
     },
     "lastActiveDate": "23/12/2026",
     "activeDays": 1
+  },
+  "6289528447459": {
+    "jid": "6289528447459",
+    "rpg": {},
+    "exp": 15
   }
 }
