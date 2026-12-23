@@ -97270,7 +97270,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1170,
+    "exp": 1200,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -128990,7 +128990,7 @@
   },
   "6289524280314": {
     "name": "𝔅𝔬𝔯𝔤𝔞𝔯𝔢𝔩𝔫𝔱™♪♪",
-    "lastSeen": "2026-12-23T05:11:18.841Z",
+    "lastSeen": "2026-12-23T05:11:32.888Z",
     "jid": "6289524280314",
     "rpg": {
       "attack": 10,
@@ -129020,7 +129020,7 @@
       },
       "expeditions": []
     },
-    "exp": 198519,
+    "exp": 198534,
     "cooldowns": {
       "menucat": 1797944430347,
       "menu": 1797996191179,
@@ -129219,11 +129219,12 @@
       "pacar": 1791691648492,
       "kerja": 1793493299695,
       "caudiostiker": 1796162575450,
-      "sticker": 1795946515504
+      "sticker": 1795946515504,
+      "removebg": 1798002699168
     },
     "lastActiveDate": "23/12/2026",
     "activeDays": 12,
-    "energi": 99989,
+    "energi": 99988,
     "koin": 21556,
     "inventory": {
       "potion": 4,
