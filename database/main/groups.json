@@ -63525,8 +63525,8 @@
   "120363413357655179@g.us": {
     "chatStats": {
       "6282131144804@s.whatsapp.net": {
-        "count": 18,
-        "lastChat": 1798115711111,
+        "count": 19,
+        "lastChat": 1798115750045,
         "name": "raendra"
       },
       "6285755379245@s.whatsapp.net": {
@@ -63551,7 +63551,7 @@
     "goodbyeMsg": "Selamat tinggal {user}\n{day},{date}",
     "goodbye": true,
     "leave": true,
-    "welcomeMsg": "welcome {user} selamat datang dan jangan lupa baca rules\n{day},{date}",
+    "welcomeMsg": "welcome {user} selamat datang dan jangan lupa baca rules\n{day} , {date}",
     "welcome": true
   }
 }
