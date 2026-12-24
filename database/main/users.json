@@ -36039,10 +36039,10 @@
     "jid": "6282131144804",
     "name": "raendra",
     "number": "6282131144804",
-    "energi": 99990,
+    "energi": 99989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1099014,
+    "exp": 1099029,
     "level": 1,
     "koin": 3546,
     "unlockedFeatures": [],
@@ -36051,7 +36051,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-24T12:00:31.965Z",
+    "lastSeen": "2026-12-24T12:08:23.058Z",
     "cooldowns": {
       "toimg": 1784896295473,
       "tovideo": 1783750078239,
@@ -36314,7 +36314,8 @@
       "pakustad": 1798096864016,
       "peak": 1798097839175,
       "top": 1798112929508,
-      "blep": 1798113165545
+      "blep": 1798113165545,
+      "stomp": 1798114107259
     },
     "clanId": null,
     "isRegistered": false,
@@ -51308,7 +51309,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 170247,
+    "exp": 170262,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -156334,7 +156335,7 @@
   "6289528447459": {
     "jid": "6289528447459",
     "rpg": {},
-    "exp": 2220,
+    "exp": 2235,
     "energi": 99999,
     "name": ".",
     "lastSeen": "2026-12-24T04:00:15.294Z"
