@@ -36420,7 +36420,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 315658,
+    "exp": 315673,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -41219,7 +41219,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 83385,
+    "exp": 83415,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -41228,7 +41228,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-24T04:12:13.019Z",
+    "lastSeen": "2026-12-24T04:13:05.574Z",
     "cooldowns": {
       "allmenu": 1797996947593,
       "rob": 1784628880390,
@@ -41264,7 +41264,8 @@
       "tebakgambar": 1798004888411,
       "menu": 1798010968884,
       "mutemember": 1798011205423,
-      "unmutemember": 1798011254102
+      "unmutemember": 1798011254102,
+      "clearchat": 1798085587272
     },
     "clanId": null,
     "isRegistered": false,
