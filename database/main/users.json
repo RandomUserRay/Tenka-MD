@@ -41226,7 +41226,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 83970,
+    "exp": 83985,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -53523,7 +53523,7 @@
     "energi": 99993,
     "isPremium": false,
     "isBanned": false,
-    "exp": 222920,
+    "exp": 222935,
     "level": 1,
     "koin": 88010,
     "unlockedFeatures": [
@@ -129046,7 +129046,7 @@
       },
       "expeditions": []
     },
-    "exp": 199119,
+    "exp": 199134,
     "cooldowns": {
       "menucat": 1798077133501,
       "menu": 1798077125777,
@@ -155710,7 +155710,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 26288,
+    "exp": 26318,
     "name": "ñ3ꁝ4я𝚍",
     "lastSeen": "2026-12-24T12:59:34.314Z",
     "cooldowns": {
@@ -156287,7 +156287,7 @@
   "628217897657": {
     "jid": "628217897657",
     "rpg": {},
-    "exp": 30,
+    "exp": 15,
     "energi": 99999
   },
   "6285119959933": {
@@ -156463,10 +156463,5 @@
     "jid": "628815545380",
     "rpg": {},
     "exp": 435
-  },
-  "6285184653345": {
-    "jid": "6285184653345",
-    "rpg": {},
-    "exp": 30
   }
 }
