@@ -63525,8 +63525,8 @@
   "120363413357655179@g.us": {
     "chatStats": {
       "6282131144804@s.whatsapp.net": {
-        "count": 13,
-        "lastChat": 1798115266972,
+        "count": 14,
+        "lastChat": 1798115279249,
         "name": "raendra"
       },
       "6285755379245@s.whatsapp.net": {
@@ -63548,6 +63548,7 @@
     "jid": "120363413357655179@g.us",
     "name": "GB BF MEIMEI_TOLETOLE",
     "mutegc": true,
-    "scheduleOpen": "04:00"
+    "scheduleOpen": "04:00",
+    "scheduleClose": "23:00"
   }
 }
