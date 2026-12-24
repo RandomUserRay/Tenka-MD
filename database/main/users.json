@@ -51303,12 +51303,12 @@
   },
   "62895339459494": {
     "jid": "62895339459494",
-    "name": ".",
+    "name": ",",
     "number": "62895339459494",
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 170172,
+    "exp": 170187,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -51317,7 +51317,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-09-05T13:59:46.660Z",
+    "lastSeen": "2026-12-24T12:07:02.404Z",
     "cooldowns": {
       "setwelcome": 1783697645757,
       "allmenu": 1783755546861,
@@ -51370,7 +51370,8 @@
       "slot": 1784333955696,
       "luck": 1784216296697,
       "rest": 1784334613191,
-      "training": 1784334400561
+      "training": 1784334400561,
+      "top": 1798114023223
     },
     "clanId": null,
     "isRegistered": false,
@@ -51402,7 +51403,9 @@
     },
     "access": [],
     "lastStreamer": 1784335037153,
-    "saldo": 0
+    "saldo": 0,
+    "lastActiveDate": "24/12/2026",
+    "activeDays": 1
   },
   "6289670776767": {
     "jid": "6289670776767",
@@ -51630,7 +51633,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 609842,
+    "exp": 609872,
     "level": 1,
     "koin": 2591722,
     "unlockedFeatures": [
