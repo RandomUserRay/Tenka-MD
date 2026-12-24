@@ -53517,13 +53517,13 @@
   },
   "62882003337904": {
     "name": "Yulzz",
-    "lastSeen": "2026-12-24T12:46:22.801Z",
+    "lastSeen": "2026-12-24T12:47:34.925Z",
     "jid": "62882003337904",
     "number": "62882003337904",
-    "energi": 99997,
+    "energi": 99996,
     "isPremium": false,
     "isBanned": false,
-    "exp": 222220,
+    "exp": 222245,
     "level": 1,
     "koin": 88010,
     "unlockedFeatures": [
@@ -53656,7 +53656,7 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "stamina": 200,
+      "stamina": 185,
       "level": 23,
       "maxHealth": 320,
       "maxMana": 210,
@@ -53669,7 +53669,7 @@
     },
     "inventory": {
       "goldchest": 1,
-      "trash": 2,
+      "trash": 3,
       "fish": 2,
       "octopus": 1
     },
