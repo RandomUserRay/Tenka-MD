@@ -29280,10 +29280,10 @@
     "jid": "6285187171485",
     "name": "i'm not your bro",
     "number": "6285187171485",
-    "energi": 99967,
+    "energi": 99965,
     "isPremium": false,
     "isBanned": false,
-    "exp": 209367,
+    "exp": 209382,
     "level": 1,
     "koin": 18203,
     "unlockedFeatures": [
@@ -29294,7 +29294,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-24T11:19:17.171Z",
+    "lastSeen": "2026-12-24T11:23:03.592Z",
     "cooldowns": {
       "menu": 1798110842185,
       "allmenu": 1786790208296,
@@ -129645,7 +129645,7 @@
       "maxStamina": 100,
       "mana": 53
     },
-    "exp": 1360,
+    "exp": 1375,
     "name": "AJO GS ☠️",
     "lastSeen": "2026-12-23T03:28:50.049Z",
     "cooldowns": {
@@ -156324,7 +156324,7 @@
   "6289528447459": {
     "jid": "6289528447459",
     "rpg": {},
-    "exp": 1620,
+    "exp": 1635,
     "energi": 99999,
     "name": ".",
     "lastSeen": "2026-12-24T04:00:15.294Z"
@@ -156413,7 +156413,7 @@
   "601159860670": {
     "jid": "601159860670",
     "rpg": {},
-    "exp": 960
+    "exp": 975
   },
   "628563643210": {
     "jid": "628563643210",
@@ -156445,6 +156445,6 @@
   "628815545380": {
     "jid": "628815545380",
     "rpg": {},
-    "exp": 315
+    "exp": 330
   }
 }
