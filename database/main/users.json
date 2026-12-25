@@ -47761,13 +47761,13 @@
   },
   "6285716629814": {
     "name": "shn",
-    "lastSeen": "2026-12-24T11:04:14.788Z",
+    "lastSeen": "2026-12-25T13:20:01.063Z",
     "jid": "6285716629814",
     "number": "6285716629814",
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 185805,
+    "exp": 185820,
     "level": 1,
     "koin": 50622,
     "unlockedFeatures": [],
@@ -47790,7 +47790,7 @@
       "cekhodam": 1783588827428,
       "play": 1783967340271,
       "delete": 1786189132000,
-      "h": 1798110246446,
+      "h": 1798204802371,
       "close": 1783856013947,
       "open": 1783856033917,
       "afk": 1789666100242,
@@ -47828,8 +47828,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "24/12/2026",
-    "activeDays": 30
+    "lastActiveDate": "25/12/2026",
+    "activeDays": 31
   },
   "6282315759343": {
     "jid": "6282315759343",
@@ -91826,7 +91826,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 95895,
+    "exp": 95850,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -93543,7 +93543,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1410,
+    "exp": 1365,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -129058,7 +129058,7 @@
       },
       "expeditions": []
     },
-    "exp": 199569,
+    "exp": 199584,
     "cooldowns": {
       "menucat": 1798077133501,
       "menu": 1798204376851,
