@@ -45822,7 +45822,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 14961,
+    "exp": 14976,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -156511,6 +156511,10 @@
     "exp": 75,
     "name": "パーマ",
     "lastSeen": "2026-12-25T08:41:11.450Z",
-    "cooldowns": {}
+    "cooldowns": {
+      "menu": 1798188108724
+    },
+    "lastActiveDate": "25/12/2026",
+    "activeDays": 1
   }
 }
