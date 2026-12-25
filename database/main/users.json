@@ -36042,7 +36042,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1101279,
+    "exp": 1101174,
     "level": 1,
     "koin": 3546,
     "unlockedFeatures": [],
@@ -91826,7 +91826,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 95880,
+    "exp": 95820,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -93543,7 +93543,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1305,
+    "exp": 1275,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -101277,7 +101277,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 3225,
+    "exp": 3210,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -129028,7 +129028,7 @@
   },
   "6289524280314": {
     "name": "𝔅𝔬𝔯𝔤𝔞𝔯𝔢𝔩𝔫𝔱™♪♪",
-    "lastSeen": "2026-12-25T12:44:59.571Z",
+    "lastSeen": "2026-12-25T13:12:52.320Z",
     "jid": "6289524280314",
     "rpg": {
       "attack": 10,
@@ -129058,10 +129058,10 @@
       },
       "expeditions": []
     },
-    "exp": 199539,
+    "exp": 199569,
     "cooldowns": {
       "menucat": 1798077133501,
-      "menu": 1798202555781,
+      "menu": 1798204376851,
       "allmenu": 1798202702305,
       "love": 1798082132345,
       "tebaknegara": 1791526896154,
@@ -129386,7 +129386,7 @@
       "defense": 16,
       "bank": 442417
     },
-    "exp": 66307,
+    "exp": 66322,
     "energi": 99999,
     "name": "kairo xaviera -vib",
     "lastSeen": "2026-12-25T12:37:18.110Z",
@@ -132418,7 +132418,7 @@
       "maxMana": 105,
       "maxStamina": 105
     },
-    "exp": 11535,
+    "exp": 11490,
     "energi": 99999,
     "name": "zangetsu",
     "lastSeen": "2026-12-25T13:05:40.416Z",
@@ -135553,7 +135553,7 @@
   "6283857914069": {
     "jid": "6283857914069",
     "rpg": {},
-    "exp": 6240,
+    "exp": 6210,
     "energi": 99999,
     "name": "Rian",
     "lastSeen": "2026-11-13T09:53:42.974Z",
@@ -145191,7 +145191,7 @@
   "6281586516622": {
     "jid": "6281586516622",
     "rpg": {},
-    "exp": 4020,
+    "exp": 3990,
     "energi": 99999,
     "name": "bread",
     "lastSeen": "2026-11-26T16:51:37.904Z",
@@ -154895,7 +154895,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 20558,
+    "exp": 20573,
     "name": "nijam udh ready",
     "lastSeen": "2026-12-07T00:35:12.763Z",
     "cooldowns": {
@@ -156341,11 +156341,11 @@
   "6282343296540": {
     "jid": "6282343296540",
     "rpg": {},
-    "exp": 1500,
+    "exp": 1545,
     "name": "Guntur",
-    "lastSeen": "2026-12-25T12:54:30.557Z",
+    "lastSeen": "2026-12-25T13:12:15.052Z",
     "cooldowns": {
-      "menu": 1798203271996,
+      "menu": 1798204343489,
       "fakeff": 1798110721320,
       "ff": 1798118948212,
       "ffstalk": 1798119003460,
@@ -156533,6 +156533,18 @@
   "6285199563488": {
     "jid": "6285199563488",
     "rpg": {},
-    "exp": 195
+    "exp": 150
+  },
+  "6285839348268": {
+    "jid": "6285839348268",
+    "rpg": {},
+    "exp": 165,
+    "name": "nomor bot ikhsan",
+    "lastSeen": "2026-12-25T13:13:03.854Z",
+    "cooldowns": {
+      "owner": 1798204392717
+    },
+    "lastActiveDate": "25/12/2026",
+    "activeDays": 1
   }
 }
