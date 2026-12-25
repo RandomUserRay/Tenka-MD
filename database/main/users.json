@@ -93543,7 +93543,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1440,
+    "exp": 1425,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -156546,5 +156546,12 @@
     },
     "lastActiveDate": "25/12/2026",
     "activeDays": 1
+  },
+  "6289526143920": {
+    "name": "𝐏𝐎𝐑𝐎𝐑𝐎",
+    "lastSeen": "2026-12-25T13:20:43.030Z",
+    "jid": "6289526143920",
+    "rpg": {},
+    "exp": 15
   }
 }
