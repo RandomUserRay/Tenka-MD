@@ -36042,7 +36042,7 @@
     "energi": 100012,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1113914,
+    "exp": 1113929,
     "level": 1,
     "koin": 4686,
     "unlockedFeatures": [],
@@ -156463,8 +156463,15 @@
   "628563643210": {
     "jid": "628563643210",
     "rpg": {},
-    "exp": 435,
-    "energi": 99999
+    "exp": 450,
+    "energi": 99999,
+    "name": "RY!?",
+    "lastSeen": "2026-12-25T20:03:09.643Z",
+    "cooldowns": {
+      "tebakkata": 1798228990896
+    },
+    "lastActiveDate": "26/12/2026",
+    "activeDays": 1
   },
   "6285813928434": {
     "jid": "6285813928434",
