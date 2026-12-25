@@ -45823,7 +45823,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 15336,
+    "exp": 15381,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -50353,7 +50353,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 36690,
+    "exp": 36780,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -63383,7 +63383,7 @@
     "energi": 99989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 35235,
+    "exp": 35265,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -63392,10 +63392,10 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-25T13:32:23.165Z",
+    "lastSeen": "2026-12-25T13:35:51.592Z",
     "cooldowns": {
       "tebakgambar": 1785317965506,
-      "tebakkata": 1785318259327,
+      "tebakkata": 1798205752107,
       "tekateki": 1785589900870,
       "robloxstalk": 1785372216093,
       "sticker": 1786664851230,
@@ -91669,7 +91669,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 36979,
+    "exp": 36934,
     "level": 1,
     "koin": 7602,
     "saldo": 0,
@@ -93544,7 +93544,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1560,
+    "exp": 1545,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -135554,7 +135554,7 @@
   "6283857914069": {
     "jid": "6283857914069",
     "rpg": {},
-    "exp": 6285,
+    "exp": 6270,
     "energi": 99999,
     "name": "Rian",
     "lastSeen": "2026-11-13T09:53:42.974Z",
@@ -139768,7 +139768,7 @@
   "628561324328": {
     "jid": "628561324328",
     "rpg": {},
-    "exp": 2370,
+    "exp": 2325,
     "energi": 99999
   },
   "62882010032045": {
@@ -144585,7 +144585,7 @@
       "mana": 175,
       "stamina": 175
     },
-    "exp": 156497,
+    "exp": 156467,
     "name": "ilan",
     "lastSeen": "2026-12-25T10:34:41.184Z",
     "energi": 99999,
@@ -150603,7 +150603,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 22379,
+    "exp": 22394,
     "energi": 99984,
     "koin": 7126,
     "name": "Alvaro 999",
@@ -154896,7 +154896,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 20588,
+    "exp": 20603,
     "name": "nijam udh ready",
     "lastSeen": "2026-12-07T00:35:12.763Z",
     "cooldowns": {
@@ -156534,7 +156534,7 @@
   "6285199563488": {
     "jid": "6285199563488",
     "rpg": {},
-    "exp": 330
+    "exp": 315
   },
   "6285839348268": {
     "jid": "6285839348268",
@@ -156553,11 +156553,30 @@
     "lastSeen": "2026-12-25T13:20:43.030Z",
     "jid": "6289526143920",
     "rpg": {},
-    "exp": 60
+    "exp": 90
   },
   "6285186852014": {
     "jid": "6285186852014",
     "rpg": {},
-    "exp": 120
+    "exp": 165
+  },
+  "6281959498252": {
+    "name": "haniror",
+    "lastSeen": "2026-12-25T13:34:18.449Z",
+    "jid": "6281959498252",
+    "rpg": {},
+    "exp": 15
+  },
+  "6289663488777": {
+    "name": "tio",
+    "lastSeen": "2026-12-25T13:35:57.493Z",
+    "jid": "6289663488777",
+    "rpg": {},
+    "exp": 60,
+    "cooldowns": {
+      "menu": 1798205717515
+    },
+    "lastActiveDate": "25/12/2026",
+    "activeDays": 1
   }
 }
