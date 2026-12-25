@@ -79698,10 +79698,10 @@
     "jid": "62882006955037",
     "name": "EXECUTOR",
     "number": "62882006955037",
-    "energi": 99997,
+    "energi": 99996,
     "isPremium": false,
     "isBanned": false,
-    "exp": 960,
+    "exp": 975,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -79711,8 +79711,10 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-25T23:09:58.102Z",
-    "cooldowns": {},
+    "lastSeen": "2026-12-25T23:10:24.826Z",
+    "cooldowns": {
+      "brat": 1798240225407
+    },
     "clanId": null,
     "isRegistered": false,
     "regName": null,
@@ -79720,7 +79722,9 @@
     "regGender": null,
     "rpg": {},
     "inventory": {},
-    "access": []
+    "access": [],
+    "lastActiveDate": "26/12/2026",
+    "activeDays": 1
   },
   "6287898053434": {
     "jid": "6287898053434",
