@@ -47767,7 +47767,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 186030,
+    "exp": 186060,
     "level": 1,
     "koin": 50622,
     "unlockedFeatures": [],
@@ -50353,7 +50353,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 36855,
+    "exp": 36870,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -151642,10 +151642,10 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-25T13:46:50.033Z",
+    "lastSeen": "2026-12-25T13:46:59.866Z",
     "jid": "6285220336923",
     "rpg": {},
-    "exp": 975,
+    "exp": 990,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1797076833630,
@@ -151656,11 +151656,12 @@
       "ttmp3": 1798206338586,
       "ytmp4": 1797417106633,
       "tt": 1798201888103,
-      "lyrics": 1798206410197
+      "lyrics": 1798206410197,
+      "lirik": 1798206420234
     },
     "lastActiveDate": "25/12/2026",
     "activeDays": 16,
-    "energi": 999997
+    "energi": 999996
   },
   "6285714494070": {
     "jid": "6285714494070",
