@@ -36042,7 +36042,7 @@
     "energi": 100012,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1113944,
+    "exp": 1113959,
     "level": 1,
     "koin": 4686,
     "unlockedFeatures": [],
@@ -36051,7 +36051,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-25T20:02:29.703Z",
+    "lastSeen": "2026-12-25T20:03:44.293Z",
     "cooldowns": {
       "toimg": 1784896295473,
       "tovideo": 1783750078239,
@@ -36204,7 +36204,7 @@
       "tambal": 1788076806027,
       "game": 1784097955280,
       "rpg": 1784125732721,
-      "tebakkata": 1784126540046,
+      "tebakkata": 1798229024469,
       "google": 1784164624339,
       "close": 1794129802438,
       "kick": 1798115777409,
@@ -156463,15 +156463,16 @@
   "628563643210": {
     "jid": "628563643210",
     "rpg": {},
-    "exp": 465,
-    "energi": 99999,
+    "exp": 2058,
+    "energi": 100005,
     "name": "RY!?",
     "lastSeen": "2026-12-25T20:03:09.643Z",
     "cooldowns": {
       "tebakkata": 1798228990896
     },
     "lastActiveDate": "26/12/2026",
-    "activeDays": 1
+    "activeDays": 1,
+    "koin": 1031
   },
   "6285813928434": {
     "jid": "6285813928434",
