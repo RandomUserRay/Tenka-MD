@@ -45823,7 +45823,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 15336,
+    "exp": 15351,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -50353,7 +50353,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 36690,
+    "exp": 36735,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -63383,7 +63383,7 @@
     "energi": 99989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 35235,
+    "exp": 35250,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -91669,7 +91669,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 36964,
+    "exp": 36934,
     "level": 1,
     "koin": 7602,
     "saldo": 0,
@@ -144585,7 +144585,7 @@
       "mana": 175,
       "stamina": 175
     },
-    "exp": 156497,
+    "exp": 156467,
     "name": "ilan",
     "lastSeen": "2026-12-25T10:34:41.184Z",
     "energi": 99999,
@@ -156553,11 +156553,18 @@
     "lastSeen": "2026-12-25T13:20:43.030Z",
     "jid": "6289526143920",
     "rpg": {},
-    "exp": 60
+    "exp": 75
   },
   "6285186852014": {
     "jid": "6285186852014",
     "rpg": {},
-    "exp": 120
+    "exp": 135
+  },
+  "6281959498252": {
+    "name": "haniror",
+    "lastSeen": "2026-12-25T13:34:18.449Z",
+    "jid": "6281959498252",
+    "rpg": {},
+    "exp": 15
   }
 }
