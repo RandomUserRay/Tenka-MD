@@ -36039,10 +36039,10 @@
     "jid": "6282131144804",
     "name": "raendra ashpr1te Astréa",
     "number": "6282131144804",
-    "energi": 100000,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1117093,
+    "exp": 1117108,
     "level": 1,
     "koin": 6027,
     "unlockedFeatures": [],
@@ -36051,7 +36051,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-25T20:14:44.210Z",
+    "lastSeen": "2026-12-25T20:15:15.541Z",
     "cooldowns": {
       "toimg": 1784896295473,
       "tovideo": 1783750078239,
@@ -36320,7 +36320,8 @@
       "ship": 1798114232879,
       "ceksisaumur": 1798228949869,
       "caudiostiker": 1798229430393,
-      "tomp3": 1798229685485
+      "tomp3": 1798229685485,
+      "toaudio": 1798229716455
     },
     "clanId": null,
     "isRegistered": false,
