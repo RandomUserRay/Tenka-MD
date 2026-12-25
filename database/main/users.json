@@ -50353,7 +50353,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 36690,
+    "exp": 36720,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -91669,7 +91669,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 36949,
+    "exp": 36934,
     "level": 1,
     "koin": 7602,
     "saldo": 0,
@@ -156553,11 +156553,18 @@
     "lastSeen": "2026-12-25T13:20:43.030Z",
     "jid": "6289526143920",
     "rpg": {},
-    "exp": 60
+    "exp": 75
   },
   "6285186852014": {
     "jid": "6285186852014",
     "rpg": {},
     "exp": 120
+  },
+  "6281959498252": {
+    "name": "haniror",
+    "lastSeen": "2026-12-25T13:34:18.449Z",
+    "jid": "6281959498252",
+    "rpg": {},
+    "exp": 15
   }
 }
