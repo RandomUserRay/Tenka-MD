@@ -41226,7 +41226,7 @@
     "energi": 99989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 85365,
+    "exp": 85410,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -45823,7 +45823,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 15321,
+    "exp": 15336,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -47761,13 +47761,13 @@
   },
   "6285716629814": {
     "name": "shn",
-    "lastSeen": "2026-12-24T11:04:14.788Z",
+    "lastSeen": "2026-12-25T13:25:36.524Z",
     "jid": "6285716629814",
     "number": "6285716629814",
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 185805,
+    "exp": 185820,
     "level": 1,
     "koin": 50622,
     "unlockedFeatures": [],
@@ -47790,7 +47790,7 @@
       "cekhodam": 1783588827428,
       "play": 1783967340271,
       "delete": 1786189132000,
-      "h": 1798110246446,
+      "h": 1798205137148,
       "close": 1783856013947,
       "open": 1783856033917,
       "afk": 1789666100242,
@@ -47828,8 +47828,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "24/12/2026",
-    "activeDays": 30
+    "lastActiveDate": "25/12/2026",
+    "activeDays": 31
   },
   "6282315759343": {
     "jid": "6282315759343",
@@ -91826,7 +91826,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 96045,
+    "exp": 96030,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -123735,7 +123735,7 @@
   "6285138449959": {
     "jid": "6285138449959",
     "rpg": {},
-    "exp": 6390,
+    "exp": 6465,
     "energi": 9999,
     "name": "tenma satpam grup",
     "lastSeen": "2026-12-25T12:31:53.527Z",
@@ -129058,7 +129058,7 @@
       },
       "expeditions": []
     },
-    "exp": 199569,
+    "exp": 199584,
     "cooldowns": {
       "menucat": 1798077133501,
       "menu": 1798204376851,
@@ -147788,7 +147788,7 @@
   "6288228853696": {
     "jid": "6288228853696",
     "rpg": {},
-    "exp": 7650,
+    "exp": 7605,
     "energi": 999998,
     "name": "enigma",
     "lastSeen": "2026-12-25T13:24:02.737Z",
@@ -156546,5 +156546,17 @@
     },
     "lastActiveDate": "25/12/2026",
     "activeDays": 1
+  },
+  "6289526143920": {
+    "name": "𝐏𝐎𝐑𝐎𝐑𝐎",
+    "lastSeen": "2026-12-25T13:20:43.030Z",
+    "jid": "6289526143920",
+    "rpg": {},
+    "exp": 15
+  },
+  "6285186852014": {
+    "jid": "6285186852014",
+    "rpg": {},
+    "exp": 15
   }
 }
