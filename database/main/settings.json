@@ -28,7 +28,7 @@
   "publicAdmin": false,
   "_lastEnergiDefault": 99999,
   "_lastEnergiPremium": 99999999,
-  "lastLimitReset": "2026-12-24T17:00:01.015Z",
+  "lastLimitReset": "2026-12-25T17:00:00.050Z",
   "onlyThisGroup": false,
   "autoJpm": {
     "enabled": false,
@@ -38882,7 +38882,9 @@
         "00:00"
       ],
       "enabled": true,
-      "lastSent": {},
+      "lastSent": {
+        "00:00_2026-12-25": true
+      },
       "createdAt": 1797942599743
     }
   },
