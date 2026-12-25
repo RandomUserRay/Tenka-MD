@@ -41226,7 +41226,7 @@
     "energi": 99989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 85365,
+    "exp": 85380,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -129058,7 +129058,7 @@
       },
       "expeditions": []
     },
-    "exp": 199569,
+    "exp": 199584,
     "cooldowns": {
       "menucat": 1798077133501,
       "menu": 1798204376851,
@@ -156546,5 +156546,12 @@
     },
     "lastActiveDate": "25/12/2026",
     "activeDays": 1
+  },
+  "6289526143920": {
+    "name": "𝐏𝐎𝐑𝐎𝐑𝐎",
+    "lastSeen": "2026-12-25T13:20:43.030Z",
+    "jid": "6289526143920",
+    "rpg": {},
+    "exp": 15
   }
 }
