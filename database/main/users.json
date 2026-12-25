@@ -91824,10 +91824,10 @@
     "jid": "6281262657079",
     "name": "Leon Bethel",
     "number": "6281262657079",
-    "energi": 999997,
+    "energi": 999998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 98355,
+    "exp": 98385,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -91837,7 +91837,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-25T16:24:13.358Z",
+    "lastSeen": "2026-12-25T16:25:54.008Z",
     "cooldowns": {
       "play": 1798215853633,
       "toimg": 1790829435907,
@@ -102984,7 +102984,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1800,
+    "exp": 1815,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -147631,7 +147631,7 @@
   "6283114662019": {
     "jid": "6283114662019",
     "rpg": {},
-    "exp": 5385,
+    "exp": 5415,
     "name": "Chandra",
     "lastSeen": "2026-11-22T01:37:04.587Z",
     "energi": 99999,
@@ -156589,6 +156589,6 @@
   "628218572585": {
     "jid": "628218572585",
     "rpg": {},
-    "exp": 120
+    "exp": 135
   }
 }
