@@ -36427,7 +36427,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 317188,
+    "exp": 317308,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -41226,7 +41226,7 @@
     "energi": 99989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 86865,
+    "exp": 87060,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -41235,7 +41235,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-25T15:18:43.538Z",
+    "lastSeen": "2026-12-25T15:24:18.131Z",
     "cooldowns": {
       "allmenu": 1798186356310,
       "rob": 1784628880390,
@@ -41255,7 +41255,7 @@
       "afk": 1786954178853,
       "smeme": 1798121035612,
       "s": 1787570335892,
-      "close": 1797850236094,
+      "close": 1798212183382,
       "level": 1788077005245,
       "mutegc": 1798186051002,
       "netflix": 1790599504034,
@@ -91827,7 +91827,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 96120,
+    "exp": 96090,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -93544,7 +93544,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1575,
+    "exp": 1560,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -145257,7 +145257,7 @@
   "263905003753626": {
     "jid": "263905003753626",
     "rpg": {},
-    "exp": 1050,
+    "exp": 1035,
     "energi": 99999
   },
   "6282166486367": {
@@ -148616,7 +148616,7 @@
   "6285199541505": {
     "jid": "6285199541505",
     "rpg": {},
-    "exp": 480,
+    "exp": 450,
     "energi": 99999
   },
   "6281943431106": {
@@ -156119,7 +156119,7 @@
   "76657264181257": {
     "jid": "76657264181257",
     "rpg": {},
-    "exp": 2220,
+    "exp": 2115,
     "energi": 99999
   },
   "6285119509687": {
@@ -156580,10 +156580,5 @@
     },
     "lastActiveDate": "25/12/2026",
     "activeDays": 1
-  },
-  "601119965773": {
-    "jid": "601119965773",
-    "rpg": {},
-    "exp": 60
   }
 }
