@@ -47767,7 +47767,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 185955,
+    "exp": 186090,
     "level": 1,
     "koin": 50622,
     "unlockedFeatures": [],
@@ -49894,7 +49894,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1230,
+    "exp": 1305,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -50353,7 +50353,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 36780,
+    "exp": 36900,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -63383,7 +63383,7 @@
     "energi": 99989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 35265,
+    "exp": 35325,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -123736,10 +123736,10 @@
   "6285138449959": {
     "jid": "6285138449959",
     "rpg": {},
-    "exp": 6540,
+    "exp": 6615,
     "energi": 9999,
     "name": "tenma satpam grup",
-    "lastSeen": "2026-12-25T12:31:53.527Z",
+    "lastSeen": "2026-12-25T13:45:59.547Z",
     "cooldowns": {
       "allmenu": 1791551248416,
       "p": 1798182858494
@@ -129599,7 +129599,7 @@
   "628895546832": {
     "jid": "628895546832",
     "rpg": {},
-    "exp": 6000,
+    "exp": 6015,
     "name": "*",
     "lastSeen": "2026-10-10T11:40:08.664Z",
     "cooldowns": {
@@ -147789,7 +147789,7 @@
   "6288228853696": {
     "jid": "6288228853696",
     "rpg": {},
-    "exp": 7695,
+    "exp": 7635,
     "energi": 999998,
     "name": "enigma",
     "lastSeen": "2026-12-25T13:24:02.737Z",
@@ -151642,10 +151642,10 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-25T13:45:37.780Z",
+    "lastSeen": "2026-12-25T13:46:59.866Z",
     "jid": "6285220336923",
     "rpg": {},
-    "exp": 900,
+    "exp": 990,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1797076833630,
@@ -151653,13 +151653,15 @@
       "caudiosticker": 1797849088433,
       "menucat": 1796998409676,
       "ttmp4": 1798201907554,
-      "ttmp3": 1798206338908,
+      "ttmp3": 1798206338586,
       "ytmp4": 1797417106633,
-      "tt": 1798201888103
+      "tt": 1798201888103,
+      "lyrics": 1798206410197,
+      "lirik": 1798206420234
     },
     "lastActiveDate": "25/12/2026",
     "activeDays": 16,
-    "energi": 999998
+    "energi": 999996
   },
   "6285714494070": {
     "jid": "6285714494070",
@@ -156558,7 +156560,7 @@
   "6285186852014": {
     "jid": "6285186852014",
     "rpg": {},
-    "exp": 195
+    "exp": 240
   },
   "6281959498252": {
     "name": "haniror",
