@@ -156508,13 +156508,14 @@
   "6281533272283": {
     "jid": "6281533272283",
     "rpg": {},
-    "exp": 75,
+    "exp": 90,
     "name": "パーマ",
-    "lastSeen": "2026-12-25T08:41:11.450Z",
+    "lastSeen": "2026-12-25T08:42:19.450Z",
     "cooldowns": {
       "menu": 1798188108724
     },
     "lastActiveDate": "25/12/2026",
-    "activeDays": 1
+    "activeDays": 1,
+    "energi": 24
   }
 }
