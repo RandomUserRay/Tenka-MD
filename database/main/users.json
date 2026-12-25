@@ -36427,7 +36427,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 316378,
+    "exp": 316393,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -47767,7 +47767,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 185910,
+    "exp": 185925,
     "level": 1,
     "koin": 50622,
     "unlockedFeatures": [],
@@ -63380,10 +63380,10 @@
     "jid": "62895604726050",
     "name": "qilbiss🧚🏻‍♀️👸🏻",
     "number": "62895604726050",
-    "energi": 99999,
+    "energi": 99989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 35205,
+    "exp": 35235,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -63392,7 +63392,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-25T13:29:14.699Z",
+    "lastSeen": "2026-12-25T13:32:23.165Z",
     "cooldowns": {
       "tebakgambar": 1785317965506,
       "tebakkata": 1785318259327,
@@ -63412,7 +63412,8 @@
       "bratvid2": 1787615539845,
       "brathd": 1789199910236,
       "smeme": 1788670434197,
-      "bratvermeilvid": 1789211831831
+      "bratvermeilvid": 1789211831831,
+      "audiosticker": 1798205544730
     },
     "clanId": null,
     "isRegistered": false,
@@ -63431,8 +63432,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "12/9/2026",
-    "activeDays": 6
+    "lastActiveDate": "25/12/2026",
+    "activeDays": 7
   },
   "6285775213169": {
     "jid": "6285775213169",
@@ -91668,7 +91669,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 36964,
+    "exp": 36934,
     "level": 1,
     "koin": 7602,
     "saldo": 0,
@@ -150602,7 +150603,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 22364,
+    "exp": 22379,
     "energi": 99984,
     "koin": 7126,
     "name": "Alvaro 999",
@@ -156496,7 +156497,7 @@
   "6285184653345": {
     "jid": "6285184653345",
     "rpg": {},
-    "exp": 240,
+    "exp": 225,
     "energi": 99999
   },
   "6281528517990": {
@@ -156557,6 +156558,6 @@
   "6285186852014": {
     "jid": "6285186852014",
     "rpg": {},
-    "exp": 90
+    "exp": 120
   }
 }
