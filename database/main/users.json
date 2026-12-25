@@ -45823,7 +45823,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 15366,
+    "exp": 15336,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -50353,7 +50353,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 36750,
+    "exp": 36690,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -63383,7 +63383,7 @@
     "energi": 99989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 35250,
+    "exp": 35235,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -91669,7 +91669,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 36934,
+    "exp": 36979,
     "level": 1,
     "koin": 7602,
     "saldo": 0,
@@ -93544,7 +93544,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1545,
+    "exp": 1560,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -144585,7 +144585,7 @@
       "mana": 175,
       "stamina": 175
     },
-    "exp": 156467,
+    "exp": 156497,
     "name": "ilan",
     "lastSeen": "2026-12-25T10:34:41.184Z",
     "energi": 99999,
@@ -154896,7 +154896,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 20603,
+    "exp": 20588,
     "name": "nijam udh ready",
     "lastSeen": "2026-12-07T00:35:12.763Z",
     "cooldowns": {
@@ -156553,30 +156553,11 @@
     "lastSeen": "2026-12-25T13:20:43.030Z",
     "jid": "6289526143920",
     "rpg": {},
-    "exp": 75
+    "exp": 60
   },
   "6285186852014": {
     "jid": "6285186852014",
     "rpg": {},
-    "exp": 165
-  },
-  "6281959498252": {
-    "name": "haniror",
-    "lastSeen": "2026-12-25T13:34:18.449Z",
-    "jid": "6281959498252",
-    "rpg": {},
-    "exp": 15
-  },
-  "6289663488777": {
-    "name": "tio",
-    "lastSeen": "2026-12-25T13:35:09.375Z",
-    "jid": "6289663488777",
-    "rpg": {},
-    "exp": 15,
-    "cooldowns": {
-      "menu": 1798205717515
-    },
-    "lastActiveDate": "25/12/2026",
-    "activeDays": 1
+    "exp": 120
   }
 }
