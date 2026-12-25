@@ -72306,10 +72306,10 @@
     "jid": "6287811930699",
     "name": "P",
     "number": "6287811930699",
-    "energi": 99999,
+    "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 80815,
+    "exp": 80830,
     "level": 1,
     "koin": 21346,
     "unlockedFeatures": [],
@@ -72318,7 +72318,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-25T10:45:45.450Z",
+    "lastSeen": "2026-12-25T17:13:37.302Z",
     "cooldowns": {
       "allmenu": 1785158983555,
       "carbon": 1784895972889,
@@ -72365,7 +72365,7 @@
       "brat": 1796381829658,
       "bratimg": 1796381833610,
       "bratvideo": 1786884921431,
-      "tt": 1798187734666,
+      "tt": 1798218826604,
       "stiker": 1787741309187,
       "menu": 1798195406112,
       "menucat": 1798195445156,
@@ -72417,8 +72417,8 @@
     },
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "25/12/2026",
-    "activeDays": 47,
+    "lastActiveDate": "26/12/2026",
+    "activeDays": 48,
     "lastStreamer": 1788181523137
   },
   "6287793883633": {
@@ -91663,13 +91663,13 @@
   },
   "6282168671203": {
     "name": "...",
-    "lastSeen": "2026-12-25T17:13:02.757Z",
+    "lastSeen": "2026-12-25T16:59:38.165Z",
     "jid": "6282168671203",
     "number": "6282168671203",
-    "energi": 999998,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 37504,
+    "exp": 37489,
     "level": 1,
     "koin": 7602,
     "saldo": 0,
@@ -91694,7 +91694,7 @@
       "ryaoivid": 1786933244218,
       "asupan": 1786933506868,
       "ukhty": 1786933541793,
-      "s": 1798218802950,
+      "s": 1798215703410,
       "hitamkan": 1797871132852,
       "setwelcome": 1787644938381,
       "intro": 1790380090478,
@@ -91753,8 +91753,8 @@
       "jadiPacar": 1786874522046,
       "terimaCount": 1
     },
-    "lastActiveDate": "26/12/2026",
-    "activeDays": 22
+    "lastActiveDate": "25/12/2026",
+    "activeDays": 21
   },
   "6285778236388": {
     "jid": "6285778236388",
@@ -93544,7 +93544,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 2250,
+    "exp": 2235,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -156597,7 +156597,7 @@
   "628218572585": {
     "jid": "628218572585",
     "rpg": {},
-    "exp": 315,
+    "exp": 300,
     "energi": 99999
   }
 }
