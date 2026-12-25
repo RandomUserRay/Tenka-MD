@@ -45823,7 +45823,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 15351,
+    "exp": 15366,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -154896,7 +154896,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 20588,
+    "exp": 20603,
     "name": "nijam udh ready",
     "lastSeen": "2026-12-07T00:35:12.763Z",
     "cooldowns": {
@@ -156558,7 +156558,7 @@
   "6285186852014": {
     "jid": "6285186852014",
     "rpg": {},
-    "exp": 135
+    "exp": 165
   },
   "6281959498252": {
     "name": "haniror",
@@ -156566,5 +156566,17 @@
     "jid": "6281959498252",
     "rpg": {},
     "exp": 15
+  },
+  "6289663488777": {
+    "name": "tio",
+    "lastSeen": "2026-12-25T13:35:09.375Z",
+    "jid": "6289663488777",
+    "rpg": {},
+    "exp": 15,
+    "cooldowns": {
+      "menu": 1798205717515
+    },
+    "lastActiveDate": "25/12/2026",
+    "activeDays": 1
   }
 }
