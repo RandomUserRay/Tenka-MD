@@ -123728,15 +123728,16 @@
   "6285138449959": {
     "jid": "6285138449959",
     "rpg": {},
-    "exp": 5175,
+    "exp": 5115,
     "energi": 999999,
     "name": "tenma satpam grup",
-    "lastSeen": "2026-12-25T07:14:16.054Z",
+    "lastSeen": "2026-12-25T07:14:15.955Z",
     "cooldowns": {
-      "allmenu": 1791551248416
+      "allmenu": 1791551248416,
+      "p": 1798182858494
     },
-    "lastActiveDate": "24/12/2026",
-    "activeDays": 5
+    "lastActiveDate": "25/12/2026",
+    "activeDays": 6
   },
   "6285242211494": {
     "name": "วางแผน",
