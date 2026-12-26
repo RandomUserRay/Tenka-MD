@@ -36042,7 +36042,7 @@
     "energi": 99989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1131280,
+    "exp": 1131265,
     "level": 1,
     "koin": 13980,
     "unlockedFeatures": [],
@@ -36443,7 +36443,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 321958,
+    "exp": 322093,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -38717,7 +38717,7 @@
     "energi": 99949,
     "isPremium": false,
     "isBanned": false,
-    "exp": 39453,
+    "exp": 39468,
     "level": 1,
     "koin": 14536,
     "unlockedFeatures": [],
@@ -44034,13 +44034,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-26T11:30:47.302Z",
+    "lastSeen": "2026-12-26T11:32:32.974Z",
     "jid": "6285187952793",
     "number": "6285187952793",
-    "energi": 99987,
+    "energi": 99986,
     "isPremium": false,
     "isBanned": false,
-    "exp": 231658,
+    "exp": 231733,
     "level": 1,
     "koin": 6980,
     "unlockedFeatures": [],
@@ -44055,7 +44055,7 @@
       "maling": 1785973605567,
       "me": 1785421639685,
       "p": 1785454727127,
-      "play": 1798269801595,
+      "play": 1798284758525,
       "robloxstalk": 1789655960195,
       "casino": 1789655592671,
       "saldo": 1798284310815,
@@ -45845,7 +45845,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 16686,
+    "exp": 16746,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -69830,19 +69830,19 @@
     "jid": "6287822035826",
     "name": "yeah :D",
     "number": "6287822035826",
-    "energi": 100021,
+    "energi": 100020,
     "isPremium": false,
     "isBanned": false,
-    "exp": 384579,
+    "exp": 384609,
     "level": 1,
-    "koin": 1450318,
+    "koin": 1405318,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:30:07.242Z",
+    "lastSeen": "2026-12-26T11:32:47.633Z",
     "cooldowns": {
       "menu": 1798263363234,
       "menucat": 1798263388450,
@@ -69893,7 +69893,7 @@
       "saldo": 1798284516975,
       "sabar": 1785595862319,
       "kerja": 1798284497652,
-      "slot": 1798263853980,
+      "slot": 1798284770853,
       "mulung": 1785672926722,
       "simi": 1789043209317,
       "dimana": 1789464650936,
@@ -123770,11 +123770,19 @@
   },
   "6285138449959": {
     "jid": "6285138449959",
-    "rpg": {},
-    "exp": 9315,
+    "rpg": {
+      "level": 2,
+      "maxHealth": 110,
+      "maxMana": 105,
+      "maxStamina": 105,
+      "health": 110,
+      "mana": 105,
+      "stamina": 105
+    },
+    "exp": 10140,
     "energi": 99999,
     "name": "tenma satpam grup",
-    "lastSeen": "2026-12-26T11:30:24.020Z",
+    "lastSeen": "2026-12-26T11:32:11.429Z",
     "cooldowns": {
       "allmenu": 1791551248416,
       "p": 1798182858494
@@ -129715,7 +129723,7 @@
       "maxStamina": 100,
       "mana": 53
     },
-    "exp": 1750,
+    "exp": 1765,
     "name": "AJO GS ☠️",
     "lastSeen": "2026-12-23T03:28:50.049Z",
     "cooldowns": {
@@ -132475,7 +132483,7 @@
       "maxMana": 105,
       "maxStamina": 105
     },
-    "exp": 11685,
+    "exp": 11655,
     "energi": 99999,
     "name": "zangetsu",
     "lastSeen": "2026-12-25T13:05:40.416Z",
@@ -142689,7 +142697,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 15996,
+    "exp": 15981,
     "energi": 99999,
     "name": "Juice",
     "lastSeen": "2026-11-16T11:45:05.008Z",
@@ -149836,7 +149844,7 @@
   "6289506857095": {
     "jid": "6289506857095",
     "rpg": {},
-    "exp": 1320,
+    "exp": 1290,
     "energi": 99999
   },
   "6281240166607": {
@@ -151714,7 +151722,7 @@
     "rpg": {
       "stamina": 65
     },
-    "exp": 5305,
+    "exp": 5320,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798264213556,
@@ -156729,15 +156737,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6289613121990": {
-    "jid": "6289613121990",
-    "rpg": {},
-    "exp": 30
-  },
   "6283863736409": {
     "jid": "6283863736409",
     "rpg": {},
     "exp": 195
+  },
+  "6289613121990": {
+    "jid": "6289613121990",
+    "rpg": {},
+    "exp": 30
   },
   "6282298699549": {
     "jid": "6282298699549",
