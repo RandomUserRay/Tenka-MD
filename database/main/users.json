@@ -41246,7 +41246,7 @@
     "energi": 100004,
     "isPremium": false,
     "isBanned": false,
-    "exp": 95861,
+    "exp": 95876,
     "level": 1,
     "koin": 7658,
     "unlockedFeatures": [],
@@ -41255,7 +41255,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:55:47.654Z",
+    "lastSeen": "2026-12-26T11:56:48.871Z",
     "cooldowns": {
       "allmenu": 1798280715726,
       "rob": 1784628880390,
@@ -41304,7 +41304,8 @@
       "guitarhero": 1798285542707,
       "tebaknegara": 1798285707819,
       "work": 1798285757098,
-      "snake": 1798286148438
+      "snake": 1798286148438,
+      "supermario": 1798286210724
     },
     "clanId": null,
     "isRegistered": false,
@@ -50980,7 +50981,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 20685,
+    "exp": 20700,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -50989,11 +50990,12 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:53:08.001Z",
+    "lastSeen": "2026-12-26T11:56:48.821Z",
     "cooldowns": {
       "level": 1786972837757,
       "tekateki": 1798285952738,
-      "chess": 1798285988874
+      "chess": 1798285988874,
+      "tebaknegara": 1798286210166
     },
     "clanId": null,
     "isRegistered": false,
@@ -69912,7 +69914,7 @@
       "catur": 1798195660979,
       "konsol": 1798284960728,
       "top": 1798285931928,
-      "tembak": 1798286009486,
+      "tembak": 1798286201611,
       "maling": 1798286056195,
       "rampok": 1798286079753,
       "rob": 1798286130543
@@ -151744,7 +151746,7 @@
     "rpg": {
       "stamina": 65
     },
-    "exp": 7594,
+    "exp": 7609,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798264213556,
@@ -156786,10 +156788,10 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-26T11:56:19.585Z",
+    "lastSeen": "2026-12-26T11:56:42.119Z",
     "jid": "6283178722462",
     "rpg": {},
-    "exp": 2800,
+    "exp": 2815,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798285449177,
@@ -156798,7 +156800,7 @@
       "dinorunner": 1798285645536,
       "mario": 1798285895134,
       "asahotak": 1798285942127,
-      "tebakprofesi": 1798286180793
+      "tebakprofesi": 1798286202570
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 1,
