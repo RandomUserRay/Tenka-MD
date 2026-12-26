@@ -36443,7 +36443,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 322153,
+    "exp": 322168,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -41246,7 +41246,7 @@
     "energi": 99990,
     "isPremium": false,
     "isBanned": false,
-    "exp": 91020,
+    "exp": 91050,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -44040,7 +44040,7 @@
     "energi": 99986,
     "isPremium": false,
     "isBanned": false,
-    "exp": 232135,
+    "exp": 232150,
     "level": 1,
     "koin": 10101,
     "unlockedFeatures": [],
@@ -69833,7 +69833,7 @@
     "energi": 100020,
     "isPremium": false,
     "isBanned": false,
-    "exp": 392675,
+    "exp": 392690,
     "level": 1,
     "koin": 1406755,
     "unlockedFeatures": [],
@@ -151717,12 +151717,12 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-26T11:34:23.782Z",
+    "lastSeen": "2026-12-26T11:35:02.585Z",
     "jid": "6285220336923",
     "rpg": {
       "stamina": 65
     },
-    "exp": 6844,
+    "exp": 6874,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798264213556,
@@ -151745,7 +151745,8 @@
       "level": 1798284613475,
       "close": 1798284824295,
       "open": 1798284833753,
-      "tebakkata": 1798284864433
+      "tebakkata": 1798284864433,
+      "catur": 1798284904951
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 17,
