@@ -147568,13 +147568,14 @@
   "6281234216411": {
     "jid": "6281234216411",
     "rpg": {},
-    "exp": 390,
-    "energi": 99999,
+    "exp": 405,
+    "energi": 99998,
     "name": "tutuuu.gov.id",
-    "lastSeen": "2026-12-26T08:51:24.028Z",
+    "lastSeen": "2026-12-26T08:51:44.495Z",
     "cooldowns": {
       "allmenu": 1798275073739,
-      "menucat": 1798275084275
+      "menucat": 1798275084275,
+      "berita": 1798275104962
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 1
