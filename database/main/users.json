@@ -41246,7 +41246,7 @@
     "energi": 100007,
     "isPremium": false,
     "isBanned": false,
-    "exp": 98336,
+    "exp": 98366,
     "level": 1,
     "koin": 10260,
     "unlockedFeatures": [],
@@ -50985,7 +50985,7 @@
     "energi": 100002,
     "isPremium": false,
     "isBanned": false,
-    "exp": 23140,
+    "exp": 23155,
     "level": 1,
     "koin": 5552,
     "unlockedFeatures": [],
@@ -69851,7 +69851,7 @@
     "energi": 100013,
     "isPremium": false,
     "isBanned": false,
-    "exp": 410660,
+    "exp": 410675,
     "level": 1,
     "koin": 990067,
     "unlockedFeatures": [],
@@ -151760,7 +151760,7 @@
       "health": 110,
       "mana": 105
     },
-    "exp": 12308,
+    "exp": 14682,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798264213556,
@@ -151795,8 +151795,8 @@
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 17,
-    "energi": 999948,
-    "koin": 121276,
+    "energi": 999952,
+    "koin": 123275,
     "fun": {
       "tembakTarget": "6285712390452@s.whatsapp.net",
       "tembakCount": 1
@@ -156808,12 +156808,12 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-26T12:01:40.063Z",
+    "lastSeen": "2026-12-26T12:03:20.170Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90
     },
-    "exp": 3852,
+    "exp": 3867,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798285449177,
@@ -156823,7 +156823,8 @@
       "mario": 1798285895134,
       "asahotak": 1798285942127,
       "tebakprofesi": 1798286202570,
-      "work": 1798286429475
+      "work": 1798286429475,
+      "jelek": 1798286600523
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 1,
