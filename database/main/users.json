@@ -44034,15 +44034,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-26T11:43:57.310Z",
+    "lastSeen": "2026-12-26T11:43:40.515Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99984,
     "isPremium": false,
     "isBanned": false,
-    "exp": 240561,
+    "exp": 239656,
     "level": 1,
-    "koin": 269522,
+    "koin": 252316,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
@@ -44060,7 +44060,7 @@
       "casino": 1789655592671,
       "saldo": 1798285381569,
       "terima": 1785419930358,
-      "freelance": 1798285444412,
+      "freelance": 1798285074899,
       "live": 1798285083765,
       "rest": 1798284264173,
       "mancing": 1798284247684,
@@ -44116,13 +44116,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 340,
-      "level": 25,
-      "maxHealth": 340,
-      "mana": 220,
-      "maxMana": 220,
-      "stamina": 220,
-      "maxStamina": 220,
+      "health": 330,
+      "level": 24,
+      "maxHealth": 330,
+      "mana": 215,
+      "maxMana": 215,
+      "stamina": 115,
+      "maxStamina": 215,
       "attack": 12
     },
     "inventory": {
@@ -69831,19 +69831,19 @@
     "jid": "6287822035826",
     "name": "yeah :D",
     "number": "6287822035826",
-    "energi": 100018,
+    "energi": 100019,
     "isPremium": false,
     "isBanned": false,
-    "exp": 393035,
+    "exp": 393005,
     "level": 1,
-    "koin": 1211755,
+    "koin": 1161755,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:44:01.044Z",
+    "lastSeen": "2026-12-26T11:43:06.287Z",
     "cooldowns": {
       "menu": 1798263363234,
       "menucat": 1798284939747,
@@ -69894,7 +69894,7 @@
       "saldo": 1798285311989,
       "sabar": 1785595862319,
       "kerja": 1798284801706,
-      "slot": 1798285443973,
+      "slot": 1798284770853,
       "mulung": 1785672926722,
       "simi": 1789043209317,
       "dimana": 1789464650936,
@@ -71804,19 +71804,19 @@
     "jid": "601163956586",
     "name": "harniza",
     "number": "601163956586",
-    "energi": 99991,
+    "energi": 99992,
     "isPremium": false,
     "isBanned": false,
-    "exp": 48309,
+    "exp": 48294,
     "level": 1,
-    "koin": 345637,
+    "koin": 346637,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:44:07.415Z",
+    "lastSeen": "2026-12-26T11:43:44.269Z",
     "cooldowns": {
       "afk": 1790993804471,
       "smeme": 1789731801068,
@@ -71861,7 +71861,7 @@
       "stacktower": 1791206950981,
       "underwater": 1794407258489,
       "family100": 1794653476407,
-      "slot": 1798285450392
+      "slot": 1798285424804
     },
     "clanId": null,
     "isRegistered": false,
@@ -142737,7 +142737,7 @@
       "mana": 135,
       "stamina": 135
     },
-    "exp": 79558,
+    "exp": 79573,
     "energi": 99999,
     "name": "Saed",
     "lastSeen": "2026-12-26T08:26:05.919Z",
@@ -151720,12 +151720,12 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-26T11:44:00.447Z",
+    "lastSeen": "2026-12-26T11:43:10.184Z",
     "jid": "6285220336923",
     "rpg": {
       "stamina": 65
     },
-    "exp": 7369,
+    "exp": 7354,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798264213556,
@@ -151752,8 +151752,7 @@
       "catur": 1798284904951,
       "snake": 1798284966025,
       "antispam": 1798284980443,
-      "autoreply": 1798285383149,
-      "ht": 1798285440682
+      "autoreply": 1798285383149
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 17,
@@ -156748,31 +156747,19 @@
     "rpg": {},
     "exp": 30
   },
-  "6283863736409": {
-    "jid": "6283863736409",
-    "rpg": {},
-    "exp": 195
-  },
   "6289613121990": {
     "jid": "6289613121990",
     "rpg": {},
     "exp": 30
   },
+  "6283863736409": {
+    "jid": "6283863736409",
+    "rpg": {},
+    "exp": 195
+  },
   "6282298699549": {
     "jid": "6282298699549",
     "rpg": {},
     "exp": 75
-  },
-  "6283178722462": {
-    "name": "Mora Xichen",
-    "lastSeen": "2026-12-26T11:44:06.767Z",
-    "jid": "6283178722462",
-    "rpg": {},
-    "exp": 15,
-    "cooldowns": {
-      "menu": 1798285449177
-    },
-    "lastActiveDate": "26/12/2026",
-    "activeDays": 1
   }
 }
