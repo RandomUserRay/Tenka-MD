@@ -4100,10 +4100,10 @@
     "jid": "62881023861379",
     "name": "𝐒",
     "number": "62881023861379",
-    "energi": 99999,
+    "energi": 999997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 104730,
+    "exp": 104745,
     "level": 1,
     "koin": 17577472,
     "unlockedFeatures": [],
@@ -4112,7 +4112,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-25T12:26:25.424Z",
+    "lastSeen": "2026-12-26T10:26:01.114Z",
     "cooldowns": {
       "cekfemboy": 1795971731913,
       "afk": 1791284553030,
@@ -4189,7 +4189,7 @@
       "play": 1790595070389,
       "hd5": 1786316559073,
       "naked": 1795968852954,
-      "tt": 1798133249644,
+      "tt": 1798280763867,
       "saudio": 1796486428909
     },
     "clanId": null,
@@ -4219,8 +4219,8 @@
     "access": [],
     "saldo": 0,
     "fun": {},
-    "lastActiveDate": "25/12/2026",
-    "activeDays": 21
+    "lastActiveDate": "26/12/2026",
+    "activeDays": 22
   },
   "628988810597": {
     "jid": "628988810597",
@@ -12147,7 +12147,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 19947,
+    "exp": 19962,
     "level": 1,
     "koin": 24465,
     "unlockedFeatures": [],
@@ -156713,15 +156713,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6283863736409": {
-    "jid": "6283863736409",
-    "rpg": {},
-    "exp": 195
-  },
   "6289613121990": {
     "jid": "6289613121990",
     "rpg": {},
     "exp": 30
+  },
+  "6283863736409": {
+    "jid": "6283863736409",
+    "rpg": {},
+    "exp": 195
   },
   "6282298699549": {
     "jid": "6282298699549",
