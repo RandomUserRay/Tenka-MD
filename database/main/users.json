@@ -36443,7 +36443,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 321673,
+    "exp": 321598,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -91854,10 +91854,10 @@
     "jid": "6281262657079",
     "name": "Leon Bethel",
     "number": "6281262657079",
-    "energi": 99999,
+    "energi": 999998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 99435,
+    "exp": 99510,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -91867,7 +91867,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T03:29:46.000Z",
+    "lastSeen": "2026-12-26T09:43:45.707Z",
     "cooldowns": {
       "play": 1798216083206,
       "toimg": 1790829435907,
@@ -156627,7 +156627,7 @@
   "6285199563488": {
     "jid": "6285199563488",
     "rpg": {},
-    "exp": 1470,
+    "exp": 1530,
     "energi": 99999
   },
   "6285839348268": {
@@ -156705,15 +156705,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6283863736409": {
-    "jid": "6283863736409",
-    "rpg": {},
-    "exp": 180
-  },
   "6289613121990": {
     "jid": "6289613121990",
     "rpg": {},
     "exp": 30
+  },
+  "6283863736409": {
+    "jid": "6283863736409",
+    "rpg": {},
+    "exp": 180
   },
   "6282298699549": {
     "jid": "6282298699549",
