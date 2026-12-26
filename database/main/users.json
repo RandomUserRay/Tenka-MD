@@ -36042,7 +36042,7 @@
     "energi": 99989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1131265,
+    "exp": 1131340,
     "level": 1,
     "koin": 13980,
     "unlockedFeatures": [],
@@ -41246,7 +41246,7 @@
     "energi": 100004,
     "isPremium": false,
     "isBanned": false,
-    "exp": 95741,
+    "exp": 95651,
     "level": 1,
     "koin": 7658,
     "unlockedFeatures": [],
@@ -44143,6 +44143,7 @@
     "access": [],
     "saldo": 0,
     "fun": {
+      "pasangan": "601163956586@s.whatsapp.net",
       "jadiPacar": 1785419925220
     },
     "lastStreamer": 1798285383359,
@@ -50979,7 +50980,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 20640,
+    "exp": 20565,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -50988,11 +50989,9 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:53:08.001Z",
+    "lastSeen": "2026-12-26T11:51:41.339Z",
     "cooldowns": {
-      "level": 1786972837757,
-      "tekateki": 1798285952738,
-      "chess": 1798285988874
+      "level": 1786972837757
     },
     "clanId": null,
     "isRegistered": false,
@@ -51010,9 +51009,7 @@
     },
     "inventory": {},
     "access": [],
-    "saldo": 0,
-    "lastActiveDate": "26/12/2026",
-    "activeDays": 1
+    "saldo": 0
   },
   "6282258512326": {
     "jid": "6282258512326",
@@ -69837,10 +69834,10 @@
     "jid": "6287822035826",
     "name": "yeah :D",
     "number": "6287822035826",
-    "energi": 100014,
+    "energi": 100016,
     "isPremium": false,
     "isBanned": false,
-    "exp": 398745,
+    "exp": 398640,
     "level": 1,
     "koin": 1000000,
     "unlockedFeatures": [],
@@ -69849,7 +69846,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:53:28.020Z",
+    "lastSeen": "2026-12-26T11:51:41.363Z",
     "cooldowns": {
       "menu": 1798263363234,
       "menucat": 1798284939747,
@@ -69910,8 +69907,7 @@
       "s": 1789475538643,
       "catur": 1798195660979,
       "konsol": 1798284960728,
-      "top": 1798285931928,
-      "tembak": 1798286009486
+      "top": 1798285901695
     },
     "clanId": null,
     "isRegistered": false,
@@ -69950,11 +69946,7 @@
     "birthday": "21-08",
     "saldo": 0,
     "lastActiveDate": "26/12/2026",
-    "activeDays": 13,
-    "fun": {
-      "tembakTarget": "6285220336923@s.whatsapp.net",
-      "tembakCount": 1
-    }
+    "activeDays": 13
   },
   "6289676157570": {
     "jid": "6289676157570",
@@ -71816,10 +71808,10 @@
     "jid": "601163956586",
     "name": "harniza",
     "number": "601163956586",
-    "energi": 99989,
+    "energi": 99991,
     "isPremium": false,
     "isBanned": false,
-    "exp": 48729,
+    "exp": 48579,
     "level": 1,
     "koin": 470637,
     "unlockedFeatures": [],
@@ -71828,12 +71820,12 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:53:30.016Z",
+    "lastSeen": "2026-12-26T11:51:16.383Z",
     "cooldowns": {
       "afk": 1790993804471,
       "smeme": 1789731801068,
       "pacar": 1785419917893,
-      "tembak": 1798286010740,
+      "tembak": 1785419944669,
       "robloxstalk": 1791015219439,
       "top": 1798285876752,
       "tam": 1786002114480,
@@ -71873,8 +71865,7 @@
       "stacktower": 1791206950981,
       "underwater": 1794407258489,
       "family100": 1794653476407,
-      "slot": 1798285450392,
-      "putus": 1798285986816
+      "slot": 1798285450392
     },
     "clanId": null,
     "isRegistered": false,
@@ -71908,10 +71899,10 @@
     "access": [],
     "saldo": 0,
     "fun": {
-      "tembakCount": 3,
+      "tembakCount": 2,
+      "pasangan": "6285187952793@s.whatsapp.net",
       "jadiPacar": 1785419925220,
-      "terimaCount": 1,
-      "tembakTarget": "6285187952793@s.whatsapp.net"
+      "terimaCount": 1
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 24,
@@ -140002,7 +139993,7 @@
   "6282177728614": {
     "jid": "6282177728614",
     "rpg": {},
-    "exp": 5730,
+    "exp": 5775,
     "energi": 99999,
     "name": "sata andai :D",
     "lastSeen": "2026-12-10T11:48:47.049Z",
@@ -142750,7 +142741,7 @@
       "mana": 135,
       "stamina": 135
     },
-    "exp": 79558,
+    "exp": 79633,
     "energi": 99999,
     "name": "Saed",
     "lastSeen": "2026-12-26T08:26:05.919Z",
@@ -149285,7 +149276,7 @@
   "6285754257562": {
     "jid": "6285754257562",
     "rpg": {},
-    "exp": 3375,
+    "exp": 3390,
     "energi": 99999,
     "name": "REQUIEN",
     "lastSeen": "2026-12-10T12:05:30.281Z",
@@ -151772,8 +151763,7 @@
     "lastActiveDate": "26/12/2026",
     "activeDays": 17,
     "energi": 999938,
-    "koin": 119176,
-    "fun": {}
+    "koin": 119176
   },
   "6285714494070": {
     "jid": "6285714494070",
@@ -156763,15 +156753,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6283863736409": {
-    "jid": "6283863736409",
-    "rpg": {},
-    "exp": 195
-  },
   "6289613121990": {
     "jid": "6289613121990",
     "rpg": {},
     "exp": 30
+  },
+  "6283863736409": {
+    "jid": "6283863736409",
+    "rpg": {},
+    "exp": 195
   },
   "6282298699549": {
     "jid": "6282298699549",
@@ -156780,18 +156770,17 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-26T11:52:21.480Z",
+    "lastSeen": "2026-12-26T11:51:34.197Z",
     "jid": "6283178722462",
     "rpg": {},
-    "exp": 315,
+    "exp": 255,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798285449177,
       "menucat": 1798285465696,
       "burung": 1798285480066,
       "dinorunner": 1798285645536,
-      "mario": 1798285895134,
-      "asahotak": 1798285942127
+      "mario": 1798285895134
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 1
