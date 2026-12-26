@@ -63676,8 +63676,8 @@
   "120363413357655179@g.us": {
     "chatStats": {
       "6282131144804@s.whatsapp.net": {
-        "count": 202,
-        "lastChat": 1798273543723,
+        "count": 204,
+        "lastChat": 1798273610939,
         "name": "raendra ashpr1te Astréa"
       },
       "6285755379245@s.whatsapp.net": {
@@ -63696,8 +63696,8 @@
         "name": "zangetsu"
       },
       "6289696446391@s.whatsapp.net": {
-        "count": 52,
-        "lastChat": 1798273583492,
+        "count": 54,
+        "lastChat": 1798273597045,
         "name": "Razroks • 夜の影"
       },
       "6281273632015@s.whatsapp.net": {
@@ -63720,14 +63720,7 @@
     "welcomeMsg": "welcome {user} selamat datang dan jangan lupa baca rules\n{day} , {date}",
     "welcome": true,
     "antispam": "on",
-    "customReplies": [
-      {
-        "trigger": ".linkgb",
-        "reply": " https://chat.whatsapp.com/GBCTyAMSamc8LEHD0TSd6L?s=cl&p=a&iam=2",
-        "image": null,
-        "createdAt": 1798273430857
-      }
-    ],
+    "customReplies": [],
     "autoreply": true
   },
   "120363432485477370@g.us": {
