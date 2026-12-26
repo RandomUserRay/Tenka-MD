@@ -44035,13 +44035,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-26T11:46:22.642Z",
+    "lastSeen": "2026-12-26T11:46:39.467Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99983,
     "isPremium": false,
     "isBanned": false,
-    "exp": 240696,
+    "exp": 240726,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -69835,7 +69835,7 @@
     "energi": 100018,
     "isPremium": false,
     "isBanned": false,
-    "exp": 393140,
+    "exp": 393170,
     "level": 1,
     "koin": 1111755,
     "unlockedFeatures": [],
@@ -69844,7 +69844,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:45:19.759Z",
+    "lastSeen": "2026-12-26T11:46:42.410Z",
     "cooldowns": {
       "menu": 1798263363234,
       "menucat": 1798284939747,
@@ -69917,7 +69917,7 @@
       "maxHealth": 490,
       "mana": 295,
       "maxMana": 295,
-      "stamina": 295,
+      "stamina": 285,
       "maxStamina": 295
     },
     "inventory": {
