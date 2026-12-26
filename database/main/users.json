@@ -41246,7 +41246,7 @@
     "energi": 99990,
     "isPremium": false,
     "isBanned": false,
-    "exp": 91545,
+    "exp": 91560,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -69834,7 +69834,7 @@
     "energi": 100018,
     "isPremium": false,
     "isBanned": false,
-    "exp": 393050,
+    "exp": 393065,
     "level": 1,
     "koin": 1211755,
     "unlockedFeatures": [],
@@ -71807,7 +71807,7 @@
     "energi": 99991,
     "isPremium": false,
     "isBanned": false,
-    "exp": 48324,
+    "exp": 48354,
     "level": 1,
     "koin": 345637,
     "unlockedFeatures": [],
@@ -156766,13 +156766,14 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-26T11:44:25.563Z",
+    "lastSeen": "2026-12-26T11:44:39.915Z",
     "jid": "6283178722462",
     "rpg": {},
-    "exp": 30,
+    "exp": 45,
     "cooldowns": {
       "menu": 1798285449177,
-      "menucat": 1798285465696
+      "menucat": 1798285465696,
+      "burung": 1798285480066
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 1
