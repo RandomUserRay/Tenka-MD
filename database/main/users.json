@@ -36443,7 +36443,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 321748,
+    "exp": 321598,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -45840,7 +45840,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 16551,
+    "exp": 16536,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -91854,10 +91854,10 @@
     "jid": "6281262657079",
     "name": "Leon Bethel",
     "number": "6281262657079",
-    "energi": 99999,
+    "energi": 999998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 99435,
+    "exp": 99570,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -91867,9 +91867,9 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T03:29:46.000Z",
+    "lastSeen": "2026-12-26T09:43:45.707Z",
     "cooldowns": {
-      "play": 1798216083206,
+      "play": 1798278302728,
       "toimg": 1790829435907,
       "hitamkan": 1797582487783,
       "benefitpremium": 1786929820395,
@@ -91927,8 +91927,8 @@
     },
     "inventory": {},
     "access": [],
-    "lastActiveDate": "25/12/2026",
-    "activeDays": 58
+    "lastActiveDate": "26/12/2026",
+    "activeDays": 59
   },
   "6287780573884": {
     "jid": "6287780573884",
@@ -133340,7 +133340,7 @@
   "628218185382": {
     "jid": "628218185382",
     "rpg": {},
-    "exp": 4665,
+    "exp": 4650,
     "name": "nissa🤍",
     "lastSeen": "2026-12-23T06:51:19.442Z",
     "cooldowns": {
@@ -156627,8 +156627,11 @@
   "6285199563488": {
     "jid": "6285199563488",
     "rpg": {},
-    "exp": 1470,
-    "energi": 99999
+    "exp": 1575,
+    "energi": 999998,
+    "name": "upaaa",
+    "lastSeen": "2026-12-26T09:45:32.239Z",
+    "cooldowns": {}
   },
   "6285839348268": {
     "jid": "6285839348268",
@@ -156705,15 +156708,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6283863736409": {
-    "jid": "6283863736409",
-    "rpg": {},
-    "exp": 180
-  },
   "6289613121990": {
     "jid": "6289613121990",
     "rpg": {},
     "exp": 30
+  },
+  "6283863736409": {
+    "jid": "6283863736409",
+    "rpg": {},
+    "exp": 180
   },
   "6282298699549": {
     "jid": "6282298699549",
