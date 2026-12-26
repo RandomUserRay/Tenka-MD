@@ -38717,7 +38717,7 @@
     "energi": 99949,
     "isPremium": false,
     "isBanned": false,
-    "exp": 39603,
+    "exp": 39618,
     "level": 1,
     "koin": 14536,
     "unlockedFeatures": [],
@@ -41246,7 +41246,7 @@
     "energi": 100004,
     "isPremium": false,
     "isBanned": false,
-    "exp": 95636,
+    "exp": 95651,
     "level": 1,
     "koin": 7658,
     "unlockedFeatures": [],
@@ -69837,7 +69837,7 @@
     "energi": 100016,
     "isPremium": false,
     "isBanned": false,
-    "exp": 398535,
+    "exp": 398580,
     "level": 1,
     "koin": 1000000,
     "unlockedFeatures": [],
@@ -69846,7 +69846,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:49:43.988Z",
+    "lastSeen": "2026-12-26T11:50:36.695Z",
     "cooldowns": {
       "menu": 1798263363234,
       "menucat": 1798284939747,
@@ -69907,7 +69907,7 @@
       "s": 1789475538643,
       "catur": 1798195660979,
       "konsol": 1798284960728,
-      "top": 1798285784460
+      "top": 1798285837441
     },
     "clanId": null,
     "isRegistered": false,
@@ -71811,7 +71811,7 @@
     "energi": 99991,
     "isPremium": false,
     "isBanned": false,
-    "exp": 48444,
+    "exp": 48504,
     "level": 1,
     "koin": 470637,
     "unlockedFeatures": [],
@@ -71820,14 +71820,14 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:49:35.314Z",
+    "lastSeen": "2026-12-26T11:50:12.550Z",
     "cooldowns": {
       "afk": 1790993804471,
       "smeme": 1789731801068,
       "pacar": 1785419917893,
       "tembak": 1785419944669,
       "robloxstalk": 1791015219439,
-      "top": 1798285765930,
+      "top": 1798285812950,
       "tam": 1786002114480,
       "me": 1786630541415,
       "menu": 1791264571595,
@@ -81902,10 +81902,10 @@
     "jid": "6285779306833",
     "name": "Leyo",
     "number": "6285779306833",
-    "energi": 999998,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1620,
+    "exp": 1605,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -81915,9 +81915,9 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:50:22.863Z",
+    "lastSeen": "2026-12-05T13:16:25.109Z",
     "cooldowns": {
-      "play": 1798285828748,
+      "play": 1787637739862,
       "s": 1787751681463,
       "naked": 1796211543960,
       "saudio": 1795744827295
@@ -81930,8 +81930,8 @@
     "rpg": {},
     "inventory": {},
     "access": [],
-    "lastActiveDate": "26/12/2026",
-    "activeDays": 8
+    "lastActiveDate": "2/12/2026",
+    "activeDays": 7
   },
   "62895630205708": {
     "jid": "62895630205708",
@@ -151867,7 +151867,7 @@
   "6285712390452": {
     "jid": "6285712390452",
     "rpg": {},
-    "exp": 120,
+    "exp": 135,
     "energi": 99999
   },
   "62882005931139": {
@@ -156753,15 +156753,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6289613121990": {
-    "jid": "6289613121990",
-    "rpg": {},
-    "exp": 30
-  },
   "6283863736409": {
     "jid": "6283863736409",
     "rpg": {},
     "exp": 195
+  },
+  "6289613121990": {
+    "jid": "6289613121990",
+    "rpg": {},
+    "exp": 30
   },
   "6282298699549": {
     "jid": "6282298699549",
@@ -156773,7 +156773,7 @@
     "lastSeen": "2026-12-26T11:47:24.783Z",
     "jid": "6283178722462",
     "rpg": {},
-    "exp": 165,
+    "exp": 210,
     "cooldowns": {
       "menu": 1798285449177,
       "menucat": 1798285465696,
