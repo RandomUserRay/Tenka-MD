@@ -48,6 +48,11 @@
   "errorLog": [
     {
       "cmd": "unknown",
+      "err": "AIRich is not a constructor",
+      "at": 1798294931942
+    },
+    {
+      "cmd": "unknown",
       "err": "db.getAllUsers is not a function",
       "at": 1798289874293
     },
@@ -290,11 +295,6 @@
       "cmd": "unknown",
       "err": "rate-overlimit",
       "at": 1794709134987
-    },
-    {
-      "cmd": "unknown",
-      "err": "rate-overlimit",
-      "at": 1794619832802
     }
   ],
   "jpmBlacklist": [],
