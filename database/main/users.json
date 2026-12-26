@@ -47784,7 +47784,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 186660,
+    "exp": 186675,
     "level": 1,
     "koin": 50622,
     "unlockedFeatures": [],
@@ -70172,12 +70172,12 @@
   },
   "6287797980617": {
     "jid": "6287797980617",
-    "name": "Unknown",
+    "name": "people",
     "number": "6287797980617",
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 405,
+    "exp": 420,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -70186,8 +70186,10 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-08-14T14:51:00.875Z",
-    "cooldowns": {},
+    "lastSeen": "2026-12-26T05:36:17.092Z",
+    "cooldowns": {
+      "menucat": 1798263377487
+    },
     "clanId": null,
     "isRegistered": false,
     "regName": null,
@@ -70196,7 +70198,9 @@
     "rpg": {},
     "inventory": {},
     "access": [],
-    "saldo": 0
+    "saldo": 0,
+    "lastActiveDate": "26/12/2026",
+    "activeDays": 1
   },
   "6285730497917": {
     "jid": "6285730497917",
