@@ -29280,10 +29280,10 @@
     "jid": "6285187171485",
     "name": "Ry",
     "number": "6285187171485",
-    "energi": 99999,
+    "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 209532,
+    "exp": 209547,
     "level": 1,
     "koin": 18203,
     "unlockedFeatures": [
@@ -29294,7 +29294,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-25T14:36:38.680Z",
+    "lastSeen": "2026-12-26T12:12:52.361Z",
     "cooldowns": {
       "menu": 1798110842185,
       "allmenu": 1786790208296,
@@ -41246,7 +41246,7 @@
     "energi": 100006,
     "isPremium": false,
     "isBanned": false,
-    "exp": 98891,
+    "exp": 98906,
     "level": 1,
     "koin": 10260,
     "unlockedFeatures": [],
@@ -50988,7 +50988,7 @@
     "energi": 100002,
     "isPremium": false,
     "isBanned": false,
-    "exp": 23635,
+    "exp": 23650,
     "level": 1,
     "koin": 5552,
     "unlockedFeatures": [],
@@ -50997,7 +50997,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T12:11:48.585Z",
+    "lastSeen": "2026-12-26T12:12:50.016Z",
     "cooldowns": {
       "level": 1786972837757,
       "tekateki": 1798285952738,
@@ -156856,6 +156856,6 @@
   "6281992619177": {
     "jid": "6281992619177",
     "rpg": {},
-    "exp": 105
+    "exp": 135
   }
 }
