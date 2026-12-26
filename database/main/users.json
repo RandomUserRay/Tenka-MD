@@ -41246,7 +41246,7 @@
     "energi": 100009,
     "isPremium": false,
     "isBanned": false,
-    "exp": 98044,
+    "exp": 98059,
     "level": 1,
     "koin": 9587,
     "unlockedFeatures": [],
@@ -41255,7 +41255,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T12:00:22.268Z",
+    "lastSeen": "2026-12-26T12:00:32.006Z",
     "cooldowns": {
       "allmenu": 1798280715726,
       "rob": 1784628880390,
@@ -41321,7 +41321,7 @@
       "maxMana": 145,
       "maxStamina": 145,
       "mana": 145,
-      "stamina": 135
+      "stamina": 130
     },
     "inventory": {},
     "access": [],
@@ -156802,7 +156802,7 @@
     "rpg": {
       "stamina": 90
     },
-    "exp": 2935,
+    "exp": 3762,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798285449177,
@@ -156811,11 +156811,12 @@
       "dinorunner": 1798285645536,
       "mario": 1798285895134,
       "asahotak": 1798285942127,
-      "tebakprofesi": 1798286202570
+      "tebakprofesi": 1798286202570,
+      "work": 1798286429475
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 1,
     "energi": 30,
-    "koin": 1404
+    "koin": 9683
   }
 }
