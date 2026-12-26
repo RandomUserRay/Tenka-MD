@@ -41246,7 +41246,7 @@
     "energi": 100009,
     "isPremium": false,
     "isBanned": false,
-    "exp": 98141,
+    "exp": 98201,
     "level": 1,
     "koin": 10260,
     "unlockedFeatures": [],
@@ -41255,7 +41255,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T12:00:32.006Z",
+    "lastSeen": "2026-12-26T12:01:20.003Z",
     "cooldowns": {
       "allmenu": 1798280715726,
       "rob": 1784628880390,
@@ -41289,7 +41289,7 @@
       "stalkml": 1797948970647,
       "stalkwa": 1798257723537,
       "tebakgambar": 1798004888411,
-      "menu": 1798286134720,
+      "menu": 1798286482429,
       "mutemember": 1798011205423,
       "unmutemember": 1798011254102,
       "clearchat": 1798085587272,
@@ -50984,7 +50984,7 @@
     "energi": 100002,
     "isPremium": false,
     "isBanned": false,
-    "exp": 23035,
+    "exp": 23065,
     "level": 1,
     "koin": 5552,
     "unlockedFeatures": [],
@@ -50993,7 +50993,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T12:00:35.016Z",
+    "lastSeen": "2026-12-26T12:01:03.745Z",
     "cooldowns": {
       "level": 1786972837757,
       "tekateki": 1798285952738,
@@ -69848,7 +69848,7 @@
     "energi": 100013,
     "isPremium": false,
     "isBanned": false,
-    "exp": 410510,
+    "exp": 410555,
     "level": 1,
     "koin": 990067,
     "unlockedFeatures": [],
@@ -69857,7 +69857,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:57:55.538Z",
+    "lastSeen": "2026-12-26T12:01:12.852Z",
     "cooldowns": {
       "menu": 1798263363234,
       "menucat": 1798284939747,
@@ -69868,7 +69868,7 @@
       "bratvid": 1784699269919,
       "bego": 1784635968838,
       "absen": 1784636005434,
-      "siapakahaku": 1798286261108,
+      "siapakahaku": 1798286473862,
       "casino": 1798285669883,
       "freelance": 1798286190569,
       "transfer": 1798285520381,
@@ -151746,12 +151746,12 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-26T11:59:59.239Z",
+    "lastSeen": "2026-12-26T12:00:57.180Z",
     "jid": "6285220336923",
     "rpg": {
       "stamina": 65
     },
-    "exp": 7744,
+    "exp": 7789,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798264213556,
@@ -151781,7 +151781,8 @@
       "autoreply": 1798285383149,
       "ht": 1798286399570,
       "transfer": 1798285495790,
-      "tembak": 1798286252086
+      "tembak": 1798286252086,
+      "antimedia": 1798286452808
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 17,
@@ -156438,11 +156439,8 @@
   "628217897657": {
     "jid": "628217897657",
     "rpg": {},
-    "exp": 975,
-    "energi": 999998,
-    "name": "ikyy",
-    "lastSeen": "2026-12-26T12:01:04.132Z",
-    "cooldowns": {}
+    "exp": 960,
+    "energi": 99999
   },
   "6285119959933": {
     "jid": "6285119959933",
@@ -156784,15 +156782,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6289613121990": {
-    "jid": "6289613121990",
-    "rpg": {},
-    "exp": 30
-  },
   "6283863736409": {
     "jid": "6283863736409",
     "rpg": {},
     "exp": 195
+  },
+  "6289613121990": {
+    "jid": "6289613121990",
+    "rpg": {},
+    "exp": 30
   },
   "6282298699549": {
     "jid": "6282298699549",
@@ -156806,7 +156804,7 @@
     "rpg": {
       "stamina": 90
     },
-    "exp": 3762,
+    "exp": 3792,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798285449177,
