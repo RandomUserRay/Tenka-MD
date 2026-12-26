@@ -36443,7 +36443,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 318733,
+    "exp": 318748,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -50370,7 +50370,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 37245,
+    "exp": 37275,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -50379,9 +50379,9 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-23T11:20:02.435Z",
+    "lastSeen": "2026-12-26T04:03:52.317Z",
     "cooldowns": {
-      "h": 1798023178570,
+      "h": 1798257833045,
       "allmenu": 1789045714362,
       "delete": 1786773910276,
       "tagall": 1787836636201,
@@ -50412,8 +50412,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "23/12/2026",
-    "activeDays": 13
+    "lastActiveDate": "26/12/2026",
+    "activeDays": 14
   },
   "6285111320128": {
     "jid": "6285111320128",
@@ -123762,7 +123762,7 @@
   "6285138449959": {
     "jid": "6285138449959",
     "rpg": {},
-    "exp": 7665,
+    "exp": 7740,
     "energi": 99999,
     "name": "tenma satpam grup",
     "lastSeen": "2026-12-25T15:15:58.946Z",
