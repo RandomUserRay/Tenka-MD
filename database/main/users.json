@@ -1,13 +1,13 @@
 {
   "6285755379245": {
     "name": "Zay",
-    "lastSeen": "2026-12-25T07:54:30.631Z",
+    "lastSeen": "2026-12-26T03:23:10.678Z",
     "jid": "6285755379245",
     "number": "6285755379245",
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9000294684,
+    "exp": 9000294759,
     "level": 1,
     "koin": 90036390,
     "unlockedFeatures": [],
@@ -139,8 +139,8 @@
       ],
       "time": 1786853090787
     },
-    "lastActiveDate": "25/12/2026",
-    "activeDays": 94,
+    "lastActiveDate": "26/12/2026",
+    "activeDays": 95,
     "customBio": "gw pria sigma, dan jago coding",
     "customRoles": [
       {
@@ -16230,7 +16230,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9407642,
+    "exp": 9407612,
     "level": 1,
     "koin": 3314102,
     "unlockedFeatures": [],
@@ -16239,14 +16239,14 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T03:24:23.694Z",
+    "lastSeen": "2026-12-21T10:02:47.029Z",
     "cooldowns": {
       "spotify": 1785217333353,
       "stopjadibot": 1781511201058,
       "play": 1797847372532,
       "cektinggi": 1783042983811,
       "cekvillain": 1781512169777,
-      "menu": 1798255465598,
+      "menu": 1796545373082,
       "s": 1796269767632,
       "afk": 1785393877062,
       "exp": 1781520653379,
@@ -16422,7 +16422,7 @@
       "tackle": 1785217115005,
       "spdl": 1785217372959,
       "aio": 1785225799069,
-      "menucat": 1798255463871,
+      "menucat": 1796545375646,
       "yeet": 1785423765207,
       "ytmp4": 1796121494832,
       "stickerpack": 1791106666335,
@@ -16531,8 +16531,8 @@
     },
     "fun": {},
     "saldo": 0,
-    "lastActiveDate": "26/12/2026",
-    "activeDays": 57
+    "lastActiveDate": "21/12/2026",
+    "activeDays": 56
   },
   "62895331392055": {
     "jid": "62895331392055",
@@ -36443,7 +36443,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 317983,
+    "exp": 317893,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -41242,7 +41242,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 87585,
+    "exp": 87495,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -91693,7 +91693,7 @@
     "energi": 999997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 37519,
+    "exp": 37549,
     "level": 1,
     "koin": 7602,
     "saldo": 0,
@@ -91852,7 +91852,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 98850,
+    "exp": 98880,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -101303,7 +101303,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 3225,
+    "exp": 3315,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -141777,7 +141777,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 14250,
+    "exp": 14310,
     "energi": 99999,
     "name": "milky Tiger",
     "lastSeen": "2026-12-18T14:05:15.781Z",
@@ -156589,7 +156589,7 @@
   "6285199563488": {
     "jid": "6285199563488",
     "rpg": {},
-    "exp": 1245,
+    "exp": 1260,
     "energi": 99999
   },
   "6285839348268": {
@@ -156655,11 +156655,11 @@
   "6285881611963": {
     "jid": "6285881611963",
     "rpg": {},
-    "exp": 60
+    "exp": 120
   },
   "6283121849434": {
     "jid": "6283121849434",
     "rpg": {},
-    "exp": 15
+    "exp": 45
   }
 }
