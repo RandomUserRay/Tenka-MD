@@ -37431,16 +37431,16 @@
     "energi": 100025,
     "isPremium": false,
     "isBanned": false,
-    "exp": 672660,
+    "exp": 675928,
     "level": 1,
-    "koin": 421873,
+    "koin": 4935926,
     "unlockedFeatures": [],
     "registeredAt": 1797849096712,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:13:57.697Z",
+    "lastSeen": "2026-12-26T14:20:09.694Z",
     "cooldowns": {
       "play": 1798021733232,
       "bratanime": 1783056739259,
@@ -37509,16 +37509,16 @@
       "money": 1798282295427,
       "mutegc": 1784189349322,
       "unmutegc": 1784425574073,
-      "transfer": 1797986405097,
+      "transfer": 1798294761204,
       "koin": 1797936347889,
       "gift": 1784035075494,
-      "kerja": 1798283641306,
-      "freelance": 1798283613337,
+      "kerja": 1798294790176,
+      "freelance": 1798294670045,
       "energi": 1797986760539,
       "buyenergi": 1784184722594,
       "slot": 1784637968695,
       "nabung": 1784037262078,
-      "bank": 1797997137970,
+      "bank": 1798294805547,
       "pins": 1784037555358,
       "saldo": 1798283628104,
       "jual": 1784038587975,
@@ -37573,7 +37573,8 @@
       "tebakanime": 1797946623798,
       "tebakgambar": 1797946642263,
       "unadmin": 1797951049421,
-      "judi": 1797986495482
+      "judi": 1797986495482,
+      "coin": 1798294809992
     },
     "clanId": null,
     "isRegistered": false,
@@ -37587,10 +37588,10 @@
       "maxStamina": 435,
       "health": 770,
       "mana": 435,
-      "stamina": 400,
+      "stamina": 365,
       "spouse": null,
       "marriedAt": null,
-      "bank": 4476765
+      "bank": 0
     },
     "inventory": {
       "stamina": 1
@@ -47803,7 +47804,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 186900,
+    "exp": 186960,
     "level": 1,
     "koin": 50622,
     "unlockedFeatures": [],
@@ -49930,7 +49931,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1635,
+    "exp": 1680,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -50389,7 +50390,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 37740,
+    "exp": 37815,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -53582,7 +53583,7 @@
     "isBanned": false,
     "exp": 243313,
     "level": 1,
-    "koin": 80636,
+    "koin": 101096,
     "unlockedFeatures": [
       "tools",
       "ai",
@@ -69861,7 +69862,7 @@
     "energi": 100030,
     "isPremium": false,
     "isBanned": false,
-    "exp": 425751,
+    "exp": 425766,
     "level": 1,
     "koin": 532952,
     "unlockedFeatures": [],
@@ -69870,7 +69871,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T14:15:18.510Z",
+    "lastSeen": "2026-12-26T14:20:13.621Z",
     "cooldowns": {
       "menu": 1798294530768,
       "menucat": 1798294520109,
@@ -91903,10 +91904,10 @@
     "jid": "6281262657079",
     "name": "Leon Bethel",
     "number": "6281262657079",
-    "energi": 999999,
+    "energi": 999997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 99840,
+    "exp": 99660,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -91916,7 +91917,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T14:17:10.787Z",
+    "lastSeen": "2026-12-26T09:49:33.843Z",
     "cooldowns": {
       "play": 1798278572485,
       "toimg": 1790829435907,
@@ -135669,7 +135670,7 @@
   "6283857914069": {
     "jid": "6283857914069",
     "rpg": {},
-    "exp": 6750,
+    "exp": 6705,
     "energi": 99999,
     "name": "Rian",
     "lastSeen": "2026-11-13T09:53:42.974Z",
@@ -139187,7 +139188,7 @@
   "6285181849414": {
     "jid": "6285181849414",
     "rpg": {},
-    "exp": 1770,
+    "exp": 1740,
     "energi": 99999
   },
   "6288272094982": {
@@ -155895,7 +155896,7 @@
       "spouse": "62882003337904@s.whatsapp.net",
       "marriedAt": 1798202183622
     },
-    "exp": 28114,
+    "exp": 28129,
     "name": "ñ3ꁝ4я𝚍",
     "lastSeen": "2026-12-26T11:01:02.839Z",
     "cooldowns": {
@@ -156818,15 +156819,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6289613121990": {
-    "jid": "6289613121990",
-    "rpg": {},
-    "exp": 30
-  },
   "6283863736409": {
     "jid": "6283863736409",
     "rpg": {},
     "exp": 300
+  },
+  "6289613121990": {
+    "jid": "6289613121990",
+    "rpg": {},
+    "exp": 30
   },
   "6282298699549": {
     "jid": "6282298699549",
