@@ -41246,7 +41246,7 @@
     "energi": 100006,
     "isPremium": false,
     "isBanned": false,
-    "exp": 99986,
+    "exp": 100001,
     "level": 1,
     "koin": 10260,
     "unlockedFeatures": [],
@@ -41320,13 +41320,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 190,
-      "level": 10,
-      "maxHealth": 190,
-      "maxMana": 145,
-      "maxStamina": 145,
-      "mana": 145,
-      "stamina": 130
+      "health": 200,
+      "level": 11,
+      "maxHealth": 200,
+      "maxMana": 150,
+      "maxStamina": 150,
+      "mana": 150,
+      "stamina": 150
     },
     "inventory": {},
     "access": [],
@@ -129146,7 +129146,7 @@
       },
       "expeditions": []
     },
-    "exp": 201864,
+    "exp": 201879,
     "cooldowns": {
       "menucat": 1798288191668,
       "menu": 1798288181041,
