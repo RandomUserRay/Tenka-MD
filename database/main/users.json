@@ -129063,13 +129063,13 @@
     "jid": "6289524280314",
     "rpg": {
       "attack": 10,
-      "health": 290,
-      "maxHealth": 290,
-      "stamina": 4,
-      "maxStamina": 195,
-      "level": 20,
-      "maxMana": 195,
-      "mana": 195,
+      "health": 300,
+      "maxHealth": 300,
+      "stamina": 200,
+      "maxStamina": 200,
+      "level": 21,
+      "maxMana": 200,
+      "mana": 200,
       "bank": 975208,
       "guildId": "guild_1791568221406",
       "luck": 34,
@@ -129089,7 +129089,7 @@
       },
       "expeditions": []
     },
-    "exp": 199989,
+    "exp": 200004,
     "cooldowns": {
       "menucat": 1798077133501,
       "menu": 1798204376851,
@@ -129417,7 +129417,7 @@
       "defense": 16,
       "bank": 442417
     },
-    "exp": 66547,
+    "exp": 66562,
     "energi": 99998,
     "name": "kairo xaviera -vib",
     "lastSeen": "2026-12-26T08:33:53.263Z",
