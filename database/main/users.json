@@ -69833,7 +69833,7 @@
     "energi": 100020,
     "isPremium": false,
     "isBanned": false,
-    "exp": 384797,
+    "exp": 392585,
     "level": 1,
     "koin": 1406755,
     "unlockedFeatures": [],
@@ -69855,7 +69855,7 @@
       "absen": 1784636005434,
       "siapakahaku": 1798264056815,
       "casino": 1798263746205,
-      "freelance": 1798284505252,
+      "freelance": 1798284810722,
       "transfer": 1789464425924,
       "inv": 1785421474887,
       "brat": 1788829021472,
@@ -69876,7 +69876,7 @@
       "cekpintar": 1784713645091,
       "use": 1784728566745,
       "inventory": 1784789952635,
-      "live": 1798284496854,
+      "live": 1798284808671,
       "pintar": 1784722087333,
       "bodoh": 1784722096377,
       "dadu": 1784727925557,
@@ -69909,13 +69909,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "level": 39,
-      "health": 480,
-      "maxHealth": 480,
-      "mana": 290,
-      "maxMana": 290,
-      "stamina": 165,
-      "maxStamina": 290
+      "level": 40,
+      "health": 490,
+      "maxHealth": 490,
+      "mana": 295,
+      "maxMana": 295,
+      "stamina": 295,
+      "maxStamina": 295
     },
     "inventory": {
       "gold": 11,
@@ -151717,12 +151717,12 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-26T11:30:45.812Z",
+    "lastSeen": "2026-12-26T11:33:29.825Z",
     "jid": "6285220336923",
     "rpg": {
       "stamina": 65
     },
-    "exp": 5335,
+    "exp": 5365,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798264213556,
@@ -151736,7 +151736,7 @@
       "lyrics": 1798206545628,
       "lirik": 1798206420234,
       "ngemis": 1798284147499,
-      "game": 1798284646493,
+      "game": 1798284811141,
       "saldo": 1798284559747,
       "judi": 1798284227258,
       "live": 1798284243170,
