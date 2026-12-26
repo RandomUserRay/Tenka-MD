@@ -36012,7 +36012,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 4660,
+    "exp": 4645,
     "level": 1,
     "koin": 1863,
     "unlockedFeatures": [],
@@ -36443,7 +36443,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 322408,
+    "exp": 322378,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -41246,7 +41246,7 @@
     "energi": 100006,
     "isPremium": false,
     "isBanned": false,
-    "exp": 98666,
+    "exp": 98591,
     "level": 1,
     "koin": 10260,
     "unlockedFeatures": [],
@@ -50987,7 +50987,7 @@
     "energi": 100002,
     "isPremium": false,
     "isBanned": false,
-    "exp": 23425,
+    "exp": 23395,
     "level": 1,
     "koin": 5552,
     "unlockedFeatures": [],
@@ -69855,7 +69855,7 @@
     "energi": 100017,
     "isPremium": false,
     "isBanned": false,
-    "exp": 413318,
+    "exp": 413303,
     "level": 1,
     "koin": 990878,
     "unlockedFeatures": [],
@@ -156452,7 +156452,7 @@
   "628217897657": {
     "jid": "628217897657",
     "rpg": {},
-    "exp": 960,
+    "exp": 990,
     "energi": 99999
   },
   "6285119959933": {
@@ -156795,15 +156795,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6283863736409": {
-    "jid": "6283863736409",
-    "rpg": {},
-    "exp": 195
-  },
   "6289613121990": {
     "jid": "6289613121990",
     "rpg": {},
     "exp": 30
+  },
+  "6283863736409": {
+    "jid": "6283863736409",
+    "rpg": {},
+    "exp": 195
   },
   "6282298699549": {
     "jid": "6282298699549",
@@ -156812,12 +156812,12 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-26T12:06:56.213Z",
+    "lastSeen": "2026-12-26T12:05:42.271Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90
     },
-    "exp": 4122,
+    "exp": 4077,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798285449177,
@@ -156830,7 +156830,7 @@
       "work": 1798286429475,
       "jelek": 1798286600523,
       "bodoh": 1798286615532,
-      "ganteng": 1798286817333,
+      "ganteng": 1798286666265,
       "cekfemboy": 1798286752459
     },
     "lastActiveDate": "26/12/2026",
