@@ -36443,7 +36443,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 322873,
+    "exp": 322888,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -72378,10 +72378,10 @@
     "jid": "6287811930699",
     "name": "P",
     "number": "6287811930699",
-    "energi": 99997,
+    "energi": 99995,
     "isPremium": false,
     "isBanned": false,
-    "exp": 80830,
+    "exp": 80845,
     "level": 1,
     "koin": 21346,
     "unlockedFeatures": [],
@@ -72390,7 +72390,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-25T17:13:37.302Z",
+    "lastSeen": "2026-12-26T15:16:24.217Z",
     "cooldowns": {
       "allmenu": 1785158983555,
       "carbon": 1784895972889,
@@ -72437,7 +72437,7 @@
       "brat": 1796381829658,
       "bratimg": 1796381833610,
       "bratvideo": 1786884921431,
-      "tt": 1798218826604,
+      "tt": 1798298200623,
       "stiker": 1787741309187,
       "menu": 1798195406112,
       "menucat": 1798195445156,
@@ -156827,15 +156827,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6289613121990": {
-    "jid": "6289613121990",
-    "rpg": {},
-    "exp": 30
-  },
   "6283863736409": {
     "jid": "6283863736409",
     "rpg": {},
     "exp": 300
+  },
+  "6289613121990": {
+    "jid": "6289613121990",
+    "rpg": {},
+    "exp": 30
   },
   "6282298699549": {
     "jid": "6282298699549",
@@ -156901,7 +156901,7 @@
   "6282278550161": {
     "jid": "6282278550161",
     "rpg": {},
-    "exp": 1170,
+    "exp": 1155,
     "name": "Asep",
     "lastSeen": "2026-12-26T14:49:20.682Z",
     "cooldowns": {
