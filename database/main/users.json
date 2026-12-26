@@ -1951,7 +1951,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 460654,
+    "exp": 460669,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -38717,7 +38717,7 @@
     "energi": 99949,
     "isPremium": false,
     "isBanned": false,
-    "exp": 39543,
+    "exp": 39528,
     "level": 1,
     "koin": 14536,
     "unlockedFeatures": [],
@@ -41246,7 +41246,7 @@
     "energi": 99990,
     "isPremium": false,
     "isBanned": false,
-    "exp": 91380,
+    "exp": 91290,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -44034,13 +44034,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-26T11:40:12.553Z",
+    "lastSeen": "2026-12-26T11:37:59.486Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99986,
     "isPremium": false,
     "isBanned": false,
-    "exp": 239069,
+    "exp": 239024,
     "level": 1,
     "koin": 203844,
     "unlockedFeatures": [],
@@ -44076,7 +44076,7 @@
       "sell": 1785673392379,
       "shop": 1785631400137,
       "use": 1785580936094,
-      "transfer": 1798285213318,
+      "transfer": 1798284411704,
       "quiz": 1785643101382,
       "level": 1789387538442,
       "kerja": 1798285064740,
@@ -69833,7 +69833,7 @@
     "energi": 100019,
     "isPremium": false,
     "isBanned": false,
-    "exp": 392885,
+    "exp": 392855,
     "level": 1,
     "koin": 1361755,
     "unlockedFeatures": [],
@@ -69842,7 +69842,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:40:32.123Z",
+    "lastSeen": "2026-12-26T11:39:33.812Z",
     "cooldowns": {
       "menu": 1798263363234,
       "menucat": 1798284939747,
@@ -70070,7 +70070,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 14842,
+    "exp": 14827,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -132484,7 +132484,7 @@
       "maxMana": 105,
       "maxStamina": 105
     },
-    "exp": 11655,
+    "exp": 11670,
     "energi": 99999,
     "name": "zangetsu",
     "lastSeen": "2026-12-25T13:05:40.416Z",
@@ -151723,7 +151723,7 @@
     "rpg": {
       "stamina": 65
     },
-    "exp": 7204,
+    "exp": 7189,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798264213556,
@@ -156744,15 +156744,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6283863736409": {
-    "jid": "6283863736409",
-    "rpg": {},
-    "exp": 195
-  },
   "6289613121990": {
     "jid": "6289613121990",
     "rpg": {},
     "exp": 30
+  },
+  "6283863736409": {
+    "jid": "6283863736409",
+    "rpg": {},
+    "exp": 195
   },
   "6282298699549": {
     "jid": "6282298699549",
