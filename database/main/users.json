@@ -36443,7 +36443,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 321748,
+    "exp": 321793,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -41243,7 +41243,7 @@
     "energi": 99995,
     "isPremium": false,
     "isBanned": false,
-    "exp": 89970,
+    "exp": 90075,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -41303,13 +41303,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 180,
-      "level": 9,
-      "maxHealth": 180,
-      "maxMana": 140,
-      "maxStamina": 140,
-      "mana": 140,
-      "stamina": 140
+      "health": 190,
+      "level": 10,
+      "maxHealth": 190,
+      "maxMana": 145,
+      "maxStamina": 145,
+      "mana": 145,
+      "stamina": 145
     },
     "inventory": {},
     "access": [],
@@ -45840,7 +45840,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 16566,
+    "exp": 16641,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -91857,7 +91857,7 @@
     "energi": 999997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 99705,
+    "exp": 99660,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -91867,9 +91867,9 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T09:51:32.899Z",
+    "lastSeen": "2026-12-26T09:49:33.843Z",
     "cooldowns": {
-      "play": 1798278713444,
+      "play": 1798278572485,
       "toimg": 1790829435907,
       "hitamkan": 1797582487783,
       "benefitpremium": 1786929820395,
@@ -91888,7 +91888,7 @@
       "rvo": 1795257745191,
       "mutegc": 1796314798787,
       "unmute": 1793530620924,
-      "ytmp4": 1798278752642,
+      "ytmp4": 1798278587877,
       "setwelcome": 1787663970245,
       "level": 1787823834168,
       "status": 1787825944266,
@@ -96493,7 +96493,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1725,
+    "exp": 1710,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -129519,7 +129519,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 19140,
+    "exp": 19155,
     "energi": 99999,
     "name": "🖕maira 🇦🇱😶‍🌫️",
     "lastSeen": "2026-10-11T08:18:08.823Z",
@@ -156713,15 +156713,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6289613121990": {
-    "jid": "6289613121990",
-    "rpg": {},
-    "exp": 30
-  },
   "6283863736409": {
     "jid": "6283863736409",
     "rpg": {},
     "exp": 180
+  },
+  "6289613121990": {
+    "jid": "6289613121990",
+    "rpg": {},
+    "exp": 30
   },
   "6282298699549": {
     "jid": "6282298699549",
