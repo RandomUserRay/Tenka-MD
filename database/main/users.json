@@ -36042,7 +36042,7 @@
     "energi": 99989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1131280,
+    "exp": 1131265,
     "level": 1,
     "koin": 13980,
     "unlockedFeatures": [],
@@ -41246,7 +41246,7 @@
     "energi": 100004,
     "isPremium": false,
     "isBanned": false,
-    "exp": 95651,
+    "exp": 95666,
     "level": 1,
     "koin": 7658,
     "unlockedFeatures": [],
@@ -50980,7 +50980,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 20565,
+    "exp": 20580,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -69837,7 +69837,7 @@
     "energi": 100016,
     "isPremium": false,
     "isBanned": false,
-    "exp": 398640,
+    "exp": 398685,
     "level": 1,
     "koin": 1000000,
     "unlockedFeatures": [],
@@ -69846,7 +69846,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:51:41.363Z",
+    "lastSeen": "2026-12-26T11:52:11.347Z",
     "cooldowns": {
       "menu": 1798263363234,
       "menucat": 1798284939747,
@@ -69907,7 +69907,7 @@
       "s": 1789475538643,
       "catur": 1798195660979,
       "konsol": 1798284960728,
-      "top": 1798285901695
+      "top": 1798285931928
     },
     "clanId": null,
     "isRegistered": false,
@@ -71808,10 +71808,10 @@
     "jid": "601163956586",
     "name": "harniza",
     "number": "601163956586",
-    "energi": 99991,
+    "energi": 99990,
     "isPremium": false,
     "isBanned": false,
-    "exp": 48579,
+    "exp": 48639,
     "level": 1,
     "koin": 470637,
     "unlockedFeatures": [],
@@ -71820,12 +71820,12 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:51:16.383Z",
+    "lastSeen": "2026-12-26T11:52:21.977Z",
     "cooldowns": {
       "afk": 1790993804471,
       "smeme": 1789731801068,
       "pacar": 1785419917893,
-      "tembak": 1785419944669,
+      "tembak": 1798285942464,
       "robloxstalk": 1791015219439,
       "top": 1798285876752,
       "tam": 1786002114480,
@@ -156753,15 +156753,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6289613121990": {
-    "jid": "6289613121990",
-    "rpg": {},
-    "exp": 30
-  },
   "6283863736409": {
     "jid": "6283863736409",
     "rpg": {},
     "exp": 195
+  },
+  "6289613121990": {
+    "jid": "6289613121990",
+    "rpg": {},
+    "exp": 30
   },
   "6282298699549": {
     "jid": "6282298699549",
@@ -156770,17 +156770,18 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-26T11:51:34.197Z",
+    "lastSeen": "2026-12-26T11:52:21.480Z",
     "jid": "6283178722462",
     "rpg": {},
-    "exp": 255,
+    "exp": 285,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798285449177,
       "menucat": 1798285465696,
       "burung": 1798285480066,
       "dinorunner": 1798285645536,
-      "mario": 1798285895134
+      "mario": 1798285895134,
+      "asahotak": 1798285942127
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 1
