@@ -41246,7 +41246,7 @@
     "energi": 100006,
     "isPremium": false,
     "isBanned": false,
-    "exp": 98486,
+    "exp": 98531,
     "level": 1,
     "koin": 10260,
     "unlockedFeatures": [],
@@ -41255,7 +41255,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T12:03:49.106Z",
+    "lastSeen": "2026-12-26T12:05:24.468Z",
     "cooldowns": {
       "allmenu": 1798280715726,
       "rob": 1784628880390,
@@ -41310,7 +41310,8 @@
       "kiss": 1798286340900,
       "ngemis": 1798286435655,
       "dimana": 1798286562398,
-      "cekkhodam": 1798286629136
+      "cekkhodam": 1798286629136,
+      "setwelcome": 1798286725205
     },
     "clanId": null,
     "isRegistered": false,
@@ -50986,7 +50987,7 @@
     "energi": 100002,
     "isPremium": false,
     "isBanned": false,
-    "exp": 23305,
+    "exp": 23320,
     "level": 1,
     "koin": 5552,
     "unlockedFeatures": [],
@@ -69887,7 +69888,7 @@
       "ulartangga": 1784698962080,
       "ut": 1784699023735,
       "rest": 1786152099238,
-      "tebakmakanan": 1798286651741,
+      "tebakmakanan": 1798286720374,
       "tictactoe": 1784790529275,
       "tekateki": 1784713098153,
       "cekgacha": 1785672407524,
@@ -156815,7 +156816,7 @@
     "rpg": {
       "stamina": 90
     },
-    "exp": 4017,
+    "exp": 4032,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798285449177,
@@ -156839,5 +156840,10 @@
     "jid": "6287766467974",
     "rpg": {},
     "exp": 15
+  },
+  "6281992619177": {
+    "jid": "6281992619177",
+    "rpg": {},
+    "exp": 30
   }
 }
