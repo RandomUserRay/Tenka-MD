@@ -41243,7 +41243,7 @@
     "energi": 99995,
     "isPremium": false,
     "isBanned": false,
-    "exp": 89865,
+    "exp": 89895,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -129059,7 +129059,7 @@
   },
   "6289524280314": {
     "name": "𝔅𝔬𝔯𝔤𝔞𝔯𝔢𝔩𝔫𝔱™♪♪",
-    "lastSeen": "2026-12-26T08:32:28.984Z",
+    "lastSeen": "2026-12-26T08:36:26.596Z",
     "jid": "6289524280314",
     "rpg": {
       "attack": 10,
@@ -129089,7 +129089,7 @@
       },
       "expeditions": []
     },
-    "exp": 200094,
+    "exp": 200139,
     "cooldowns": {
       "menucat": 1798077133501,
       "menu": 1798204376851,
@@ -129630,7 +129630,7 @@
   "628895546832": {
     "jid": "628895546832",
     "rpg": {},
-    "exp": 6870,
+    "exp": 6885,
     "name": "*",
     "lastSeen": "2026-12-26T08:36:07.799Z",
     "cooldowns": {
@@ -129896,13 +129896,13 @@
   "6285704381228": {
     "jid": "6285704381228",
     "rpg": {
-      "level": 29,
-      "maxHealth": 380,
-      "maxMana": 240,
-      "maxStamina": 240,
-      "health": 380,
-      "mana": 240,
-      "stamina": 85,
+      "level": 30,
+      "maxHealth": 390,
+      "maxMana": 245,
+      "maxStamina": 245,
+      "health": 390,
+      "mana": 245,
+      "stamina": 245,
       "attack": 52,
       "guildId": "guild_1791568221406",
       "luck": 63,
@@ -129912,12 +129912,12 @@
       "expeditions": [],
       "defense": 15
     },
-    "exp": 289131,
+    "exp": 290787,
     "energi": 99995,
     "name": "MiLa ?",
-    "lastSeen": "2026-12-26T08:36:07.192Z",
+    "lastSeen": "2026-12-26T08:36:22.213Z",
     "cooldowns": {
-      "menu": 1798274003283,
+      "menu": 1798274193382,
       "menucat": 1798274169737,
       "cekfemboy": 1791520088280,
       "jadibot": 1791700583224,
@@ -129963,7 +129963,7 @@
       "steal": 1791615254906,
       "weekly": 1791568147611,
       "money": 1791707879063,
-      "work": 1791708705072,
+      "work": 1798274190071,
       "shop": 1791625637680,
       "use": 1791708754151,
       "hunt": 1791708273875,
@@ -130030,7 +130030,7 @@
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 7,
-    "koin": 0,
+    "koin": 16266,
     "inventory": {
       "daging_rusa": 1,
       "bulu_rubah": 1,
