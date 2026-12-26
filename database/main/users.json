@@ -36042,7 +36042,7 @@
     "energi": 99989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1131175,
+    "exp": 1131160,
     "level": 1,
     "koin": 13980,
     "unlockedFeatures": [],
@@ -51662,7 +51662,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 610352,
+    "exp": 610337,
     "level": 1,
     "koin": 2591722,
     "unlockedFeatures": [
@@ -93220,7 +93220,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 2460,
+    "exp": 2475,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -129419,10 +129419,10 @@
       "defense": 16,
       "bank": 442417
     },
-    "exp": 66892,
+    "exp": 66832,
     "energi": 99992,
     "name": "kairo xaviera -vib",
-    "lastSeen": "2026-12-26T08:54:51.848Z",
+    "lastSeen": "2026-12-26T08:54:28.911Z",
     "cooldowns": {
       "top": 1798274923358,
       "ship": 1798274630772,
@@ -129519,7 +129519,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 19020,
+    "exp": 19005,
     "energi": 99999,
     "name": "🖕maira 🇦🇱😶‍🌫️",
     "lastSeen": "2026-10-11T08:18:08.823Z",
@@ -129917,10 +129917,10 @@
       "expeditions": [],
       "defense": 15
     },
-    "exp": 310399,
+    "exp": 310324,
     "energi": 99971,
     "name": "MiLa ?",
-    "lastSeen": "2026-12-26T08:55:25.955Z",
+    "lastSeen": "2026-12-26T08:54:40.712Z",
     "cooldowns": {
       "menu": 1798274193382,
       "menucat": 1798274169737,
@@ -130039,8 +130039,7 @@
       "bratanime": 1798274776970,
       "bratsquidward": 1798274798094,
       "bratvid2": 1798274906967,
-      "tebakgambar": 1798275327501,
-      "tebakbendera": 1798275282737
+      "tebakgambar": 1798275209821
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 7,
@@ -142721,7 +142720,7 @@
       "mana": 135,
       "stamina": 135
     },
-    "exp": 79453,
+    "exp": 79483,
     "energi": 99999,
     "name": "Saed",
     "lastSeen": "2026-12-26T08:26:05.919Z",
@@ -147571,7 +147570,7 @@
   "6281234216411": {
     "jid": "6281234216411",
     "rpg": {},
-    "exp": 555,
+    "exp": 465,
     "energi": 99998,
     "name": "tutuuu.gov.id",
     "lastSeen": "2026-12-26T08:52:19.080Z",
@@ -156704,9 +156703,14 @@
     "rpg": {},
     "exp": 30
   },
+  "6289613121990": {
+    "jid": "6289613121990",
+    "rpg": {},
+    "exp": 30
+  },
   "6283863736409": {
     "jid": "6283863736409",
     "rpg": {},
-    "exp": 120
+    "exp": 45
   }
 }
