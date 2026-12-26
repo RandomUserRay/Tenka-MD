@@ -45840,7 +45840,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 16326,
+    "exp": 16341,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -147568,14 +147568,15 @@
   "6281234216411": {
     "jid": "6281234216411",
     "rpg": {},
-    "exp": 405,
+    "exp": 420,
     "energi": 99998,
     "name": "tutuuu.gov.id",
-    "lastSeen": "2026-12-26T08:51:44.495Z",
+    "lastSeen": "2026-12-26T08:52:19.080Z",
     "cooldowns": {
       "allmenu": 1798275073739,
       "menucat": 1798275084275,
-      "berita": 1798275104962
+      "berita": 1798275104962,
+      "cari": 1798275140684
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 1
