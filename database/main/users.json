@@ -41246,7 +41246,7 @@
     "energi": 100009,
     "isPremium": false,
     "isBanned": false,
-    "exp": 98156,
+    "exp": 98141,
     "level": 1,
     "koin": 10260,
     "unlockedFeatures": [],
@@ -41255,7 +41255,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T12:00:50.861Z",
+    "lastSeen": "2026-12-26T12:00:32.006Z",
     "cooldowns": {
       "allmenu": 1798280715726,
       "rob": 1784628880390,
@@ -69848,7 +69848,7 @@
     "energi": 100013,
     "isPremium": false,
     "isBanned": false,
-    "exp": 410525,
+    "exp": 410510,
     "level": 1,
     "koin": 990067,
     "unlockedFeatures": [],
@@ -69857,7 +69857,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T12:00:50.081Z",
+    "lastSeen": "2026-12-26T11:57:55.538Z",
     "cooldowns": {
       "menu": 1798263363234,
       "menucat": 1798284939747,
@@ -151746,12 +151746,12 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-26T12:00:57.180Z",
+    "lastSeen": "2026-12-26T11:59:59.239Z",
     "jid": "6285220336923",
     "rpg": {
       "stamina": 65
     },
-    "exp": 7774,
+    "exp": 7744,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798264213556,
@@ -151781,8 +151781,7 @@
       "autoreply": 1798285383149,
       "ht": 1798286399570,
       "transfer": 1798285495790,
-      "tembak": 1798286252086,
-      "antimedia": 1798286452808
+      "tembak": 1798286252086
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 17,
@@ -156439,8 +156438,11 @@
   "628217897657": {
     "jid": "628217897657",
     "rpg": {},
-    "exp": 960,
-    "energi": 99999
+    "exp": 975,
+    "energi": 999998,
+    "name": "ikyy",
+    "lastSeen": "2026-12-26T12:01:04.132Z",
+    "cooldowns": {}
   },
   "6285119959933": {
     "jid": "6285119959933",
@@ -156782,15 +156784,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6283863736409": {
-    "jid": "6283863736409",
-    "rpg": {},
-    "exp": 195
-  },
   "6289613121990": {
     "jid": "6289613121990",
     "rpg": {},
     "exp": 30
+  },
+  "6283863736409": {
+    "jid": "6283863736409",
+    "rpg": {},
+    "exp": 195
   },
   "6282298699549": {
     "jid": "6282298699549",
@@ -156804,7 +156806,7 @@
     "rpg": {
       "stamina": 90
     },
-    "exp": 3777,
+    "exp": 3762,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798285449177,
