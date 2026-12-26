@@ -48,6 +48,11 @@
   "errorLog": [
     {
       "cmd": "unknown",
+      "err": "db.getAllUsers is not a function",
+      "at": 1798286574142
+    },
+    {
+      "cmd": "unknown",
       "err": "Connection Closed",
       "at": 1798286275983
     },
@@ -290,11 +295,6 @@
       "cmd": "unknown",
       "err": "db.getAllUsers is not a function",
       "at": 1794407924607
-    },
-    {
-      "cmd": "unknown",
-      "err": "db.getAllUsers is not a function",
-      "at": 1794152088410
     }
   ],
   "jpmBlacklist": [],
