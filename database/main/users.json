@@ -44040,7 +44040,7 @@
     "energi": 99984,
     "isPremium": false,
     "isBanned": false,
-    "exp": 240546,
+    "exp": 240561,
     "level": 1,
     "koin": 269522,
     "unlockedFeatures": [],
@@ -69834,7 +69834,7 @@
     "energi": 100018,
     "isPremium": false,
     "isBanned": false,
-    "exp": 393020,
+    "exp": 393035,
     "level": 1,
     "koin": 1211755,
     "unlockedFeatures": [],
@@ -71804,19 +71804,19 @@
     "jid": "601163956586",
     "name": "harniza",
     "number": "601163956586",
-    "energi": 99992,
+    "energi": 99991,
     "isPremium": false,
     "isBanned": false,
-    "exp": 48294,
+    "exp": 48309,
     "level": 1,
-    "koin": 346637,
+    "koin": 345637,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:43:44.269Z",
+    "lastSeen": "2026-12-26T11:44:07.415Z",
     "cooldowns": {
       "afk": 1790993804471,
       "smeme": 1789731801068,
@@ -71861,7 +71861,7 @@
       "stacktower": 1791206950981,
       "underwater": 1794407258489,
       "family100": 1794653476407,
-      "slot": 1798285424804
+      "slot": 1798285450392
     },
     "clanId": null,
     "isRegistered": false,
@@ -156762,5 +156762,17 @@
     "jid": "6282298699549",
     "rpg": {},
     "exp": 75
+  },
+  "6283178722462": {
+    "name": "Mora Xichen",
+    "lastSeen": "2026-12-26T11:44:06.767Z",
+    "jid": "6283178722462",
+    "rpg": {},
+    "exp": 15,
+    "cooldowns": {
+      "menu": 1798285449177
+    },
+    "lastActiveDate": "26/12/2026",
+    "activeDays": 1
   }
 }
