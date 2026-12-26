@@ -41246,7 +41246,7 @@
     "energi": 99990,
     "isPremium": false,
     "isBanned": false,
-    "exp": 91095,
+    "exp": 91110,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -44034,13 +44034,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-26T11:35:37.356Z",
+    "lastSeen": "2026-12-26T11:36:20.483Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99986,
     "isPremium": false,
     "isBanned": false,
-    "exp": 232195,
+    "exp": 232225,
     "level": 1,
     "koin": 10101,
     "unlockedFeatures": [],
@@ -44065,7 +44065,7 @@
       "rest": 1798284264173,
       "mancing": 1798284247684,
       "inv": 1789463822126,
-      "top": 1798284938023,
+      "top": 1798284980964,
       "gift": 1785475656787,
       "claim": 1785472091067,
       "beg": 1785915962440,
@@ -69833,7 +69833,7 @@
     "energi": 100020,
     "isPremium": false,
     "isBanned": false,
-    "exp": 392720,
+    "exp": 392735,
     "level": 1,
     "koin": 1406755,
     "unlockedFeatures": [],
@@ -70064,13 +70064,13 @@
   },
   "6281324631258": {
     "name": "s0rrow mysterious daffa",
-    "lastSeen": "2026-12-23T06:25:34.607Z",
+    "lastSeen": "2026-12-26T11:36:19.529Z",
     "jid": "6281324631258",
     "number": "6281324631258",
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 14767,
+    "exp": 14782,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -70081,7 +70081,7 @@
     "unregisteredAt": null,
     "cooldowns": {
       "ai-chat": 1784636027998,
-      "allmenu": 1797935335270,
+      "allmenu": 1798284981728,
       "daily": 1786105218545,
       "ai": 1784636032708,
       "ai4chat": 1784949988030,
@@ -70173,8 +70173,8 @@
     },
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "23/12/2026",
-    "activeDays": 23
+    "lastActiveDate": "26/12/2026",
+    "activeDays": 24
   },
   "6287797980617": {
     "jid": "6287797980617",
@@ -129533,7 +129533,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 19380,
+    "exp": 19395,
     "energi": 99999,
     "name": "🖕maira 🇦🇱😶‍🌫️",
     "lastSeen": "2026-10-11T08:18:08.823Z",
@@ -151718,12 +151718,12 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-26T11:36:01.748Z",
+    "lastSeen": "2026-12-26T11:36:20.043Z",
     "jid": "6285220336923",
     "rpg": {
       "stamina": 65
     },
-    "exp": 6949,
+    "exp": 6964,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798264213556,
@@ -151748,7 +151748,8 @@
       "open": 1798284833753,
       "tebakkata": 1798284864433,
       "catur": 1798284904951,
-      "snake": 1798284966025
+      "snake": 1798284966025,
+      "antispam": 1798284980443
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 17,
