@@ -41246,7 +41246,7 @@
     "energi": 100006,
     "isPremium": false,
     "isBanned": false,
-    "exp": 98816,
+    "exp": 98876,
     "level": 1,
     "koin": 10260,
     "unlockedFeatures": [],
@@ -50988,7 +50988,7 @@
     "energi": 100002,
     "isPremium": false,
     "isBanned": false,
-    "exp": 23590,
+    "exp": 23635,
     "level": 1,
     "koin": 5552,
     "unlockedFeatures": [],
@@ -50997,7 +50997,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T12:10:26.708Z",
+    "lastSeen": "2026-12-26T12:11:48.585Z",
     "cooldowns": {
       "level": 1786972837757,
       "tekateki": 1798285952738,
@@ -96015,7 +96015,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 135,
+    "exp": 150,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -156801,15 +156801,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6289613121990": {
-    "jid": "6289613121990",
-    "rpg": {},
-    "exp": 30
-  },
   "6283863736409": {
     "jid": "6283863736409",
     "rpg": {},
     "exp": 195
+  },
+  "6289613121990": {
+    "jid": "6289613121990",
+    "rpg": {},
+    "exp": 30
   },
   "6282298699549": {
     "jid": "6282298699549",
@@ -156818,12 +156818,12 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-26T12:11:29.878Z",
+    "lastSeen": "2026-12-26T12:12:14.966Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90
     },
-    "exp": 4347,
+    "exp": 4377,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798286919584,
@@ -156840,7 +156840,8 @@
       "cekfemboy": 1798287028795,
       "gay": 1798286868360,
       "bagaimana": 1798286978620,
-      "cantik": 1798286988581
+      "cantik": 1798286988581,
+      "bisakah": 1798287135119
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 1,
@@ -156855,6 +156856,6 @@
   "6281992619177": {
     "jid": "6281992619177",
     "rpg": {},
-    "exp": 75
+    "exp": 105
   }
 }
