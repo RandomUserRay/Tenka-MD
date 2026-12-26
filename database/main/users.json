@@ -69837,10 +69837,10 @@
     "jid": "6287822035826",
     "name": "yeah :D",
     "number": "6287822035826",
-    "energi": 100015,
+    "energi": 100014,
     "isPremium": false,
     "isBanned": false,
-    "exp": 398730,
+    "exp": 398745,
     "level": 1,
     "koin": 1000000,
     "unlockedFeatures": [],
@@ -69849,7 +69849,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:52:51.733Z",
+    "lastSeen": "2026-12-26T11:53:28.020Z",
     "cooldowns": {
       "menu": 1798263363234,
       "menucat": 1798284939747,
@@ -69911,7 +69911,7 @@
       "catur": 1798195660979,
       "konsol": 1798284960728,
       "top": 1798285931928,
-      "tembak": 1798285972437
+      "tembak": 1798286009486
     },
     "clanId": null,
     "isRegistered": false,
@@ -69951,7 +69951,10 @@
     "saldo": 0,
     "lastActiveDate": "26/12/2026",
     "activeDays": 13,
-    "fun": {}
+    "fun": {
+      "tembakTarget": "6285220336923@s.whatsapp.net",
+      "tembakCount": 1
+    }
   },
   "6289676157570": {
     "jid": "6289676157570",
@@ -71813,10 +71816,10 @@
     "jid": "601163956586",
     "name": "harniza",
     "number": "601163956586",
-    "energi": 99990,
+    "energi": 99989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 48714,
+    "exp": 48729,
     "level": 1,
     "koin": 470637,
     "unlockedFeatures": [],
@@ -71825,12 +71828,12 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:53:06.209Z",
+    "lastSeen": "2026-12-26T11:53:30.016Z",
     "cooldowns": {
       "afk": 1790993804471,
       "smeme": 1789731801068,
       "pacar": 1785419917893,
-      "tembak": 1798285942464,
+      "tembak": 1798286010740,
       "robloxstalk": 1791015219439,
       "top": 1798285876752,
       "tam": 1786002114480,
@@ -71905,9 +71908,10 @@
     "access": [],
     "saldo": 0,
     "fun": {
-      "tembakCount": 2,
+      "tembakCount": 3,
       "jadiPacar": 1785419925220,
-      "terimaCount": 1
+      "terimaCount": 1,
+      "tembakTarget": "6285187952793@s.whatsapp.net"
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 24,
@@ -151768,7 +151772,8 @@
     "lastActiveDate": "26/12/2026",
     "activeDays": 17,
     "energi": 999938,
-    "koin": 119176
+    "koin": 119176,
+    "fun": {}
   },
   "6285714494070": {
     "jid": "6285714494070",
