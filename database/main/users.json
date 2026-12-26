@@ -69841,7 +69841,7 @@
     "energi": 100011,
     "isPremium": false,
     "isBanned": false,
-    "exp": 398895,
+    "exp": 407588,
     "level": 1,
     "koin": 988068,
     "unlockedFeatures": [],
@@ -69850,7 +69850,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:56:18.141Z",
+    "lastSeen": "2026-12-26T11:56:20.589Z",
     "cooldowns": {
       "menu": 1798263363234,
       "menucat": 1798284939747,
@@ -69884,7 +69884,7 @@
       "cekpintar": 1784713645091,
       "use": 1784728566745,
       "inventory": 1784789952635,
-      "live": 1798285609001,
+      "live": 1798286181980,
       "pintar": 1784722087333,
       "bodoh": 1784722096377,
       "dadu": 1784727925557,
@@ -69900,7 +69900,7 @@
       "robloxstalk": 1786025586083,
       "saldo": 1798285630350,
       "sabar": 1785595862319,
-      "kerja": 1798285605950,
+      "kerja": 1798286187099,
       "slot": 1798285443973,
       "mulung": 1785672926722,
       "simi": 1789043209317,
@@ -69923,13 +69923,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "level": 40,
-      "health": 465,
-      "maxHealth": 490,
-      "mana": 295,
-      "maxMana": 295,
-      "stamina": 210,
-      "maxStamina": 295
+      "level": 41,
+      "health": 500,
+      "maxHealth": 500,
+      "mana": 300,
+      "maxMana": 300,
+      "stamina": 300,
+      "maxStamina": 300
     },
     "inventory": {
       "gold": 11,
@@ -156797,7 +156797,8 @@
       "burung": 1798285480066,
       "dinorunner": 1798285645536,
       "mario": 1798285895134,
-      "asahotak": 1798285942127
+      "asahotak": 1798285942127,
+      "tebakprofesi": 1798286180793
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 1
