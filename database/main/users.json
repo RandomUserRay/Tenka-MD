@@ -45856,7 +45856,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 16791,
+    "exp": 16776,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -50987,7 +50987,7 @@
     "energi": 100002,
     "isPremium": false,
     "isBanned": false,
-    "exp": 23500,
+    "exp": 23485,
     "level": 1,
     "koin": 5552,
     "unlockedFeatures": [],
@@ -50996,7 +50996,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T12:08:56.645Z",
+    "lastSeen": "2026-12-26T12:08:20.196Z",
     "cooldowns": {
       "level": 1786972837757,
       "tekateki": 1798285952738,
@@ -51007,8 +51007,7 @@
       "cekfemboy": 1798286536417,
       "kapan": 1798286582066,
       "cantik": 1798286696581,
-      "ganteng": 1798286782459,
-      "wibu": 1798286936944
+      "ganteng": 1798286782459
     },
     "clanId": null,
     "isRegistered": false,
@@ -156266,7 +156265,7 @@
   "76657264181257": {
     "jid": "76657264181257",
     "rpg": {},
-    "exp": 2250,
+    "exp": 2265,
     "energi": 99999
   },
   "6285119509687": {
@@ -156796,15 +156795,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6283863736409": {
-    "jid": "6283863736409",
-    "rpg": {},
-    "exp": 195
-  },
   "6289613121990": {
     "jid": "6289613121990",
     "rpg": {},
     "exp": 30
+  },
+  "6283863736409": {
+    "jid": "6283863736409",
+    "rpg": {},
+    "exp": 195
   },
   "6282298699549": {
     "jid": "6282298699549",
@@ -156813,16 +156812,16 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-26T12:08:42.665Z",
+    "lastSeen": "2026-12-26T12:08:31.800Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90
     },
-    "exp": 4212,
+    "exp": 4197,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798286919584,
-      "menucat": 1798286922839,
+      "menucat": 1798286500385,
       "burung": 1798285480066,
       "dinorunner": 1798285645536,
       "mario": 1798285895134,
