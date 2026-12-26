@@ -36443,7 +36443,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 322723,
+    "exp": 322738,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -50389,7 +50389,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 37725,
+    "exp": 37740,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -69861,7 +69861,7 @@
     "energi": 100030,
     "isPremium": false,
     "isBanned": false,
-    "exp": 425676,
+    "exp": 425721,
     "level": 1,
     "koin": 532952,
     "unlockedFeatures": [],
@@ -69870,7 +69870,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T14:13:29.198Z",
+    "lastSeen": "2026-12-26T14:13:55.143Z",
     "cooldowns": {
       "menu": 1798263363234,
       "menucat": 1798284939747,
@@ -69881,7 +69881,7 @@
       "bratvid": 1784699269919,
       "bego": 1784635968838,
       "absen": 1784636005434,
-      "siapakahaku": 1798294410480,
+      "siapakahaku": 1798294435997,
       "casino": 1798294154885,
       "freelance": 1798294189862,
       "transfer": 1798285520381,
@@ -147376,7 +147376,7 @@
   "6282278406143": {
     "jid": "6282278406143",
     "rpg": {},
-    "exp": 5082,
+    "exp": 5067,
     "name": "agus",
     "lastSeen": "2026-12-07T10:44:12.478Z",
     "energi": 99999,
@@ -156818,15 +156818,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6289613121990": {
-    "jid": "6289613121990",
-    "rpg": {},
-    "exp": 30
-  },
   "6283863736409": {
     "jid": "6283863736409",
     "rpg": {},
     "exp": 300
+  },
+  "6289613121990": {
+    "jid": "6289613121990",
+    "rpg": {},
+    "exp": 30
   },
   "6282298699549": {
     "jid": "6282298699549",
@@ -156896,11 +156896,6 @@
   },
   "6285771296019": {
     "jid": "6285771296019",
-    "rpg": {},
-    "exp": 15
-  },
-  "6281545592168": {
-    "jid": "6281545592168",
     "rpg": {},
     "exp": 15
   }
