@@ -41246,7 +41246,7 @@
     "energi": 100006,
     "isPremium": false,
     "isBanned": false,
-    "exp": 99806,
+    "exp": 99821,
     "level": 1,
     "koin": 10260,
     "unlockedFeatures": [],
@@ -129146,7 +129146,7 @@
       },
       "expeditions": []
     },
-    "exp": 201309,
+    "exp": 201324,
     "cooldowns": {
       "menucat": 1798288191668,
       "menu": 1798288181041,
@@ -156829,12 +156829,12 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-26T12:58:13.693Z",
+    "lastSeen": "2026-12-26T12:58:31.310Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90
     },
-    "exp": 4722,
+    "exp": 4737,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798289888498,
@@ -156860,7 +156860,8 @@
       "rate": 1798287270150,
       "gila": 1798287334875,
       "siapa": 1798289523008,
-      "wastalk": 1798289691310
+      "wastalk": 1798289691310,
+      "berapa": 1798289911499
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 1,
