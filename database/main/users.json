@@ -156631,7 +156631,11 @@
     "energi": 999998,
     "name": "upaaa",
     "lastSeen": "2026-12-26T09:45:32.239Z",
-    "cooldowns": {}
+    "cooldowns": {
+      "play": 1798278338469
+    },
+    "lastActiveDate": "26/12/2026",
+    "activeDays": 1
   },
   "6285839348268": {
     "jid": "6285839348268",
