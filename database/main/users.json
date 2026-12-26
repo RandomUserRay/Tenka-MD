@@ -4805,7 +4805,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 975,
+    "exp": 990,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -50988,7 +50988,7 @@
     "energi": 100002,
     "isPremium": false,
     "isBanned": false,
-    "exp": 23770,
+    "exp": 23815,
     "level": 1,
     "koin": 5552,
     "unlockedFeatures": [],
@@ -50997,7 +50997,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T12:14:17.215Z",
+    "lastSeen": "2026-12-26T12:50:31.887Z",
     "cooldowns": {
       "level": 1786972837757,
       "tekateki": 1798285952738,
@@ -51009,7 +51009,8 @@
       "kapan": 1798286582066,
       "cantik": 1798286696581,
       "ganteng": 1798287257542,
-      "siapa": 1798287026849
+      "siapa": 1798287026849,
+      "femboy": 1798289456052
     },
     "clanId": null,
     "isRegistered": false,
@@ -156811,15 +156812,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6289613121990": {
-    "jid": "6289613121990",
-    "rpg": {},
-    "exp": 30
-  },
   "6283863736409": {
     "jid": "6283863736409",
     "rpg": {},
     "exp": 300
+  },
+  "6289613121990": {
+    "jid": "6289613121990",
+    "rpg": {},
+    "exp": 30
   },
   "6282298699549": {
     "jid": "6282298699549",
@@ -156877,11 +156878,11 @@
   "6283189512147": {
     "jid": "6283189512147",
     "rpg": {},
-    "exp": 225
+    "exp": 210
   },
   "6282278550161": {
     "jid": "6282278550161",
     "rpg": {},
-    "exp": 345
+    "exp": 315
   }
 }
