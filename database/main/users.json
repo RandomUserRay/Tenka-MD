@@ -38714,10 +38714,10 @@
     "jid": "60195075272",
     "name": "pnpcyamgnumpanglewat",
     "number": "60195075272",
-    "energi": 99969,
+    "energi": 99959,
     "isPremium": false,
     "isBanned": false,
-    "exp": 39393,
+    "exp": 39408,
     "level": 1,
     "koin": 14536,
     "unlockedFeatures": [],
@@ -38726,7 +38726,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:13:20.242Z",
+    "lastSeen": "2026-12-26T11:29:07.254Z",
     "cooldowns": {
       "play": 1791284771513,
       "qwa": 1783162238880,
@@ -44034,13 +44034,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-26T11:28:35.342Z",
+    "lastSeen": "2026-12-26T11:29:08.106Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99987,
     "isPremium": false,
     "isBanned": false,
-    "exp": 231598,
+    "exp": 231613,
     "level": 1,
     "koin": 6980,
     "unlockedFeatures": [],
@@ -69833,7 +69833,7 @@
     "energi": 100022,
     "isPremium": false,
     "isBanned": false,
-    "exp": 384479,
+    "exp": 384494,
     "level": 1,
     "koin": 1450318,
     "unlockedFeatures": [],
@@ -69842,7 +69842,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:28:36.715Z",
+    "lastSeen": "2026-12-26T11:29:09.254Z",
     "cooldowns": {
       "menu": 1798263363234,
       "menucat": 1798263388450,
@@ -69861,7 +69861,7 @@
       "brat": 1788829021472,
       "bratimg": 1788829031922,
       "bratbahlil": 1784640453647,
-      "level": 1798263969701,
+      "level": 1798284549610,
       "susunkata": 1785148956186,
       "me": 1785149676257,
       "ulartangga": 1784698962080,
@@ -151709,12 +151709,12 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-26T11:28:35.214Z",
+    "lastSeen": "2026-12-26T11:29:06.901Z",
     "jid": "6285220336923",
     "rpg": {
-      "stamina": 75
+      "stamina": 65
     },
-    "exp": 3141,
+    "exp": 5245,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798264213556,
@@ -151732,12 +151732,13 @@
       "saldo": 1798284211276,
       "judi": 1798284227258,
       "live": 1798284243170,
-      "slot": 1798284296623
+      "slot": 1798284296623,
+      "kerja": 1798284550463
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 17,
     "energi": 999935,
-    "koin": 22714
+    "koin": 43613
   },
   "6285714494070": {
     "jid": "6285714494070",
