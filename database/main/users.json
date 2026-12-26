@@ -69834,7 +69834,7 @@
     "energi": 100018,
     "isPremium": false,
     "isBanned": false,
-    "exp": 393035,
+    "exp": 393050,
     "level": 1,
     "koin": 1211755,
     "unlockedFeatures": [],
@@ -151720,12 +151720,12 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-26T11:44:00.447Z",
+    "lastSeen": "2026-12-26T11:44:37.046Z",
     "jid": "6285220336923",
     "rpg": {
       "stamina": 65
     },
-    "exp": 7384,
+    "exp": 7399,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798264213556,
@@ -151753,7 +151753,8 @@
       "snake": 1798284966025,
       "antispam": 1798284980443,
       "autoreply": 1798285383149,
-      "ht": 1798285440682
+      "ht": 1798285440682,
+      "transfer": 1798285477399
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 17,
