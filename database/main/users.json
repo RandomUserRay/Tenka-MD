@@ -45857,7 +45857,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 16776,
+    "exp": 16791,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -50988,7 +50988,7 @@
     "energi": 100002,
     "isPremium": false,
     "isBanned": false,
-    "exp": 23485,
+    "exp": 23500,
     "level": 1,
     "koin": 5552,
     "unlockedFeatures": [],
@@ -96009,12 +96009,12 @@
   },
   "6285292203422": {
     "jid": "6285292203422",
-    "name": "Unknown",
+    "name": "hanni nj ngaku² lila",
     "number": "6285292203422",
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 90,
+    "exp": 105,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -96024,8 +96024,10 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-08-16T15:32:35.981Z",
-    "cooldowns": {},
+    "lastSeen": "2026-12-26T12:09:41.750Z",
+    "cooldowns": {
+      "cantik": 1798286981935
+    },
     "clanId": null,
     "isRegistered": false,
     "regName": null,
@@ -96033,7 +96035,9 @@
     "regGender": null,
     "rpg": {},
     "inventory": {},
-    "access": []
+    "access": [],
+    "lastActiveDate": "26/12/2026",
+    "activeDays": 1
   },
   "6283189114945": {
     "name": "Aryaa",
@@ -156813,12 +156817,12 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-26T12:09:19.417Z",
+    "lastSeen": "2026-12-26T12:09:38.330Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90
     },
-    "exp": 4212,
+    "exp": 4227,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798286919584,
@@ -156834,7 +156838,7 @@
       "ganteng": 1798286817333,
       "cekfemboy": 1798286752459,
       "gay": 1798286868360,
-      "bagaimana": 1798286959552
+      "bagaimana": 1798286978620
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 1,
