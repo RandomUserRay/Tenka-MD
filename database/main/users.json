@@ -41246,7 +41246,7 @@
     "energi": 100009,
     "isPremium": false,
     "isBanned": false,
-    "exp": 98201,
+    "exp": 98216,
     "level": 1,
     "koin": 10260,
     "unlockedFeatures": [],
@@ -41255,7 +41255,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T12:01:20.003Z",
+    "lastSeen": "2026-12-26T12:01:58.912Z",
     "cooldowns": {
       "allmenu": 1798280715726,
       "rob": 1784628880390,
@@ -41280,7 +41280,7 @@
       "mutegc": 1798186051002,
       "netflix": 1790599504034,
       "deltoxic": 1797850327366,
-      "menucat": 1798286139931,
+      "menucat": 1798286519306,
       "autoreply": 1797928426397,
       "caudiosticker": 1797928885691,
       "hentai": 1798019546907,
@@ -151749,9 +151749,15 @@
     "lastSeen": "2026-12-26T12:00:57.180Z",
     "jid": "6285220336923",
     "rpg": {
-      "stamina": 65
+      "stamina": 105,
+      "level": 2,
+      "maxHealth": 110,
+      "maxMana": 105,
+      "maxStamina": 105,
+      "health": 110,
+      "mana": 105
     },
-    "exp": 9996,
+    "exp": 10011,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798264213556,
