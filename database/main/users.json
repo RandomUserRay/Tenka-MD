@@ -36042,7 +36042,7 @@
     "energi": 99989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1131160,
+    "exp": 1131220,
     "level": 1,
     "koin": 13980,
     "unlockedFeatures": [],
@@ -36443,7 +36443,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 321538,
+    "exp": 321508,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -45840,7 +45840,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 16326,
+    "exp": 16311,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -129419,7 +129419,7 @@
       "defense": 16,
       "bank": 442417
     },
-    "exp": 66787,
+    "exp": 66772,
     "energi": 99993,
     "name": "kairo xaviera -vib",
     "lastSeen": "2026-12-26T08:48:42.880Z",
@@ -129519,7 +129519,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 18930,
+    "exp": 18855,
     "energi": 99999,
     "name": "🖕maira 🇦🇱😶‍🌫️",
     "lastSeen": "2026-10-11T08:18:08.823Z",
@@ -129917,10 +129917,10 @@
       "expeditions": [],
       "defense": 15
     },
-    "exp": 310204,
-    "energi": 99971,
+    "exp": 310129,
+    "energi": 99976,
     "name": "MiLa ?",
-    "lastSeen": "2026-12-26T08:50:01.743Z",
+    "lastSeen": "2026-12-26T08:48:41.897Z",
     "cooldowns": {
       "menu": 1798274193382,
       "menucat": 1798274169737,
@@ -129930,10 +129930,10 @@
       "tebakanime": 1791538710152,
       "tebakkata": 1791527761489,
       "ttt": 1791527929035,
-      "asupan": 1798274991452,
+      "asupan": 1798274926926,
       "clancreate": 1791701200991,
       "sticker": 1791528292754,
-      "s": 1798274976036,
+      "s": 1798274727716,
       "benefitpremium": 1791528528508,
       "love": 1791612692795,
       "hug": 1798030890284,
@@ -133337,7 +133337,7 @@
   "628218185382": {
     "jid": "628218185382",
     "rpg": {},
-    "exp": 4620,
+    "exp": 4590,
     "name": "nissa🤍",
     "lastSeen": "2026-12-23T06:51:19.442Z",
     "cooldowns": {
@@ -142718,7 +142718,7 @@
       "mana": 135,
       "stamina": 135
     },
-    "exp": 79453,
+    "exp": 79483,
     "energi": 99999,
     "name": "Saed",
     "lastSeen": "2026-12-26T08:26:05.919Z",
@@ -147568,7 +147568,7 @@
   "6281234216411": {
     "jid": "6281234216411",
     "rpg": {},
-    "exp": 345,
+    "exp": 330,
     "energi": 99999,
     "name": "tutuuu.gov.id",
     "lastSeen": "2026-12-26T08:44:44.908Z"
@@ -156690,6 +156690,11 @@
   },
   "6281251556365": {
     "jid": "6281251556365",
+    "rpg": {},
+    "exp": 30
+  },
+  "6289613121990": {
+    "jid": "6289613121990",
     "rpg": {},
     "exp": 30
   }
