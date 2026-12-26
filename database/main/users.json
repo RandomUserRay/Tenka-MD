@@ -36443,7 +36443,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 322753,
+    "exp": 322738,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -36452,11 +36452,11 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T14:31:33.418Z",
+    "lastSeen": "2026-12-25T15:24:55.460Z",
     "cooldowns": {
       "close": 1798030946200,
       "open": 1798212298209,
-      "allmenu": 1798295496621,
+      "allmenu": 1783846294513,
       "work": 1785233240942,
       "streamer": 1785233270383,
       "tebakgambar": 1785233042894,
@@ -36528,8 +36528,8 @@
     "access": [],
     "lastStreamer": 1785232741005,
     "saldo": 0,
-    "lastActiveDate": "26/12/2026",
-    "activeDays": 7
+    "lastActiveDate": "25/12/2026",
+    "activeDays": 6
   },
   "6282172848271": {
     "name": "NATHAN NEWMAN TARA",
@@ -142751,10 +142751,10 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 16026,
+    "exp": 16056,
     "energi": 99997,
     "name": "Juice",
-    "lastSeen": "2026-12-26T14:29:46.701Z",
+    "lastSeen": "2026-12-26T14:31:13.080Z",
     "cooldowns": {
       "cekfemboy": 1794817325671,
       "tebakgambar": 1794829506180,
@@ -151783,7 +151783,7 @@
       "health": 110,
       "mana": 105
     },
-    "exp": 15057,
+    "exp": 15042,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798290649910,
@@ -153422,9 +153422,9 @@
   "6289696446391": {
     "jid": "6289696446391",
     "rpg": {},
-    "exp": 1365,
+    "exp": 1395,
     "name": "Razroks • 夜の影",
-    "lastSeen": "2026-12-26T14:24:20.376Z",
+    "lastSeen": "2026-12-26T14:31:44.555Z",
     "energi": 99996,
     "cooldowns": {
       "top": 1796208295831,
@@ -156824,15 +156824,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6283863736409": {
-    "jid": "6283863736409",
-    "rpg": {},
-    "exp": 300
-  },
   "6289613121990": {
     "jid": "6289613121990",
     "rpg": {},
     "exp": 30
+  },
+  "6283863736409": {
+    "jid": "6283863736409",
+    "rpg": {},
+    "exp": 300
   },
   "6282298699549": {
     "jid": "6282298699549",
