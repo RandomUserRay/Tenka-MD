@@ -69838,10 +69838,10 @@
     "jid": "6287822035826",
     "name": "yeah :D",
     "number": "6287822035826",
-    "energi": 100011,
+    "energi": 100010,
     "isPremium": false,
     "isBanned": false,
-    "exp": 407588,
+    "exp": 407603,
     "level": 1,
     "koin": 988068,
     "unlockedFeatures": [],
@@ -69850,7 +69850,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:56:20.589Z",
+    "lastSeen": "2026-12-26T11:56:39.099Z",
     "cooldowns": {
       "menu": 1798263363234,
       "menucat": 1798284939747,
@@ -69956,8 +69956,8 @@
     "lastActiveDate": "26/12/2026",
     "activeDays": 13,
     "fun": {
-      "tembakTarget": "6285220336923@s.whatsapp.net",
-      "tembakCount": 1
+      "tembakTarget": "601163956586@s.whatsapp.net",
+      "tembakCount": 2
     }
   },
   "6289676157570": {
@@ -151744,7 +151744,7 @@
     "rpg": {
       "stamina": 65
     },
-    "exp": 7579,
+    "exp": 7594,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798264213556,
@@ -156789,7 +156789,7 @@
     "lastSeen": "2026-12-26T11:56:19.585Z",
     "jid": "6283178722462",
     "rpg": {},
-    "exp": 345,
+    "exp": 2800,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798285449177,
@@ -156801,6 +156801,8 @@
       "tebakprofesi": 1798286180793
     },
     "lastActiveDate": "26/12/2026",
-    "activeDays": 1
+    "activeDays": 1,
+    "energi": 30,
+    "koin": 1404
   }
 }
