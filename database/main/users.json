@@ -41246,7 +41246,7 @@
     "energi": 100004,
     "isPremium": false,
     "isBanned": false,
-    "exp": 95786,
+    "exp": 95816,
     "level": 1,
     "koin": 7658,
     "unlockedFeatures": [],
@@ -41255,7 +41255,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:49:31.449Z",
+    "lastSeen": "2026-12-26T11:55:31.537Z",
     "cooldowns": {
       "allmenu": 1798280715726,
       "rob": 1784628880390,
@@ -69842,7 +69842,7 @@
     "isBanned": false,
     "exp": 398865,
     "level": 1,
-    "koin": 1000000,
+    "koin": 988068,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
@@ -69913,7 +69913,8 @@
       "top": 1798285931928,
       "tembak": 1798286009486,
       "maling": 1798286056195,
-      "rampok": 1798286079753
+      "rampok": 1798286079753,
+      "rob": 1798286130543
     },
     "clanId": null,
     "isRegistered": false,
@@ -69922,7 +69923,7 @@
     "regGender": null,
     "rpg": {
       "level": 40,
-      "health": 490,
+      "health": 465,
       "maxHealth": 490,
       "mana": 295,
       "maxMana": 295,
