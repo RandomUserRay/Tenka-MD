@@ -36042,7 +36042,7 @@
     "energi": 99989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1131265,
+    "exp": 1131280,
     "level": 1,
     "koin": 13980,
     "unlockedFeatures": [],
@@ -41246,7 +41246,7 @@
     "energi": 99990,
     "isPremium": false,
     "isBanned": false,
-    "exp": 91695,
+    "exp": 91680,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -44041,7 +44041,7 @@
     "energi": 99983,
     "isPremium": false,
     "isBanned": false,
-    "exp": 241602,
+    "exp": 241587,
     "level": 1,
     "koin": 25387,
     "unlockedFeatures": [],
@@ -44062,7 +44062,7 @@
       "saldo": 1798285381569,
       "terima": 1785419930358,
       "freelance": 1798285444412,
-      "live": 1798285609214,
+      "live": 1798285083765,
       "rest": 1798284264173,
       "mancing": 1798284247684,
       "inv": 1789463822126,
@@ -69835,7 +69835,7 @@
     "energi": 100018,
     "isPremium": false,
     "isBanned": false,
-    "exp": 398430,
+    "exp": 395798,
     "level": 1,
     "koin": 1111755,
     "unlockedFeatures": [],
@@ -69844,7 +69844,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:47:10.093Z",
+    "lastSeen": "2026-12-26T11:46:48.358Z",
     "cooldowns": {
       "menu": 1798263363234,
       "menucat": 1798284939747,
@@ -69857,7 +69857,7 @@
       "absen": 1784636005434,
       "siapakahaku": 1798264056815,
       "casino": 1798285044588,
-      "freelance": 1798285612969,
+      "freelance": 1798284810722,
       "transfer": 1798285520381,
       "inv": 1785421474887,
       "brat": 1788829021472,
@@ -69892,7 +69892,7 @@
       "quiz": 1785150558434,
       "smeme": 1785317682868,
       "robloxstalk": 1786025586083,
-      "saldo": 1798285630350,
+      "saldo": 1798285491902,
       "sabar": 1785595862319,
       "kerja": 1798285605950,
       "slot": 1798285443973,
@@ -151726,7 +151726,7 @@
     "rpg": {
       "stamina": 65
     },
-    "exp": 7474,
+    "exp": 7459,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798264213556,
@@ -156750,15 +156750,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6283863736409": {
-    "jid": "6283863736409",
-    "rpg": {},
-    "exp": 195
-  },
   "6289613121990": {
     "jid": "6289613121990",
     "rpg": {},
     "exp": 30
+  },
+  "6283863736409": {
+    "jid": "6283863736409",
+    "rpg": {},
+    "exp": 195
   },
   "6282298699549": {
     "jid": "6282298699549",
