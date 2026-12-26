@@ -36443,7 +36443,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 321613,
+    "exp": 321598,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -41243,7 +41243,7 @@
     "energi": 99995,
     "isPremium": false,
     "isBanned": false,
-    "exp": 90000,
+    "exp": 89970,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -41303,13 +41303,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 190,
-      "level": 10,
-      "maxHealth": 190,
-      "maxMana": 145,
-      "maxStamina": 145,
-      "mana": 145,
-      "stamina": 145
+      "health": 180,
+      "level": 9,
+      "maxHealth": 180,
+      "maxMana": 140,
+      "maxStamina": 140,
+      "mana": 140,
+      "stamina": 140
     },
     "inventory": {},
     "access": [],
@@ -45840,7 +45840,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 16551,
+    "exp": 16536,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -93700,7 +93700,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1170,
+    "exp": 1200,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -156627,7 +156627,7 @@
   "6285199563488": {
     "jid": "6285199563488",
     "rpg": {},
-    "exp": 1410,
+    "exp": 1425,
     "energi": 99999
   },
   "6285839348268": {
@@ -156705,15 +156705,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6283863736409": {
-    "jid": "6283863736409",
-    "rpg": {},
-    "exp": 180
-  },
   "6289613121990": {
     "jid": "6289613121990",
     "rpg": {},
     "exp": 30
+  },
+  "6283863736409": {
+    "jid": "6283863736409",
+    "rpg": {},
+    "exp": 180
   },
   "6282298699549": {
     "jid": "6282298699549",
