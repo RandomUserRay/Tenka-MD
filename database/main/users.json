@@ -41243,10 +41243,10 @@
     "jid": "6287712755893",
     "name": "̶n ̶f̶o̶r miwt",
     "number": "6287712755893",
-    "energi": 100006,
+    "energi": 100003,
     "isPremium": false,
     "isBanned": false,
-    "exp": 100211,
+    "exp": 100226,
     "level": 1,
     "koin": 10260,
     "unlockedFeatures": [],
@@ -41255,7 +41255,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T13:11:05.941Z",
+    "lastSeen": "2026-12-26T13:11:41.538Z",
     "cooldowns": {
       "allmenu": 1798280715726,
       "rob": 1784628880390,
@@ -41312,7 +41312,8 @@
       "dimana": 1798286562398,
       "cekkhodam": 1798286629136,
       "setwelcome": 1798286725205,
-      "rate": 1798286969592
+      "rate": 1798286969592,
+      "musicmaker": 1798290703594
     },
     "clanId": null,
     "isRegistered": false,
@@ -129146,7 +129147,7 @@
       },
       "expeditions": []
     },
-    "exp": 202884,
+    "exp": 202899,
     "cooldowns": {
       "menucat": 1798288191668,
       "menu": 1798288181041,
@@ -151918,7 +151919,7 @@
   "6285712390452": {
     "jid": "6285712390452",
     "rpg": {},
-    "exp": 360,
+    "exp": 375,
     "energi": 99995,
     "fun": {},
     "name": "☆~☆",
