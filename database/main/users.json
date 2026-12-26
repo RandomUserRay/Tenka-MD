@@ -36443,7 +36443,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 322453,
+    "exp": 322483,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -41246,7 +41246,7 @@
     "energi": 100006,
     "isPremium": false,
     "isBanned": false,
-    "exp": 98906,
+    "exp": 98951,
     "level": 1,
     "koin": 10260,
     "unlockedFeatures": [],
@@ -41255,7 +41255,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T12:10:31.142Z",
+    "lastSeen": "2026-12-26T12:13:57.039Z",
     "cooldowns": {
       "allmenu": 1798280715726,
       "rob": 1784628880390,
@@ -41264,7 +41264,7 @@
       "antispam": 1797997059920,
       "antitoxic": 1797850171274,
       "listtoxic": 1797857316768,
-      "open": 1798085050746,
+      "open": 1798287238204,
       "warn": 1798284501278,
       "rvo": 1786724886448,
       "cekwarn": 1798285169484,
@@ -45857,7 +45857,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 16851,
+    "exp": 16896,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -50988,7 +50988,7 @@
     "energi": 100002,
     "isPremium": false,
     "isBanned": false,
-    "exp": 23680,
+    "exp": 23725,
     "level": 1,
     "koin": 5552,
     "unlockedFeatures": [],
@@ -50997,7 +50997,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T12:13:16.800Z",
+    "lastSeen": "2026-12-26T12:14:00.576Z",
     "cooldowns": {
       "level": 1786972837757,
       "tekateki": 1798285952738,
@@ -147907,7 +147907,7 @@
   "6288228853696": {
     "jid": "6288228853696",
     "rpg": {},
-    "exp": 7755,
+    "exp": 7725,
     "energi": 99999,
     "name": "enigma",
     "lastSeen": "2026-12-25T13:24:02.737Z",
@@ -156802,15 +156802,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6289613121990": {
-    "jid": "6289613121990",
-    "rpg": {},
-    "exp": 30
-  },
   "6283863736409": {
     "jid": "6283863736409",
     "rpg": {},
     "exp": 195
+  },
+  "6289613121990": {
+    "jid": "6289613121990",
+    "rpg": {},
+    "exp": 30
   },
   "6282298699549": {
     "jid": "6282298699549",
@@ -156819,12 +156819,12 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-26T12:13:12.442Z",
+    "lastSeen": "2026-12-26T12:14:06.657Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90
     },
-    "exp": 4422,
+    "exp": 4467,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798286919584,
@@ -156844,7 +156844,9 @@
       "cantik": 1798286988581,
       "bisakah": 1798287135119,
       "babi": 1798287175919,
-      "lesby": 1798287192634
+      "lesby": 1798287192634,
+      "cacat": 1798287242735,
+      "iblis": 1798287246850
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 1,
