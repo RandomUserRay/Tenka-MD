@@ -38717,7 +38717,7 @@
     "energi": 99949,
     "isPremium": false,
     "isBanned": false,
-    "exp": 39633,
+    "exp": 39618,
     "level": 1,
     "koin": 14536,
     "unlockedFeatures": [],
@@ -50980,7 +50980,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 20550,
+    "exp": 20535,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -50989,7 +50989,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:51:31.128Z",
+    "lastSeen": "2026-12-26T10:25:27.237Z",
     "cooldowns": {
       "level": 1786972837757
     },
@@ -69837,7 +69837,7 @@
     "energi": 100016,
     "isPremium": false,
     "isBanned": false,
-    "exp": 398625,
+    "exp": 398580,
     "level": 1,
     "koin": 1000000,
     "unlockedFeatures": [],
@@ -69846,7 +69846,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:51:24.492Z",
+    "lastSeen": "2026-12-26T11:50:36.695Z",
     "cooldowns": {
       "menu": 1798263363234,
       "menucat": 1798284939747,
@@ -69907,7 +69907,7 @@
       "s": 1789475538643,
       "catur": 1798195660979,
       "konsol": 1798284960728,
-      "top": 1798285874562
+      "top": 1798285837441
     },
     "clanId": null,
     "isRegistered": false,
@@ -71811,7 +71811,7 @@
     "energi": 99991,
     "isPremium": false,
     "isBanned": false,
-    "exp": 48579,
+    "exp": 48504,
     "level": 1,
     "koin": 470637,
     "unlockedFeatures": [],
@@ -71820,14 +71820,14 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:51:16.383Z",
+    "lastSeen": "2026-12-26T11:50:12.550Z",
     "cooldowns": {
       "afk": 1790993804471,
       "smeme": 1789731801068,
       "pacar": 1785419917893,
       "tembak": 1785419944669,
       "robloxstalk": 1791015219439,
-      "top": 1798285876752,
+      "top": 1798285812950,
       "tam": 1786002114480,
       "me": 1786630541415,
       "menu": 1791264571595,
@@ -156410,8 +156410,15 @@
   "628217897657": {
     "jid": "628217897657",
     "rpg": {},
-    "exp": 960,
-    "energi": 99999
+    "exp": 975,
+    "energi": 999998,
+    "name": "ikyy",
+    "lastSeen": "2026-12-26T11:51:18.397Z",
+    "cooldowns": {
+      "play": 1798285883631
+    },
+    "lastActiveDate": "26/12/2026",
+    "activeDays": 1
   },
   "6285119959933": {
     "jid": "6285119959933",
@@ -156753,15 +156760,15 @@
     "rpg": {},
     "exp": 30
   },
-  "6283863736409": {
-    "jid": "6283863736409",
-    "rpg": {},
-    "exp": 195
-  },
   "6289613121990": {
     "jid": "6289613121990",
     "rpg": {},
     "exp": 30
+  },
+  "6283863736409": {
+    "jid": "6283863736409",
+    "rpg": {},
+    "exp": 195
   },
   "6282298699549": {
     "jid": "6282298699549",
@@ -156770,12 +156777,11 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-26T11:51:19.921Z",
+    "lastSeen": "2026-12-26T11:47:24.783Z",
     "jid": "6283178722462",
     "rpg": {},
-    "exp": 240,
+    "exp": 210,
     "cooldowns": {
-      "2048": 1798285844435,
       "menu": 1798285449177,
       "menucat": 1798285465696,
       "burung": 1798285480066,
