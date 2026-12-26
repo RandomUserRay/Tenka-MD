@@ -36042,7 +36042,7 @@
     "energi": 99989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1131235,
+    "exp": 1131160,
     "level": 1,
     "koin": 13980,
     "unlockedFeatures": [],
@@ -36443,7 +36443,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 321343,
+    "exp": 321418,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -45840,7 +45840,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 16236,
+    "exp": 16281,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -129419,10 +129419,10 @@
       "defense": 16,
       "bank": 442417
     },
-    "exp": 66727,
-    "energi": 99995,
+    "exp": 66757,
+    "energi": 99993,
     "name": "kairo xaviera -vib",
-    "lastSeen": "2026-12-26T08:45:06.307Z",
+    "lastSeen": "2026-12-26T08:46:19.049Z",
     "cooldowns": {
       "top": 1798273937738,
       "ship": 1798274630772,
@@ -129486,7 +129486,9 @@
       "saldo": 1791700667452,
       "mining": 1791708725021,
       "caudiostiker": 1798010109478,
-      "bocil": 1798274385333
+      "bocil": 1798274385333,
+      "brat": 1798274763439,
+      "bratanime": 1798274781426
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 6,
@@ -129517,7 +129519,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 18735,
+    "exp": 18780,
     "energi": 99999,
     "name": "🖕maira 🇦🇱😶‍🌫️",
     "lastSeen": "2026-10-11T08:18:08.823Z",
@@ -129915,10 +129917,10 @@
       "expeditions": [],
       "defense": 15
     },
-    "exp": 310054,
-    "energi": 99982,
+    "exp": 310084,
+    "energi": 99980,
     "name": "MiLa ?",
-    "lastSeen": "2026-12-26T08:45:33.167Z",
+    "lastSeen": "2026-12-26T08:46:35.055Z",
     "cooldowns": {
       "menu": 1798274193382,
       "menucat": 1798274169737,
@@ -130033,7 +130035,9 @@
       "m": 1798274294572,
       "ganteng": 1798274384169,
       "bodoh": 1798274472497,
-      "ship": 1798274637973
+      "ship": 1798274637973,
+      "bratanime": 1798274776970,
+      "bratsquidward": 1798274798094
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 7,
@@ -147563,7 +147567,7 @@
   "6281234216411": {
     "jid": "6281234216411",
     "rpg": {},
-    "exp": 315,
+    "exp": 330,
     "energi": 99999,
     "name": "tutuuu.gov.id",
     "lastSeen": "2026-12-26T08:44:44.908Z"
@@ -156685,11 +156689,6 @@
   },
   "6281251556365": {
     "jid": "6281251556365",
-    "rpg": {},
-    "exp": 30
-  },
-  "6289613121990": {
-    "jid": "6289613121990",
     "rpg": {},
     "exp": 30
   }
