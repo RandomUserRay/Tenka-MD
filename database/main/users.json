@@ -36443,7 +36443,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 322108,
+    "exp": 322123,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -41246,7 +41246,7 @@
     "energi": 99990,
     "isPremium": false,
     "isBanned": false,
-    "exp": 90900,
+    "exp": 90945,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -44034,13 +44034,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-26T11:33:40.239Z",
+    "lastSeen": "2026-12-26T11:34:16.523Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99986,
     "isPremium": false,
     "isBanned": false,
-    "exp": 232075,
+    "exp": 232105,
     "level": 1,
     "koin": 10101,
     "unlockedFeatures": [],
@@ -69833,7 +69833,7 @@
     "energi": 100020,
     "isPremium": false,
     "isBanned": false,
-    "exp": 392600,
+    "exp": 392630,
     "level": 1,
     "koin": 1406755,
     "unlockedFeatures": [],
@@ -69842,7 +69842,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T11:33:25.552Z",
+    "lastSeen": "2026-12-26T11:34:12.896Z",
     "cooldowns": {
       "menu": 1798263363234,
       "menucat": 1798263388450,
@@ -151722,7 +151722,7 @@
     "rpg": {
       "stamina": 65
     },
-    "exp": 5395,
+    "exp": 5410,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798264213556,
@@ -151743,7 +151743,8 @@
       "slot": 1798284296623,
       "kerja": 1798284550463,
       "level": 1798284613475,
-      "close": 1798284824295
+      "close": 1798284824295,
+      "open": 1798284833753
     },
     "lastActiveDate": "26/12/2026",
     "activeDays": 17,
