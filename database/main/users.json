@@ -129419,10 +129419,10 @@
       "defense": 16,
       "bank": 442417
     },
-    "exp": 66787,
-    "energi": 99993,
+    "exp": 66802,
+    "energi": 99992,
     "name": "kairo xaviera -vib",
-    "lastSeen": "2026-12-26T08:48:42.880Z",
+    "lastSeen": "2026-12-26T08:53:25.151Z",
     "cooldowns": {
       "top": 1798274923358,
       "ship": 1798274630772,
@@ -129440,7 +129440,7 @@
       "janda": 1791524688060,
       "perawan": 1791606863236,
       "carifitur": 1791524908712,
-      "tembak": 1791691307356,
+      "tembak": 1798275205922,
       "hitamkan": 1791544730824,
       "cekpintar": 1791597592365,
       "cantik": 1791688222807,
@@ -129502,9 +129502,9 @@
     },
     "lastStreamer": 1791700757985,
     "fun": {
-      "tembakCount": 10,
+      "tembakCount": 11,
       "ditolakCount": 4,
-      "tembakTarget": "6285837219145@s.whatsapp.net",
+      "tembakTarget": "6285704381228@s.whatsapp.net",
       "jadiPacar": 1791691543505
     }
   },
@@ -130100,7 +130100,8 @@
       "downloader",
       "sticker"
     ],
-    "lastStreamer": 1791706362214
+    "lastStreamer": 1791706362214,
+    "fun": {}
   },
   "628137819779": {
     "jid": "628137819779",
@@ -133337,7 +133338,7 @@
   "628218185382": {
     "jid": "628218185382",
     "rpg": {},
-    "exp": 4635,
+    "exp": 4650,
     "name": "nissa🤍",
     "lastSeen": "2026-12-23T06:51:19.442Z",
     "cooldowns": {
@@ -147568,7 +147569,7 @@
   "6281234216411": {
     "jid": "6281234216411",
     "rpg": {},
-    "exp": 420,
+    "exp": 435,
     "energi": 99998,
     "name": "tutuuu.gov.id",
     "lastSeen": "2026-12-26T08:52:19.080Z",
@@ -156704,6 +156705,6 @@
   "6283863736409": {
     "jid": "6283863736409",
     "rpg": {},
-    "exp": 15
+    "exp": 30
   }
 }
