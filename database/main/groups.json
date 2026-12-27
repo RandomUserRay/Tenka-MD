@@ -63730,8 +63730,8 @@
   "120363413357655179@g.us": {
     "chatStats": {
       "6282131144804@s.whatsapp.net": {
-        "count": 258,
-        "lastChat": 1798347573291,
+        "count": 260,
+        "lastChat": 1798347582432,
         "name": "raendra ashpr1te Astréa"
       },
       "6285755379245@s.whatsapp.net": {
@@ -63857,7 +63857,7 @@
     },
     "jid": "120363413357655179@g.us",
     "name": "GB BF MEIMEI_TOLETOLE",
-    "mutegc": false,
+    "mutegc": true,
     "goodbyeMsg": "Selamat tinggal {user}\n{day} , {date}",
     "goodbye": true,
     "leave": true,
