@@ -27202,10 +27202,10 @@
     "jid": "6283181407349",
     "name": "Robben",
     "number": "6283181407349",
-    "energi": 99999,
+    "energi": 999989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 194076,
+    "exp": 194091,
     "level": 1,
     "koin": 1302993,
     "unlockedFeatures": [],
@@ -27214,7 +27214,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T16:15:13.011Z",
+    "lastSeen": "2026-12-27T05:14:15.998Z",
     "cooldowns": {
       "afk": 1796653854963,
       "play": 1796895211117,
@@ -156843,16 +156843,16 @@
     "exp": 30,
     "energi": 99999
   },
-  "6283863736409": {
-    "jid": "6283863736409",
-    "rpg": {},
-    "exp": 315,
-    "energi": 99999
-  },
   "6289613121990": {
     "jid": "6289613121990",
     "rpg": {},
     "exp": 30,
+    "energi": 99999
+  },
+  "6283863736409": {
+    "jid": "6283863736409",
+    "rpg": {},
+    "exp": 315,
     "energi": 99999
   },
   "6282298699549": {
