@@ -44058,16 +44058,18 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-27T06:08:41.832Z",
+    "lastSeen": "2026-12-27T06:08:52.868Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99985,
     "isPremium": false,
     "isBanned": false,
-    "exp": 278871,
+    "exp": 278886,
     "level": 1,
-    "koin": 170195,
-    "unlockedFeatures": [],
+    "koin": 167195,
+    "unlockedFeatures": [
+      "game"
+    ],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
@@ -44133,7 +44135,7 @@
       "stacktower": 1791272127156,
       "s": 1791374904913,
       "menu": 1798285292012,
-      "buyfitur": 1798351708239
+      "buyfitur": 1798351733802
     },
     "clanId": null,
     "isRegistered": false,
