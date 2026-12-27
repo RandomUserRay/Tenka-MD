@@ -68274,10 +68274,10 @@
     "jid": "6283135864303",
     "name": "_",
     "number": "6283135864303",
-    "energi": 99999,
+    "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 184221,
+    "exp": 184236,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -68292,7 +68292,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-25T05:44:19.794Z",
+    "lastSeen": "2026-12-27T00:28:52.557Z",
     "cooldowns": {
       "afk": 1795845901410,
       "s": 1797940734501,
@@ -68385,7 +68385,7 @@
       "caudiosticker": 1795842917059,
       "caudiostiker": 1797695798949,
       "femboysvid": 1795845269293,
-      "tt": 1798330839974,
+      "tt": 1798331337538,
       "saudio": 1798177474217
     },
     "clanId": null,
@@ -156832,16 +156832,16 @@
     "exp": 30,
     "energi": 99999
   },
-  "6289613121990": {
-    "jid": "6289613121990",
-    "rpg": {},
-    "exp": 30,
-    "energi": 99999
-  },
   "6283863736409": {
     "jid": "6283863736409",
     "rpg": {},
     "exp": 300,
+    "energi": 99999
+  },
+  "6289613121990": {
+    "jid": "6289613121990",
+    "rpg": {},
+    "exp": 30,
     "energi": 99999
   },
   "6282298699549": {
