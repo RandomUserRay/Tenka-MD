@@ -156880,12 +156880,18 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-27T07:22:49.116Z",
+    "lastSeen": "2026-12-27T07:23:08.425Z",
     "jid": "6283178722462",
     "rpg": {
-      "stamina": 60
+      "stamina": 105,
+      "level": 2,
+      "maxHealth": 110,
+      "maxMana": 105,
+      "maxStamina": 105,
+      "health": 110,
+      "mana": 105
     },
-    "exp": 8450,
+    "exp": 10309,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798349064535,
@@ -156928,7 +156934,7 @@
     "lastActiveDate": "27/12/2026",
     "activeDays": 2,
     "energi": 99999,
-    "koin": 20081
+    "koin": 38524
   },
   "6287766467974": {
     "jid": "6287766467974",
