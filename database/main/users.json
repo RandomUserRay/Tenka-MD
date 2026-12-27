@@ -41250,9 +41250,9 @@
     "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 105100,
+    "exp": 105190,
     "level": 1,
-    "koin": 9828,
+    "koin": 10014,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
@@ -41346,19 +41346,7 @@
       "stamina": 80,
       "spouse": "60198016344@s.whatsapp.net",
       "marriedAt": 1798354183859,
-      "attack": 10,
-      "dungeon_session": {
-        "stage": "encounter",
-        "dungeonId": 1,
-        "dungeonName": "🌲 Hutan Gelap",
-        "levelReq": 1,
-        "monster": "Bandit Hutan",
-        "monsterPower": 15,
-        "maxReward": 300,
-        "minReward": 100,
-        "dropChance": 40,
-        "time": 1798354235286
-      }
+      "attack": 10
     },
     "inventory": {},
     "access": [],
