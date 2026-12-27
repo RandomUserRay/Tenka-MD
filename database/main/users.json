@@ -36444,7 +36444,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 324793,
+    "exp": 324703,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -91915,7 +91915,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 99720,
+    "exp": 99735,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -93758,7 +93758,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1230,
+    "exp": 1245,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -142801,10 +142801,10 @@
       "mana": 140,
       "stamina": 140
     },
-    "exp": 80068,
-    "energi": 99999,
+    "exp": 80098,
+    "energi": 99997,
     "name": "Saed",
-    "lastSeen": "2026-12-26T14:36:37.739Z",
+    "lastSeen": "2026-12-27T03:15:37.955Z",
     "cooldowns": {
       "topchat": 1798273566184,
       "goblok": 1794066799223,
@@ -142836,7 +142836,7 @@
       "h": 1795918707712,
       "ceklevel": 1795933828862,
       "tolak": 1796915392193,
-      "play": 1797425107611,
+      "play": 1798341214104,
       "terima": 1795935848003,
       "putus": 1796542397414,
       "brat": 1795937303194,
@@ -142863,8 +142863,8 @@
       "spotify": 1797241288239,
       "tiktok": 1797241248441
     },
-    "lastActiveDate": "26/12/2026",
-    "activeDays": 28,
+    "lastActiveDate": "27/12/2026",
+    "activeDays": 29,
     "fun": {
       "tembakCount": 10,
       "jadiPacar": 1796118053467,
@@ -156841,16 +156841,16 @@
     "exp": 30,
     "energi": 99999
   },
-  "6283863736409": {
-    "jid": "6283863736409",
-    "rpg": {},
-    "exp": 315,
-    "energi": 99999
-  },
   "6289613121990": {
     "jid": "6289613121990",
     "rpg": {},
     "exp": 30,
+    "energi": 99999
+  },
+  "6283863736409": {
+    "jid": "6283863736409",
+    "rpg": {},
+    "exp": 315,
     "energi": 99999
   },
   "6282298699549": {
@@ -156930,7 +156930,7 @@
   "6282278550161": {
     "jid": "6282278550161",
     "rpg": {},
-    "exp": 1575,
+    "exp": 1590,
     "name": "Asep",
     "lastSeen": "2026-12-27T03:10:59.354Z",
     "cooldowns": {
