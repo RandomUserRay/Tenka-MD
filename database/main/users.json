@@ -41250,7 +41250,7 @@
     "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 105085,
+    "exp": 105100,
     "level": 1,
     "koin": 9828,
     "unlockedFeatures": [],
@@ -41343,13 +41343,21 @@
       "maxMana": 150,
       "maxStamina": 150,
       "mana": 150,
-      "stamina": 110,
+      "stamina": 80,
       "spouse": "60198016344@s.whatsapp.net",
       "marriedAt": 1798354183859,
       "attack": 10,
       "dungeon_session": {
-        "stage": "lobi",
-        "time": 1798354221192
+        "stage": "encounter",
+        "dungeonId": 1,
+        "dungeonName": "🌲 Hutan Gelap",
+        "levelReq": 1,
+        "monster": "Bandit Hutan",
+        "monsterPower": 15,
+        "maxReward": 300,
+        "minReward": 100,
+        "dropChance": 40,
+        "time": 1798354235286
       }
     },
     "inventory": {},
@@ -133434,7 +133442,7 @@
   "628218185382": {
     "jid": "628218185382",
     "rpg": {},
-    "exp": 5055,
+    "exp": 5070,
     "name": "nissa🤍",
     "lastSeen": "2026-12-23T06:51:19.442Z",
     "cooldowns": {
