@@ -41249,7 +41249,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 100616,
+    "exp": 100661,
     "level": 1,
     "koin": 10260,
     "unlockedFeatures": [],
@@ -41258,7 +41258,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T15:19:09.306Z",
+    "lastSeen": "2026-12-27T01:29:56.222Z",
     "cooldowns": {
       "allmenu": 1798280715726,
       "rob": 1784628880390,
@@ -41273,7 +41273,7 @@
       "cekwarn": 1798285169484,
       "robloxstalk": 1797948860174,
       "tagall": 1786609094618,
-      "addtoxic": 1797857411135,
+      "addtoxic": 1798334997133,
       "tebakkata": 1786941811681,
       "afk": 1786954178853,
       "smeme": 1798121035612,
@@ -41337,8 +41337,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "26/12/2026",
-    "activeDays": 18
+    "lastActiveDate": "27/12/2026",
+    "activeDays": 19
   },
   "6285640264137": {
     "jid": "6285640264137",
@@ -142754,7 +142754,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 16611,
+    "exp": 16596,
     "energi": 99999,
     "name": "Juice",
     "lastSeen": "2026-12-26T14:55:52.264Z",
@@ -156833,16 +156833,16 @@
     "exp": 30,
     "energi": 99999
   },
-  "6289613121990": {
-    "jid": "6289613121990",
-    "rpg": {},
-    "exp": 30,
-    "energi": 99999
-  },
   "6283863736409": {
     "jid": "6283863736409",
     "rpg": {},
     "exp": 300,
+    "energi": 99999
+  },
+  "6289613121990": {
+    "jid": "6289613121990",
+    "rpg": {},
+    "exp": 30,
     "energi": 99999
   },
   "6282298699549": {
