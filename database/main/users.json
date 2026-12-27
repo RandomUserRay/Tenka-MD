@@ -41250,7 +41250,7 @@
     "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 105070,
+    "exp": 105085,
     "level": 1,
     "koin": 9828,
     "unlockedFeatures": [],
@@ -41259,7 +41259,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-27T06:50:13.420Z",
+    "lastSeen": "2026-12-27T06:50:21.185Z",
     "cooldowns": {
       "allmenu": 1798349176856,
       "rob": 1784628880390,
@@ -41344,7 +41344,12 @@
       "mana": 150,
       "stamina": 110,
       "spouse": "60198016344@s.whatsapp.net",
-      "marriedAt": 1798354183859
+      "marriedAt": 1798354183859,
+      "attack": 10,
+      "dungeon_session": {
+        "stage": "lobi",
+        "time": 1798354221192
+      }
     },
     "inventory": {},
     "access": [],
@@ -133428,7 +133433,7 @@
   "628218185382": {
     "jid": "628218185382",
     "rpg": {},
-    "exp": 5040,
+    "exp": 5055,
     "name": "nissa🤍",
     "lastSeen": "2026-12-23T06:51:19.442Z",
     "cooldowns": {
