@@ -36043,7 +36043,7 @@
     "energi": 99995,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1133170,
+    "exp": 1133200,
     "level": 1,
     "koin": 13980,
     "unlockedFeatures": [],
@@ -142782,10 +142782,10 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 16686,
+    "exp": 16716,
     "energi": 99999,
     "name": "Juice",
-    "lastSeen": "2026-12-26T14:55:52.264Z",
+    "lastSeen": "2026-12-27T13:19:29.938Z",
     "cooldowns": {
       "cekfemboy": 1794817325671,
       "tebakgambar": 1794829506180,
@@ -156975,13 +156975,15 @@
   "6283189512147": {
     "jid": "6283189512147",
     "rpg": {},
-    "exp": 1005,
-    "energi": 99999
+    "exp": 1020,
+    "energi": 99999,
+    "name": "HANZ",
+    "lastSeen": "2026-12-27T13:19:36.026Z"
   },
   "6282278550161": {
     "jid": "6282278550161",
     "rpg": {},
-    "exp": 2460,
+    "exp": 2475,
     "name": "Asep",
     "lastSeen": "2026-12-27T04:50:57.502Z",
     "cooldowns": {
