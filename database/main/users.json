@@ -50999,7 +50999,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 23890,
+    "exp": 23905,
     "level": 1,
     "koin": 5552,
     "unlockedFeatures": [],
@@ -51008,7 +51008,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T13:34:03.582Z",
+    "lastSeen": "2026-12-27T05:41:54.451Z",
     "cooldowns": {
       "level": 1786972837757,
       "tekateki": 1798285952738,
@@ -156844,16 +156844,16 @@
     "exp": 30,
     "energi": 99999
   },
-  "6289613121990": {
-    "jid": "6289613121990",
-    "rpg": {},
-    "exp": 30,
-    "energi": 99999
-  },
   "6283863736409": {
     "jid": "6283863736409",
     "rpg": {},
     "exp": 315,
+    "energi": 99999
+  },
+  "6289613121990": {
+    "jid": "6289613121990",
+    "rpg": {},
+    "exp": 30,
     "energi": 99999
   },
   "6282298699549": {
