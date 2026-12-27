@@ -51016,7 +51016,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 24912,
+    "exp": 24927,
     "level": 1,
     "koin": 15174,
     "unlockedFeatures": [],
@@ -51025,7 +51025,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-27T15:34:33.376Z",
+    "lastSeen": "2026-12-27T15:34:48.693Z",
     "cooldowns": {
       "level": 1786972837757,
       "tekateki": 1798285952738,
@@ -51040,7 +51040,8 @@
       "siapa": 1798289482367,
       "femboy": 1798289456052,
       "brat": 1798292044531,
-      "kerja": 1798385677229
+      "kerja": 1798385677229,
+      "tidur": 1798385691865
     },
     "clanId": null,
     "isRegistered": false,
@@ -51052,9 +51053,9 @@
       "maxHealth": 120,
       "maxMana": 110,
       "maxStamina": 110,
-      "health": 120,
-      "mana": 110,
-      "stamina": 90,
+      "health": 105,
+      "mana": 53,
+      "stamina": 100,
       "spouse": "6287712755893@s.whatsapp.net",
       "marriedAt": 1798354183859
     },
