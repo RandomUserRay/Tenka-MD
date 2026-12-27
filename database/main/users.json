@@ -44063,9 +44063,9 @@
     "energi": 99985,
     "isPremium": false,
     "isBanned": false,
-    "exp": 272871,
+    "exp": 273560,
     "level": 1,
-    "koin": 0,
+    "koin": 20679,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
@@ -44084,7 +44084,7 @@
       "saldo": 1798340348838,
       "terima": 1785419930358,
       "freelance": 1798340470756,
-      "live": 1798340332707,
+      "live": 1798349444259,
       "rest": 1798293941280,
       "mancing": 1798284247684,
       "inv": 1789463822126,
@@ -156864,12 +156864,12 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-27T05:24:22.227Z",
+    "lastSeen": "2026-12-27T05:30:59.937Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 60
     },
-    "exp": 8405,
+    "exp": 8420,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798349064535,
