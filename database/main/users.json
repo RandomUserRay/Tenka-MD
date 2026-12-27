@@ -1604,10 +1604,10 @@
     "jid": "6285811674575",
     "name": "kirafkasuw",
     "number": "6285811674575",
-    "energi": 999997,
+    "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 332336,
+    "exp": 332351,
     "level": 1,
     "koin": 44507,
     "unlockedFeatures": [],
@@ -1616,7 +1616,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-27T04:23:09.495Z",
+    "lastSeen": "2026-12-27T04:23:15.623Z",
     "cooldowns": {
       "menu": 1797764762864,
       "allmenu": 1793877494778,
@@ -1699,7 +1699,7 @@
       "femboys": 1797764676891,
       "luck": 1781504672446,
       "afk": 1791714033439,
-      "tt": 1797569107966,
+      "tt": 1798345393541,
       "hd": 1795854889299,
       "gay": 1782124568212,
       "villain": 1782124668790,
@@ -1834,8 +1834,8 @@
       }
     },
     "saldo": 0,
-    "lastActiveDate": "21/12/2026",
-    "activeDays": 29
+    "lastActiveDate": "27/12/2026",
+    "activeDays": 30
   },
   "6283174193922": {
     "jid": "6283174193922",
@@ -12147,7 +12147,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 19992,
+    "exp": 20007,
     "level": 1,
     "koin": 24465,
     "unlockedFeatures": [],
@@ -12198,13 +12198,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "level": 2,
-      "health": 50,
-      "maxHealth": 110,
-      "mana": 100,
-      "maxMana": 105,
-      "stamina": 70,
-      "maxStamina": 105,
+      "level": 3,
+      "health": 120,
+      "maxHealth": 120,
+      "mana": 110,
+      "maxMana": 110,
+      "stamina": 110,
+      "maxStamina": 110,
       "bank": 0,
       "spouse": null,
       "marriedAt": null
@@ -156924,7 +156924,7 @@
   "6283189512147": {
     "jid": "6283189512147",
     "rpg": {},
-    "exp": 630,
+    "exp": 645,
     "energi": 99999
   },
   "6282278550161": {
