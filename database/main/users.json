@@ -51016,7 +51016,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 24927,
+    "exp": 24957,
     "level": 1,
     "koin": 15174,
     "unlockedFeatures": [],
@@ -51025,7 +51025,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-27T15:34:48.693Z",
+    "lastSeen": "2026-12-27T15:35:24.760Z",
     "cooldowns": {
       "level": 1786972837757,
       "tekateki": 1798285952738,
@@ -51041,7 +51041,8 @@
       "femboy": 1798289456052,
       "brat": 1798292044531,
       "kerja": 1798385677229,
-      "tidur": 1798385691865
+      "tidur": 1798385691865,
+      "unlimited": 1798385719746
     },
     "clanId": null,
     "isRegistered": false,
