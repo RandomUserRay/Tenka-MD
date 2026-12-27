@@ -41249,7 +41249,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 100736,
+    "exp": 100766,
     "level": 1,
     "koin": 10260,
     "unlockedFeatures": [],
@@ -41258,7 +41258,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T15:19:09.306Z",
+    "lastSeen": "2026-12-27T01:50:15.001Z",
     "cooldowns": {
       "allmenu": 1798280715726,
       "rob": 1784628880390,
@@ -41318,7 +41318,9 @@
       "rate": 1798286969592,
       "musicmaker": 1798290703594,
       "toblack": 1798290772443,
-      "bratimg": 1798298349812
+      "bratimg": 1798298349812,
+      "p": 1798336161762,
+      "game": 1798336215190
     },
     "clanId": null,
     "isRegistered": false,
@@ -41337,8 +41339,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "26/12/2026",
-    "activeDays": 18
+    "lastActiveDate": "27/12/2026",
+    "activeDays": 19
   },
   "6285640264137": {
     "jid": "6285640264137",
