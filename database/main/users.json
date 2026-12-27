@@ -41249,7 +41249,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 101306,
+    "exp": 101291,
     "level": 1,
     "koin": 10260,
     "unlockedFeatures": [],
@@ -41258,7 +41258,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-27T05:29:35.131Z",
+    "lastSeen": "2026-12-27T05:26:14.236Z",
     "cooldowns": {
       "allmenu": 1798349176856,
       "rob": 1784628880390,
@@ -44057,13 +44057,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-27T05:30:13.942Z",
+    "lastSeen": "2026-12-27T03:01:36.249Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99985,
     "isPremium": false,
     "isBanned": false,
-    "exp": 272856,
+    "exp": 269646,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -44139,13 +44139,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 370,
-      "level": 28,
-      "maxHealth": 370,
-      "mana": 235,
-      "maxMana": 235,
-      "stamina": 235,
-      "maxStamina": 235,
+      "health": 360,
+      "level": 27,
+      "maxHealth": 360,
+      "mana": 230,
+      "maxMana": 230,
+      "stamina": 200,
+      "maxStamina": 230,
       "attack": 12
     },
     "inventory": {
@@ -123838,7 +123838,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 10680,
+    "exp": 10605,
     "energi": 99999,
     "name": "tenma satpam grup",
     "lastSeen": "2026-12-27T02:29:40.954Z",
@@ -153438,7 +153438,7 @@
   "6289696446391": {
     "jid": "6289696446391",
     "rpg": {},
-    "exp": 2940,
+    "exp": 2985,
     "name": "Razroks • 夜の影",
     "lastSeen": "2026-12-27T04:49:42.295Z",
     "energi": 99997,
@@ -156466,7 +156466,7 @@
   "6283852328063": {
     "jid": "6283852328063",
     "rpg": {},
-    "exp": 2505,
+    "exp": 2580,
     "energi": 99999
   },
   "144366836392133": {
@@ -156844,16 +156844,16 @@
     "exp": 30,
     "energi": 99999
   },
-  "6283863736409": {
-    "jid": "6283863736409",
-    "rpg": {},
-    "exp": 315,
-    "energi": 99999
-  },
   "6289613121990": {
     "jid": "6289613121990",
     "rpg": {},
     "exp": 30,
+    "energi": 99999
+  },
+  "6283863736409": {
+    "jid": "6283863736409",
+    "rpg": {},
+    "exp": 315,
     "energi": 99999
   },
   "6282298699549": {
