@@ -41247,19 +41247,19 @@
     "jid": "6287712755893",
     "name": "̶n ̶f̶o̶r miwt",
     "number": "6287712755893",
-    "energi": 99999,
+    "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 103277,
+    "exp": 104524,
     "level": 1,
-    "koin": 28920,
+    "koin": 53561,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-27T06:48:30.713Z",
+    "lastSeen": "2026-12-27T06:48:41.828Z",
     "cooldowns": {
       "allmenu": 1798349176856,
       "rob": 1784628880390,
@@ -41324,7 +41324,8 @@
       "game": 1798336215190,
       "konsol": 1798336293188,
       "tetris": 1798336304997,
-      "fotolive": 1798349268393
+      "fotolive": 1798349268393,
+      "ngojek": 1798354125179
     },
     "clanId": null,
     "isRegistered": false,
@@ -41338,7 +41339,7 @@
       "maxMana": 150,
       "maxStamina": 150,
       "mana": 150,
-      "stamina": 140
+      "stamina": 125
     },
     "inventory": {},
     "access": [],
