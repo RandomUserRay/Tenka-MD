@@ -41247,10 +41247,10 @@
     "jid": "6287712755893",
     "name": "̶n ̶f̶o̶r miwt",
     "number": "6287712755893",
-    "energi": 99997,
+    "energi": 99996,
     "isPremium": false,
     "isBanned": false,
-    "exp": 105205,
+    "exp": 105300,
     "level": 1,
     "koin": 10014,
     "unlockedFeatures": [],
@@ -41259,7 +41259,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-27T06:51:03.051Z",
+    "lastSeen": "2026-12-27T06:51:30.250Z",
     "cooldowns": {
       "allmenu": 1798349176856,
       "rob": 1784628880390,
@@ -41330,7 +41330,8 @@
       "tidur": 1798354158582,
       "koin": 1798354170205,
       "dungeon": 1798354221572,
-      "latihan": 1798354263254
+      "latihan": 1798354263254,
+      "training": 1798354293603
     },
     "clanId": null,
     "isRegistered": false,
@@ -41344,10 +41345,10 @@
       "maxMana": 150,
       "maxStamina": 150,
       "mana": 150,
-      "stamina": 80,
+      "stamina": 60,
       "spouse": "60198016344@s.whatsapp.net",
       "marriedAt": 1798354183859,
-      "attack": 10
+      "attack": 13
     },
     "inventory": {},
     "access": [],
