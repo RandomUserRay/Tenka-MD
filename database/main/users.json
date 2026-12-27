@@ -156923,7 +156923,11 @@
     "energi": 99998,
     "name": "ADITZZ 👀",
     "lastSeen": "2026-12-27T04:44:40.729Z",
-    "cooldowns": {}
+    "cooldowns": {
+      "brathd": 1798346702038
+    },
+    "lastActiveDate": "27/12/2026",
+    "activeDays": 1
   },
   "6283189512147": {
     "jid": "6283189512147",
