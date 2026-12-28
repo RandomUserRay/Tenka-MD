@@ -4805,7 +4805,7 @@
     "energi": 100205,
     "isPremium": false,
     "isBanned": false,
-    "exp": 90640,
+    "exp": 90670,
     "level": 1,
     "koin": 94648,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T14:02:16.723Z",
+    "lastSeen": "2026-12-28T14:02:39.045Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4838,7 +4838,7 @@
       "cekfemboy": 1798465228003,
       "ngamen": 1798465597160,
       "ngemis": 1798465857133,
-      "fisht": 1798466540731
+      "fisht": 1798466559050
     },
     "clanId": null,
     "isRegistered": false,
@@ -4866,9 +4866,9 @@
       "jadiPacar": 1798464842448
     },
     "fisch": {
-      "money": 14179,
+      "money": 16053,
       "level": 2,
-      "exp": 53,
+      "exp": 90,
       "expToNextLevel": 130,
       "usedFishingRod": "basicrod",
       "fishingRods": {
@@ -4884,7 +4884,7 @@
           "description": "Pancingan standar untuk pemula.",
           "level": 2,
           "maxLevel": 5,
-          "exp": 53,
+          "exp": 90,
           "expToNextLevel": 150
         }
       },
@@ -4901,30 +4901,7 @@
             "Stardust"
           ],
           "isMutated": true
-        }
-      ],
-      "fishFound": [
-        "Largemouth Bass",
-        "Bream"
-      ],
-      "mutationFound": [
-        "Shrouded",
-        "Puritas",
-        "Luminescent",
-        "Stardust"
-      ],
-      "fishCaught": 4,
-      "totalEarned": 13979,
-      "gachaTickets": 0,
-      "gachaPity": 0,
-      "prestigeTokens": 0,
-      "prestige": 0,
-      "luckUpgrade": 0,
-      "speedUpgrade": 0,
-      "sellUpgrade": 0,
-      "lastDaily": null,
-      "dailyStreak": 0,
-      "fishingPending": [
+        },
         {
           "name": "🧬 Trout",
           "rarity": "common",
@@ -4938,6 +4915,30 @@
           "isMutated": true
         }
       ],
+      "fishFound": [
+        "Largemouth Bass",
+        "Bream",
+        "Trout"
+      ],
+      "mutationFound": [
+        "Shrouded",
+        "Puritas",
+        "Luminescent",
+        "Stardust",
+        "Rainbow Cluster"
+      ],
+      "fishCaught": 5,
+      "totalEarned": 15853,
+      "gachaTickets": 0,
+      "gachaPity": 0,
+      "prestigeTokens": 0,
+      "prestige": 0,
+      "luckUpgrade": 0,
+      "speedUpgrade": 0,
+      "sellUpgrade": 0,
+      "lastDaily": null,
+      "dailyStreak": 0,
+      "fishingPending": [],
       "travelFound": [
         "mousewood"
       ],
@@ -157049,7 +157050,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T14:02:13.357Z",
+    "lastSeen": "2026-12-28T14:02:40.495Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 125,
@@ -157062,7 +157063,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 50998,
+    "exp": 51013,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157131,7 +157132,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798466533360,
+      "fisht": 1798466560497,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "28/12/2026",
