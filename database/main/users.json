@@ -4802,12 +4802,12 @@
     "jid": "6287873301235",
     "name": "ATARAX",
     "number": "6287873301235",
-    "energi": 100189,
+    "energi": 100194,
     "isPremium": false,
     "isBanned": false,
-    "exp": 76911,
+    "exp": 79462,
     "level": 1,
-    "koin": 22053,
+    "koin": 23921,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
@@ -156956,7 +156956,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T13:32:16.413Z",
+    "lastSeen": "2026-12-28T13:32:36.250Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 110,
@@ -156969,7 +156969,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 41566,
+    "exp": 41611,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798420295767,
@@ -157029,7 +157029,8 @@
       "casino": 1798457044082,
       "ngemis": 1798458367277,
       "ngamen": 1798458580272,
-      "level": 1798464569927
+      "level": 1798464569927,
+      "tolak": 1798464756461
     },
     "lastActiveDate": "28/12/2026",
     "activeDays": 3,
