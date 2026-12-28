@@ -4800,12 +4800,12 @@
   },
   "6287873301235": {
     "jid": "6287873301235",
-    "name": "Ruphas",
+    "name": "zaeni",
     "number": "6287873301235",
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 990,
+    "exp": 1005,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -4814,12 +4814,13 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-08-16T15:02:33.381Z",
+    "lastSeen": "2026-12-28T05:43:38.447Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1783518302470,
       "stiker": 1784898056051,
-      "play": 1786892568381
+      "play": 1786892568381,
+      "siapa": 1798436618559
     },
     "clanId": null,
     "isRegistered": false,
@@ -4829,7 +4830,9 @@
     "rpg": {},
     "inventory": {},
     "access": [],
-    "saldo": 0
+    "saldo": 0,
+    "lastActiveDate": "28/12/2026",
+    "activeDays": 1
   },
   "6287864869779": {
     "jid": "6287864869779",
