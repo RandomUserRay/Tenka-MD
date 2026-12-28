@@ -157039,7 +157039,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T14:03:11.951Z",
+    "lastSeen": "2026-12-28T14:03:20.782Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 125,
@@ -157052,7 +157052,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 51043,
+    "exp": 51058,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157121,7 +157121,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798466591957,
+      "fisht": 1798466604790,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "28/12/2026",
@@ -157200,14 +157200,27 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 Trout",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 4.42,
+          "pricePerKg": 52,
+          "price": 1908,
+          "mutations": [
+            "Astral"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood"
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 5,
-      "lastFishTime": 1798466507056
+      "streak": 6,
+      "lastFishTime": 1798466600787
     }
   },
   "6287766467974": {
