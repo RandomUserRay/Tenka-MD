@@ -4805,7 +4805,7 @@
     "energi": 100205,
     "isPremium": false,
     "isBanned": false,
-    "exp": 90520,
+    "exp": 90550,
     "level": 1,
     "koin": 94648,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T14:00:50.804Z",
+    "lastSeen": "2026-12-28T14:01:12.313Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4838,7 +4838,7 @@
       "cekfemboy": 1798465228003,
       "ngamen": 1798465597160,
       "ngemis": 1798465857133,
-      "fisht": 1798466454816
+      "fisht": 1798466476318
     },
     "clanId": null,
     "isRegistered": false,
@@ -4866,26 +4866,26 @@
       "jadiPacar": 1798464842448
     },
     "fisch": {
-      "money": 4123,
-      "level": 1,
-      "exp": 78,
-      "expToNextLevel": 100,
+      "money": 6418,
+      "level": 2,
+      "exp": 23,
+      "expToNextLevel": 130,
       "usedFishingRod": "basicrod",
       "fishingRods": {
         "basicrod": {
           "name": "Basic Fishing Rod",
-          "luck": 0,
-          "speed": 0,
+          "luck": 0.01,
+          "speed": 0.01,
           "comboFish": 1,
           "comboMutations": 1,
           "mutationsLuck": 0,
           "sellMultiplier": 0,
           "price": 0,
           "description": "Pancingan standar untuk pemula.",
-          "level": 1,
+          "level": 2,
           "maxLevel": 5,
-          "exp": 78,
-          "expToNextLevel": 100
+          "exp": 23,
+          "expToNextLevel": 150
         }
       },
       "currentIsland": "mousewood",
@@ -4913,27 +4913,7 @@
             "Puritas"
           ],
           "isMutated": true
-        }
-      ],
-      "fishFound": [
-        "Largemouth Bass"
-      ],
-      "mutationFound": [
-        "Shrouded",
-        "Puritas"
-      ],
-      "fishCaught": 2,
-      "totalEarned": 3923,
-      "gachaTickets": 0,
-      "gachaPity": 0,
-      "prestigeTokens": 0,
-      "prestige": 0,
-      "luckUpgrade": 0,
-      "speedUpgrade": 0,
-      "sellUpgrade": 0,
-      "lastDaily": null,
-      "dailyStreak": 0,
-      "fishingPending": [
+        },
         {
           "name": "🧬 Bream",
           "rarity": "common",
@@ -4947,13 +4927,47 @@
           "isMutated": true
         }
       ],
+      "fishFound": [
+        "Largemouth Bass",
+        "Bream"
+      ],
+      "mutationFound": [
+        "Shrouded",
+        "Puritas",
+        "Luminescent"
+      ],
+      "fishCaught": 3,
+      "totalEarned": 6218,
+      "gachaTickets": 0,
+      "gachaPity": 0,
+      "prestigeTokens": 0,
+      "prestige": 0,
+      "luckUpgrade": 0,
+      "speedUpgrade": 0,
+      "sellUpgrade": 0,
+      "lastDaily": null,
+      "dailyStreak": 0,
+      "fishingPending": [
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 4.25,
+          "pricePerKg": 44,
+          "price": 1543,
+          "mutations": [
+            "Stardust"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood"
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 3,
-      "lastFishTime": 1798466450808
+      "streak": 4,
+      "lastFishTime": 1798466472315
     }
   },
   "6287864869779": {
