@@ -63760,8 +63760,8 @@
         "name": "zangetsu"
       },
       "6289696446391@s.whatsapp.net": {
-        "count": 255,
-        "lastChat": 1798426394490,
+        "count": 256,
+        "lastChat": 1798427134352,
         "name": "Razroks • 夜の影"
       },
       "6281273632015@s.whatsapp.net": {
@@ -63903,7 +63903,15 @@
       }
     ],
     "autoreply": false,
-    "warnings": {},
+    "warnings": {
+      "6285771296019@s.whatsapp.net": [
+        {
+          "reason": "Tidak ada alasan",
+          "by": "6289696446391@s.whatsapp.net",
+          "time": 1798427134355
+        }
+      ]
+    },
     "scheduleOpen": "05:00",
     "scheduleClose": "23:00"
   },
