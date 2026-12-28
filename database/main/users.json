@@ -4805,16 +4805,16 @@
     "energi": 100205,
     "isPremium": false,
     "isBanned": false,
-    "exp": 86495,
+    "exp": 86956,
     "level": 1,
-    "koin": 43494,
+    "koin": 52426,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T13:42:46.467Z",
+    "lastSeen": "2026-12-28T13:43:49.756Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4835,7 +4835,8 @@
       "poke": 1798465059289,
       "ganteng": 1798465100670,
       "rate": 1798465135873,
-      "cekfemboy": 1798465228003
+      "cekfemboy": 1798465228003,
+      "ngamen": 1798465433338
     },
     "clanId": null,
     "isRegistered": false,
@@ -4849,7 +4850,7 @@
       "maxStamina": 140,
       "health": 180,
       "mana": 140,
-      "stamina": 120,
+      "stamina": 110,
       "spouse": null,
       "marriedAt": null
     },
@@ -44115,15 +44116,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-28T13:43:32.644Z",
+    "lastSeen": "2026-12-28T13:43:50.837Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99937,
     "isPremium": false,
     "isBanned": false,
-    "exp": 338535,
+    "exp": 340590,
     "level": 1,
-    "koin": 0,
+    "koin": 20409,
     "unlockedFeatures": [
       "game"
     ],
@@ -44205,13 +44206,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 405,
-      "level": 34,
-      "maxHealth": 430,
-      "mana": 265,
-      "maxMana": 265,
-      "stamina": 140,
-      "maxStamina": 265,
+      "health": 440,
+      "level": 35,
+      "maxHealth": 440,
+      "mana": 270,
+      "maxMana": 270,
+      "stamina": 270,
+      "maxStamina": 270,
       "attack": 12
     },
     "inventory": {
@@ -156978,7 +156979,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 43867,
+    "exp": 44261,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798465365044,
@@ -157037,7 +157038,7 @@
       "sleep": 1798465290515,
       "casino": 1798457044082,
       "ngemis": 1798465321704,
-      "ngamen": 1798458580272,
+      "ngamen": 1798465420125,
       "level": 1798464569927,
       "tolak": 1798464756461,
       "cry": 1798465040548,
@@ -157047,7 +157048,7 @@
     "lastActiveDate": "28/12/2026",
     "activeDays": 3,
     "energi": 100043,
-    "koin": 89334,
+    "koin": 97223,
     "fun": {
       "tembakCount": 3,
       "pasangan": "6287873301235@s.whatsapp.net",
