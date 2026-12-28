@@ -44071,13 +44071,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-28T05:37:59.308Z",
+    "lastSeen": "2026-12-28T05:38:17.308Z",
     "jid": "6285187952793",
     "number": "6285187952793",
-    "energi": 99965,
+    "energi": 99964,
     "isPremium": false,
     "isBanned": false,
-    "exp": 316225,
+    "exp": 316240,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -44091,7 +44091,7 @@
     "cooldowns": {
       "leaderboard": 1783344081021,
       "afk": 1798424037766,
-      "maling": 1798436047488,
+      "maling": 1798436300011,
       "me": 1785421639685,
       "p": 1785454727127,
       "play": 1798284758525,
@@ -44158,7 +44158,7 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 410,
+      "health": 380,
       "level": 32,
       "maxHealth": 410,
       "mana": 255,
@@ -70262,7 +70262,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 660,
+    "exp": 690,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -70271,12 +70271,12 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T05:37:51.156Z",
+    "lastSeen": "2026-12-28T05:38:19.475Z",
     "cooldowns": {
       "menucat": 1798263377487,
       "saldo": 1798436179341,
       "setan": 1798436204200,
-      "monyet": 1798436249742,
+      "monyet": 1798436299651,
       "money": 1798436271358
     },
     "clanId": null,
