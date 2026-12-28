@@ -4805,7 +4805,7 @@
     "energi": 100205,
     "isPremium": false,
     "isBanned": false,
-    "exp": 90715,
+    "exp": 90730,
     "level": 1,
     "koin": 94648,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T14:03:00.652Z",
+    "lastSeen": "2026-12-28T14:03:16.321Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4838,7 +4838,7 @@
       "cekfemboy": 1798465228003,
       "ngamen": 1798465597160,
       "ngemis": 1798465857133,
-      "fisht": 1798466584664
+      "fisht": 1798466596327
     },
     "clanId": null,
     "isRegistered": false,
@@ -4866,7 +4866,7 @@
       "jadiPacar": 1798464842448
     },
     "fisch": {
-      "money": 20337,
+      "money": 28038,
       "level": 3,
       "exp": 45,
       "expToNextLevel": 169,
@@ -4889,44 +4889,7 @@
         }
       },
       "currentIsland": "mousewood",
-      "inventory": [
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 4.25,
-          "pricePerKg": 44,
-          "price": 1543,
-          "mutations": [
-            "Stardust"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Trout",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 4.1,
-          "pricePerKg": 52,
-          "price": 1874,
-          "mutations": [
-            "Rainbow Cluster"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Trout",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 4.04,
-          "pricePerKg": 52,
-          "price": 4284,
-          "mutations": [
-            "Tryhard"
-          ],
-          "isMutated": true
-        }
-      ],
+      "inventory": [],
       "fishFound": [
         "Largemouth Bass",
         "Bream",
@@ -4941,7 +4904,7 @@
         "Tryhard"
       ],
       "fishCaught": 6,
-      "totalEarned": 20137,
+      "totalEarned": 27838,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157076,7 +157039,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T14:02:58.559Z",
+    "lastSeen": "2026-12-28T14:03:11.951Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 125,
@@ -157089,7 +157052,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 51028,
+    "exp": 51043,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157158,7 +157121,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798466578562,
+      "fisht": 1798466591957,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "28/12/2026",
@@ -157179,7 +157142,7 @@
       "level": 11,
       "exp": 552,
       "expToNextLevel": 1365,
-      "usedFishingRod": "basicrod",
+      "usedFishingRod": "goldrod",
       "fishingRods": {
         "basicrod": {
           "name": "Basic Fishing Rod",
