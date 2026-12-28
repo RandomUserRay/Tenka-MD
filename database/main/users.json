@@ -157062,7 +157062,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T22:57:57.763Z",
+    "lastSeen": "2026-12-28T22:58:09.381Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157075,7 +157075,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 51980,
+    "exp": 52010,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157144,7 +157144,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798498681774,
+      "fisht": 1798498689550,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157161,10 +157161,10 @@
       "game"
     ],
     "fisch": {
-      "money": 484025,
-      "level": 12,
-      "exp": 1607,
-      "expToNextLevel": 1774,
+      "money": 543771,
+      "level": 13,
+      "exp": 1027,
+      "expToNextLevel": 2306,
       "usedFishingRod": "goldrod",
       "fishingRods": {
         "basicrod": {
@@ -157184,55 +157184,22 @@
         },
         "goldrod": {
           "name": "Gold Rod",
-          "luck": 0.12,
-          "speed": 0.13,
+          "luck": 0.13,
+          "speed": 0.14,
           "comboFish": 1,
           "comboMutations": 1,
           "mutationsLuck": 0.003,
           "sellMultiplier": 0.15,
           "price": 250000,
           "description": "Pancingan emas dengan luck lebih tinggi.",
-          "level": 7,
+          "level": 8,
           "maxLevel": 15,
-          "exp": 346,
-          "expToNextLevel": 1135
+          "exp": 405,
+          "expToNextLevel": 1702
         }
       },
       "currentIsland": "roslitbay",
-      "inventory": [],
-      "fishFound": [
-        "Trout",
-        "Red Snapper",
-        "Bream",
-        "Flounder",
-        "Largemouth Bass",
-        "Anchovy",
-        "Clownfish",
-        "Pearl"
-      ],
-      "mutationFound": [
-        "Diurnal",
-        "Evil",
-        "Atomic",
-        "Infernal",
-        "Astral",
-        "Ashen Fortune",
-        "Prismize",
-        "Crimson",
-        "Wrath"
-      ],
-      "fishCaught": 13,
-      "totalEarned": 738825,
-      "gachaTickets": 0,
-      "gachaPity": 0,
-      "prestigeTokens": 0,
-      "prestige": 0,
-      "luckUpgrade": 0,
-      "speedUpgrade": 0,
-      "sellUpgrade": 0,
-      "lastDaily": null,
-      "dailyStreak": 0,
-      "fishingPending": [
+      "inventory": [
         {
           "name": "🧬 Minnow",
           "rarity": "common",
@@ -157246,6 +157213,41 @@
           "isMutated": true
         }
       ],
+      "fishFound": [
+        "Trout",
+        "Red Snapper",
+        "Bream",
+        "Flounder",
+        "Largemouth Bass",
+        "Anchovy",
+        "Clownfish",
+        "Pearl",
+        "Minnow"
+      ],
+      "mutationFound": [
+        "Diurnal",
+        "Evil",
+        "Atomic",
+        "Infernal",
+        "Astral",
+        "Ashen Fortune",
+        "Prismize",
+        "Crimson",
+        "Wrath",
+        "Rainbow Cluster"
+      ],
+      "fishCaught": 14,
+      "totalEarned": 798571,
+      "gachaTickets": 0,
+      "gachaPity": 0,
+      "prestigeTokens": 0,
+      "prestige": 0,
+      "luckUpgrade": 0,
+      "speedUpgrade": 0,
+      "sellUpgrade": 0,
+      "lastDaily": null,
+      "dailyStreak": 0,
+      "fishingPending": [],
       "travelFound": [
         "mousewood",
         "roslitbay"
