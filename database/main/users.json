@@ -157062,7 +157062,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T22:58:17.618Z",
+    "lastSeen": "2026-12-28T22:58:36.695Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157075,7 +157075,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52025,
+    "exp": 52055,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157144,7 +157144,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798498701625,
+      "fisht": 1798498704679,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157161,10 +157161,10 @@
       "game"
     ],
     "fisch": {
-      "money": 543771,
-      "level": 13,
-      "exp": 1027,
-      "expToNextLevel": 2306,
+      "money": 1493496,
+      "level": 17,
+      "exp": 5758,
+      "expToNextLevel": 6583,
       "usedFishingRod": "goldrod",
       "fishingRods": {
         "basicrod": {
@@ -157184,18 +157184,18 @@
         },
         "goldrod": {
           "name": "Gold Rod",
-          "luck": 0.13,
-          "speed": 0.14,
+          "luck": 0.17,
+          "speed": 0.18,
           "comboFish": 1,
           "comboMutations": 1,
           "mutationsLuck": 0.003,
           "sellMultiplier": 0.15,
           "price": 250000,
           "description": "Pancingan emas dengan luck lebih tinggi.",
-          "level": 8,
+          "level": 12,
           "maxLevel": 15,
-          "exp": 405,
-          "expToNextLevel": 1702
+          "exp": 5572,
+          "expToNextLevel": 8614
         }
       },
       "currentIsland": "roslitbay",
@@ -157211,43 +157211,7 @@
             "Rainbow Cluster"
           ],
           "isMutated": true
-        }
-      ],
-      "fishFound": [
-        "Trout",
-        "Red Snapper",
-        "Bream",
-        "Flounder",
-        "Largemouth Bass",
-        "Anchovy",
-        "Clownfish",
-        "Pearl",
-        "Minnow"
-      ],
-      "mutationFound": [
-        "Diurnal",
-        "Evil",
-        "Atomic",
-        "Infernal",
-        "Astral",
-        "Ashen Fortune",
-        "Prismize",
-        "Crimson",
-        "Wrath",
-        "Rainbow Cluster"
-      ],
-      "fishCaught": 14,
-      "totalEarned": 798571,
-      "gachaTickets": 0,
-      "gachaPity": 0,
-      "prestigeTokens": 0,
-      "prestige": 0,
-      "luckUpgrade": 0,
-      "speedUpgrade": 0,
-      "sellUpgrade": 0,
-      "lastDaily": null,
-      "dailyStreak": 0,
-      "fishingPending": [
+        },
         {
           "name": "🧬 Rose Pearl",
           "rarity": "rare",
@@ -157261,14 +157225,64 @@
           "isMutated": true
         }
       ],
+      "fishFound": [
+        "Trout",
+        "Red Snapper",
+        "Bream",
+        "Flounder",
+        "Largemouth Bass",
+        "Anchovy",
+        "Clownfish",
+        "Pearl",
+        "Minnow",
+        "Rose Pearl"
+      ],
+      "mutationFound": [
+        "Diurnal",
+        "Evil",
+        "Atomic",
+        "Infernal",
+        "Astral",
+        "Ashen Fortune",
+        "Prismize",
+        "Crimson",
+        "Wrath",
+        "Rainbow Cluster",
+        "Lost"
+      ],
+      "fishCaught": 15,
+      "totalEarned": 1748296,
+      "gachaTickets": 0,
+      "gachaPity": 0,
+      "prestigeTokens": 0,
+      "prestige": 0,
+      "luckUpgrade": 0,
+      "speedUpgrade": 0,
+      "sellUpgrade": 0,
+      "lastDaily": null,
+      "dailyStreak": 0,
+      "fishingPending": [
+        {
+          "name": "🧬 Minnow",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 1.01,
+          "pricePerKg": 200,
+          "price": 2506,
+          "mutations": [
+            "Prismize"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood",
         "roslitbay"
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 15,
-      "lastFishTime": 1798498697621
+      "streak": 16,
+      "lastFishTime": 1798498716697
     }
   },
   "6287766467974": {
