@@ -4805,7 +4805,7 @@
     "energi": 100047,
     "isPremium": false,
     "isBanned": false,
-    "exp": 19996,
+    "exp": 20011,
     "level": 1,
     "koin": 10401,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T10:45:49.192Z",
+    "lastSeen": "2026-12-28T10:47:46.027Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798454609270,
@@ -4822,7 +4822,7 @@
       "play": 1786892568381,
       "siapa": 1798436635465,
       "stalkroblox": 1798454189316,
-      "kuis": 1798454749959
+      "kuis": 1798454867524
     },
     "clanId": null,
     "isRegistered": false,
@@ -4830,13 +4830,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "level": 2,
-      "maxHealth": 110,
-      "maxMana": 105,
-      "maxStamina": 105,
-      "health": 110,
-      "mana": 105,
-      "stamina": 105
+      "level": 3,
+      "maxHealth": 120,
+      "maxMana": 110,
+      "maxStamina": 110,
+      "health": 120,
+      "mana": 110,
+      "stamina": 110
     },
     "inventory": {},
     "access": [],
