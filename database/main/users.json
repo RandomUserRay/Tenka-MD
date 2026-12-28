@@ -4805,16 +4805,16 @@
     "energi": 100046,
     "isPremium": false,
     "isBanned": false,
-    "exp": 22388,
+    "exp": 22597,
     "level": 1,
-    "koin": 1370,
+    "koin": 3163,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T10:53:10.432Z",
+    "lastSeen": "2026-12-28T10:53:29.868Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798454609270,
@@ -4825,7 +4825,7 @@
       "kuis": 1798454867524,
       "saldo": 1798454915073,
       "buyfitur": 1798454936832,
-      "work": 1798454968611,
+      "work": 1798455204043,
       "casino": 1798455193450
     },
     "clanId": null,
@@ -4840,7 +4840,7 @@
       "maxStamina": 110,
       "health": 120,
       "mana": 110,
-      "stamina": 100,
+      "stamina": 90,
       "spouse": "6283178722462@s.whatsapp.net",
       "marriedAt": 1798454969670
     },
@@ -156947,7 +156947,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T10:53:06.639Z",
+    "lastSeen": "2026-12-28T10:53:30.506Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -156960,7 +156960,7 @@
       "spouse": "6287873301235@s.whatsapp.net",
       "marriedAt": 1798454969670
     },
-    "exp": 28670,
+    "exp": 28685,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798420295767,
