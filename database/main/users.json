@@ -44071,13 +44071,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-28T03:43:49.929Z",
+    "lastSeen": "2026-12-28T03:44:01.226Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99977,
     "isPremium": false,
     "isBanned": false,
-    "exp": 300202,
+    "exp": 300217,
     "level": 1,
     "koin": 14,
     "unlockedFeatures": [
@@ -44161,7 +44161,7 @@
       "maxHealth": 400,
       "mana": 250,
       "maxMana": 250,
-      "stamina": 250,
+      "stamina": 225,
       "maxStamina": 250,
       "attack": 12
     },
