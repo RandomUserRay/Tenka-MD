@@ -44071,15 +44071,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-28T05:37:07.071Z",
+    "lastSeen": "2026-12-28T05:37:59.308Z",
     "jid": "6285187952793",
     "number": "6285187952793",
-    "energi": 99966,
+    "energi": 99965,
     "isPremium": false,
     "isBanned": false,
-    "exp": 316135,
+    "exp": 316225,
     "level": 1,
-    "koin": 146248,
+    "koin": 0,
     "unlockedFeatures": [
       "game"
     ],
@@ -44097,7 +44097,7 @@
       "play": 1798284758525,
       "robloxstalk": 1789655960195,
       "casino": 1798435907691,
-      "saldo": 1798436136807,
+      "saldo": 1798436274154,
       "terima": 1785419930358,
       "freelance": 1798436000056,
       "live": 1798436205851,
@@ -44149,7 +44149,8 @@
       "s": 1791374904913,
       "menu": 1798285292012,
       "buyfitur": 1798351733802,
-      "exp": 1798435730637
+      "exp": 1798435730637,
+      "bodoh": 1798436233704
     },
     "clanId": null,
     "isRegistered": false,
@@ -70261,7 +70262,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 600,
+    "exp": 660,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -70270,11 +70271,13 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T05:36:44.034Z",
+    "lastSeen": "2026-12-28T05:37:51.156Z",
     "cooldowns": {
       "menucat": 1798263377487,
       "saldo": 1798436179341,
-      "setan": 1798436204200
+      "setan": 1798436204200,
+      "monyet": 1798436249742,
+      "money": 1798436271358
     },
     "clanId": null,
     "isRegistered": false,
@@ -142798,7 +142801,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 16851,
+    "exp": 16836,
     "energi": 99999,
     "name": "Juice",
     "lastSeen": "2026-12-27T14:39:08.545Z",
@@ -149375,7 +149378,7 @@
   "6285754257562": {
     "jid": "6285754257562",
     "rpg": {},
-    "exp": 3765,
+    "exp": 3750,
     "energi": 99999,
     "name": "REQUIEN",
     "lastSeen": "2026-12-27T13:21:05.032Z",
