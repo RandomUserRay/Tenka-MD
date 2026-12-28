@@ -4805,7 +4805,7 @@
     "energi": 100205,
     "isPremium": false,
     "isBanned": false,
-    "exp": 90805,
+    "exp": 90820,
     "level": 1,
     "koin": 94648,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T14:04:38.541Z",
+    "lastSeen": "2026-12-28T14:05:05.474Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4838,7 +4838,7 @@
       "cekfemboy": 1798465228003,
       "ngamen": 1798465597160,
       "ngemis": 1798465857133,
-      "fisht": 1798466678543
+      "fisht": 1798466705509
     },
     "clanId": null,
     "isRegistered": false,
@@ -4870,7 +4870,7 @@
       "level": 3,
       "exp": 45,
       "expToNextLevel": 169,
-      "usedFishingRod": "basicrod",
+      "usedFishingRod": "ironrod",
       "fishingRods": {
         "basicrod": {
           "name": "Basic Fishing Rod",
@@ -157054,7 +157054,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T14:04:46.518Z",
+    "lastSeen": "2026-12-28T14:04:56.410Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 125,
@@ -157067,7 +157067,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 51163,
+    "exp": 51178,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157136,7 +157136,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798466686521,
+      "fisht": 1798466704033,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "28/12/2026",
@@ -157256,14 +157256,27 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 Bream",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 4.68,
+          "pricePerKg": 62,
+          "price": 2405,
+          "mutations": [
+            "Crimson"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood"
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 8,
-      "lastFishTime": 1798466675829
+      "streak": 9,
+      "lastFishTime": 1798466696413
     }
   },
   "6287766467974": {
