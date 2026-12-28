@@ -69896,16 +69896,16 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 425871,
+    "exp": 426724,
     "level": 1,
-    "koin": 532952,
+    "koin": 541183,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T14:20:29.684Z",
+    "lastSeen": "2026-12-28T02:33:30.198Z",
     "cooldowns": {
       "menu": 1798294530768,
       "menucat": 1798294520109,
@@ -69986,7 +69986,7 @@
       "maxHealth": 520,
       "mana": 310,
       "maxMana": 310,
-      "stamina": 310,
+      "stamina": 280,
       "maxStamina": 310
     },
     "inventory": {
