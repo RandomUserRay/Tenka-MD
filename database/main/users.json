@@ -156952,10 +156952,10 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T11:46:03.855Z",
+    "lastSeen": "2026-12-28T11:49:36.667Z",
     "jid": "6283178722462",
     "rpg": {
-      "stamina": 80,
+      "stamina": 70,
       "level": 4,
       "maxHealth": 130,
       "maxMana": 115,
@@ -156965,7 +156965,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 39161,
+    "exp": 39665,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798420295767,
@@ -157023,12 +157023,13 @@
       "nikah": 1798454969886,
       "sleep": 1798455076464,
       "casino": 1798457044082,
-      "ngemis": 1798458367277
+      "ngemis": 1798458367277,
+      "ngamen": 1798458580272
     },
     "lastActiveDate": "28/12/2026",
     "activeDays": 3,
     "energi": 100050,
-    "koin": 57619,
+    "koin": 67401,
     "fun": {
       "tembakTarget": "6285138449959@s.whatsapp.net",
       "tembakCount": 1
