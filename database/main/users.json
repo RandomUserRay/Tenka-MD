@@ -46030,7 +46030,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 20181,
+    "exp": 20196,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -157062,7 +157062,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T23:02:33.889Z",
+    "lastSeen": "2026-12-28T23:02:50.494Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157075,7 +157075,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52415,
+    "exp": 52445,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157144,7 +157144,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798498957895,
+      "fisht": 1798498970497,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157161,10 +157161,10 @@
       "game"
     ],
     "fisch": {
-      "money": 989463,
-      "level": 19,
-      "exp": 6061,
-      "expToNextLevel": 11124,
+      "money": 2595411,
+      "level": 20,
+      "exp": 1031,
+      "expToNextLevel": 14461,
       "usedFishingRod": "diamondrod",
       "fishingRods": {
         "basicrod": {
@@ -157199,119 +157199,22 @@
         },
         "diamondrod": {
           "name": "Diamond Rod",
-          "luck": 0.22,
-          "speed": 0.23,
+          "luck": 0.23,
+          "speed": 0.24,
           "comboFish": 2,
           "comboMutations": 1,
           "mutationsLuck": 0.007,
           "sellMultiplier": 0.3,
           "price": 2500000,
           "description": "Pancingan berlian — combo ikan meningkat.",
-          "level": 11,
+          "level": 12,
           "maxLevel": 20,
-          "exp": 2626,
-          "expToNextLevel": 5743
+          "exp": 2977,
+          "expToNextLevel": 8614
         }
       },
       "currentIsland": "mushgroveswamp",
-      "inventory": [
-        {
-          "name": "🧬 Minnow",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 23.94,
-          "pricePerKg": 200,
-          "price": 75622,
-          "mutations": [
-            "Luminescent"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Chub",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 22.78,
-          "pricePerKg": 215,
-          "price": 42977,
-          "mutations": [
-            "Galactic"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Perch",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 35.34,
-          "pricePerKg": 225,
-          "price": 234465,
-          "mutations": [
-            "Darkness"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Chub",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 8.79,
-          "pricePerKg": 215,
-          "price": 9951,
-          "mutations": [
-            "Crystalized"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Minnow",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 17.17,
-          "pricePerKg": 200,
-          "price": 33480,
-          "mutations": [
-            "Cursed Touch"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Butterflyfish",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 17.94,
-          "pricePerKg": 450,
-          "price": 125940,
-          "mutations": [
-            "Rainbow Cluster"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Minnow",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 23.96,
-          "pricePerKg": 200,
-          "price": 74760,
-          "mutations": [
-            "Nuclear"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Perch",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 13.42,
-          "pricePerKg": 225,
-          "price": 98936,
-          "mutations": [
-            "Darkness"
-          ],
-          "isMutated": true
-        }
-      ],
+      "inventory": [],
       "fishFound": [
         "Trout",
         "Red Snapper",
@@ -157325,7 +157228,9 @@
         "Rose Pearl",
         "Perch",
         "Chub",
-        "Butterflyfish"
+        "Butterflyfish",
+        "White Perch",
+        "Fungal Cluster"
       ],
       "mutationFound": [
         "Diurnal",
@@ -157346,10 +157251,11 @@
         "Darkness",
         "Crystalized",
         "Cursed Touch",
-        "Nuclear"
+        "Nuclear",
+        "Serene"
       ],
-      "fishCaught": 26,
-      "totalEarned": 3769263,
+      "fishCaught": 28,
+      "totalEarned": 5375211,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157359,32 +157265,7 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [
-        {
-          "name": "🧬 White Perch",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 3.66,
-          "pricePerKg": 1960,
-          "price": 195846,
-          "mutations": [
-            "Serene"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Fungal Cluster",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 2.85,
-          "pricePerKg": 1400,
-          "price": 108927,
-          "mutations": [
-            "Serene"
-          ],
-          "isMutated": true
-        }
-      ],
+      "fishingPending": [],
       "travelFound": [
         "mousewood",
         "roslitbay",
