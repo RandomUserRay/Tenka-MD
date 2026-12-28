@@ -36043,7 +36043,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1133425,
+    "exp": 1133455,
     "level": 1,
     "koin": 13980,
     "unlockedFeatures": [],
@@ -142791,7 +142791,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 16806,
+    "exp": 16836,
     "energi": 99999,
     "name": "Juice",
     "lastSeen": "2026-12-27T14:39:08.545Z",
@@ -144747,9 +144747,9 @@
       "mana": 175,
       "stamina": 175
     },
-    "exp": 157607,
+    "exp": 157667,
     "name": "ilan",
-    "lastSeen": "2026-12-27T05:03:26.250Z",
+    "lastSeen": "2026-12-28T01:07:02.800Z",
     "energi": 99999,
     "cooldowns": {
       "menu": 1795958226816,
@@ -156893,7 +156893,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T01:07:17.606Z",
+    "lastSeen": "2026-12-27T08:07:58.912Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 105,
@@ -156904,11 +156904,11 @@
       "health": 110,
       "mana": 105
     },
-    "exp": 11455,
+    "exp": 11425,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798356273462,
-      "menucat": 1798420027630,
+      "menucat": 1798356594986,
       "burung": 1798285480066,
       "dinorunner": 1798285645536,
       "mario": 1798285895134,
@@ -156955,8 +156955,8 @@
       "haruskah": 1798357232141,
       "apakah": 1798358879212
     },
-    "lastActiveDate": "28/12/2026",
-    "activeDays": 3,
+    "lastActiveDate": "27/12/2026",
+    "activeDays": 2,
     "energi": 99999,
     "koin": 42187,
     "fun": {
