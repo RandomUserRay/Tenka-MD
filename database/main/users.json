@@ -157121,13 +157121,15 @@
     "rpg": {
       "stamina": 90
     },
-    "exp": 105,
+    "exp": 2945,
     "name": "kyle",
     "lastSeen": "2026-12-28T06:33:18.914Z",
     "cooldowns": {
-      "absen": 1798437504561
+      "absen": 1798437504561,
+      "work": 1798439602787
     },
     "lastActiveDate": "28/12/2026",
-    "activeDays": 1
+    "activeDays": 1,
+    "koin": 28400
   }
 }
