@@ -4805,7 +4805,7 @@
     "energi": 100205,
     "isPremium": false,
     "isBanned": false,
-    "exp": 90370,
+    "exp": 90400,
     "level": 1,
     "koin": 94648,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T13:57:07.149Z",
+    "lastSeen": "2026-12-28T13:57:24.124Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4838,7 +4838,7 @@
       "cekfemboy": 1798465228003,
       "ngamen": 1798465597160,
       "ngemis": 1798465857133,
-      "fisht": 1798466227526
+      "fisht": 1798466244127
     },
     "clanId": null,
     "isRegistered": false,
@@ -4866,9 +4866,9 @@
       "jadiPacar": 1798464842448
     },
     "fisch": {
-      "money": 200,
+      "money": 1865,
       "level": 1,
-      "exp": 0,
+      "exp": 33,
       "expToNextLevel": 100,
       "usedFishingRod": "basicrod",
       "fishingRods": {
@@ -4884,26 +4884,12 @@
           "description": "Pancingan standar untuk pemula.",
           "level": 1,
           "maxLevel": 5,
-          "exp": 0,
+          "exp": 33,
           "expToNextLevel": 100
         }
       },
       "currentIsland": "mousewood",
-      "inventory": [],
-      "fishFound": [],
-      "mutationFound": [],
-      "fishCaught": 0,
-      "totalEarned": 0,
-      "gachaTickets": 0,
-      "gachaPity": 0,
-      "prestigeTokens": 0,
-      "prestige": 0,
-      "luckUpgrade": 0,
-      "speedUpgrade": 0,
-      "sellUpgrade": 0,
-      "lastDaily": null,
-      "dailyStreak": 0,
-      "fishingPending": [
+      "inventory": [
         {
           "name": "🧬 Largemouth Bass",
           "rarity": "common",
@@ -4917,6 +4903,24 @@
           "isMutated": true
         }
       ],
+      "fishFound": [
+        "Largemouth Bass"
+      ],
+      "mutationFound": [
+        "Shrouded"
+      ],
+      "fishCaught": 1,
+      "totalEarned": 1665,
+      "gachaTickets": 0,
+      "gachaPity": 0,
+      "prestigeTokens": 0,
+      "prestige": 0,
+      "luckUpgrade": 0,
+      "speedUpgrade": 0,
+      "sellUpgrade": 0,
+      "lastDaily": null,
+      "dailyStreak": 0,
+      "fishingPending": [],
       "travelFound": [
         "mousewood"
       ],
@@ -157028,7 +157032,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T13:57:20.647Z",
+    "lastSeen": "2026-12-28T13:57:47.208Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 125,
@@ -157041,7 +157045,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 50683,
+    "exp": 50713,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157110,7 +157114,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798466240650,
+      "fisht": 1798466264293,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "28/12/2026",
@@ -157170,14 +157174,27 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 Trout",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 4.74,
+          "pricePerKg": 52,
+          "price": 2952,
+          "mutations": [
+            "Atomic"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood"
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 2,
-      "lastFishTime": 1798466222671
+      "streak": 3,
+      "lastFishTime": 1798466260291
     }
   },
   "6287766467974": {
