@@ -44077,9 +44077,9 @@
     "energi": 99976,
     "isPremium": false,
     "isBanned": false,
-    "exp": 304619,
+    "exp": 310382,
     "level": 1,
-    "koin": 30753,
+    "koin": 203654,
     "unlockedFeatures": [
       "game"
     ],
@@ -44156,13 +44156,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 400,
-      "level": 31,
-      "maxHealth": 400,
-      "mana": 250,
-      "maxMana": 250,
-      "stamina": 170,
-      "maxStamina": 250,
+      "health": 410,
+      "level": 32,
+      "maxHealth": 410,
+      "mana": 255,
+      "maxMana": 255,
+      "stamina": 255,
+      "maxStamina": 255,
       "attack": 12
     },
     "inventory": {
