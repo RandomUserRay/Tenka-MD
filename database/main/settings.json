@@ -48,6 +48,11 @@
   "errorLog": [
     {
       "cmd": "unknown",
+      "err": "db.getAllUsers is not a function",
+      "at": 1798437316215
+    },
+    {
+      "cmd": "unknown",
       "err": "AIRich is not a constructor",
       "at": 1798420510397
     },
@@ -290,11 +295,6 @@
       "cmd": "unknown",
       "err": "AIRich is not a constructor",
       "at": 1794827608935
-    },
-    {
-      "cmd": "unknown",
-      "err": "Cannot read properties of undefined (reading 'replace')",
-      "at": 1794753903320
     }
   ],
   "jpmBlacklist": [],
