@@ -44071,13 +44071,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-28T05:36:26.317Z",
+    "lastSeen": "2026-12-28T05:36:41.829Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99966,
     "isPremium": false,
     "isBanned": false,
-    "exp": 316060,
+    "exp": 316090,
     "level": 1,
     "koin": 146248,
     "unlockedFeatures": [
@@ -44100,7 +44100,7 @@
       "saldo": 1798436136807,
       "terima": 1785419930358,
       "freelance": 1798436000056,
-      "live": 1798436008863,
+      "live": 1798436205851,
       "rest": 1798424010747,
       "mancing": 1798284247684,
       "inv": 1789463822126,
@@ -44162,7 +44162,7 @@
       "maxHealth": 410,
       "mana": 255,
       "maxMana": 255,
-      "stamina": 195,
+      "stamina": 175,
       "maxStamina": 255,
       "attack": 12
     },
@@ -44183,7 +44183,7 @@
     "fun": {
       "jadiPacar": 1785419925220
     },
-    "lastStreamer": 1798429730949,
+    "lastStreamer": 1798436505655,
     "lastActiveDate": "28/12/2026",
     "activeDays": 15
   },
@@ -70261,7 +70261,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 585,
+    "exp": 600,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -70270,10 +70270,11 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T05:36:19.165Z",
+    "lastSeen": "2026-12-28T05:36:44.034Z",
     "cooldowns": {
       "menucat": 1798263377487,
-      "saldo": 1798436179341
+      "saldo": 1798436179341,
+      "setan": 1798436204200
     },
     "clanId": null,
     "isRegistered": false,
