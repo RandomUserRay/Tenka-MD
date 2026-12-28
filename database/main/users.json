@@ -4805,7 +4805,7 @@
     "energi": 100205,
     "isPremium": false,
     "isBanned": false,
-    "exp": 90610,
+    "exp": 90625,
     "level": 1,
     "koin": 94648,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T14:02:00.351Z",
+    "lastSeen": "2026-12-28T14:02:07.069Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4838,7 +4838,7 @@
       "cekfemboy": 1798465228003,
       "ngamen": 1798465597160,
       "ngemis": 1798465857133,
-      "fisht": 1798466520353
+      "fisht": 1798466527073
     },
     "clanId": null,
     "isRegistered": false,
@@ -4866,9 +4866,9 @@
       "jadiPacar": 1798464842448
     },
     "fisch": {
-      "money": 12636,
+      "money": 14179,
       "level": 2,
-      "exp": 23,
+      "exp": 53,
       "expToNextLevel": 130,
       "usedFishingRod": "basicrod",
       "fishingRods": {
@@ -4884,33 +4884,12 @@
           "description": "Pancingan standar untuk pemula.",
           "level": 2,
           "maxLevel": 5,
-          "exp": 23,
+          "exp": 53,
           "expToNextLevel": 150
         }
       },
       "currentIsland": "mousewood",
-      "inventory": [],
-      "fishFound": [
-        "Largemouth Bass",
-        "Bream"
-      ],
-      "mutationFound": [
-        "Shrouded",
-        "Puritas",
-        "Luminescent"
-      ],
-      "fishCaught": 3,
-      "totalEarned": 12436,
-      "gachaTickets": 0,
-      "gachaPity": 0,
-      "prestigeTokens": 0,
-      "prestige": 0,
-      "luckUpgrade": 0,
-      "speedUpgrade": 0,
-      "sellUpgrade": 0,
-      "lastDaily": null,
-      "dailyStreak": 0,
-      "fishingPending": [
+      "inventory": [
         {
           "name": "🧬 Largemouth Bass",
           "rarity": "common",
@@ -4924,6 +4903,28 @@
           "isMutated": true
         }
       ],
+      "fishFound": [
+        "Largemouth Bass",
+        "Bream"
+      ],
+      "mutationFound": [
+        "Shrouded",
+        "Puritas",
+        "Luminescent",
+        "Stardust"
+      ],
+      "fishCaught": 4,
+      "totalEarned": 13979,
+      "gachaTickets": 0,
+      "gachaPity": 0,
+      "prestigeTokens": 0,
+      "prestige": 0,
+      "luckUpgrade": 0,
+      "speedUpgrade": 0,
+      "sellUpgrade": 0,
+      "lastDaily": null,
+      "dailyStreak": 0,
+      "fishingPending": [],
       "travelFound": [
         "mousewood"
       ],
