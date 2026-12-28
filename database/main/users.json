@@ -4805,7 +4805,7 @@
     "energi": 100198,
     "isPremium": false,
     "isBanned": false,
-    "exp": 81908,
+    "exp": 81923,
     "level": 1,
     "koin": 26494,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T13:38:20.359Z",
+    "lastSeen": "2026-12-28T13:38:55.661Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798464773228,
@@ -4833,7 +4833,8 @@
       "menu": 1798464606999,
       "terima": 1798464842795,
       "poke": 1798465059289,
-      "ganteng": 1798465100670
+      "ganteng": 1798465100670,
+      "rate": 1798465135873
     },
     "clanId": null,
     "isRegistered": false,
@@ -156963,7 +156964,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T13:38:34.246Z",
+    "lastSeen": "2026-12-28T13:38:59.482Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 100,
@@ -156976,7 +156977,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 42857,
+    "exp": 42872,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798465014865,
