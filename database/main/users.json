@@ -4805,7 +4805,7 @@
     "energi": 100199,
     "isPremium": false,
     "isBanned": false,
-    "exp": 81680,
+    "exp": 81695,
     "level": 1,
     "koin": 24956,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T13:34:02.446Z",
+    "lastSeen": "2026-12-28T13:35:50.861Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798464773228,
@@ -4845,7 +4845,7 @@
       "maxStamina": 140,
       "health": 180,
       "mana": 140,
-      "stamina": 140,
+      "stamina": 130,
       "spouse": null,
       "marriedAt": null
     },
