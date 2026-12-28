@@ -4805,7 +4805,7 @@
     "energi": 100047,
     "isPremium": false,
     "isBanned": false,
-    "exp": 19801,
+    "exp": 19816,
     "level": 1,
     "koin": 10401,
     "unlockedFeatures": [],
@@ -69929,7 +69929,7 @@
     "energi": 99994,
     "isPremium": false,
     "isBanned": false,
-    "exp": 438301,
+    "exp": 438331,
     "level": 1,
     "koin": 50000,
     "unlockedFeatures": [],
@@ -69938,7 +69938,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T10:43:35.555Z",
+    "lastSeen": "2026-12-28T10:43:48.162Z",
     "cooldowns": {
       "menu": 1798294530768,
       "menucat": 1798294520109,
@@ -69962,7 +69962,7 @@
       "me": 1785149676257,
       "ulartangga": 1784698962080,
       "ut": 1784699023735,
-      "rest": 1798447979728,
+      "rest": 1798454619244,
       "tebakmakanan": 1798294213171,
       "tictactoe": 1784790529275,
       "tekateki": 1784713098153,
@@ -70004,7 +70004,7 @@
       "maling": 1798294007910,
       "rampok": 1798454590386,
       "rob": 1798447915401,
-      "tidur": 1798293911151,
+      "tidur": 1798454631710,
       "ngemis": 1798454575799,
       "family100": 1798294831235,
       "shop": 1798448627115
@@ -70020,7 +70020,7 @@
       "maxHealth": 530,
       "mana": 53,
       "maxMana": 315,
-      "stamina": 0,
+      "stamina": 100,
       "maxStamina": 315
     },
     "inventory": {
@@ -156942,15 +156942,15 @@
     "lastSeen": "2026-12-28T10:43:05.278Z",
     "jid": "6283178722462",
     "rpg": {
-      "stamina": 105,
-      "level": 2,
-      "maxHealth": 110,
-      "maxMana": 105,
-      "maxStamina": 105,
-      "health": 110,
-      "mana": 105
+      "stamina": 110,
+      "level": 3,
+      "maxHealth": 120,
+      "maxMana": 110,
+      "maxStamina": 110,
+      "health": 120,
+      "mana": 110
     },
-    "exp": 19036,
+    "exp": 21279,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798420295767,
@@ -157006,8 +157006,8 @@
     },
     "lastActiveDate": "28/12/2026",
     "activeDays": 3,
-    "energi": 100023,
-    "koin": 46884,
+    "energi": 100027,
+    "koin": 47538,
     "fun": {
       "tembakTarget": "6285138449959@s.whatsapp.net",
       "tembakCount": 1
