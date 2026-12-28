@@ -157062,7 +157062,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T22:59:36.411Z",
+    "lastSeen": "2026-12-28T23:00:28.518Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157075,7 +157075,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52175,
+    "exp": 52235,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157144,7 +157144,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798498776416,
+      "fisht": 1798498828523,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157161,11 +157161,11 @@
       "game"
     ],
     "fisch": {
-      "money": 2818332,
+      "money": 436931,
       "level": 18,
-      "exp": 699,
+      "exp": 3070,
       "expToNextLevel": 8557,
-      "usedFishingRod": "goldrod",
+      "usedFishingRod": "diamondrod",
       "fishingRods": {
         "basicrod": {
           "name": "Basic Fishing Rod",
@@ -157196,10 +157196,50 @@
           "maxLevel": 15,
           "exp": 7096,
           "expToNextLevel": 8614
+        },
+        "diamondrod": {
+          "name": "Diamond Rod",
+          "luck": 0.18,
+          "speed": 0.19,
+          "comboFish": 2,
+          "comboMutations": 1,
+          "mutationsLuck": 0.007,
+          "sellMultiplier": 0.3,
+          "price": 2500000,
+          "description": "Pancingan berlian — combo ikan meningkat.",
+          "level": 7,
+          "maxLevel": 20,
+          "exp": 297,
+          "expToNextLevel": 1135
         }
       },
       "currentIsland": "roslitbay",
-      "inventory": [],
+      "inventory": [
+        {
+          "name": "🧬 Minnow",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 23.94,
+          "pricePerKg": 200,
+          "price": 75622,
+          "mutations": [
+            "Luminescent"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Chub",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 22.78,
+          "pricePerKg": 215,
+          "price": 42977,
+          "mutations": [
+            "Galactic"
+          ],
+          "isMutated": true
+        }
+      ],
       "fishFound": [
         "Trout",
         "Red Snapper",
@@ -157211,7 +157251,8 @@
         "Pearl",
         "Minnow",
         "Rose Pearl",
-        "Perch"
+        "Perch",
+        "Chub"
       ],
       "mutationFound": [
         "Diurnal",
@@ -157226,10 +157267,12 @@
         "Rainbow Cluster",
         "Lost",
         "Umbra",
-        "Gemstone"
+        "Gemstone",
+        "Luminescent",
+        "Galactic"
       ],
-      "fishCaught": 18,
-      "totalEarned": 3073132,
+      "fishCaught": 20,
+      "totalEarned": 3191731,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157246,8 +157289,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 18,
-      "lastFishTime": 1798498753788
+      "streak": 19,
+      "lastFishTime": 1798498817055
     }
   },
   "6287766467974": {
