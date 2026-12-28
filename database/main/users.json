@@ -156967,7 +156967,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T13:53:45.642Z",
+    "lastSeen": "2026-12-28T13:54:53.213Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 55,
@@ -156980,7 +156980,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 48494,
+    "exp": 48539,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157048,7 +157048,8 @@
       "transfer": 1798465656391,
       "dino": 1798465747064,
       "cerai": 1798465860305,
-      "buyfitur": 1798466003567
+      "buyfitur": 1798466003567,
+      "fisht": 1798466093215
     },
     "lastActiveDate": "28/12/2026",
     "activeDays": 3,
@@ -157062,7 +157063,71 @@
     },
     "unlockedFeatures": [
       "game"
-    ]
+    ],
+    "fisch": {
+      "money": 2900,
+      "level": 1,
+      "exp": 54,
+      "expToNextLevel": 100,
+      "usedFishingRod": "basicrod",
+      "fishingRods": {
+        "basicrod": {
+          "name": "Basic Fishing Rod",
+          "luck": 0,
+          "speed": 0,
+          "comboFish": 1,
+          "comboMutations": 1,
+          "mutationsLuck": 0,
+          "sellMultiplier": 0,
+          "price": 0,
+          "description": "Pancingan standar untuk pemula.",
+          "level": 1,
+          "maxLevel": 5,
+          "exp": 54,
+          "expToNextLevel": 100
+        }
+      },
+      "currentIsland": "mousewood",
+      "inventory": [
+        {
+          "name": "🧬 Trout",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 3.84,
+          "pricePerKg": 52,
+          "price": 2700,
+          "mutations": [
+            "Diurnal"
+          ],
+          "isMutated": true
+        }
+      ],
+      "fishFound": [
+        "Trout"
+      ],
+      "mutationFound": [
+        "Diurnal"
+      ],
+      "fishCaught": 1,
+      "totalEarned": 2700,
+      "gachaTickets": 0,
+      "gachaPity": 0,
+      "prestigeTokens": 0,
+      "prestige": 0,
+      "luckUpgrade": 0,
+      "speedUpgrade": 0,
+      "sellUpgrade": 0,
+      "lastDaily": null,
+      "dailyStreak": 0,
+      "fishingPending": [],
+      "travelFound": [
+        "mousewood"
+      ],
+      "achievements": [],
+      "achievementPoints": 0,
+      "streak": 1,
+      "lastFishTime": 1798466078858
+    }
   },
   "6287766467974": {
     "jid": "6287766467974",
@@ -157113,7 +157178,7 @@
   "6285771296019": {
     "jid": "6285771296019",
     "rpg": {},
-    "exp": 165,
+    "exp": 150,
     "name": "Doombianto",
     "lastSeen": "2026-12-26T14:29:55.384Z",
     "cooldowns": {},
