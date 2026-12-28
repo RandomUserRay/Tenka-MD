@@ -44071,13 +44071,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-28T05:37:13.447Z",
+    "lastSeen": "2026-12-28T05:37:07.071Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99966,
     "isPremium": false,
     "isBanned": false,
-    "exp": 316165,
+    "exp": 316135,
     "level": 1,
     "koin": 146248,
     "unlockedFeatures": [
@@ -44149,8 +44149,7 @@
       "s": 1791374904913,
       "menu": 1798285292012,
       "buyfitur": 1798351733802,
-      "exp": 1798435730637,
-      "bodoh": 1798436233704
+      "exp": 1798435730637
     },
     "clanId": null,
     "isRegistered": false,
@@ -70262,7 +70261,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 630,
+    "exp": 600,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -70271,12 +70270,11 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T05:37:29.043Z",
+    "lastSeen": "2026-12-28T05:36:44.034Z",
     "cooldowns": {
       "menucat": 1798263377487,
       "saldo": 1798436179341,
-      "setan": 1798436204200,
-      "monyet": 1798436249742
+      "setan": 1798436204200
     },
     "clanId": null,
     "isRegistered": false,
@@ -142800,7 +142798,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 16836,
+    "exp": 16851,
     "energi": 99999,
     "name": "Juice",
     "lastSeen": "2026-12-27T14:39:08.545Z",
