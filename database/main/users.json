@@ -4805,7 +4805,7 @@
     "energi": 100205,
     "isPremium": false,
     "isBanned": false,
-    "exp": 90310,
+    "exp": 90325,
     "level": 1,
     "koin": 94648,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T13:50:53.550Z",
+    "lastSeen": "2026-12-28T13:55:28.991Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4837,7 +4837,8 @@
       "rate": 1798465135873,
       "cekfemboy": 1798465228003,
       "ngamen": 1798465597160,
-      "ngemis": 1798465857133
+      "ngemis": 1798465857133,
+      "fisht": 1798466132996
     },
     "clanId": null,
     "isRegistered": false,
@@ -4863,6 +4864,66 @@
     "fun": {
       "pasangan": "6283178722462@s.whatsapp.net",
       "jadiPacar": 1798464842448
+    },
+    "fisch": {
+      "money": 200,
+      "level": 1,
+      "exp": 0,
+      "expToNextLevel": 100,
+      "usedFishingRod": "basicrod",
+      "fishingRods": {
+        "basicrod": {
+          "name": "Basic Fishing Rod",
+          "luck": 0,
+          "speed": 0,
+          "comboFish": 1,
+          "comboMutations": 1,
+          "mutationsLuck": 0,
+          "sellMultiplier": 0,
+          "price": 0,
+          "description": "Pancingan standar untuk pemula.",
+          "level": 1,
+          "maxLevel": 5,
+          "exp": 0,
+          "expToNextLevel": 100
+        }
+      },
+      "currentIsland": "mousewood",
+      "inventory": [],
+      "fishFound": [],
+      "mutationFound": [],
+      "fishCaught": 0,
+      "totalEarned": 0,
+      "gachaTickets": 0,
+      "gachaPity": 0,
+      "prestigeTokens": 0,
+      "prestige": 0,
+      "luckUpgrade": 0,
+      "speedUpgrade": 0,
+      "sellUpgrade": 0,
+      "lastDaily": null,
+      "dailyStreak": 0,
+      "fishingPending": [
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 5.04,
+          "pricePerKg": 44,
+          "price": 1665,
+          "mutations": [
+            "Shrouded"
+          ],
+          "isMutated": true
+        }
+      ],
+      "travelFound": [
+        "mousewood"
+      ],
+      "achievements": [],
+      "achievementPoints": 0,
+      "streak": 1,
+      "lastFishTime": 1798466128993
     }
   },
   "6287864869779": {
