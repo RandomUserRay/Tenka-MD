@@ -4805,7 +4805,7 @@
     "energi": 100205,
     "isPremium": false,
     "isBanned": false,
-    "exp": 90790,
+    "exp": 90805,
     "level": 1,
     "koin": 94648,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T14:04:21.675Z",
+    "lastSeen": "2026-12-28T14:04:38.541Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4838,7 +4838,7 @@
       "cekfemboy": 1798465228003,
       "ngamen": 1798465597160,
       "ngemis": 1798465857133,
-      "fisht": 1798466661679
+      "fisht": 1798466678543
     },
     "clanId": null,
     "isRegistered": false,
@@ -157054,7 +157054,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T14:03:47.377Z",
+    "lastSeen": "2026-12-28T14:04:46.518Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 125,
@@ -157067,7 +157067,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 51133,
+    "exp": 51163,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157136,7 +157136,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798466627382,
+      "fisht": 1798466686521,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "28/12/2026",
@@ -157153,9 +157153,9 @@
       "game"
     ],
     "fisch": {
-      "money": 231210,
+      "money": 232554,
       "level": 11,
-      "exp": 605,
+      "exp": 631,
       "expToNextLevel": 1365,
       "usedFishingRod": "goldrod",
       "fishingRods": {
@@ -157186,7 +157186,7 @@
           "description": "Pancingan emas dengan luck lebih tinggi.",
           "level": 1,
           "maxLevel": 15,
-          "exp": 53,
+          "exp": 79,
           "expToNextLevel": 100
         }
       },
@@ -157215,13 +157215,26 @@
             "Ashen Fortune"
           ],
           "isMutated": true
+        },
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 2.78,
+          "pricePerKg": 44,
+          "price": 1344,
+          "mutations": [
+            "Prismize"
+          ],
+          "isMutated": true
         }
       ],
       "fishFound": [
         "Trout",
         "Red Snapper",
         "Bream",
-        "Flounder"
+        "Flounder",
+        "Largemouth Bass"
       ],
       "mutationFound": [
         "Diurnal",
@@ -157229,10 +157242,11 @@
         "Atomic",
         "Infernal",
         "Astral",
-        "Ashen Fortune"
+        "Ashen Fortune",
+        "Prismize"
       ],
-      "fishCaught": 7,
-      "totalEarned": 481010,
+      "fishCaught": 8,
+      "totalEarned": 482354,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157248,8 +157262,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 7,
-      "lastFishTime": 1798466615867
+      "streak": 8,
+      "lastFishTime": 1798466675829
     }
   },
   "6287766467974": {
