@@ -46030,7 +46030,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 20166,
+    "exp": 20181,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -157062,7 +157062,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T22:59:28.480Z",
+    "lastSeen": "2026-12-28T22:59:36.411Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157075,7 +157075,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52160,
+    "exp": 52175,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157144,7 +157144,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798498768489,
+      "fisht": 1798498776416,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157161,7 +157161,7 @@
       "game"
     ],
     "fisch": {
-      "money": 1569749,
+      "money": 2818332,
       "level": 18,
       "exp": 699,
       "expToNextLevel": 8557,
@@ -157199,68 +157199,7 @@
         }
       },
       "currentIsland": "roslitbay",
-      "inventory": [
-        {
-          "name": "🧬 Minnow",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 24.05,
-          "pricePerKg": 200,
-          "price": 59746,
-          "mutations": [
-            "Rainbow Cluster"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Rose Pearl",
-          "rarity": "rare",
-          "type": "fish",
-          "kg": 88.98,
-          "pricePerKg": 1250,
-          "price": 949725,
-          "mutations": [
-            "Lost"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Minnow",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 1.01,
-          "pricePerKg": 200,
-          "price": 2506,
-          "mutations": [
-            "Prismize"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Perch",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 5.36,
-          "pricePerKg": 225,
-          "price": 28087,
-          "mutations": [
-            "Umbra"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Pearl",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 12.57,
-          "pricePerKg": 390,
-          "price": 45660,
-          "mutations": [
-            "Gemstone"
-          ],
-          "isMutated": true
-        }
-      ],
+      "inventory": [],
       "fishFound": [
         "Trout",
         "Red Snapper",
@@ -157290,7 +157229,7 @@
         "Gemstone"
       ],
       "fishCaught": 18,
-      "totalEarned": 1824549,
+      "totalEarned": 3073132,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
