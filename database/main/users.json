@@ -157062,7 +157062,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T22:57:45.579Z",
+    "lastSeen": "2026-12-28T22:57:57.763Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157075,7 +157075,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 51965,
+    "exp": 51980,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157144,7 +157144,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798498665582,
+      "fisht": 1798498681774,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157232,15 +157232,28 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 Minnow",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 24.05,
+          "pricePerKg": 200,
+          "price": 59746,
+          "mutations": [
+            "Rainbow Cluster"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood",
         "roslitbay"
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 13,
-      "lastFishTime": 1798498637534
+      "streak": 14,
+      "lastFishTime": 1798498677766
     }
   },
   "6287766467974": {
