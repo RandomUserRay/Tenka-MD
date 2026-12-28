@@ -45903,7 +45903,7 @@
     "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 19986,
+    "exp": 20001,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -45939,13 +45939,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "level": 2,
-      "maxHealth": 110,
-      "maxMana": 105,
-      "maxStamina": 105,
-      "health": 110,
-      "mana": 105,
-      "stamina": 105
+      "level": 3,
+      "maxHealth": 120,
+      "maxMana": 110,
+      "maxStamina": 110,
+      "health": 120,
+      "mana": 110,
+      "stamina": 110
     },
     "inventory": {},
     "access": [],
@@ -129190,7 +129190,7 @@
   },
   "6289524280314": {
     "name": "𝔅𝔬𝔯𝔤𝔞𝔯𝔢𝔩𝔫𝔱™♪♪",
-    "lastSeen": "2026-12-28T04:55:36.720Z",
+    "lastSeen": "2026-12-28T09:17:49.289Z",
     "jid": "6289524280314",
     "rpg": {
       "attack": 10,
@@ -129220,12 +129220,12 @@
       },
       "expeditions": []
     },
-    "exp": 204759,
+    "exp": 204789,
     "cooldowns": {
       "menucat": 1798288191668,
       "menu": 1798288181041,
       "allmenu": 1798274659669,
-      "love": 1798273779622,
+      "love": 1798449469932,
       "tebaknegara": 1791526896154,
       "cekfemboy": 1791648316193,
       "fuckmylife": 1798274688849,
