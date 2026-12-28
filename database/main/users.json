@@ -157054,7 +157054,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T14:08:17.168Z",
+    "lastSeen": "2026-12-28T14:08:29.301Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 125,
@@ -157067,7 +157067,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 51283,
+    "exp": 51298,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157136,7 +157136,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798466897171,
+      "fisht": 1798466909304,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "28/12/2026",
@@ -157153,7 +157153,7 @@
       "game"
     ],
     "fisch": {
-      "money": 238091,
+      "money": 233091,
       "level": 11,
       "exp": 741,
       "expToNextLevel": 1365,
@@ -157190,7 +157190,7 @@
           "expToNextLevel": 150
         }
       },
-      "currentIsland": "mousewood",
+      "currentIsland": "roslitbay",
       "inventory": [
         {
           "name": "🧬 Trout",
@@ -157297,7 +157297,8 @@
         }
       ],
       "travelFound": [
-        "mousewood"
+        "mousewood",
+        "roslitbay"
       ],
       "achievements": [],
       "achievementPoints": 0,
