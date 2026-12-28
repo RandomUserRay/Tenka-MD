@@ -157062,7 +157062,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T23:00:49.749Z",
+    "lastSeen": "2026-12-28T23:01:04.557Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157075,7 +157075,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52265,
+    "exp": 52295,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157144,7 +157144,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798498853754,
+      "fisht": 1798498864806,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157161,9 +157161,9 @@
       "game"
     ],
     "fisch": {
-      "money": 436931,
+      "money": 681347,
       "level": 18,
-      "exp": 3070,
+      "exp": 7958,
       "expToNextLevel": 8557,
       "usedFishingRod": "diamondrod",
       "fishingRods": {
@@ -157199,18 +157199,18 @@
         },
         "diamondrod": {
           "name": "Diamond Rod",
-          "luck": 0.18,
-          "speed": 0.19,
+          "luck": 0.2,
+          "speed": 0.21,
           "comboFish": 2,
           "comboMutations": 1,
           "mutationsLuck": 0.007,
           "sellMultiplier": 0.3,
           "price": 2500000,
           "description": "Pancingan berlian — combo ikan meningkat.",
-          "level": 7,
+          "level": 9,
           "maxLevel": 20,
-          "exp": 297,
-          "expToNextLevel": 1135
+          "exp": 2348,
+          "expToNextLevel": 2553
         }
       },
       "currentIsland": "roslitbay",
@@ -157236,6 +157236,30 @@
           "price": 42977,
           "mutations": [
             "Galactic"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Perch",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 35.34,
+          "pricePerKg": 225,
+          "price": 234465,
+          "mutations": [
+            "Darkness"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Chub",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 8.79,
+          "pricePerKg": 215,
+          "price": 9951,
+          "mutations": [
+            "Crystalized"
           ],
           "isMutated": true
         }
@@ -157269,10 +157293,12 @@
         "Umbra",
         "Gemstone",
         "Luminescent",
-        "Galactic"
+        "Galactic",
+        "Darkness",
+        "Crystalized"
       ],
-      "fishCaught": 20,
-      "totalEarned": 3191731,
+      "fishCaught": 22,
+      "totalEarned": 3436147,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157282,32 +157308,7 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [
-        {
-          "name": "🧬 Perch",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 35.34,
-          "pricePerKg": 225,
-          "price": 234465,
-          "mutations": [
-            "Darkness"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Chub",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 8.79,
-          "pricePerKg": 215,
-          "price": 9951,
-          "mutations": [
-            "Crystalized"
-          ],
-          "isMutated": true
-        }
-      ],
+      "fishingPending": [],
       "travelFound": [
         "mousewood",
         "roslitbay"
