@@ -157032,7 +157032,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T13:58:15.463Z",
+    "lastSeen": "2026-12-28T13:58:29.619Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 125,
@@ -157045,7 +157045,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 50743,
+    "exp": 50758,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157114,7 +157114,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798466264293,
+      "fisht": 1798466309627,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "28/12/2026",
@@ -157131,50 +157131,30 @@
       "game"
     ],
     "fisch": {
-      "money": 8840,
-      "level": 1,
-      "exp": 86,
-      "expToNextLevel": 100,
+      "money": 11792,
+      "level": 2,
+      "exp": 45,
+      "expToNextLevel": 130,
       "usedFishingRod": "basicrod",
       "fishingRods": {
         "basicrod": {
           "name": "Basic Fishing Rod",
-          "luck": 0,
-          "speed": 0,
+          "luck": 0.01,
+          "speed": 0.01,
           "comboFish": 1,
           "comboMutations": 1,
           "mutationsLuck": 0,
           "sellMultiplier": 0,
           "price": 0,
           "description": "Pancingan standar untuk pemula.",
-          "level": 1,
+          "level": 2,
           "maxLevel": 5,
-          "exp": 86,
-          "expToNextLevel": 100
+          "exp": 45,
+          "expToNextLevel": 150
         }
       },
       "currentIsland": "mousewood",
-      "inventory": [],
-      "fishFound": [
-        "Trout",
-        "Red Snapper"
-      ],
-      "mutationFound": [
-        "Diurnal",
-        "Evil"
-      ],
-      "fishCaught": 2,
-      "totalEarned": 8640,
-      "gachaTickets": 0,
-      "gachaPity": 0,
-      "prestigeTokens": 0,
-      "prestige": 0,
-      "luckUpgrade": 0,
-      "speedUpgrade": 0,
-      "sellUpgrade": 0,
-      "lastDaily": null,
-      "dailyStreak": 0,
-      "fishingPending": [
+      "inventory": [
         {
           "name": "🧬 Trout",
           "rarity": "common",
@@ -157188,6 +157168,27 @@
           "isMutated": true
         }
       ],
+      "fishFound": [
+        "Trout",
+        "Red Snapper"
+      ],
+      "mutationFound": [
+        "Diurnal",
+        "Evil",
+        "Atomic"
+      ],
+      "fishCaught": 3,
+      "totalEarned": 11592,
+      "gachaTickets": 0,
+      "gachaPity": 0,
+      "prestigeTokens": 0,
+      "prestige": 0,
+      "luckUpgrade": 0,
+      "speedUpgrade": 0,
+      "sellUpgrade": 0,
+      "lastDaily": null,
+      "dailyStreak": 0,
+      "fishingPending": [],
       "travelFound": [
         "mousewood"
       ],
