@@ -156955,17 +156955,17 @@
     "lastSeen": "2026-12-28T11:24:39.024Z",
     "jid": "6283178722462",
     "rpg": {
-      "stamina": 80,
-      "level": 3,
-      "maxHealth": 120,
-      "maxMana": 110,
-      "maxStamina": 110,
-      "health": 120,
-      "mana": 110,
+      "stamina": 115,
+      "level": 4,
+      "maxHealth": 130,
+      "maxMana": 115,
+      "maxStamina": 115,
+      "health": 130,
+      "mana": 115,
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 29120,
+    "exp": 30195,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798420295767,
@@ -157026,8 +157026,8 @@
     },
     "lastActiveDate": "28/12/2026",
     "activeDays": 3,
-    "energi": 100032,
-    "koin": 19091,
+    "energi": 100037,
+    "koin": 20589,
     "fun": {
       "tembakTarget": "6285138449959@s.whatsapp.net",
       "tembakCount": 1
