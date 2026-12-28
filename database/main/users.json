@@ -157054,7 +157054,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T14:07:09.520Z",
+    "lastSeen": "2026-12-28T14:07:22.916Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 125,
@@ -157067,7 +157067,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 51223,
+    "exp": 51253,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157136,7 +157136,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798466713815,
+      "fisht": 1798466843459,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "28/12/2026",
@@ -157153,9 +157153,9 @@
       "game"
     ],
     "fisch": {
-      "money": 234959,
+      "money": 238091,
       "level": 11,
-      "exp": 679,
+      "exp": 741,
       "expToNextLevel": 1365,
       "usedFishingRod": "goldrod",
       "fishingRods": {
@@ -157186,7 +157186,7 @@
           "description": "Pancingan emas dengan luck lebih tinggi.",
           "level": 2,
           "maxLevel": 15,
-          "exp": 27,
+          "exp": 89,
           "expToNextLevel": 150
         }
       },
@@ -157239,37 +157239,7 @@
             "Crimson"
           ],
           "isMutated": true
-        }
-      ],
-      "fishFound": [
-        "Trout",
-        "Red Snapper",
-        "Bream",
-        "Flounder",
-        "Largemouth Bass"
-      ],
-      "mutationFound": [
-        "Diurnal",
-        "Evil",
-        "Atomic",
-        "Infernal",
-        "Astral",
-        "Ashen Fortune",
-        "Prismize",
-        "Crimson"
-      ],
-      "fishCaught": 9,
-      "totalEarned": 484759,
-      "gachaTickets": 0,
-      "gachaPity": 0,
-      "prestigeTokens": 0,
-      "prestige": 0,
-      "luckUpgrade": 0,
-      "speedUpgrade": 0,
-      "sellUpgrade": 0,
-      "lastDaily": null,
-      "dailyStreak": 0,
-      "fishingPending": [
+        },
         {
           "name": "🧬 Anchovy",
           "rarity": "common",
@@ -157283,6 +157253,36 @@
           "isMutated": true
         }
       ],
+      "fishFound": [
+        "Trout",
+        "Red Snapper",
+        "Bream",
+        "Flounder",
+        "Largemouth Bass",
+        "Anchovy"
+      ],
+      "mutationFound": [
+        "Diurnal",
+        "Evil",
+        "Atomic",
+        "Infernal",
+        "Astral",
+        "Ashen Fortune",
+        "Prismize",
+        "Crimson"
+      ],
+      "fishCaught": 10,
+      "totalEarned": 487891,
+      "gachaTickets": 0,
+      "gachaPity": 0,
+      "prestigeTokens": 0,
+      "prestige": 0,
+      "luckUpgrade": 0,
+      "speedUpgrade": 0,
+      "sellUpgrade": 0,
+      "lastDaily": null,
+      "dailyStreak": 0,
+      "fishingPending": [],
       "travelFound": [
         "mousewood"
       ],
