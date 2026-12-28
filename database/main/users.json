@@ -4805,7 +4805,7 @@
     "energi": 100205,
     "isPremium": false,
     "isBanned": false,
-    "exp": 86971,
+    "exp": 86986,
     "level": 1,
     "koin": 52426,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T13:43:49.756Z",
+    "lastSeen": "2026-12-28T13:44:06.645Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4850,7 +4850,7 @@
       "maxStamina": 140,
       "health": 180,
       "mana": 140,
-      "stamina": 110,
+      "stamina": 105,
       "spouse": null,
       "marriedAt": null
     },
@@ -44116,13 +44116,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-28T13:43:50.837Z",
+    "lastSeen": "2026-12-28T13:44:04.197Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99937,
     "isPremium": false,
     "isBanned": false,
-    "exp": 340590,
+    "exp": 340605,
     "level": 1,
     "koin": 20409,
     "unlockedFeatures": [
@@ -44211,7 +44211,7 @@
       "maxHealth": 440,
       "mana": 270,
       "maxMana": 270,
-      "stamina": 270,
+      "stamina": 245,
       "maxStamina": 270,
       "attack": 12
     },
