@@ -27338,7 +27338,7 @@
     "lastSeen": "2026-12-28T14:06:44.303Z",
     "cooldowns": {
       "afk": 1796653854963,
-      "play": 1798466788456,
+      "play": 1798466826045,
       "tebakkata": 1783582134240,
       "me": 1782879671146,
       "robloxstalk": 1785388725100,
@@ -157054,7 +157054,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T14:05:13.808Z",
+    "lastSeen": "2026-12-28T14:07:09.520Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 125,
@@ -157067,7 +157067,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 51208,
+    "exp": 51223,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157269,14 +157269,27 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 Anchovy",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 2.84,
+          "pricePerKg": 80,
+          "price": 3132,
+          "mutations": [
+            "Infernal"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood"
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 9,
-      "lastFishTime": 1798466696413
+      "streak": 10,
+      "lastFishTime": 1798466829522
     }
   },
   "6287766467974": {
