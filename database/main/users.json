@@ -4805,7 +4805,7 @@
     "energi": 100012,
     "isPremium": false,
     "isBanned": false,
-    "exp": 6514,
+    "exp": 6559,
     "level": 1,
     "koin": 2425,
     "unlockedFeatures": [],
@@ -4814,10 +4814,10 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T10:38:21.285Z",
+    "lastSeen": "2026-12-28T10:38:45.353Z",
     "cooldowns": {
       "pintar": 1783007324598,
-      "tebakkata": 1798454301569,
+      "tebakkata": 1798454325533,
       "stiker": 1784898056051,
       "play": 1786892568381,
       "siapa": 1798436635465,
@@ -156942,7 +156942,7 @@
       "health": 110,
       "mana": 105
     },
-    "exp": 11785,
+    "exp": 13107,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798420295767,
@@ -156998,8 +156998,8 @@
     },
     "lastActiveDate": "28/12/2026",
     "activeDays": 3,
-    "energi": 99996,
-    "koin": 42187,
+    "energi": 100001,
+    "koin": 43272,
     "fun": {
       "tembakTarget": "6285138449959@s.whatsapp.net",
       "tembakCount": 1
