@@ -156967,7 +156967,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T13:54:21.731Z",
+    "lastSeen": "2026-12-28T13:54:38.854Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 55,
@@ -156980,7 +156980,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 48509,
+    "exp": 48524,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157063,7 +157063,67 @@
     },
     "unlockedFeatures": [
       "game"
-    ]
+    ],
+    "fisch": {
+      "money": 200,
+      "level": 1,
+      "exp": 0,
+      "expToNextLevel": 100,
+      "usedFishingRod": "basicrod",
+      "fishingRods": {
+        "basicrod": {
+          "name": "Basic Fishing Rod",
+          "luck": 0,
+          "speed": 0,
+          "comboFish": 1,
+          "comboMutations": 1,
+          "mutationsLuck": 0,
+          "sellMultiplier": 0,
+          "price": 0,
+          "description": "Pancingan standar untuk pemula.",
+          "level": 1,
+          "maxLevel": 5,
+          "exp": 0,
+          "expToNextLevel": 100
+        }
+      },
+      "currentIsland": "mousewood",
+      "inventory": [],
+      "fishFound": [],
+      "mutationFound": [],
+      "fishCaught": 0,
+      "totalEarned": 0,
+      "gachaTickets": 0,
+      "gachaPity": 0,
+      "prestigeTokens": 0,
+      "prestige": 0,
+      "luckUpgrade": 0,
+      "speedUpgrade": 0,
+      "sellUpgrade": 0,
+      "lastDaily": null,
+      "dailyStreak": 0,
+      "fishingPending": [
+        {
+          "name": "🧬 Trout",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 3.84,
+          "pricePerKg": 52,
+          "price": 2700,
+          "mutations": [
+            "Diurnal"
+          ],
+          "isMutated": true
+        }
+      ],
+      "travelFound": [
+        "mousewood"
+      ],
+      "achievements": [],
+      "achievementPoints": 0,
+      "streak": 1,
+      "lastFishTime": 1798466078858
+    }
   },
   "6287766467974": {
     "jid": "6287766467974",
