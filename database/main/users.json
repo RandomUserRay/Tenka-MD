@@ -4805,7 +4805,7 @@
     "energi": 100052,
     "isPremium": false,
     "isBanned": false,
-    "exp": 21977,
+    "exp": 21992,
     "level": 1,
     "koin": 12351,
     "unlockedFeatures": [],
@@ -156943,10 +156943,10 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T10:48:30.550Z",
+    "lastSeen": "2026-12-28T10:49:15.879Z",
     "jid": "6283178722462",
     "rpg": {
-      "stamina": 110,
+      "stamina": 100,
       "level": 3,
       "maxHealth": 120,
       "maxMana": 110,
@@ -156954,7 +156954,7 @@
       "health": 120,
       "mana": 110
     },
-    "exp": 26597,
+    "exp": 26642,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798420295767,
