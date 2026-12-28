@@ -44204,15 +44204,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-28T14:23:30.765Z",
+    "lastSeen": "2026-12-28T14:24:47.300Z",
     "jid": "6285187952793",
     "number": "6285187952793",
-    "energi": 99940,
+    "energi": 99945,
     "isPremium": false,
     "isBanned": false,
-    "exp": 348138,
+    "exp": 350012,
     "level": 1,
-    "koin": 81624,
+    "koin": 83427,
     "unlockedFeatures": [
       "game"
     ],
@@ -44298,13 +44298,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 440,
-      "level": 35,
-      "maxHealth": 440,
-      "mana": 270,
-      "maxMana": 270,
-      "stamina": 170,
-      "maxStamina": 270,
+      "health": 450,
+      "level": 36,
+      "maxHealth": 450,
+      "mana": 275,
+      "maxMana": 275,
+      "stamina": 275,
+      "maxStamina": 275,
       "attack": 12
     },
     "inventory": {
@@ -157258,7 +157258,7 @@
   "6283189512147": {
     "jid": "6283189512147",
     "rpg": {},
-    "exp": 3570,
+    "exp": 3555,
     "energi": 99999,
     "name": "HANZ",
     "lastSeen": "2026-12-28T13:17:47.799Z",
