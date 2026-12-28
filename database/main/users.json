@@ -157062,7 +157062,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T22:58:45.658Z",
+    "lastSeen": "2026-12-28T22:58:53.485Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157075,7 +157075,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52070,
+    "exp": 52085,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157273,15 +157273,28 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 Perch",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 5.36,
+          "pricePerKg": 225,
+          "price": 28087,
+          "mutations": [
+            "Umbra"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood",
         "roslitbay"
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 16,
-      "lastFishTime": 1798498716697
+      "streak": 17,
+      "lastFishTime": 1798498733490
     }
   },
   "6287766467974": {
