@@ -4805,16 +4805,16 @@
     "energi": 100052,
     "isPremium": false,
     "isBanned": false,
-    "exp": 21992,
+    "exp": 22208,
     "level": 1,
-    "koin": 12351,
+    "koin": 14370,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T10:48:56.697Z",
+    "lastSeen": "2026-12-28T10:49:25.216Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798454609270,
@@ -4824,7 +4824,8 @@
       "stalkroblox": 1798454189316,
       "kuis": 1798454867524,
       "saldo": 1798454915073,
-      "buyfitur": 1798454936832
+      "buyfitur": 1798454936832,
+      "work": 1798454968611
     },
     "clanId": null,
     "isRegistered": false,
@@ -4838,7 +4839,9 @@
       "maxStamina": 110,
       "health": 120,
       "mana": 110,
-      "stamina": 110
+      "stamina": 100,
+      "spouse": "6283178722462@s.whatsapp.net",
+      "marriedAt": 1798454969670
     },
     "inventory": {},
     "access": [],
@@ -156943,7 +156946,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T10:49:15.879Z",
+    "lastSeen": "2026-12-28T10:49:29.668Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 100,
@@ -156952,9 +156955,11 @@
       "maxMana": 110,
       "maxStamina": 110,
       "health": 120,
-      "mana": 110
+      "mana": 110,
+      "spouse": "6287873301235@s.whatsapp.net",
+      "marriedAt": 1798454969670
     },
-    "exp": 27016,
+    "exp": 27031,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798420295767,
@@ -157008,12 +157013,13 @@
       "cekkhodam": 1798420539112,
       "stalkroblox": 1798454246301,
       "kuis": 1798454848374,
-      "saldo": 1798454910685
+      "saldo": 1798454910685,
+      "nikah": 1798454969886
     },
     "lastActiveDate": "28/12/2026",
     "activeDays": 3,
     "energi": 100036,
-    "koin": 53444,
+    "koin": 3444,
     "fun": {
       "tembakTarget": "6285138449959@s.whatsapp.net",
       "tembakCount": 1
