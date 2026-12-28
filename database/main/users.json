@@ -157062,7 +157062,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T23:01:04.557Z",
+    "lastSeen": "2026-12-28T23:01:27.449Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157075,7 +157075,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52295,
+    "exp": 52340,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157144,7 +157144,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798498864806,
+      "fisht": 1798498877874,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157161,10 +157161,10 @@
       "game"
     ],
     "fisch": {
-      "money": 681347,
-      "level": 18,
-      "exp": 7958,
-      "expToNextLevel": 8557,
+      "money": 840767,
+      "level": 19,
+      "exp": 2588,
+      "expToNextLevel": 11124,
       "usedFishingRod": "diamondrod",
       "fishingRods": {
         "basicrod": {
@@ -157199,18 +157199,18 @@
         },
         "diamondrod": {
           "name": "Diamond Rod",
-          "luck": 0.2,
-          "speed": 0.21,
+          "luck": 0.21,
+          "speed": 0.22,
           "comboFish": 2,
           "comboMutations": 1,
           "mutationsLuck": 0.007,
           "sellMultiplier": 0.3,
           "price": 2500000,
           "description": "Pancingan berlian — combo ikan meningkat.",
-          "level": 9,
+          "level": 10,
           "maxLevel": 20,
-          "exp": 2348,
-          "expToNextLevel": 2553
+          "exp": 2982,
+          "expToNextLevel": 3829
         }
       },
       "currentIsland": "roslitbay",
@@ -157262,6 +157262,30 @@
             "Crystalized"
           ],
           "isMutated": true
+        },
+        {
+          "name": "🧬 Minnow",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 17.17,
+          "pricePerKg": 200,
+          "price": 33480,
+          "mutations": [
+            "Cursed Touch"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Butterflyfish",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 17.94,
+          "pricePerKg": 450,
+          "price": 125940,
+          "mutations": [
+            "Rainbow Cluster"
+          ],
+          "isMutated": true
         }
       ],
       "fishFound": [
@@ -157276,7 +157300,8 @@
         "Minnow",
         "Rose Pearl",
         "Perch",
-        "Chub"
+        "Chub",
+        "Butterflyfish"
       ],
       "mutationFound": [
         "Diurnal",
@@ -157295,10 +157320,11 @@
         "Luminescent",
         "Galactic",
         "Darkness",
-        "Crystalized"
+        "Crystalized",
+        "Cursed Touch"
       ],
-      "fishCaught": 22,
-      "totalEarned": 3436147,
+      "fishCaught": 24,
+      "totalEarned": 3595567,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157308,15 +157334,40 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 Minnow",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 23.96,
+          "pricePerKg": 200,
+          "price": 74760,
+          "mutations": [
+            "Nuclear"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Perch",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 13.42,
+          "pricePerKg": 225,
+          "price": 98936,
+          "mutations": [
+            "Darkness"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood",
         "roslitbay"
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 20,
-      "lastFishTime": 1798498849751
+      "streak": 22,
+      "lastFishTime": 1798498887451
     }
   },
   "6287766467974": {
