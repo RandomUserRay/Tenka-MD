@@ -4805,7 +4805,7 @@
     "energi": 100205,
     "isPremium": false,
     "isBanned": false,
-    "exp": 90355,
+    "exp": 90370,
     "level": 1,
     "koin": 94648,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T13:56:32.144Z",
+    "lastSeen": "2026-12-28T13:57:07.149Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4838,7 +4838,7 @@
       "cekfemboy": 1798465228003,
       "ngamen": 1798465597160,
       "ngemis": 1798465857133,
-      "fisht": 1798466192531
+      "fisht": 1798466227526
     },
     "clanId": null,
     "isRegistered": false,
@@ -157028,7 +157028,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T13:56:44.029Z",
+    "lastSeen": "2026-12-28T13:57:02.670Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 125,
@@ -157041,7 +157041,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 50638,
+    "exp": 50653,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157110,7 +157110,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798466113043,
+      "fisht": 1798466226674,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "28/12/2026",
@@ -157168,14 +157168,27 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 Red Snapper",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 3.09,
+          "pricePerKg": 35,
+          "price": 1620,
+          "mutations": [
+            "Evil"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood"
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 1,
-      "lastFishTime": 1798466078858
+      "streak": 2,
+      "lastFishTime": 1798466222671
     }
   },
   "6287766467974": {
