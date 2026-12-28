@@ -157054,7 +157054,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T14:09:09.031Z",
+    "lastSeen": "2026-12-28T14:09:16.809Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 125,
@@ -157067,7 +157067,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 51373,
+    "exp": 51388,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157136,7 +157136,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798466949039,
+      "fisht": 1798466956813,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "28/12/2026",
@@ -157153,7 +157153,7 @@
       "game"
     ],
     "fisch": {
-      "money": 292233,
+      "money": 371223,
       "level": 12,
       "exp": 558,
       "expToNextLevel": 1774,
@@ -157191,92 +157191,7 @@
         }
       },
       "currentIsland": "roslitbay",
-      "inventory": [
-        {
-          "name": "🧬 Trout",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 4.42,
-          "pricePerKg": 52,
-          "price": 1908,
-          "mutations": [
-            "Astral"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Red Snapper",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 3.13,
-          "pricePerKg": 35,
-          "price": 756,
-          "mutations": [
-            "Ashen Fortune"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 2.78,
-          "pricePerKg": 44,
-          "price": 1344,
-          "mutations": [
-            "Prismize"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Bream",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 4.68,
-          "pricePerKg": 62,
-          "price": 2405,
-          "mutations": [
-            "Crimson"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Anchovy",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 2.84,
-          "pricePerKg": 80,
-          "price": 3132,
-          "mutations": [
-            "Infernal"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Trout",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 6.43,
-          "pricePerKg": 52,
-          "price": 5184,
-          "mutations": [
-            "Infernal"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Clownfish",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 12.58,
-          "pricePerKg": 425,
-          "price": 53958,
-          "mutations": [
-            "Wrath"
-          ],
-          "isMutated": true
-        }
-      ],
+      "inventory": [],
       "fishFound": [
         "Trout",
         "Red Snapper",
@@ -157298,7 +157213,7 @@
         "Wrath"
       ],
       "fishCaught": 12,
-      "totalEarned": 547033,
+      "totalEarned": 626023,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
