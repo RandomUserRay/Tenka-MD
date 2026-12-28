@@ -157062,7 +157062,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T23:02:04.068Z",
+    "lastSeen": "2026-12-28T23:02:33.889Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157075,7 +157075,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52385,
+    "exp": 52415,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157144,7 +157144,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798498924168,
+      "fisht": 1798498957895,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157161,7 +157161,7 @@
       "game"
     ],
     "fisch": {
-      "money": 1014463,
+      "money": 989463,
       "level": 19,
       "exp": 6061,
       "expToNextLevel": 11124,
@@ -157213,7 +157213,7 @@
           "expToNextLevel": 5743
         }
       },
-      "currentIsland": "roslitbay",
+      "currentIsland": "mushgroveswamp",
       "inventory": [
         {
           "name": "🧬 Minnow",
@@ -157359,15 +157359,41 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 White Perch",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 3.66,
+          "pricePerKg": 1960,
+          "price": 195846,
+          "mutations": [
+            "Serene"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Fungal Cluster",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 2.85,
+          "pricePerKg": 1400,
+          "price": 108927,
+          "mutations": [
+            "Serene"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood",
-        "roslitbay"
+        "roslitbay",
+        "mushgroveswamp"
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 22,
-      "lastFishTime": 1798498887451
+      "streak": 23,
+      "lastFishTime": 1798498953891
     }
   },
   "6287766467974": {
