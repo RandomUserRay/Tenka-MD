@@ -157062,7 +157062,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T23:03:47.380Z",
+    "lastSeen": "2026-12-28T23:04:06.998Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157075,7 +157075,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52520,
+    "exp": 52550,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157144,7 +157144,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798499031385,
+      "fisht": 1798499047005,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157161,9 +157161,9 @@
       "game"
     ],
     "fisch": {
-      "money": 2931968,
+      "money": 3640041,
       "level": 20,
-      "exp": 7761,
+      "exp": 10113,
       "expToNextLevel": 14461,
       "usedFishingRod": "diamondrod",
       "fishingRods": {
@@ -157209,61 +157209,12 @@
           "description": "Pancingan berlian — combo ikan meningkat.",
           "level": 13,
           "maxLevel": 20,
-          "exp": 1093,
+          "exp": 3445,
           "expToNextLevel": 12921
         }
       },
       "currentIsland": "mushgroveswamp",
-      "inventory": [
-        {
-          "name": "🧬 Grey Carp",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 2.57,
-          "pricePerKg": 2240,
-          "price": 67356,
-          "mutations": [
-            "Astral"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Swamp Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 1.23,
-          "pricePerKg": 1680,
-          "price": 32232,
-          "mutations": [
-            "Rainbow Cluster"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 White Perch",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 3.15,
-          "pricePerKg": 1960,
-          "price": 48156,
-          "mutations": [
-            "Aureolin"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Fungal Cluster",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 3.64,
-          "pricePerKg": 1400,
-          "price": 188813,
-          "mutations": [
-            "Phoenix"
-          ],
-          "isMutated": true
-        }
-      ],
+      "inventory": [],
       "fishFound": [
         "Trout",
         "Red Snapper",
@@ -157305,10 +157256,11 @@
         "Nuclear",
         "Serene",
         "Aureolin",
-        "Phoenix"
+        "Phoenix",
+        "Puritas"
       ],
-      "fishCaught": 32,
-      "totalEarned": 5711768,
+      "fishCaught": 34,
+      "totalEarned": 6419841,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157318,32 +157270,7 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [
-        {
-          "name": "🧬 Fungal Cluster",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 1.24,
-          "pricePerKg": 1400,
-          "price": 36225,
-          "mutations": [
-            "Puritas"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 White Perch",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 1.42,
-          "pricePerKg": 1960,
-          "price": 81405,
-          "mutations": [
-            "Evil"
-          ],
-          "isMutated": true
-        }
-      ],
+      "fishingPending": [],
       "travelFound": [
         "mousewood",
         "roslitbay",
