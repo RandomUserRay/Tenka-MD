@@ -157062,7 +157062,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T23:02:50.494Z",
+    "lastSeen": "2026-12-28T23:03:01.402Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157075,7 +157075,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52445,
+    "exp": 52460,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157144,7 +157144,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798498970497,
+      "fisht": 1798498985406,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157265,7 +157265,32 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 Grey Carp",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 2.57,
+          "pricePerKg": 2240,
+          "price": 67356,
+          "mutations": [
+            "Astral"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Swamp Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 1.23,
+          "pricePerKg": 1680,
+          "price": 32232,
+          "mutations": [
+            "Rainbow Cluster"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood",
         "roslitbay",
@@ -157273,8 +157298,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 23,
-      "lastFishTime": 1798498953891
+      "streak": 24,
+      "lastFishTime": 1798498981404
     }
   },
   "6287766467974": {
