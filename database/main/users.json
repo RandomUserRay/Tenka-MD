@@ -4805,7 +4805,7 @@
     "energi": 100205,
     "isPremium": false,
     "isBanned": false,
-    "exp": 90460,
+    "exp": 90475,
     "level": 1,
     "koin": 94648,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T13:59:36.470Z",
+    "lastSeen": "2026-12-28T14:00:14.937Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4920,14 +4920,27 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 4.79,
+          "pricePerKg": 44,
+          "price": 2258,
+          "mutations": [
+            "Puritas"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood"
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 1,
-      "lastFishTime": 1798466128993
+      "streak": 2,
+      "lastFishTime": 1798466414939
     }
   },
   "6287864869779": {
@@ -157045,7 +157058,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 50818,
+    "exp": 50833,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
