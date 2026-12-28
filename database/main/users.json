@@ -41391,7 +41391,8 @@
     "access": [],
     "saldo": 0,
     "lastActiveDate": "28/12/2026",
-    "activeDays": 20
+    "activeDays": 20,
+    "fun": {}
   },
   "6285640264137": {
     "jid": "6285640264137",
@@ -156955,7 +156956,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T13:31:57.252Z",
+    "lastSeen": "2026-12-28T13:32:16.413Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 110,
@@ -156968,7 +156969,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 41551,
+    "exp": 41566,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798420295767,
@@ -157011,7 +157012,7 @@
       "pintar": 1798356554542,
       "kapan": 1798356894887,
       "putus": 1798356704100,
-      "tembak": 1798356714260,
+      "tembak": 1798464736713,
       "fuckmylife": 1798356765354,
       "goblok": 1798356826125,
       "mengapa": 1798357360439,
@@ -157032,11 +157033,11 @@
     },
     "lastActiveDate": "28/12/2026",
     "activeDays": 3,
-    "energi": 100050,
+    "energi": 100049,
     "koin": 82225,
     "fun": {
-      "tembakTarget": "6285138449959@s.whatsapp.net",
-      "tembakCount": 1
+      "tembakTarget": "6287712755893@s.whatsapp.net",
+      "tembakCount": 2
     }
   },
   "6287766467974": {
