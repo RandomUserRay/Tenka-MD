@@ -3023,8 +3023,8 @@
         "name": "~Vin"
       },
       "6285755379245@s.whatsapp.net": {
-        "count": 472,
-        "lastChat": 1798460010254,
+        "count": 473,
+        "lastChat": 1798460064450,
         "name": "Zay"
       },
       "6285141185574@s.whatsapp.net": {
@@ -64009,5 +64009,11 @@
     },
     "jid": "120363434425327972@g.us",
     "name": "Bot Light Forge"
+  },
+  "120363410839882265@g.us": {
+    "welcome": false,
+    "goodbye": false,
+    "leave": false,
+    "jid": "120363410839882265@g.us"
   }
 }
