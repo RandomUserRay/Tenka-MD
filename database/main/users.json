@@ -157054,7 +157054,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T14:08:52.530Z",
+    "lastSeen": "2026-12-28T14:09:09.031Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 125,
@@ -157067,7 +157067,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 51343,
+    "exp": 51373,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157136,7 +157136,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798466932535,
+      "fisht": 1798466949039,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "28/12/2026",
@@ -157153,10 +157153,10 @@
       "game"
     ],
     "fisch": {
-      "money": 238275,
-      "level": 11,
-      "exp": 844,
-      "expToNextLevel": 1365,
+      "money": 292233,
+      "level": 12,
+      "exp": 558,
+      "expToNextLevel": 1774,
       "usedFishingRod": "goldrod",
       "fishingRods": {
         "basicrod": {
@@ -157176,18 +157176,18 @@
         },
         "goldrod": {
           "name": "Gold Rod",
-          "luck": 0.08,
-          "speed": 0.09,
+          "luck": 0.11,
+          "speed": 0.12,
           "comboFish": 1,
           "comboMutations": 1,
           "mutationsLuck": 0.003,
           "sellMultiplier": 0.15,
           "price": 250000,
           "description": "Pancingan emas dengan luck lebih tinggi.",
-          "level": 3,
+          "level": 6,
           "maxLevel": 15,
-          "exp": 42,
-          "expToNextLevel": 225
+          "exp": 54,
+          "expToNextLevel": 757
         }
       },
       "currentIsland": "roslitbay",
@@ -157263,6 +157263,18 @@
             "Infernal"
           ],
           "isMutated": true
+        },
+        {
+          "name": "🧬 Clownfish",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 12.58,
+          "pricePerKg": 425,
+          "price": 53958,
+          "mutations": [
+            "Wrath"
+          ],
+          "isMutated": true
         }
       ],
       "fishFound": [
@@ -157271,7 +157283,8 @@
         "Bream",
         "Flounder",
         "Largemouth Bass",
-        "Anchovy"
+        "Anchovy",
+        "Clownfish"
       ],
       "mutationFound": [
         "Diurnal",
@@ -157281,10 +157294,11 @@
         "Astral",
         "Ashen Fortune",
         "Prismize",
-        "Crimson"
+        "Crimson",
+        "Wrath"
       ],
-      "fishCaught": 11,
-      "totalEarned": 493075,
+      "fishCaught": 12,
+      "totalEarned": 547033,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157301,8 +157315,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 11,
-      "lastFishTime": 1798466853687
+      "streak": 12,
+      "lastFishTime": 1798466937669
     }
   },
   "6287766467974": {
