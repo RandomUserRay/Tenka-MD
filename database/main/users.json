@@ -4805,7 +4805,7 @@
     "energi": 100205,
     "isPremium": false,
     "isBanned": false,
-    "exp": 90550,
+    "exp": 90595,
     "level": 1,
     "koin": 94648,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T14:01:12.313Z",
+    "lastSeen": "2026-12-28T14:01:54.290Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4823,7 +4823,7 @@
       "siapa": 1798436635465,
       "stalkroblox": 1798454189316,
       "kuis": 1798464723320,
-      "saldo": 1798465702616,
+      "saldo": 1798466498879,
       "buyfitur": 1798454936832,
       "work": 1798465761578,
       "casino": 1798455847063,
@@ -4838,7 +4838,7 @@
       "cekfemboy": 1798465228003,
       "ngamen": 1798465597160,
       "ngemis": 1798465857133,
-      "fisht": 1798466476318
+      "fisht": 1798466515029
     },
     "clanId": null,
     "isRegistered": false,
@@ -4866,7 +4866,7 @@
       "jadiPacar": 1798464842448
     },
     "fisch": {
-      "money": 6418,
+      "money": 12636,
       "level": 2,
       "exp": 23,
       "expToNextLevel": 130,
@@ -4889,44 +4889,7 @@
         }
       },
       "currentIsland": "mousewood",
-      "inventory": [
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 5.04,
-          "pricePerKg": 44,
-          "price": 1665,
-          "mutations": [
-            "Shrouded"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 4.79,
-          "pricePerKg": 44,
-          "price": 2258,
-          "mutations": [
-            "Puritas"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Bream",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 4.11,
-          "pricePerKg": 62,
-          "price": 2295,
-          "mutations": [
-            "Luminescent"
-          ],
-          "isMutated": true
-        }
-      ],
+      "inventory": [],
       "fishFound": [
         "Largemouth Bass",
         "Bream"
@@ -4937,7 +4900,7 @@
         "Luminescent"
       ],
       "fishCaught": 3,
-      "totalEarned": 6218,
+      "totalEarned": 12436,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -41392,7 +41355,7 @@
     "energi": 99990,
     "isPremium": false,
     "isBanned": false,
-    "exp": 116144,
+    "exp": 116159,
     "level": 1,
     "koin": 3694,
     "unlockedFeatures": [],
@@ -101425,7 +101388,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1965,
+    "exp": 1950,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -157072,7 +157035,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T14:00:56.859Z",
+    "lastSeen": "2026-12-28T14:01:54.324Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 125,
@@ -157085,7 +157048,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 50863,
+    "exp": 50938,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157154,7 +157117,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798466457184,
+      "fisht": 1798466514328,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "28/12/2026",
@@ -157171,26 +157134,26 @@
       "game"
     ],
     "fisch": {
-      "money": 11792,
-      "level": 2,
-      "exp": 45,
-      "expToNextLevel": 130,
+      "money": 243693,
+      "level": 11,
+      "exp": 552,
+      "expToNextLevel": 1365,
       "usedFishingRod": "basicrod",
       "fishingRods": {
         "basicrod": {
           "name": "Basic Fishing Rod",
-          "luck": 0.01,
-          "speed": 0.01,
+          "luck": 0.04,
+          "speed": 0.04,
           "comboFish": 1,
           "comboMutations": 1,
           "mutationsLuck": 0,
           "sellMultiplier": 0,
           "price": 0,
           "description": "Pancingan standar untuk pemula.",
-          "level": 2,
+          "level": 5,
           "maxLevel": 5,
-          "exp": 45,
-          "expToNextLevel": 150
+          "exp": 3970,
+          "expToNextLevel": 505
         }
       },
       "currentIsland": "mousewood",
@@ -157206,19 +157169,46 @@
             "Atomic"
           ],
           "isMutated": true
+        },
+        {
+          "name": "🧬 Bream",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 2.23,
+          "pricePerKg": 62,
+          "price": 1518,
+          "mutations": [
+            "Infernal"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Flounder",
+          "rarity": "rare",
+          "type": "fish",
+          "kg": 24.24,
+          "pricePerKg": 640,
+          "price": 230383,
+          "mutations": [
+            "Diurnal"
+          ],
+          "isMutated": true
         }
       ],
       "fishFound": [
         "Trout",
-        "Red Snapper"
+        "Red Snapper",
+        "Bream",
+        "Flounder"
       ],
       "mutationFound": [
         "Diurnal",
         "Evil",
-        "Atomic"
+        "Atomic",
+        "Infernal"
       ],
-      "fishCaught": 3,
-      "totalEarned": 11592,
+      "fishCaught": 5,
+      "totalEarned": 243493,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157234,8 +157224,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 3,
-      "lastFishTime": 1798466260291
+      "streak": 5,
+      "lastFishTime": 1798466507056
     }
   },
   "6287766467974": {
