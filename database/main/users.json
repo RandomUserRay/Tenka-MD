@@ -157062,7 +157062,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T22:58:53.485Z",
+    "lastSeen": "2026-12-28T22:59:18.205Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157075,7 +157075,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52085,
+    "exp": 52145,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157144,7 +157144,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798498725661,
+      "fisht": 1798498757803,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157161,9 +157161,9 @@
       "game"
     ],
     "fisch": {
-      "money": 1496002,
+      "money": 1524089,
       "level": 17,
-      "exp": 5808,
+      "exp": 6369,
       "expToNextLevel": 6583,
       "usedFishingRod": "goldrod",
       "fishingRods": {
@@ -157194,7 +157194,7 @@
           "description": "Pancingan emas dengan luck lebih tinggi.",
           "level": 12,
           "maxLevel": 15,
-          "exp": 5622,
+          "exp": 6183,
           "expToNextLevel": 8614
         }
       },
@@ -157235,45 +157235,7 @@
             "Prismize"
           ],
           "isMutated": true
-        }
-      ],
-      "fishFound": [
-        "Trout",
-        "Red Snapper",
-        "Bream",
-        "Flounder",
-        "Largemouth Bass",
-        "Anchovy",
-        "Clownfish",
-        "Pearl",
-        "Minnow",
-        "Rose Pearl"
-      ],
-      "mutationFound": [
-        "Diurnal",
-        "Evil",
-        "Atomic",
-        "Infernal",
-        "Astral",
-        "Ashen Fortune",
-        "Prismize",
-        "Crimson",
-        "Wrath",
-        "Rainbow Cluster",
-        "Lost"
-      ],
-      "fishCaught": 16,
-      "totalEarned": 1750802,
-      "gachaTickets": 0,
-      "gachaPity": 0,
-      "prestigeTokens": 0,
-      "prestige": 0,
-      "luckUpgrade": 0,
-      "speedUpgrade": 0,
-      "sellUpgrade": 0,
-      "lastDaily": null,
-      "dailyStreak": 0,
-      "fishingPending": [
+        },
         {
           "name": "🧬 Perch",
           "rarity": "common",
@@ -157287,14 +157249,66 @@
           "isMutated": true
         }
       ],
+      "fishFound": [
+        "Trout",
+        "Red Snapper",
+        "Bream",
+        "Flounder",
+        "Largemouth Bass",
+        "Anchovy",
+        "Clownfish",
+        "Pearl",
+        "Minnow",
+        "Rose Pearl",
+        "Perch"
+      ],
+      "mutationFound": [
+        "Diurnal",
+        "Evil",
+        "Atomic",
+        "Infernal",
+        "Astral",
+        "Ashen Fortune",
+        "Prismize",
+        "Crimson",
+        "Wrath",
+        "Rainbow Cluster",
+        "Lost",
+        "Umbra"
+      ],
+      "fishCaught": 17,
+      "totalEarned": 1778889,
+      "gachaTickets": 0,
+      "gachaPity": 0,
+      "prestigeTokens": 0,
+      "prestige": 0,
+      "luckUpgrade": 0,
+      "speedUpgrade": 0,
+      "sellUpgrade": 0,
+      "lastDaily": null,
+      "dailyStreak": 0,
+      "fishingPending": [
+        {
+          "name": "🧬 Pearl",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 12.57,
+          "pricePerKg": 390,
+          "price": 45660,
+          "mutations": [
+            "Gemstone"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood",
         "roslitbay"
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 17,
-      "lastFishTime": 1798498733490
+      "streak": 18,
+      "lastFishTime": 1798498753788
     }
   },
   "6287766467974": {
