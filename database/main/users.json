@@ -157062,7 +157062,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T22:57:17.524Z",
+    "lastSeen": "2026-12-28T22:57:32.584Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157075,7 +157075,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 51920,
+    "exp": 51950,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157144,7 +157144,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798466956813,
+      "fisht": 1798498652586,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157161,9 +157161,9 @@
       "game"
     ],
     "fisch": {
-      "money": 371223,
+      "money": 484025,
       "level": 12,
-      "exp": 558,
+      "exp": 1607,
       "expToNextLevel": 1774,
       "usedFishingRod": "goldrod",
       "fishingRods": {
@@ -157184,18 +157184,18 @@
         },
         "goldrod": {
           "name": "Gold Rod",
-          "luck": 0.11,
-          "speed": 0.12,
+          "luck": 0.12,
+          "speed": 0.13,
           "comboFish": 1,
           "comboMutations": 1,
           "mutationsLuck": 0.003,
           "sellMultiplier": 0.15,
           "price": 250000,
           "description": "Pancingan emas dengan luck lebih tinggi.",
-          "level": 6,
+          "level": 7,
           "maxLevel": 15,
-          "exp": 54,
-          "expToNextLevel": 757
+          "exp": 346,
+          "expToNextLevel": 1135
         }
       },
       "currentIsland": "roslitbay",
@@ -157207,7 +157207,8 @@
         "Flounder",
         "Largemouth Bass",
         "Anchovy",
-        "Clownfish"
+        "Clownfish",
+        "Pearl"
       ],
       "mutationFound": [
         "Diurnal",
@@ -157220,8 +157221,8 @@
         "Crimson",
         "Wrath"
       ],
-      "fishCaught": 12,
-      "totalEarned": 626023,
+      "fishCaught": 13,
+      "totalEarned": 738825,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157231,20 +157232,7 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [
-        {
-          "name": "🧬 Pearl",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 13.33,
-          "pricePerKg": 390,
-          "price": 52466,
-          "mutations": [
-            "Wrath"
-          ],
-          "isMutated": true
-        }
-      ],
+      "fishingPending": [],
       "travelFound": [
         "mousewood",
         "roslitbay"
