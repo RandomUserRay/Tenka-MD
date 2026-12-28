@@ -69919,7 +69919,7 @@
     "energi": 99996,
     "isPremium": false,
     "isBanned": false,
-    "exp": 431931,
+    "exp": 431946,
     "level": 1,
     "koin": 485720,
     "unlockedFeatures": [],
@@ -69928,7 +69928,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T08:52:32.789Z",
+    "lastSeen": "2026-12-28T08:52:56.087Z",
     "cooldowns": {
       "menu": 1798294530768,
       "menucat": 1798294520109,
@@ -69952,7 +69952,7 @@
       "me": 1785149676257,
       "ulartangga": 1784698962080,
       "ut": 1784699023735,
-      "rest": 1786152099238,
+      "rest": 1798447979728,
       "tebakmakanan": 1798294213171,
       "tictactoe": 1784790529275,
       "tekateki": 1784713098153,
@@ -70005,11 +70005,11 @@
     "regGender": null,
     "rpg": {
       "level": 44,
-      "health": 505,
+      "health": 105,
       "maxHealth": 530,
-      "mana": 315,
+      "mana": 53,
       "maxMana": 315,
-      "stamina": 40,
+      "stamina": 90,
       "maxStamina": 315
     },
     "inventory": {
