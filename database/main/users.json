@@ -4805,7 +4805,7 @@
     "energi": 100205,
     "isPremium": false,
     "isBanned": false,
-    "exp": 88294,
+    "exp": 88309,
     "level": 1,
     "koin": 65210,
     "unlockedFeatures": [],
@@ -44125,7 +44125,7 @@
     "isBanned": false,
     "exp": 341496,
     "level": 1,
-    "koin": 45814,
+    "koin": 0,
     "unlockedFeatures": [
       "game"
     ],
@@ -44173,7 +44173,7 @@
       "buyenergi": 1785643529333,
       "slot": 1798461185234,
       "status": 1785684317970,
-      "judi": 1798461191403,
+      "judi": 1798465482438,
       "tidur": 1798436368967,
       "gay": 1789263628629,
       "cekpacar": 1789263677537,
@@ -156967,7 +156967,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T13:43:36.387Z",
+    "lastSeen": "2026-12-28T13:44:44.303Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 85,
@@ -156980,11 +156980,11 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 44276,
+    "exp": 44291,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798465365044,
-      "menucat": 1798465028729,
+      "menucat": 1798465484637,
       "burung": 1798285480066,
       "dinorunner": 1798285645536,
       "mario": 1798285895134,
