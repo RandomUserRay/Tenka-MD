@@ -4805,7 +4805,7 @@
     "energi": 100205,
     "isPremium": false,
     "isBanned": false,
-    "exp": 90730,
+    "exp": 90745,
     "level": 1,
     "koin": 94648,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T14:03:16.321Z",
+    "lastSeen": "2026-12-28T14:03:32.199Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4838,7 +4838,7 @@
       "cekfemboy": 1798465228003,
       "ngamen": 1798465597160,
       "ngemis": 1798465857133,
-      "fisht": 1798466596327
+      "fisht": 1798466612634
     },
     "clanId": null,
     "isRegistered": false,
@@ -157039,7 +157039,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T14:03:20.782Z",
+    "lastSeen": "2026-12-28T14:03:35.865Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 125,
@@ -157052,7 +157052,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 51058,
+    "exp": 51088,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157121,7 +157121,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798466604790,
+      "fisht": 1798466610579,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "28/12/2026",
@@ -157138,9 +157138,9 @@
       "game"
     ],
     "fisch": {
-      "money": 228546,
+      "money": 230454,
       "level": 11,
-      "exp": 552,
+      "exp": 590,
       "expToNextLevel": 1365,
       "usedFishingRod": "goldrod",
       "fishingRods": {
@@ -157171,36 +157171,12 @@
           "description": "Pancingan emas dengan luck lebih tinggi.",
           "level": 1,
           "maxLevel": 15,
-          "exp": 0,
+          "exp": 38,
           "expToNextLevel": 100
         }
       },
       "currentIsland": "mousewood",
-      "inventory": [],
-      "fishFound": [
-        "Trout",
-        "Red Snapper",
-        "Bream",
-        "Flounder"
-      ],
-      "mutationFound": [
-        "Diurnal",
-        "Evil",
-        "Atomic",
-        "Infernal"
-      ],
-      "fishCaught": 5,
-      "totalEarned": 478346,
-      "gachaTickets": 0,
-      "gachaPity": 0,
-      "prestigeTokens": 0,
-      "prestige": 0,
-      "luckUpgrade": 0,
-      "speedUpgrade": 0,
-      "sellUpgrade": 0,
-      "lastDaily": null,
-      "dailyStreak": 0,
-      "fishingPending": [
+      "inventory": [
         {
           "name": "🧬 Trout",
           "rarity": "common",
@@ -157214,13 +157190,51 @@
           "isMutated": true
         }
       ],
+      "fishFound": [
+        "Trout",
+        "Red Snapper",
+        "Bream",
+        "Flounder"
+      ],
+      "mutationFound": [
+        "Diurnal",
+        "Evil",
+        "Atomic",
+        "Infernal",
+        "Astral"
+      ],
+      "fishCaught": 6,
+      "totalEarned": 480254,
+      "gachaTickets": 0,
+      "gachaPity": 0,
+      "prestigeTokens": 0,
+      "prestige": 0,
+      "luckUpgrade": 0,
+      "speedUpgrade": 0,
+      "sellUpgrade": 0,
+      "lastDaily": null,
+      "dailyStreak": 0,
+      "fishingPending": [
+        {
+          "name": "🧬 Red Snapper",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 3.13,
+          "pricePerKg": 35,
+          "price": 756,
+          "mutations": [
+            "Ashen Fortune"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood"
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 6,
-      "lastFishTime": 1798466600787
+      "streak": 7,
+      "lastFishTime": 1798466615867
     }
   },
   "6287766467974": {
