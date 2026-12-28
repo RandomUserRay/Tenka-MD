@@ -156967,7 +156967,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T13:54:53.213Z",
+    "lastSeen": "2026-12-28T13:55:22.223Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 55,
@@ -156980,7 +156980,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 48539,
+    "exp": 48569,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157034,7 +157034,7 @@
       "cekkhodam": 1798420539112,
       "stalkroblox": 1798454246301,
       "kuis": 1798457292019,
-      "saldo": 1798465878192,
+      "saldo": 1798466122618,
       "nikah": 1798465680783,
       "sleep": 1798465290515,
       "casino": 1798457044082,
@@ -157049,7 +157049,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798466093215
+      "fisht": 1798466113043
     },
     "lastActiveDate": "28/12/2026",
     "activeDays": 3,
@@ -157065,7 +157065,7 @@
       "game"
     ],
     "fisch": {
-      "money": 2900,
+      "money": 5600,
       "level": 1,
       "exp": 54,
       "expToNextLevel": 100,
@@ -157088,20 +157088,7 @@
         }
       },
       "currentIsland": "mousewood",
-      "inventory": [
-        {
-          "name": "🧬 Trout",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 3.84,
-          "pricePerKg": 52,
-          "price": 2700,
-          "mutations": [
-            "Diurnal"
-          ],
-          "isMutated": true
-        }
-      ],
+      "inventory": [],
       "fishFound": [
         "Trout"
       ],
@@ -157109,7 +157096,7 @@
         "Diurnal"
       ],
       "fishCaught": 1,
-      "totalEarned": 2700,
+      "totalEarned": 5400,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
