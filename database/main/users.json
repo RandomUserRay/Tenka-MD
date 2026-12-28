@@ -44071,13 +44071,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-28T02:13:09.337Z",
+    "lastSeen": "2026-12-28T02:13:15.221Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99979,
     "isPremium": false,
     "isBanned": false,
-    "exp": 294898,
+    "exp": 294913,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -44100,7 +44100,7 @@
       "saldo": 1798423858960,
       "terima": 1785419930358,
       "freelance": 1798423832968,
-      "live": 1798422203982,
+      "live": 1798423999174,
       "rest": 1798422057980,
       "mancing": 1798284247684,
       "inv": 1789463822126,
@@ -44161,7 +44161,7 @@
       "maxHealth": 390,
       "mana": 245,
       "maxMana": 245,
-      "stamina": 190,
+      "stamina": 170,
       "maxStamina": 245,
       "attack": 12
     },
@@ -44182,7 +44182,7 @@
     "fun": {
       "jadiPacar": 1785419925220
     },
-    "lastStreamer": 1798294199301,
+    "lastStreamer": 1798424298882,
     "lastActiveDate": "28/12/2026",
     "activeDays": 15
   },
