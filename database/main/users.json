@@ -157062,7 +157062,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T23:00:41.312Z",
+    "lastSeen": "2026-12-28T23:00:49.749Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157075,7 +157075,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52250,
+    "exp": 52265,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157144,7 +157144,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798498841316,
+      "fisht": 1798498853754,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157282,15 +157282,40 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 Perch",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 35.34,
+          "pricePerKg": 225,
+          "price": 234465,
+          "mutations": [
+            "Darkness"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Chub",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 8.79,
+          "pricePerKg": 215,
+          "price": 9951,
+          "mutations": [
+            "Crystalized"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood",
         "roslitbay"
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 19,
-      "lastFishTime": 1798498817055
+      "streak": 20,
+      "lastFishTime": 1798498849751
     }
   },
   "6287766467974": {
