@@ -157062,7 +157062,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T22:58:09.381Z",
+    "lastSeen": "2026-12-28T22:58:17.618Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157075,7 +157075,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52010,
+    "exp": 52025,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157144,7 +157144,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798498689550,
+      "fisht": 1798498701625,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157247,15 +157247,28 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 Rose Pearl",
+          "rarity": "rare",
+          "type": "fish",
+          "kg": 88.98,
+          "pricePerKg": 1250,
+          "price": 949725,
+          "mutations": [
+            "Lost"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood",
         "roslitbay"
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 14,
-      "lastFishTime": 1798498677766
+      "streak": 15,
+      "lastFishTime": 1798498697621
     }
   },
   "6287766467974": {
