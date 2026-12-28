@@ -4805,7 +4805,7 @@
     "energi": 100194,
     "isPremium": false,
     "isBanned": false,
-    "exp": 79462,
+    "exp": 79477,
     "level": 1,
     "koin": 23921,
     "unlockedFeatures": [],
@@ -4814,10 +4814,10 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T13:32:03.071Z",
+    "lastSeen": "2026-12-28T13:32:52.975Z",
     "cooldowns": {
       "pintar": 1783007324598,
-      "tebakkata": 1798464691981,
+      "tebakkata": 1798464773228,
       "stiker": 1784898056051,
       "play": 1786892568381,
       "siapa": 1798436635465,
@@ -4852,7 +4852,8 @@
     "access": [],
     "saldo": 0,
     "lastActiveDate": "28/12/2026",
-    "activeDays": 1
+    "activeDays": 1,
+    "fun": {}
   },
   "6287864869779": {
     "jid": "6287864869779",
@@ -156956,7 +156957,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T13:32:36.250Z",
+    "lastSeen": "2026-12-28T13:32:55.018Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 110,
@@ -156969,7 +156970,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 41626,
+    "exp": 41641,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798420295767,
@@ -157012,7 +157013,7 @@
       "pintar": 1798356554542,
       "kapan": 1798356894887,
       "putus": 1798356704100,
-      "tembak": 1798464736713,
+      "tembak": 1798464775480,
       "fuckmylife": 1798356765354,
       "goblok": 1798356826125,
       "mengapa": 1798357360439,
@@ -157034,11 +157035,11 @@
     },
     "lastActiveDate": "28/12/2026",
     "activeDays": 3,
-    "energi": 100049,
+    "energi": 100048,
     "koin": 82225,
     "fun": {
-      "tembakTarget": "6287712755893@s.whatsapp.net",
-      "tembakCount": 2
+      "tembakTarget": "6287873301235@s.whatsapp.net",
+      "tembakCount": 3
     }
   },
   "6287766467974": {
