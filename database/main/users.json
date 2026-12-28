@@ -4805,7 +4805,7 @@
     "energi": 100199,
     "isPremium": false,
     "isBanned": false,
-    "exp": 81605,
+    "exp": 81620,
     "level": 1,
     "koin": 24956,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T13:33:45.665Z",
+    "lastSeen": "2026-12-28T13:34:02.446Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798464773228,
@@ -4831,7 +4831,7 @@
       "sleep": 1798463534349,
       "nikah": 1798464497602,
       "menu": 1798464606999,
-      "terima": 1798464825846
+      "terima": 1798464842795
     },
     "clanId": null,
     "isRegistered": false,
@@ -4854,7 +4854,10 @@
     "saldo": 0,
     "lastActiveDate": "28/12/2026",
     "activeDays": 1,
-    "fun": {}
+    "fun": {
+      "pasangan": "6283178722462@s.whatsapp.net",
+      "jadiPacar": 1798464842448
+    }
   },
   "6287864869779": {
     "jid": "6287864869779",
@@ -156971,7 +156974,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 41701,
+    "exp": 41731,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798420295767,
@@ -157039,8 +157042,10 @@
     "energi": 100048,
     "koin": 82225,
     "fun": {
-      "tembakTarget": "6287873301235@s.whatsapp.net",
-      "tembakCount": 3
+      "tembakCount": 3,
+      "pasangan": "6287873301235@s.whatsapp.net",
+      "jadiPacar": 1798464842448,
+      "terimaCount": 1
     }
   },
   "6287766467974": {
