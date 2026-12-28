@@ -44077,7 +44077,7 @@
     "energi": 99966,
     "isPremium": false,
     "isBanned": false,
-    "exp": 316150,
+    "exp": 316165,
     "level": 1,
     "koin": 146248,
     "unlockedFeatures": [
@@ -70262,7 +70262,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 615,
+    "exp": 630,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -70271,11 +70271,12 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T05:36:44.034Z",
+    "lastSeen": "2026-12-28T05:37:29.043Z",
     "cooldowns": {
       "menucat": 1798263377487,
       "saldo": 1798436179341,
-      "setan": 1798436204200
+      "setan": 1798436204200,
+      "monyet": 1798436249742
     },
     "clanId": null,
     "isRegistered": false,
