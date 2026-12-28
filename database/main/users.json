@@ -44071,15 +44071,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-28T05:34:04.703Z",
+    "lastSeen": "2026-12-28T05:36:26.317Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99966,
     "isPremium": false,
     "isBanned": false,
-    "exp": 315492,
+    "exp": 316060,
     "level": 1,
-    "koin": 141460,
+    "koin": 146248,
     "unlockedFeatures": [
       "game"
     ],
@@ -44097,7 +44097,7 @@
       "play": 1798284758525,
       "robloxstalk": 1789655960195,
       "casino": 1798435907691,
-      "saldo": 1798436013254,
+      "saldo": 1798436136807,
       "terima": 1785419930358,
       "freelance": 1798436000056,
       "live": 1798436008863,
@@ -44118,7 +44118,7 @@
       "transfer": 1798285328232,
       "quiz": 1785643101382,
       "level": 1789387538442,
-      "kerja": 1798435651360,
+      "kerja": 1798436189625,
       "ngemis": 1798436035843,
       "mulung": 1785638154595,
       "pintar": 1789374014594,
@@ -44162,7 +44162,7 @@
       "maxHealth": 410,
       "mana": 255,
       "maxMana": 255,
-      "stamina": 205,
+      "stamina": 195,
       "maxStamina": 255,
       "attack": 12
     },
@@ -70261,7 +70261,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 495,
+    "exp": 585,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -70270,9 +70270,10 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-26T05:36:17.092Z",
+    "lastSeen": "2026-12-28T05:36:19.165Z",
     "cooldowns": {
-      "menucat": 1798263377487
+      "menucat": 1798263377487,
+      "saldo": 1798436179341
     },
     "clanId": null,
     "isRegistered": false,
@@ -70283,8 +70284,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "26/12/2026",
-    "activeDays": 1
+    "lastActiveDate": "28/12/2026",
+    "activeDays": 2
   },
   "6285730497917": {
     "jid": "6285730497917",
@@ -127662,7 +127663,7 @@
   "601137556368": {
     "jid": "601137556368",
     "rpg": {},
-    "exp": 1470,
+    "exp": 1455,
     "energi": 99999
   },
   "62882020097464": {
