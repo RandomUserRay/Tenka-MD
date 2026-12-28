@@ -4805,16 +4805,16 @@
     "energi": 100205,
     "isPremium": false,
     "isBanned": false,
-    "exp": 90042,
+    "exp": 90280,
     "level": 1,
-    "koin": 92413,
+    "koin": 94648,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T13:49:42.987Z",
+    "lastSeen": "2026-12-28T13:50:53.550Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4837,7 +4837,7 @@
       "rate": 1798465135873,
       "cekfemboy": 1798465228003,
       "ngamen": 1798465597160,
-      "ngemis": 1798465670795
+      "ngemis": 1798465857133
     },
     "clanId": null,
     "isRegistered": false,
@@ -4851,9 +4851,9 @@
       "maxStamina": 145,
       "health": 190,
       "mana": 145,
-      "stamina": 135,
-      "spouse": "6283178722462@s.whatsapp.net",
-      "marriedAt": 1798465680311
+      "stamina": 130,
+      "spouse": null,
+      "marriedAt": null
     },
     "inventory": {},
     "access": [],
@@ -156967,7 +156967,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T13:50:41.479Z",
+    "lastSeen": "2026-12-28T13:50:59.587Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 55,
@@ -156977,10 +156977,10 @@
       "maxStamina": 120,
       "health": 105,
       "mana": 53,
-      "spouse": "6287873301235@s.whatsapp.net",
-      "marriedAt": 1798465680311
+      "spouse": null,
+      "marriedAt": null
     },
-    "exp": 48299,
+    "exp": 48314,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798465518678,
@@ -157046,12 +157046,13 @@
       "slap": 1798465061706,
       "run": 1798465093283,
       "transfer": 1798465656391,
-      "dino": 1798465747064
+      "dino": 1798465747064,
+      "cerai": 1798465860305
     },
     "lastActiveDate": "28/12/2026",
     "activeDays": 3,
     "energi": 100043,
-    "koin": 69715,
+    "koin": 44715,
     "fun": {
       "tembakCount": 3,
       "pasangan": "6287873301235@s.whatsapp.net",
