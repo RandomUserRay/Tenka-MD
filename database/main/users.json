@@ -4805,7 +4805,7 @@
     "energi": 100205,
     "isPremium": false,
     "isBanned": false,
-    "exp": 90820,
+    "exp": 90835,
     "level": 1,
     "koin": 94648,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T14:05:05.474Z",
+    "lastSeen": "2026-12-28T14:05:13.355Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4838,7 +4838,7 @@
       "cekfemboy": 1798465228003,
       "ngamen": 1798465597160,
       "ngemis": 1798465857133,
-      "fisht": 1798466705509
+      "fisht": 1798466713817
     },
     "clanId": null,
     "isRegistered": false,
@@ -157054,7 +157054,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T14:04:56.410Z",
+    "lastSeen": "2026-12-28T14:05:13.808Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 125,
@@ -157067,7 +157067,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 51178,
+    "exp": 51208,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157136,7 +157136,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798466704033,
+      "fisht": 1798466713815,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "28/12/2026",
@@ -157153,9 +157153,9 @@
       "game"
     ],
     "fisch": {
-      "money": 232554,
+      "money": 234959,
       "level": 11,
-      "exp": 631,
+      "exp": 679,
       "expToNextLevel": 1365,
       "usedFishingRod": "goldrod",
       "fishingRods": {
@@ -157176,18 +157176,18 @@
         },
         "goldrod": {
           "name": "Gold Rod",
-          "luck": 0.06,
-          "speed": 0.07,
+          "luck": 0.07,
+          "speed": 0.08,
           "comboFish": 1,
           "comboMutations": 1,
           "mutationsLuck": 0.003,
           "sellMultiplier": 0.15,
           "price": 250000,
           "description": "Pancingan emas dengan luck lebih tinggi.",
-          "level": 1,
+          "level": 2,
           "maxLevel": 15,
-          "exp": 79,
-          "expToNextLevel": 100
+          "exp": 27,
+          "expToNextLevel": 150
         }
       },
       "currentIsland": "mousewood",
@@ -157227,6 +157227,18 @@
             "Prismize"
           ],
           "isMutated": true
+        },
+        {
+          "name": "🧬 Bream",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 4.68,
+          "pricePerKg": 62,
+          "price": 2405,
+          "mutations": [
+            "Crimson"
+          ],
+          "isMutated": true
         }
       ],
       "fishFound": [
@@ -157243,10 +157255,11 @@
         "Infernal",
         "Astral",
         "Ashen Fortune",
-        "Prismize"
+        "Prismize",
+        "Crimson"
       ],
-      "fishCaught": 8,
-      "totalEarned": 482354,
+      "fishCaught": 9,
+      "totalEarned": 484759,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157256,20 +157269,7 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [
-        {
-          "name": "🧬 Bream",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 4.68,
-          "pricePerKg": 62,
-          "price": 2405,
-          "mutations": [
-            "Crimson"
-          ],
-          "isMutated": true
-        }
-      ],
+      "fishingPending": [],
       "travelFound": [
         "mousewood"
       ],
