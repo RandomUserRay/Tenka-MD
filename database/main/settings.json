@@ -49,6 +49,11 @@
     {
       "cmd": "unknown",
       "err": "AIRich is not a constructor",
+      "at": 1798420510397
+    },
+    {
+      "cmd": "unknown",
+      "err": "AIRich is not a constructor",
       "at": 1798420045292
     },
     {
@@ -290,11 +295,6 @@
       "cmd": "unknown",
       "err": "Cannot read properties of undefined (reading 'replace')",
       "at": 1794753903320
-    },
-    {
-      "cmd": "unknown",
-      "err": "AIRich is not a constructor",
-      "at": 1794750299547
     }
   ],
   "jpmBlacklist": [],
