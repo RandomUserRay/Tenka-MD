@@ -4805,7 +4805,7 @@
     "energi": 100205,
     "isPremium": false,
     "isBanned": false,
-    "exp": 90625,
+    "exp": 90640,
     "level": 1,
     "koin": 94648,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T14:02:07.069Z",
+    "lastSeen": "2026-12-28T14:02:16.723Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4838,7 +4838,7 @@
       "cekfemboy": 1798465228003,
       "ngamen": 1798465597160,
       "ngemis": 1798465857133,
-      "fisht": 1798466527073
+      "fisht": 1798466540731
     },
     "clanId": null,
     "isRegistered": false,
@@ -4924,14 +4924,27 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 Trout",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 4.1,
+          "pricePerKg": 52,
+          "price": 1874,
+          "mutations": [
+            "Rainbow Cluster"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood"
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 4,
-      "lastFishTime": 1798466472315
+      "streak": 5,
+      "lastFishTime": 1798466536727
     }
   },
   "6287864869779": {
@@ -157036,7 +157049,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-28T14:01:54.324Z",
+    "lastSeen": "2026-12-28T14:02:13.357Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 125,
@@ -157049,7 +157062,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 50953,
+    "exp": 50998,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157118,7 +157131,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798466514328,
+      "fisht": 1798466533360,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "28/12/2026",
@@ -157135,7 +157148,7 @@
       "game"
     ],
     "fisch": {
-      "money": 243693,
+      "money": 478546,
       "level": 11,
       "exp": 552,
       "expToNextLevel": 1365,
@@ -157158,44 +157171,7 @@
         }
       },
       "currentIsland": "mousewood",
-      "inventory": [
-        {
-          "name": "🧬 Trout",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 4.74,
-          "pricePerKg": 52,
-          "price": 2952,
-          "mutations": [
-            "Atomic"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Bream",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 2.23,
-          "pricePerKg": 62,
-          "price": 1518,
-          "mutations": [
-            "Infernal"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Flounder",
-          "rarity": "rare",
-          "type": "fish",
-          "kg": 24.24,
-          "pricePerKg": 640,
-          "price": 230383,
-          "mutations": [
-            "Diurnal"
-          ],
-          "isMutated": true
-        }
-      ],
+      "inventory": [],
       "fishFound": [
         "Trout",
         "Red Snapper",
@@ -157209,7 +157185,7 @@
         "Infernal"
       ],
       "fishCaught": 5,
-      "totalEarned": 243493,
+      "totalEarned": 478346,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
