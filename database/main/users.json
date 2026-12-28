@@ -4805,16 +4805,16 @@
     "energi": 100119,
     "isPremium": false,
     "isBanned": false,
-    "exp": 46671,
+    "exp": 46686,
     "level": 1,
-    "koin": 26346,
+    "koin": 1346,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T10:59:08.904Z",
+    "lastSeen": "2026-12-28T10:59:28.028Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798454609270,
@@ -4841,8 +4841,8 @@
       "health": 140,
       "mana": 120,
       "stamina": 120,
-      "spouse": "6283178722462@s.whatsapp.net",
-      "marriedAt": 1798454969670
+      "spouse": null,
+      "marriedAt": null
     },
     "inventory": {},
     "access": [],
@@ -156957,8 +156957,8 @@
       "maxStamina": 110,
       "health": 120,
       "mana": 110,
-      "spouse": "6287873301235@s.whatsapp.net",
-      "marriedAt": 1798454969670
+      "spouse": null,
+      "marriedAt": null
     },
     "exp": 28760,
     "cooldowns": {
