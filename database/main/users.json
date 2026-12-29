@@ -4805,7 +4805,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 90940,
+    "exp": 90955,
     "level": 1,
     "koin": 94648,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-29T00:17:16.121Z",
+    "lastSeen": "2026-12-29T00:17:31.475Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4838,7 +4838,7 @@
       "cekfemboy": 1798465228003,
       "ngamen": 1798465597160,
       "ngemis": 1798465857133,
-      "fisht": 1798503435797
+      "fisht": 1798503451478
     },
     "clanId": null,
     "isRegistered": false,
@@ -4866,7 +4866,7 @@
       "jadiPacar": 1798464842448
     },
     "fisch": {
-      "money": 81043,
+      "money": 162948,
       "level": 8,
       "exp": 85,
       "expToNextLevel": 622,
@@ -4904,32 +4904,7 @@
         }
       },
       "currentIsland": "mousewood",
-      "inventory": [
-        {
-          "name": "🧬 Sockeye Salmon",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 23.73,
-          "pricePerKg": 210,
-          "price": 71755,
-          "mutations": [
-            "Chaotic"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Yellowfin Tuna",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 3.94,
-          "pricePerKg": 180,
-          "price": 6250,
-          "mutations": [
-            "Levitas"
-          ],
-          "isMutated": true
-        }
-      ],
+      "inventory": [],
       "fishFound": [
         "Largemouth Bass",
         "Bream",
@@ -4948,7 +4923,7 @@
         "Levitas"
       ],
       "fishCaught": 8,
-      "totalEarned": 105843,
+      "totalEarned": 187748,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
