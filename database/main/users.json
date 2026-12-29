@@ -157066,7 +157066,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T00:58:00.592Z",
+    "lastSeen": "2026-12-29T00:58:27.210Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157079,7 +157079,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52730,
+    "exp": 52760,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157148,7 +157148,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798505884597,
+      "fisht": 1798505911219,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157165,9 +157165,9 @@
       "game"
     ],
     "fisch": {
-      "money": 4515092,
+      "money": 4739165,
       "level": 21,
-      "exp": 13148,
+      "exp": 17629,
       "expToNextLevel": 18799,
       "usedFishingRod": "diamondrod",
       "fishingRods": {
@@ -157213,7 +157213,7 @@
           "description": "Pancingan berlian — combo ikan meningkat.",
           "level": 14,
           "maxLevel": 20,
-          "exp": 8020,
+          "exp": 12501,
           "expToNextLevel": 19381
         }
       },
@@ -157314,6 +157314,30 @@
             "Glowy"
           ],
           "isMutated": true
+        },
+        {
+          "name": "🧬 Bowfin",
+          "rarity": "rare",
+          "type": "fish",
+          "kg": 3.16,
+          "pricePerKg": 4200,
+          "price": 114912,
+          "mutations": [
+            "Anomalous"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 White Perch",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 4.76,
+          "pricePerKg": 1960,
+          "price": 109161,
+          "mutations": [
+            "Crimson"
+          ],
+          "isMutated": true
         }
       ],
       "fishFound": [
@@ -157333,7 +157357,8 @@
         "White Perch",
         "Fungal Cluster",
         "Grey Carp",
-        "Swamp Bass"
+        "Swamp Bass",
+        "Bowfin"
       ],
       "mutationFound": [
         "Diurnal",
@@ -157364,10 +157389,11 @@
         "Bloom",
         "Tryhard",
         "Mastered",
-        "Glowy"
+        "Glowy",
+        "Anomalous"
       ],
-      "fishCaught": 42,
-      "totalEarned": 7294892,
+      "fishCaught": 44,
+      "totalEarned": 7518965,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157379,26 +157405,26 @@
       "dailyStreak": 0,
       "fishingPending": [
         {
-          "name": "🧬 Bowfin",
-          "rarity": "rare",
+          "name": "🧬 Grey Carp",
+          "rarity": "uncommon",
           "type": "fish",
-          "kg": 3.16,
-          "pricePerKg": 4200,
-          "price": 114912,
+          "kg": 3.28,
+          "pricePerKg": 2240,
+          "price": 300857,
           "mutations": [
-            "Anomalous"
+            "Frozen"
           ],
           "isMutated": true
         },
         {
-          "name": "🧬 White Perch",
-          "rarity": "uncommon",
+          "name": "🧬 Swamp Bass",
+          "rarity": "common",
           "type": "fish",
-          "kg": 4.76,
-          "pricePerKg": 1960,
-          "price": 109161,
+          "kg": 3.2,
+          "pricePerKg": 1680,
+          "price": 172979,
           "mutations": [
-            "Crimson"
+            "Mossy"
           ],
           "isMutated": true
         }
@@ -157410,8 +157436,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 31,
-      "lastFishTime": 1798505880594
+      "streak": 32,
+      "lastFishTime": 1798505907213
     }
   },
   "6287766467974": {
