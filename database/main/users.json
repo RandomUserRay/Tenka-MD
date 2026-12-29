@@ -4805,7 +4805,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 90895,
+    "exp": 90940,
     "level": 1,
     "koin": 94648,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-29T00:16:56.032Z",
+    "lastSeen": "2026-12-29T00:17:16.121Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4838,7 +4838,7 @@
       "cekfemboy": 1798465228003,
       "ngamen": 1798465597160,
       "ngemis": 1798465857133,
-      "fisht": 1798503416035
+      "fisht": 1798503435797
     },
     "clanId": null,
     "isRegistered": false,
@@ -4958,14 +4958,27 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 Sockeye Salmon",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 22.97,
+          "pricePerKg": 210,
+          "price": 86308,
+          "mutations": [
+            "Nocturnal"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood"
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 8,
-      "lastFishTime": 1798503407623
+      "streak": 9,
+      "lastFishTime": 1798503431796
     }
   },
   "6287864869779": {
