@@ -157066,7 +157066,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T00:58:45.229Z",
+    "lastSeen": "2026-12-29T00:58:58.649Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157079,7 +157079,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52790,
+    "exp": 52820,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157148,7 +157148,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798505929233,
+      "fisht": 1798505938651,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157165,9 +157165,9 @@
       "game"
     ],
     "fisch": {
-      "money": 5213001,
+      "money": 5333782,
       "level": 22,
-      "exp": 8306,
+      "exp": 10720,
       "expToNextLevel": 24438,
       "usedFishingRod": "diamondrod",
       "fishingRods": {
@@ -157213,7 +157213,7 @@
           "description": "Pancingan berlian — combo ikan meningkat.",
           "level": 15,
           "maxLevel": 20,
-          "exp": 2596,
+          "exp": 5010,
           "expToNextLevel": 29071
         }
       },
@@ -157362,6 +157362,30 @@
             "Mossy"
           ],
           "isMutated": true
+        },
+        {
+          "name": "🧬 White Perch",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 4.96,
+          "pricePerKg": 1960,
+          "price": 94793,
+          "mutations": [
+            "Cursed Touch"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Fungal Cluster",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 1.36,
+          "pricePerKg": 1400,
+          "price": 25988,
+          "mutations": [
+            "Levitas"
+          ],
+          "isMutated": true
         }
       ],
       "fishFound": [
@@ -157416,10 +157440,11 @@
         "Glowy",
         "Anomalous",
         "Frozen",
-        "Mossy"
+        "Mossy",
+        "Levitas"
       ],
-      "fishCaught": 46,
-      "totalEarned": 7992801,
+      "fishCaught": 48,
+      "totalEarned": 8113582,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157429,32 +157454,7 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [
-        {
-          "name": "🧬 White Perch",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 4.96,
-          "pricePerKg": 1960,
-          "price": 94793,
-          "mutations": [
-            "Cursed Touch"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Fungal Cluster",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 1.36,
-          "pricePerKg": 1400,
-          "price": 25988,
-          "mutations": [
-            "Levitas"
-          ],
-          "isMutated": true
-        }
-      ],
+      "fishingPending": [],
       "travelFound": [
         "mousewood",
         "roslitbay",
