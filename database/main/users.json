@@ -26125,7 +26125,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 108561,
+    "exp": 110183,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -26134,7 +26134,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-29T17:26:33.116Z",
+    "lastSeen": "2026-12-29T17:26:33.273Z",
     "cooldowns": {
       "kind": 1782744953366,
       "femboy": 1786877110068,
@@ -26144,9 +26144,9 @@
       "afk": 1789384501468,
       "mancing": 1798564838300,
       "inv": 1782826573602,
-      "work": 1798565129339,
+      "work": 1798565137894,
       "gacha": 1783000615886,
-      "bank": 1798565193517,
+      "bank": 1798565194114,
       "owner": 1783368198666,
       "slot": 1784029541622,
       "jual": 1782825953818,
@@ -26228,8 +26228,8 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "stamina": 125,
-      "bank": 1892972,
+      "stamina": 155,
+      "bank": 1909187,
       "health": 210,
       "maxHealth": 210,
       "mana": 155,
@@ -156726,7 +156726,7 @@
   "6283852328063": {
     "jid": "6283852328063",
     "rpg": {},
-    "exp": 3750,
+    "exp": 3735,
     "energi": 99999
   },
   "144366836392133": {
