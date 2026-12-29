@@ -4805,7 +4805,7 @@
     "energi": 99992,
     "isPremium": false,
     "isBanned": false,
-    "exp": 97322,
+    "exp": 97337,
     "level": 1,
     "koin": 92921,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-29T13:55:51.888Z",
+    "lastSeen": "2026-12-29T13:57:25.381Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4854,7 +4854,7 @@
       "maxStamina": 145,
       "health": 190,
       "mana": 145,
-      "stamina": 40,
+      "stamina": 30,
       "spouse": null,
       "marriedAt": null
     },
@@ -157108,7 +157108,7 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-29T13:57:15.940Z",
+    "lastSeen": "2026-12-29T13:57:23.522Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 105,
@@ -157121,7 +157121,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 63185,
+    "exp": 63200,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798546407910,
