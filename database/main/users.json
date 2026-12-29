@@ -29411,7 +29411,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 209607,
+    "exp": 209592,
     "level": 1,
     "koin": 18203,
     "unlockedFeatures": [
@@ -29422,7 +29422,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-29T09:52:02.116Z",
+    "lastSeen": "2026-12-28T00:21:18.448Z",
     "cooldowns": {
       "menu": 1798110842185,
       "allmenu": 1786790208296,
@@ -44211,15 +44211,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T09:52:05.076Z",
+    "lastSeen": "2026-12-29T09:49:37.532Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99985,
     "isPremium": false,
     "isBanned": false,
-    "exp": 445657,
+    "exp": 445597,
     "level": 1,
-    "koin": 270148,
+    "koin": 245138,
     "unlockedFeatures": [
       "game"
     ],
@@ -44237,7 +44237,7 @@
       "play": 1798284758525,
       "robloxstalk": 1789655960195,
       "casino": 1798536754175,
-      "saldo": 1798537868028,
+      "saldo": 1798537779577,
       "terima": 1798535213882,
       "freelance": 1798537568338,
       "live": 1798537767826,
@@ -44315,7 +44315,7 @@
       "maxHealth": 540,
       "mana": 320,
       "maxMana": 320,
-      "stamina": 210,
+      "stamina": 235,
       "maxStamina": 320,
       "attack": 12,
       "guildId": "guild_1798536567796"
@@ -142965,7 +142965,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 16926,
+    "exp": 16941,
     "energi": 99999,
     "name": "Juice",
     "lastSeen": "2026-12-27T14:39:08.545Z",
@@ -144921,7 +144921,7 @@
       "mana": 175,
       "stamina": 175
     },
-    "exp": 158027,
+    "exp": 158042,
     "name": "ilan",
     "lastSeen": "2026-12-28T03:21:54.549Z",
     "energi": 99999,
@@ -151992,10 +151992,10 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-29T09:51:43.970Z",
+    "lastSeen": "2026-12-29T09:50:56.346Z",
     "jid": "6285220336923",
     "rpg": {
-      "stamina": 36,
+      "stamina": 81,
       "level": 3,
       "maxHealth": 120,
       "maxMana": 110,
@@ -152003,7 +152003,7 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 26725,
+    "exp": 24224,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798534869976,
@@ -152018,9 +152018,9 @@
       "lirik": 1798206420234,
       "ngemis": 1798284147499,
       "game": 1798537737947,
-      "saldo": 1798537891659,
+      "saldo": 1798535400349,
       "judi": 1798535714474,
-      "live": 1798537917771,
+      "live": 1798535661924,
       "slot": 1798284296623,
       "kerja": 1798535670378,
       "level": 1798284613475,
@@ -152038,7 +152038,7 @@
       "d": 1798537460564,
       "linkgc": 1798534361444,
       "casino": 1798535461960,
-      "freelance": 1798537912908,
+      "freelance": 1798535390118,
       "pin": 1798535595312,
       "tidur": 1798535679013,
       "guild": 1798537728784,
@@ -157662,9 +157662,9 @@
       "maxStamina": 125,
       "guildId": "guild_1798536567796"
     },
-    "exp": 53221,
+    "exp": 53191,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T09:52:04.207Z",
+    "lastSeen": "2026-12-29T09:50:46.922Z",
     "cooldowns": {
       "ngemis": 1798537630031,
       "live": 1798537775539,
@@ -157677,7 +157677,7 @@
       "rest": 1798537186855,
       "tebakepep": 1798535223928,
       "tidur": 1798537125120,
-      "transfer": 1798537931747,
+      "transfer": 1798536218723,
       "slot": 1798536455306,
       "guild": 1798537606375,
       "tebakhewan": 1798536839012,
@@ -157685,7 +157685,7 @@
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
-    "koin": 545693,
+    "koin": 570703,
     "energi": 16,
     "lastStreamer": 1798535122735
   }
