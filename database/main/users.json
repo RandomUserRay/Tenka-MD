@@ -46042,7 +46042,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 22431,
+    "exp": 22401,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -129797,7 +129797,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 22545,
+    "exp": 22515,
     "energi": 99999,
     "name": "🖕maira 🇦🇱😶‍🌫️",
     "lastSeen": "2026-10-11T08:18:08.823Z",
@@ -136153,7 +136153,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 12765,
+    "exp": 12780,
     "energi": 99999,
     "name": "Matias Torres Ar-Rasyid",
     "lastSeen": "2026-12-13T23:54:45.128Z",
@@ -143008,10 +143008,10 @@
       "mana": 140,
       "stamina": 140
     },
-    "exp": 80878,
+    "exp": 80923,
     "energi": 99999,
     "name": "Saed Like bakso",
-    "lastSeen": "2026-12-29T10:22:43.691Z",
+    "lastSeen": "2026-12-29T10:27:11.273Z",
     "cooldowns": {
       "topchat": 1798273566184,
       "goblok": 1794066799223,
@@ -143068,10 +143068,12 @@
       "tebakhewan": 1796915852315,
       "warning": 1797165244111,
       "spotify": 1797241288239,
-      "tiktok": 1797241248441
+      "tiktok": 1797241248441,
+      "antitoxic": 1798539998268,
+      "addtoxic": 1798540031684
     },
-    "lastActiveDate": "27/12/2026",
-    "activeDays": 29,
+    "lastActiveDate": "29/12/2026",
+    "activeDays": 30,
     "fun": {
       "tembakCount": 10,
       "jadiPacar": 1796118053467,
@@ -144923,9 +144925,9 @@
       "mana": 175,
       "stamina": 175
     },
-    "exp": 158162,
+    "exp": 158192,
     "name": "ilan",
-    "lastSeen": "2026-12-29T10:22:50.576Z",
+    "lastSeen": "2026-12-29T10:27:19.305Z",
     "energi": 99999,
     "cooldowns": {
       "menu": 1795958226816,
@@ -144981,7 +144983,9 @@
       "buyfitur": 1796915386345,
       "sticker": 1796915410403,
       "tebakhewan": 1796915825455,
-      "resetwarn": 1798428116152
+      "resetwarn": 1798428116152,
+      "deltoxic": 1798540014157,
+      "antiphising": 1798540039637
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 17,
@@ -156937,7 +156941,7 @@
   "6285184653345": {
     "jid": "6285184653345",
     "rpg": {},
-    "exp": 615,
+    "exp": 630,
     "energi": 99999
   },
   "6281528517990": {
