@@ -41381,16 +41381,16 @@
     "energi": 100014,
     "isPremium": false,
     "isBanned": false,
-    "exp": 122593,
+    "exp": 124474,
     "level": 1,
-    "koin": 5651,
+    "koin": 42980,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-29T12:07:52.669Z",
+    "lastSeen": "2026-12-29T12:07:59.346Z",
     "cooldowns": {
       "allmenu": 1798349176856,
       "rob": 1784628880390,
@@ -41474,7 +41474,8 @@
       "topkoin": 1798440474529,
       "judi": 1798440513979,
       "casino": 1798440547337,
-      "quiz": 1798546030315
+      "quiz": 1798546030315,
+      "freelance": 1798546077250
     },
     "clanId": null,
     "isRegistered": false,
@@ -41488,7 +41489,7 @@
       "maxMana": 160,
       "maxStamina": 160,
       "mana": 160,
-      "stamina": 100,
+      "stamina": 95,
       "spouse": "60198016344@s.whatsapp.net",
       "marriedAt": 1798354183859,
       "attack": 13
@@ -44212,13 +44213,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T12:07:41.966Z",
+    "lastSeen": "2026-12-29T12:07:54.156Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99973,
     "isPremium": false,
     "isBanned": false,
-    "exp": 471086,
+    "exp": 471101,
     "level": 1,
     "koin": 477324,
     "unlockedFeatures": [
@@ -129366,7 +129367,7 @@
       },
       "expeditions": []
     },
-    "exp": 205134,
+    "exp": 205149,
     "cooldowns": {
       "menucat": 1798288191668,
       "menu": 1798288181041,
