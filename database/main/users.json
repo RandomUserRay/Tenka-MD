@@ -41381,7 +41381,7 @@
     "energi": 100007,
     "isPremium": false,
     "isBanned": false,
-    "exp": 119102,
+    "exp": 119117,
     "level": 1,
     "koin": 5131,
     "unlockedFeatures": [],
@@ -41390,7 +41390,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-29T12:06:53.141Z",
+    "lastSeen": "2026-12-29T12:07:09.467Z",
     "cooldowns": {
       "allmenu": 1798349176856,
       "rob": 1784628880390,
@@ -41474,7 +41474,7 @@
       "topkoin": 1798440474529,
       "judi": 1798440513979,
       "casino": 1798440547337,
-      "quiz": 1798546014288
+      "quiz": 1798546030315
     },
     "clanId": null,
     "isRegistered": false,
@@ -157667,7 +157667,7 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 75,
+      "stamina": 50,
       "health": 180,
       "mana": 140,
       "level": 9,
@@ -157676,14 +157676,14 @@
       "maxStamina": 140,
       "guildId": "guild_1798536567796"
     },
-    "exp": 86203,
+    "exp": 87060,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T12:06:15.239Z",
+    "lastSeen": "2026-12-29T12:07:08.575Z",
     "cooldowns": {
       "ngemis": 1798544149890,
       "live": 1798545979898,
       "kerja": 1798545943099,
-      "freelance": 1798545338364,
+      "freelance": 1798546034050,
       "maling": 1798544230613,
       "saldo": 1798545474399,
       "casino": 1798539161862,
@@ -157700,7 +157700,7 @@
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
-    "koin": 1259236,
+    "koin": 1276076,
     "energi": 9,
     "lastStreamer": 1798544590522,
     "inventory": {}
