@@ -157067,7 +157067,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T04:53:46.961Z",
+    "lastSeen": "2026-12-29T04:53:54.220Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157080,7 +157080,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 53270,
+    "exp": 53285,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157149,7 +157149,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798520026964,
+      "fisht": 1798520038226,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157326,7 +157326,47 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 30.8,
+          "pricePerKg": 3400,
+          "price": 20616750,
+          "mutations": [
+            "Snowy",
+            "Stardust"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 20.04,
+          "pricePerKg": 3400,
+          "price": 42925680,
+          "mutations": [
+            "Mastered",
+            "Glowy"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Gudgeon",
+          "rarity": "rare",
+          "type": "fish",
+          "kg": 23.61,
+          "pricePerKg": 6400,
+          "price": 80321220,
+          "mutations": [
+            "Glowy",
+            "Diurnal"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood",
         "roslitbay",
@@ -157335,8 +157375,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 41,
-      "lastFishTime": 1798519977129
+      "streak": 42,
+      "lastFishTime": 1798520034224
     }
   },
   "6287766467974": {
