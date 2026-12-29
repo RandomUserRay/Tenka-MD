@@ -157066,7 +157066,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T00:59:28.546Z",
+    "lastSeen": "2026-12-29T01:00:00.724Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157079,7 +157079,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52865,
+    "exp": 52910,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157148,7 +157148,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798505968680,
+      "fisht": 1798506000727,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157165,9 +157165,9 @@
       "game"
     ],
     "fisch": {
-      "money": 5333782,
+      "money": 7729624,
       "level": 22,
-      "exp": 10720,
+      "exp": 13275,
       "expToNextLevel": 24438,
       "usedFishingRod": "diamondrod",
       "fishingRods": {
@@ -157213,181 +157213,12 @@
           "description": "Pancingan berlian — combo ikan meningkat.",
           "level": 15,
           "maxLevel": 20,
-          "exp": 5010,
+          "exp": 7565,
           "expToNextLevel": 29071
         }
       },
-      "currentIsland": "mushgroveswamp",
-      "inventory": [
-        {
-          "name": "🧬 White Perch",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 2.4,
-          "pricePerKg": 1960,
-          "price": 68795,
-          "mutations": [
-            "Shrouded"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Swamp Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 3.86,
-          "pricePerKg": 1680,
-          "price": 75879,
-          "mutations": [
-            "Heavenly"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Grey Carp",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 3.1,
-          "pricePerKg": 2240,
-          "price": 144884,
-          "mutations": [
-            "Puritas"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Swamp Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 1.74,
-          "pricePerKg": 1680,
-          "price": 34200,
-          "mutations": [
-            "Astral"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Swamp Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 1.95,
-          "pricePerKg": 1680,
-          "price": 31943,
-          "mutations": [
-            "Bloom"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 White Perch",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 4.75,
-          "pricePerKg": 1960,
-          "price": 308627,
-          "mutations": [
-            "Tryhard"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Swamp Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 2.38,
-          "pricePerKg": 1680,
-          "price": 124728,
-          "mutations": [
-            "Mastered"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 White Perch",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 1.5,
-          "pricePerKg": 1960,
-          "price": 85995,
-          "mutations": [
-            "Glowy"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Bowfin",
-          "rarity": "rare",
-          "type": "fish",
-          "kg": 3.16,
-          "pricePerKg": 4200,
-          "price": 114912,
-          "mutations": [
-            "Anomalous"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 White Perch",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 4.76,
-          "pricePerKg": 1960,
-          "price": 109161,
-          "mutations": [
-            "Crimson"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Grey Carp",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 3.28,
-          "pricePerKg": 2240,
-          "price": 300857,
-          "mutations": [
-            "Frozen"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Swamp Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 3.2,
-          "pricePerKg": 1680,
-          "price": 172979,
-          "mutations": [
-            "Mossy"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 White Perch",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 4.96,
-          "pricePerKg": 1960,
-          "price": 94793,
-          "mutations": [
-            "Cursed Touch"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Fungal Cluster",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 1.36,
-          "pricePerKg": 1400,
-          "price": 25988,
-          "mutations": [
-            "Levitas"
-          ],
-          "isMutated": true
-        }
-      ],
+      "currentIsland": "terrapinisland",
+      "inventory": [],
       "fishFound": [
         "Trout",
         "Red Snapper",
@@ -157441,10 +157272,11 @@
         "Anomalous",
         "Frozen",
         "Mossy",
-        "Levitas"
+        "Levitas",
+        "Glacial"
       ],
-      "fishCaught": 48,
-      "totalEarned": 8113582,
+      "fishCaught": 50,
+      "totalEarned": 10609424,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157454,36 +157286,12 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [
-        {
-          "name": "🧬 Fungal Cluster",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 1.13,
-          "pricePerKg": 1400,
-          "price": 58625,
-          "mutations": [
-            "Phoenix"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Grey Carp",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 1.32,
-          "pricePerKg": 2240,
-          "price": 69192,
-          "mutations": [
-            "Glacial"
-          ],
-          "isMutated": true
-        }
-      ],
+      "fishingPending": [],
       "travelFound": [
         "mousewood",
         "roslitbay",
-        "mushgroveswamp"
+        "mushgroveswamp",
+        "terrapinisland"
       ],
       "achievements": [],
       "achievementPoints": 0,
