@@ -63777,8 +63777,8 @@
         "name": "Zay"
       },
       "6285196007841@s.whatsapp.net": {
-        "count": 138,
-        "lastChat": 1798539998014,
+        "count": 139,
+        "lastChat": 1798540031273,
         "name": "Saed Like bakso"
       },
       "6285701106957@s.whatsapp.net": {
@@ -63792,8 +63792,8 @@
         "name": "Razroks • 夜の影"
       },
       "6281273632015@s.whatsapp.net": {
-        "count": 315,
-        "lastChat": 1798540016451,
+        "count": 316,
+        "lastChat": 1798540039304,
         "name": "ilan"
       },
       "6285762463308@s.whatsapp.net": {
@@ -63953,7 +63953,11 @@
     "warnings": {},
     "scheduleOpen": "05:00",
     "scheduleClose": "23:00",
-    "antiswgc": "on"
+    "antiswgc": "on",
+    "toxicWords": [
+      "<anjing>"
+    ],
+    "antiphising": "on"
   },
   "120363432485477370@g.us": {
     "chatStats": {
