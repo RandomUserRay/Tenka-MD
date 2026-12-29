@@ -44214,12 +44214,12 @@
     "lastSeen": "2026-12-29T09:00:11.298Z",
     "jid": "6285187952793",
     "number": "6285187952793",
-    "energi": 99985,
+    "energi": 99992,
     "isPremium": false,
     "isBanned": false,
-    "exp": 409316,
+    "exp": 410891,
     "level": 1,
-    "koin": 67198,
+    "koin": 69155,
     "unlockedFeatures": [
       "game"
     ],
@@ -44306,13 +44306,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 500,
-      "level": 41,
-      "maxHealth": 500,
-      "mana": 300,
-      "maxMana": 300,
-      "stamina": 245,
-      "maxStamina": 300,
+      "health": 510,
+      "level": 42,
+      "maxHealth": 510,
+      "mana": 305,
+      "maxMana": 305,
+      "stamina": 305,
+      "maxStamina": 305,
       "attack": 12
     },
     "inventory": {
@@ -151998,7 +151998,7 @@
       "health": 120,
       "mana": 110
     },
-    "exp": 20053,
+    "exp": 20098,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798290649910,
