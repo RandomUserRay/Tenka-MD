@@ -29411,7 +29411,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 209592,
+    "exp": 209607,
     "level": 1,
     "koin": 18203,
     "unlockedFeatures": [
@@ -29422,7 +29422,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T00:21:18.448Z",
+    "lastSeen": "2026-12-29T09:52:02.116Z",
     "cooldowns": {
       "menu": 1798110842185,
       "allmenu": 1786790208296,
@@ -44211,15 +44211,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T09:51:07.460Z",
+    "lastSeen": "2026-12-29T09:52:05.076Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99985,
     "isPremium": false,
     "isBanned": false,
-    "exp": 445627,
+    "exp": 445657,
     "level": 1,
-    "koin": 245148,
+    "koin": 270148,
     "unlockedFeatures": [
       "game"
     ],
@@ -44315,7 +44315,7 @@
       "maxHealth": 540,
       "mana": 320,
       "maxMana": 320,
-      "stamina": 235,
+      "stamina": 210,
       "maxStamina": 320,
       "attack": 12,
       "guildId": "guild_1798536567796"
@@ -151992,10 +151992,10 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-29T09:51:39.329Z",
+    "lastSeen": "2026-12-29T09:51:43.970Z",
     "jid": "6285220336923",
     "rpg": {
-      "stamina": 56,
+      "stamina": 36,
       "level": 3,
       "maxHealth": 120,
       "maxMana": 110,
@@ -152003,7 +152003,7 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 24269,
+    "exp": 26725,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798534869976,
@@ -152020,7 +152020,7 @@
       "game": 1798537737947,
       "saldo": 1798537891659,
       "judi": 1798535714474,
-      "live": 1798535661924,
+      "live": 1798537917771,
       "slot": 1798284296623,
       "kerja": 1798535670378,
       "level": 1798284613475,
@@ -152038,7 +152038,7 @@
       "d": 1798537460564,
       "linkgc": 1798534361444,
       "casino": 1798535461960,
-      "freelance": 1798535390118,
+      "freelance": 1798537912908,
       "pin": 1798535595312,
       "tidur": 1798535679013,
       "guild": 1798537728784,
@@ -157662,9 +157662,9 @@
       "maxStamina": 125,
       "guildId": "guild_1798536567796"
     },
-    "exp": 53206,
+    "exp": 53221,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T09:51:25.058Z",
+    "lastSeen": "2026-12-29T09:52:04.207Z",
     "cooldowns": {
       "ngemis": 1798537630031,
       "live": 1798537775539,
@@ -157685,7 +157685,7 @@
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
-    "koin": 570693,
+    "koin": 545693,
     "energi": 16,
     "lastStreamer": 1798535122735
   }
