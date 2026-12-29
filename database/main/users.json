@@ -157067,7 +157067,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T04:54:12.082Z",
+    "lastSeen": "2026-12-29T05:10:36.186Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157080,7 +157080,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 53300,
+    "exp": 53330,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157149,7 +157149,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798520052084,
+      "fisht": 1798521039664,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157166,10 +157166,10 @@
       "game"
     ],
     "fisch": {
-      "money": 358576046,
-      "level": 37,
-      "exp": 952169,
-      "expToNextLevel": 1250792,
+      "money": 502439696,
+      "level": 39,
+      "exp": 952620,
+      "expToNextLevel": 2113837,
       "usedFishingRod": "mythicrod",
       "fishingRods": {
         "basicrod": {
@@ -157234,22 +157234,62 @@
         },
         "mythicrod": {
           "name": "Mythic Rod",
-          "luck": 0.3,
-          "speed": 0.28,
+          "luck": 0.53,
+          "speed": 0.51,
           "comboFish": 3,
           "comboMutations": 2,
           "mutationsLuck": 0.025,
           "sellMultiplier": 0.75,
           "price": 250000000,
           "description": "Pancingan mythic — memanggil ikan langka.",
-          "level": 1,
+          "level": 24,
           "maxLevel": 30,
-          "exp": 0,
-          "expToNextLevel": 100
+          "exp": 642338,
+          "expToNextLevel": 1117558
         }
       },
       "currentIsland": "terrapinisland",
-      "inventory": [],
+      "inventory": [
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 30.8,
+          "pricePerKg": 3400,
+          "price": 20616750,
+          "mutations": [
+            "Snowy",
+            "Stardust"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 20.04,
+          "pricePerKg": 3400,
+          "price": 42925680,
+          "mutations": [
+            "Mastered",
+            "Glowy"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Gudgeon",
+          "rarity": "rare",
+          "type": "fish",
+          "kg": 23.61,
+          "pricePerKg": 6400,
+          "price": 80321220,
+          "mutations": [
+            "Glowy",
+            "Diurnal"
+          ],
+          "isMutated": true
+        }
+      ],
       "fishFound": [
         "Trout",
         "Red Snapper",
@@ -157270,7 +157310,8 @@
         "Swamp Bass",
         "Bowfin",
         "Sea Bass",
-        "Smallmouth Bass"
+        "Smallmouth Bass",
+        "Gudgeon"
       ],
       "mutationFound": [
         "Diurnal",
@@ -157313,10 +157354,12 @@
         "Chilled",
         "Atlantean",
         "Giant",
-        "Seeker"
+        "Seeker",
+        "Snowy",
+        "Stardust"
       ],
-      "fishCaught": 64,
-      "totalEarned": 636455846,
+      "fishCaught": 67,
+      "totalEarned": 780319496,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157328,41 +157371,41 @@
       "dailyStreak": 0,
       "fishingPending": [
         {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
+          "name": "🧬 Sea Bass",
+          "rarity": "uncommon",
           "type": "fish",
-          "kg": 30.8,
-          "pricePerKg": 3400,
-          "price": 20616750,
-          "mutations": [
-            "Snowy",
-            "Stardust"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 20.04,
-          "pricePerKg": 3400,
-          "price": 42925680,
-          "mutations": [
-            "Mastered",
-            "Glowy"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Gudgeon",
-          "rarity": "rare",
-          "type": "fish",
-          "kg": 23.61,
-          "pricePerKg": 6400,
-          "price": 80321220,
+          "kg": 8.43,
+          "pricePerKg": 3800,
+          "price": 18920250,
           "mutations": [
             "Glowy",
-            "Diurnal"
+            "Umbra"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Sea Bass",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 60.1,
+          "pricePerKg": 3800,
+          "price": 85128645,
+          "mutations": [
+            "Nocturnal",
+            "Blessed"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Smallmouth Bass",
+          "rarity": "rare",
+          "type": "fish",
+          "kg": 19.65,
+          "pricePerKg": 7800,
+          "price": 18105057,
+          "mutations": [
+            "Shrouded",
+            "Crimson"
           ],
           "isMutated": true
         }
@@ -157375,8 +157418,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 42,
-      "lastFishTime": 1798520034224
+      "streak": 43,
+      "lastFishTime": 1798521036191
     }
   },
   "6287766467974": {
