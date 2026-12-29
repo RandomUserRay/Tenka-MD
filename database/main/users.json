@@ -16355,7 +16355,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9410477,
+    "exp": 9410507,
     "level": 1,
     "koin": 3314102,
     "unlockedFeatures": [],
@@ -44211,15 +44211,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T09:36:24.634Z",
+    "lastSeen": "2026-12-29T09:37:22.319Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99985,
     "isPremium": false,
     "isBanned": false,
-    "exp": 435595,
+    "exp": 439457,
     "level": 1,
-    "koin": 50277,
+    "koin": 164798,
     "unlockedFeatures": [
       "game"
     ],
@@ -44237,10 +44237,10 @@
       "play": 1798284758525,
       "robloxstalk": 1789655960195,
       "casino": 1798536754175,
-      "saldo": 1798536485614,
+      "saldo": 1798537042633,
       "terima": 1798535213882,
       "freelance": 1798536989654,
-      "live": 1798536383010,
+      "live": 1798537034516,
       "rest": 1798534216107,
       "mancing": 1798448396210,
       "inv": 1789463822126,
@@ -44315,7 +44315,7 @@
       "maxHealth": 530,
       "mana": 315,
       "maxMana": 315,
-      "stamina": 270,
+      "stamina": 250,
       "maxStamina": 315,
       "attack": 12,
       "guildId": "guild_1798536567796"
@@ -141227,7 +141227,7 @@
       "health": 110,
       "mana": 105
     },
-    "exp": 15287,
+    "exp": 15302,
     "energi": 99999,
     "name": "P",
     "lastSeen": "2026-11-07T01:53:25.284Z",
@@ -157648,7 +157648,7 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 55,
+      "stamina": 25,
       "health": 130,
       "mana": 115,
       "level": 4,
@@ -157657,13 +157657,13 @@
       "maxStamina": 115,
       "guildId": "guild_1798536567796"
     },
-    "exp": 33559,
+    "exp": 36265,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T09:36:30.084Z",
+    "lastSeen": "2026-12-29T09:37:19.384Z",
     "cooldowns": {
       "ngemis": 1798536654843,
-      "live": 1798536787716,
-      "kerja": 1798536732955,
+      "live": 1798537037298,
+      "kerja": 1798537043127,
       "freelance": 1798536801334,
       "maling": 1798536977394,
       "saldo": 1798536718511,
@@ -157679,7 +157679,7 @@
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
-    "koin": 129685,
+    "koin": 169407,
     "energi": 18,
     "lastStreamer": 1798535122735
   }
