@@ -157067,7 +157067,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T04:51:50.217Z",
+    "lastSeen": "2026-12-29T04:52:02.889Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157080,7 +157080,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 53120,
+    "exp": 53135,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157149,7 +157149,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798519910221,
+      "fisht": 1798519926696,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157308,7 +157308,34 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 Sea Bass",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 60.02,
+          "pricePerKg": 3800,
+          "price": 49264416,
+          "mutations": [
+            "Glacial",
+            "Prismize"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Sea Bass",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 26.36,
+          "pricePerKg": 3800,
+          "price": 5409072,
+          "mutations": [
+            "Rainbow Cluster",
+            "Atlantean"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood",
         "roslitbay",
@@ -157317,8 +157344,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 38,
-      "lastFishTime": 1798506105212
+      "streak": 39,
+      "lastFishTime": 1798519922892
     }
   },
   "6287766467974": {
