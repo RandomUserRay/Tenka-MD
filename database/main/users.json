@@ -157066,7 +157066,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T00:56:44.605Z",
+    "lastSeen": "2026-12-29T00:56:57.156Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157079,7 +157079,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52625,
+    "exp": 52640,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157148,7 +157148,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798505801683,
+      "fisht": 1798505817158,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157165,10 +157165,10 @@
       "game"
     ],
     "fisch": {
-      "money": 3784715,
-      "level": 20,
-      "exp": 13005,
-      "expToNextLevel": 14461,
+      "money": 3963799,
+      "level": 21,
+      "exp": 2125,
+      "expToNextLevel": 18799,
       "usedFishingRod": "diamondrod",
       "fishingRods": {
         "basicrod": {
@@ -157213,7 +157213,7 @@
           "description": "Pancingan berlian — combo ikan meningkat.",
           "level": 13,
           "maxLevel": 20,
-          "exp": 6337,
+          "exp": 9918,
           "expToNextLevel": 12921
         }
       },
@@ -157240,6 +157240,30 @@
           "price": 75879,
           "mutations": [
             "Heavenly"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Grey Carp",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 3.1,
+          "pricePerKg": 2240,
+          "price": 144884,
+          "mutations": [
+            "Puritas"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Swamp Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 1.74,
+          "pricePerKg": 1680,
+          "price": 34200,
+          "mutations": [
+            "Astral"
           ],
           "isMutated": true
         }
@@ -157290,8 +157314,8 @@
         "Shrouded",
         "Heavenly"
       ],
-      "fishCaught": 36,
-      "totalEarned": 6564515,
+      "fishCaught": 38,
+      "totalEarned": 6743599,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157301,32 +157325,7 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [
-        {
-          "name": "🧬 Grey Carp",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 3.1,
-          "pricePerKg": 2240,
-          "price": 144884,
-          "mutations": [
-            "Puritas"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Swamp Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 1.74,
-          "pricePerKg": 1680,
-          "price": 34200,
-          "mutations": [
-            "Astral"
-          ],
-          "isMutated": true
-        }
-      ],
+      "fishingPending": [],
       "travelFound": [
         "mousewood",
         "roslitbay",
