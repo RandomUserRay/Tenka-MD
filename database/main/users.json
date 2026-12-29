@@ -44211,13 +44211,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T10:03:07.690Z",
+    "lastSeen": "2026-12-29T10:01:46.716Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99978,
     "isPremium": false,
     "isBanned": false,
-    "exp": 457789,
+    "exp": 455399,
     "level": 1,
     "koin": 282400,
     "unlockedFeatures": [
@@ -44230,16 +44230,16 @@
     "unregisteredAt": null,
     "cooldowns": {
       "leaderboard": 1783344081021,
-      "afk": 1798538590766,
+      "afk": 1798424037766,
       "maling": 1798538036433,
       "me": 1785421639685,
       "p": 1785454727127,
       "play": 1798284758525,
       "robloxstalk": 1789655960195,
       "casino": 1798538345729,
-      "saldo": 1798538571773,
+      "saldo": 1798538429404,
       "terima": 1798535213882,
-      "freelance": 1798538557011,
+      "freelance": 1798537937469,
       "live": 1798538410089,
       "rest": 1798534216107,
       "mancing": 1798448396210,
@@ -44317,7 +44317,7 @@
       "maxHealth": 550,
       "mana": 325,
       "maxMana": 325,
-      "stamina": 45,
+      "stamina": 70,
       "maxStamina": 325,
       "attack": 12,
       "guildId": "guild_1798536567796"
@@ -124037,7 +124037,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 12975,
+    "exp": 12900,
     "energi": 99999,
     "name": "tenma satpam grup",
     "lastSeen": "2026-12-28T15:50:18.949Z",
@@ -132363,7 +132363,7 @@
   "62887435100255": {
     "jid": "62887435100255",
     "rpg": {},
-    "exp": 750,
+    "exp": 765,
     "energi": 99999,
     "name": "Kayy",
     "lastSeen": "2026-10-19T11:12:32.432Z",
@@ -157656,7 +157656,7 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 90,
+      "stamina": 115,
       "health": 170,
       "mana": 135,
       "level": 8,
@@ -157665,14 +157665,14 @@
       "maxStamina": 135,
       "guildId": "guild_1798536567796"
     },
-    "exp": 71908,
+    "exp": 70954,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T10:03:14.051Z",
+    "lastSeen": "2026-12-29T10:01:49.024Z",
     "cooldowns": {
       "ngemis": 1798538185257,
       "live": 1798538426393,
       "kerja": 1798538408292,
-      "freelance": 1798538554920,
+      "freelance": 1798538229478,
       "maling": 1798538292419,
       "saldo": 1798538510638,
       "casino": 1798538353768,
@@ -157688,7 +157688,7 @@
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
-    "koin": 1022140,
+    "koin": 1004555,
     "energi": 13,
     "lastStreamer": 1798535122735
   }
