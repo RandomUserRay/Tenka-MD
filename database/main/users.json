@@ -151992,7 +151992,7 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-29T09:50:01.272Z",
+    "lastSeen": "2026-12-29T09:50:42.074Z",
     "jid": "6285220336923",
     "rpg": {
       "stamina": 81,
@@ -152003,7 +152003,7 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 24179,
+    "exp": 24194,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798534869976,
@@ -152043,11 +152043,11 @@
       "tidur": 1798535679013,
       "guild": 1798537728784,
       "owner": 1798537790674,
-      "audioquran": 1798537806011
+      "audioquran": 1798537845319
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 19,
-    "energi": 99988,
+    "energi": 99987,
     "koin": 0,
     "fun": {
       "tembakCount": 2,
@@ -157662,9 +157662,9 @@
       "maxStamina": 125,
       "guildId": "guild_1798536567796"
     },
-    "exp": 53176,
+    "exp": 53191,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T09:50:14.352Z",
+    "lastSeen": "2026-12-29T09:50:46.922Z",
     "cooldowns": {
       "ngemis": 1798537630031,
       "live": 1798537775539,
@@ -157686,7 +157686,7 @@
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
     "koin": 552703,
-    "energi": 17,
+    "energi": 16,
     "lastStreamer": 1798535122735
   }
 }
