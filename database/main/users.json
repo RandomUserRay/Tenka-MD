@@ -44211,13 +44211,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T09:16:48.035Z",
+    "lastSeen": "2026-12-29T09:17:05.234Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99991,
     "isPremium": false,
     "isBanned": false,
-    "exp": 425566,
+    "exp": 425611,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -44239,7 +44239,7 @@
       "casino": 1798535612279,
       "saldo": 1798535808332,
       "terima": 1798535213882,
-      "freelance": 1798535474890,
+      "freelance": 1798535819608,
       "live": 1798535657288,
       "rest": 1798534216107,
       "mancing": 1798448396210,
@@ -44312,7 +44312,7 @@
       "maxHealth": 520,
       "mana": 310,
       "maxMana": 310,
-      "stamina": 250,
+      "stamina": 225,
       "maxStamina": 310,
       "attack": 12
     },
@@ -51665,7 +51665,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 833075,
+    "exp": 833090,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -157652,9 +157652,9 @@
       "maxMana": 110,
       "maxStamina": 110
     },
-    "exp": 23058,
+    "exp": 23073,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T09:16:26.554Z",
+    "lastSeen": "2026-12-29T09:17:01.883Z",
     "cooldowns": {
       "ngemis": 1798535738059,
       "live": 1798535604201,
@@ -157662,7 +157662,7 @@
       "freelance": 1798535350363,
       "maling": 1798535698725,
       "saldo": 1798535748644,
-      "casino": 1798535136179,
+      "casino": 1798535825237,
       "judi": 1798535579023,
       "rest": 1798535370671,
       "tebakepep": 1798535223928,
@@ -157672,8 +157672,8 @@
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
-    "koin": 188121,
-    "energi": 27,
+    "koin": 163121,
+    "energi": 26,
     "lastStreamer": 1798535122735
   }
 }
