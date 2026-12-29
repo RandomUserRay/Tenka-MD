@@ -46035,7 +46035,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 21246,
+    "exp": 21261,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -157067,7 +157067,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T04:52:02.889Z",
+    "lastSeen": "2026-12-29T04:52:41.192Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157080,7 +157080,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 53135,
+    "exp": 53180,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157149,7 +157149,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798519926696,
+      "fisht": 1798519957296,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157166,10 +157166,10 @@
       "game"
     ],
     "fisch": {
-      "money": 102504413,
-      "level": 31,
-      "exp": 209130,
-      "expToNextLevel": 259136,
+      "money": 157177901,
+      "level": 34,
+      "exp": 268649,
+      "expToNextLevel": 569319,
       "usedFishingRod": "ancientrod",
       "fishingRods": {
         "basicrod": {
@@ -157219,22 +157219,49 @@
         },
         "ancientrod": {
           "name": "Ancient Rod",
-          "luck": 0.4,
-          "speed": 0.4,
+          "luck": 0.42,
+          "speed": 0.42,
           "comboFish": 2,
           "comboMutations": 2,
           "mutationsLuck": 0.015,
           "sellMultiplier": 0.5,
           "price": 25000000,
           "description": "Pancingan kuno — mutasi combo meningkat.",
-          "level": 21,
+          "level": 23,
           "maxLevel": 25,
-          "exp": 66095,
-          "expToNextLevel": 331129
+          "exp": 331742,
+          "expToNextLevel": 745039
         }
       },
       "currentIsland": "terrapinisland",
-      "inventory": [],
+      "inventory": [
+        {
+          "name": "🧬 Sea Bass",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 60.02,
+          "pricePerKg": 3800,
+          "price": 49264416,
+          "mutations": [
+            "Glacial",
+            "Prismize"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Sea Bass",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 26.36,
+          "pricePerKg": 3800,
+          "price": 5409072,
+          "mutations": [
+            "Rainbow Cluster",
+            "Atlantean"
+          ],
+          "isMutated": true
+        }
+      ],
       "fishFound": [
         "Trout",
         "Red Snapper",
@@ -157295,10 +157322,11 @@
         "Aurora",
         "Nocturnal",
         "Mythical",
-        "Chilled"
+        "Chilled",
+        "Atlantean"
       ],
-      "fishCaught": 58,
-      "totalEarned": 130384213,
+      "fishCaught": 60,
+      "totalEarned": 185057701,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157310,15 +157338,15 @@
       "dailyStreak": 0,
       "fishingPending": [
         {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
           "type": "fish",
-          "kg": 60.02,
-          "pricePerKg": 3800,
-          "price": 49264416,
+          "kg": 17.72,
+          "pricePerKg": 3400,
+          "price": 2168928,
           "mutations": [
-            "Glacial",
-            "Prismize"
+            "Nuclear",
+            "Giant"
           ],
           "isMutated": true
         },
@@ -157326,12 +157354,12 @@
           "name": "🧬 Sea Bass",
           "rarity": "uncommon",
           "type": "fish",
-          "kg": 26.36,
+          "kg": 22.09,
           "pricePerKg": 3800,
-          "price": 5409072,
+          "price": 14731821,
           "mutations": [
-            "Rainbow Cluster",
-            "Atlantean"
+            "Glacial",
+            "Wrath"
           ],
           "isMutated": true
         }
@@ -157344,8 +157372,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 39,
-      "lastFishTime": 1798519922892
+      "streak": 40,
+      "lastFishTime": 1798519961195
     }
   },
   "6287766467974": {
