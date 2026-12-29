@@ -157066,7 +157066,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T00:58:58.649Z",
+    "lastSeen": "2026-12-29T00:59:05.585Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157079,7 +157079,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52820,
+    "exp": 52835,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157148,7 +157148,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798505938651,
+      "fisht": 1798505949591,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157454,7 +157454,32 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 Fungal Cluster",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 1.13,
+          "pricePerKg": 1400,
+          "price": 58625,
+          "mutations": [
+            "Phoenix"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Grey Carp",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 1.32,
+          "pricePerKg": 2240,
+          "price": 69192,
+          "mutations": [
+            "Glacial"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood",
         "roslitbay",
@@ -157462,8 +157487,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 33,
-      "lastFishTime": 1798505925231
+      "streak": 34,
+      "lastFishTime": 1798505945588
     }
   },
   "6287766467974": {
