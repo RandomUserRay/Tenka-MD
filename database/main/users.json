@@ -16355,7 +16355,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9410222,
+    "exp": 9410177,
     "level": 1,
     "koin": 3314102,
     "unlockedFeatures": [],
@@ -44211,15 +44211,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T09:09:39.596Z",
+    "lastSeen": "2026-12-29T09:07:31.329Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 423720,
+    "exp": 419672,
     "level": 1,
-    "koin": 89268,
+    "koin": 0,
     "unlockedFeatures": [
       "game"
     ],
@@ -44237,10 +44237,10 @@
       "play": 1798284758525,
       "robloxstalk": 1789655960195,
       "casino": 1798535089382,
-      "saldo": 1798535379790,
+      "saldo": 1798535052706,
       "terima": 1798535213882,
       "freelance": 1798534995503,
-      "live": 1798535374464,
+      "live": 1798535035398,
       "rest": 1798534216107,
       "mancing": 1798448396210,
       "inv": 1789463822126,
@@ -44258,7 +44258,7 @@
       "transfer": 1798448322809,
       "quiz": 1785643101382,
       "level": 1789387538442,
-      "kerja": 1798535354304,
+      "kerja": 1798535028368,
       "ngemis": 1798534316412,
       "mulung": 1785638154595,
       "pintar": 1798436213690,
@@ -44307,13 +44307,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 520,
-      "level": 43,
-      "maxHealth": 520,
-      "mana": 310,
-      "maxMana": 310,
-      "stamina": 280,
-      "maxStamina": 310,
+      "health": 500,
+      "level": 42,
+      "maxHealth": 510,
+      "mana": 305,
+      "maxMana": 305,
+      "stamina": 250,
+      "maxStamina": 305,
       "attack": 12
     },
     "inventory": {
@@ -141223,7 +141223,7 @@
       "health": 110,
       "mana": 105
     },
-    "exp": 14897,
+    "exp": 14807,
     "energi": 99999,
     "name": "P",
     "lastSeen": "2026-11-07T01:53:25.284Z",
@@ -142961,7 +142961,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 16926,
+    "exp": 16941,
     "energi": 99999,
     "name": "Juice",
     "lastSeen": "2026-12-27T14:39:08.545Z",
@@ -151988,10 +151988,10 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-29T09:09:59.737Z",
+    "lastSeen": "2026-12-29T09:06:39.505Z",
     "jid": "6285220336923",
     "rpg": {
-      "stamina": 55,
+      "stamina": 110,
       "level": 3,
       "maxHealth": 120,
       "maxMana": 110,
@@ -151999,7 +151999,7 @@
       "health": 120,
       "mana": 110
     },
-    "exp": 22519,
+    "exp": 20293,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798534869976,
@@ -152014,11 +152014,11 @@
       "lirik": 1798206420234,
       "ngemis": 1798284147499,
       "game": 1798284811141,
-      "saldo": 1798535400349,
+      "saldo": 1798534462420,
       "judi": 1798284227258,
-      "live": 1798535385240,
+      "live": 1798534601240,
       "slot": 1798284296623,
-      "kerja": 1798535390471,
+      "kerja": 1798534612922,
       "level": 1798284613475,
       "close": 1798284824295,
       "open": 1798284833753,
@@ -152033,13 +152033,12 @@
       "antimedia": 1798286452808,
       "d": 1798435948666,
       "linkgc": 1798534361444,
-      "casino": 1798535123012,
-      "freelance": 1798535390118
+      "casino": 1798535123012
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 19,
     "energi": 99996,
-    "koin": 24429,
+    "koin": 0,
     "fun": {
       "tembakCount": 2,
       "jadiPacar": 1798535213408,
@@ -157547,7 +157546,7 @@
   "6282189786294": {
     "jid": "6282189786294",
     "rpg": {},
-    "exp": 675,
+    "exp": 705,
     "energi": 99999
   },
   "6281528589227": {
@@ -157642,33 +157641,33 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 100,
-      "health": 105,
-      "mana": 53,
+      "stamina": 105,
+      "health": 110,
+      "mana": 105,
       "level": 2,
       "maxHealth": 110,
       "maxMana": 105,
       "maxStamina": 105
     },
-    "exp": 13776,
+    "exp": 12187,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T09:09:55.625Z",
+    "lastSeen": "2026-12-29T09:08:06.911Z",
     "cooldowns": {
       "ngemis": 1798534322512,
       "live": 1798535041524,
       "kerja": 1798535173506,
-      "freelance": 1798535350363,
+      "freelance": 1798535031219,
       "maling": 1798535185443,
-      "saldo": 1798535395792,
+      "saldo": 1798535287760,
       "casino": 1798535136179,
       "judi": 1798534657687,
-      "rest": 1798535370671,
+      "rest": 1798534720335,
       "tebakepep": 1798535223928,
       "tidur": 1798535069895
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
-    "koin": 42669,
+    "koin": 12089,
     "energi": 30,
     "lastStreamer": 1798535122735
   }
