@@ -16355,7 +16355,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9410222,
+    "exp": 9410237,
     "level": 1,
     "koin": 3314102,
     "unlockedFeatures": [],
@@ -44211,15 +44211,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T09:11:32.090Z",
+    "lastSeen": "2026-12-29T09:12:03.248Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99996,
     "isPremium": false,
     "isBanned": false,
-    "exp": 423810,
+    "exp": 423825,
     "level": 1,
-    "koin": 153536,
+    "koin": 128536,
     "unlockedFeatures": [
       "game"
     ],
@@ -44255,7 +44255,7 @@
       "sell": 1798448426723,
       "shop": 1798448443684,
       "use": 1785580936094,
-      "transfer": 1798535485742,
+      "transfer": 1798535523954,
       "quiz": 1785643101382,
       "level": 1789387538442,
       "kerja": 1798535354304,
@@ -151999,7 +151999,7 @@
       "health": 120,
       "mana": 110
     },
-    "exp": 22564,
+    "exp": 22579,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798534869976,
@@ -152039,7 +152039,7 @@
     "lastActiveDate": "29/12/2026",
     "activeDays": 19,
     "energi": 99995,
-    "koin": 0,
+    "koin": 25000,
     "fun": {
       "tembakCount": 2,
       "jadiPacar": 1798535213408,
