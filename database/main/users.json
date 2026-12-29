@@ -4805,7 +4805,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 90850,
+    "exp": 90895,
     "level": 1,
     "koin": 94648,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-29T00:16:31.021Z",
+    "lastSeen": "2026-12-29T00:16:56.032Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4838,7 +4838,7 @@
       "cekfemboy": 1798465228003,
       "ngamen": 1798465597160,
       "ngemis": 1798465857133,
-      "fisht": 1798503391993
+      "fisht": 1798503416035
     },
     "clanId": null,
     "isRegistered": false,
@@ -4866,10 +4866,10 @@
       "jadiPacar": 1798464842448
     },
     "fisch": {
-      "money": 3038,
-      "level": 3,
-      "exp": 45,
-      "expToNextLevel": 169,
+      "money": 81043,
+      "level": 8,
+      "exp": 85,
+      "expToNextLevel": 622,
       "usedFishingRod": "ironrod",
       "fishingRods": {
         "basicrod": {
@@ -4889,47 +4889,22 @@
         },
         "ironrod": {
           "name": "Iron Rod",
-          "luck": 0.02,
-          "speed": 0.03,
+          "luck": 0.07,
+          "speed": 0.08,
           "comboFish": 1,
           "comboMutations": 1,
           "mutationsLuck": 0.001,
           "sellMultiplier": 0.05,
           "price": 25000,
           "description": "Pancingan besi yang lebih kuat.",
-          "level": 1,
+          "level": 6,
           "maxLevel": 10,
-          "exp": 0,
-          "expToNextLevel": 100
+          "exp": 243,
+          "expToNextLevel": 757
         }
       },
       "currentIsland": "mousewood",
-      "inventory": [],
-      "fishFound": [
-        "Largemouth Bass",
-        "Bream",
-        "Trout"
-      ],
-      "mutationFound": [
-        "Shrouded",
-        "Puritas",
-        "Luminescent",
-        "Stardust",
-        "Rainbow Cluster",
-        "Tryhard"
-      ],
-      "fishCaught": 6,
-      "totalEarned": 27838,
-      "gachaTickets": 0,
-      "gachaPity": 0,
-      "prestigeTokens": 0,
-      "prestige": 0,
-      "luckUpgrade": 0,
-      "speedUpgrade": 0,
-      "sellUpgrade": 0,
-      "lastDaily": null,
-      "dailyStreak": 0,
-      "fishingPending": [
+      "inventory": [
         {
           "name": "🧬 Sockeye Salmon",
           "rarity": "uncommon",
@@ -4941,15 +4916,56 @@
             "Chaotic"
           ],
           "isMutated": true
+        },
+        {
+          "name": "🧬 Yellowfin Tuna",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 3.94,
+          "pricePerKg": 180,
+          "price": 6250,
+          "mutations": [
+            "Levitas"
+          ],
+          "isMutated": true
         }
       ],
+      "fishFound": [
+        "Largemouth Bass",
+        "Bream",
+        "Trout",
+        "Sockeye Salmon",
+        "Yellowfin Tuna"
+      ],
+      "mutationFound": [
+        "Shrouded",
+        "Puritas",
+        "Luminescent",
+        "Stardust",
+        "Rainbow Cluster",
+        "Tryhard",
+        "Chaotic",
+        "Levitas"
+      ],
+      "fishCaught": 8,
+      "totalEarned": 105843,
+      "gachaTickets": 0,
+      "gachaPity": 0,
+      "prestigeTokens": 0,
+      "prestige": 0,
+      "luckUpgrade": 0,
+      "speedUpgrade": 0,
+      "sellUpgrade": 0,
+      "lastDaily": null,
+      "dailyStreak": 0,
+      "fishingPending": [],
       "travelFound": [
         "mousewood"
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 7,
-      "lastFishTime": 1798466580660
+      "streak": 8,
+      "lastFishTime": 1798503407623
     }
   },
   "6287864869779": {
