@@ -51555,7 +51555,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 170982,
+    "exp": 170997,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -157066,7 +157066,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T00:57:00.799Z",
+    "lastSeen": "2026-12-29T00:57:09.371Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157079,7 +157079,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52655,
+    "exp": 52670,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157148,7 +157148,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798505824804,
+      "fisht": 1798505829374,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157165,9 +157165,9 @@
       "game"
     ],
     "fisch": {
-      "money": 3963799,
+      "money": 4304369,
       "level": 21,
-      "exp": 2125,
+      "exp": 8935,
       "expToNextLevel": 18799,
       "usedFishingRod": "diamondrod",
       "fishingRods": {
@@ -157203,18 +157203,18 @@
         },
         "diamondrod": {
           "name": "Diamond Rod",
-          "luck": 0.24,
-          "speed": 0.25,
+          "luck": 0.25,
+          "speed": 0.26,
           "comboFish": 2,
           "comboMutations": 1,
           "mutationsLuck": 0.007,
           "sellMultiplier": 0.3,
           "price": 2500000,
           "description": "Pancingan berlian — combo ikan meningkat.",
-          "level": 13,
+          "level": 14,
           "maxLevel": 20,
-          "exp": 9918,
-          "expToNextLevel": 12921
+          "exp": 3807,
+          "expToNextLevel": 19381
         }
       },
       "currentIsland": "mushgroveswamp",
@@ -157266,6 +157266,30 @@
             "Astral"
           ],
           "isMutated": true
+        },
+        {
+          "name": "🧬 Swamp Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 1.95,
+          "pricePerKg": 1680,
+          "price": 31943,
+          "mutations": [
+            "Bloom"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 White Perch",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 4.75,
+          "pricePerKg": 1960,
+          "price": 308627,
+          "mutations": [
+            "Tryhard"
+          ],
+          "isMutated": true
         }
       ],
       "fishFound": [
@@ -157312,10 +157336,12 @@
         "Phoenix",
         "Puritas",
         "Shrouded",
-        "Heavenly"
+        "Heavenly",
+        "Bloom",
+        "Tryhard"
       ],
-      "fishCaught": 38,
-      "totalEarned": 6743599,
+      "fishCaught": 40,
+      "totalEarned": 7084169,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157325,32 +157351,7 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [
-        {
-          "name": "🧬 Swamp Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 1.95,
-          "pricePerKg": 1680,
-          "price": 31943,
-          "mutations": [
-            "Bloom"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 White Perch",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 4.75,
-          "pricePerKg": 1960,
-          "price": 308627,
-          "mutations": [
-            "Tryhard"
-          ],
-          "isMutated": true
-        }
-      ],
+      "fishingPending": [],
       "travelFound": [
         "mousewood",
         "roslitbay",
