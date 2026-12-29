@@ -44211,15 +44211,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T08:50:41.659Z",
+    "lastSeen": "2026-12-29T08:51:52.880Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99983,
     "isPremium": false,
     "isBanned": false,
-    "exp": 398519,
+    "exp": 398710,
     "level": 1,
-    "koin": 296469,
+    "koin": 298238,
     "unlockedFeatures": [
       "game"
     ],
@@ -44259,7 +44259,7 @@
       "quiz": 1785643101382,
       "level": 1789387538442,
       "kerja": 1798534043233,
-      "ngemis": 1798448247637,
+      "ngemis": 1798534316412,
       "mulung": 1785638154595,
       "pintar": 1798436213690,
       "jelek": 1785642695629,
@@ -44311,7 +44311,7 @@
       "maxHealth": 490,
       "mana": 295,
       "maxMana": 295,
-      "stamina": 265,
+      "stamina": 260,
       "maxStamina": 295,
       "attack": 12
     },
@@ -157636,7 +157636,12 @@
   },
   "6285766886352": {
     "jid": "6285766886352",
-    "rpg": {},
-    "exp": 45
+    "rpg": {
+      "stamina": 95
+    },
+    "exp": 60,
+    "name": "Arkan",
+    "lastSeen": "2026-12-29T08:51:59.052Z",
+    "cooldowns": {}
   }
 }
