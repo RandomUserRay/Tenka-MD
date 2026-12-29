@@ -44217,7 +44217,7 @@
     "energi": 99982,
     "isPremium": false,
     "isBanned": false,
-    "exp": 404779,
+    "exp": 404794,
     "level": 1,
     "koin": 438303,
     "unlockedFeatures": [
@@ -44231,7 +44231,7 @@
     "cooldowns": {
       "leaderboard": 1783344081021,
       "afk": 1798424037766,
-      "maling": 1798448256856,
+      "maling": 1798534415286,
       "me": 1785421639685,
       "p": 1785454727127,
       "play": 1798284758525,
@@ -151998,7 +151998,7 @@
       "health": 110,
       "mana": 105
     },
-    "exp": 15387,
+    "exp": 15402,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798290649910,
@@ -157641,18 +157641,19 @@
       "stamina": 45,
       "health": 100
     },
-    "exp": 3015,
+    "exp": 3215,
     "name": "Arkan",
     "lastSeen": "2026-12-29T08:53:34.593Z",
     "cooldowns": {
       "ngemis": 1798534322512,
       "live": 1798534356676,
       "kerja": 1798534368762,
-      "freelance": 1798534397706
+      "freelance": 1798534397706,
+      "maling": 1798534417320
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
-    "koin": 62611,
+    "koin": 70611,
     "energi": 24
   }
 }
