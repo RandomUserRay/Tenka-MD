@@ -30977,8 +30977,8 @@
         "name": "Rafka"
       },
       "6282120201570@s.whatsapp.net": {
-        "count": 49,
-        "lastChat": 1798539924373,
+        "count": 50,
+        "lastChat": 1798540009814,
         "name": "Matias Torres Ar-Rasyid"
       },
       "6285141564258@s.whatsapp.net": {
@@ -31057,8 +31057,8 @@
         "name": "ikyy"
       },
       "6285184653345@s.whatsapp.net": {
-        "count": 62,
-        "lastChat": 1798531988554,
+        "count": 64,
+        "lastChat": 1798540006776,
         "name": "Naasssu"
       },
       "6285602755991@s.whatsapp.net": {
@@ -48104,8 +48104,8 @@
         "name": "kairo xaviera -vib"
       },
       "6289679569897@s.whatsapp.net": {
-        "count": 509,
-        "lastChat": 1798540021816,
+        "count": 503,
+        "lastChat": 1798539623578,
         "name": "⋆ ˚｡⋆୨୧  𝑚𝑎𝑦𝑟𝑎 ୨୧⋆｡˚ ⋆"
       },
       "6285748250884@s.whatsapp.net": {
@@ -48224,8 +48224,8 @@
         "name": "Wise"
       },
       "6285185629882@s.whatsapp.net": {
-        "count": 1009,
-        "lastChat": 1798540047359,
+        "count": 1004,
+        "lastChat": 1798529247696,
         "name": "奈良"
       },
       "6283874532450@s.whatsapp.net": {
@@ -63777,8 +63777,8 @@
         "name": "Zay"
       },
       "6285196007841@s.whatsapp.net": {
-        "count": 136,
-        "lastChat": 1798539899320,
+        "count": 140,
+        "lastChat": 1798540054602,
         "name": "Saed Like bakso"
       },
       "6285701106957@s.whatsapp.net": {
@@ -63792,8 +63792,8 @@
         "name": "Razroks • 夜の影"
       },
       "6281273632015@s.whatsapp.net": {
-        "count": 310,
-        "lastChat": 1798539927394,
+        "count": 316,
+        "lastChat": 1798540039304,
         "name": "ilan"
       },
       "6285762463308@s.whatsapp.net": {
@@ -63842,8 +63842,8 @@
         "name": "oskarr"
       },
       "6289660237890@s.whatsapp.net": {
-        "count": 25,
-        "lastChat": 1798346238177,
+        "count": 30,
+        "lastChat": 1798539980822,
         "name": "~d3m0n~"
       },
       "6281373454593@s.whatsapp.net": {
@@ -63953,7 +63953,11 @@
     "warnings": {},
     "scheduleOpen": "05:00",
     "scheduleClose": "23:00",
-    "antiswgc": "on"
+    "antiswgc": "on",
+    "toxicWords": [
+      "<anjing>"
+    ],
+    "antiphising": "on"
   },
   "120363432485477370@g.us": {
     "chatStats": {
