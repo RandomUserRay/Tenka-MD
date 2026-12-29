@@ -44213,15 +44213,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T12:26:25.149Z",
+    "lastSeen": "2026-12-29T12:26:59.019Z",
     "jid": "6285187952793",
     "number": "6285187952793",
-    "energi": 99955,
+    "energi": 99954,
     "isPremium": false,
     "isBanned": false,
-    "exp": 482678,
+    "exp": 482708,
     "level": 1,
-    "koin": 85136,
+    "koin": 0,
     "unlockedFeatures": [
       "game"
     ],
@@ -44239,7 +44239,7 @@
       "play": 1798284758525,
       "robloxstalk": 1789655960195,
       "casino": 1798547054596,
-      "saldo": 1798547112525,
+      "saldo": 1798547213828,
       "terima": 1798535213882,
       "freelance": 1798547003336,
       "live": 1798547000078,
@@ -157685,9 +157685,9 @@
       "maxStamina": 150,
       "guildId": "guild_1798536567796"
     },
-    "exp": 100147,
+    "exp": 100192,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T12:25:42.431Z",
+    "lastSeen": "2026-12-29T12:27:03.048Z",
     "cooldowns": {
       "ngemis": 1798544149890,
       "live": 1798546992953,
@@ -157709,13 +157709,15 @@
       "buyenergi": 1798546969827,
       "absen": 1798546941258,
       "energi": 1798547128398,
-      "shop": 1798547142908
+      "shop": 1798547218455
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
-    "koin": 1175410,
+    "koin": 1172410,
     "energi": 0,
     "lastStreamer": 1798544590522,
-    "inventory": {}
+    "inventory": {
+      "stamina": 3
+    }
   }
 }
