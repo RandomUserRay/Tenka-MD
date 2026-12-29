@@ -44213,13 +44213,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T12:22:15.968Z",
+    "lastSeen": "2026-12-29T12:22:36.791Z",
     "jid": "6285187952793",
     "number": "6285187952793",
-    "energi": 99960,
+    "energi": 99959,
     "isPremium": false,
     "isBanned": false,
-    "exp": 479181,
+    "exp": 479196,
     "level": 1,
     "koin": 10991,
     "unlockedFeatures": [
@@ -44306,7 +44306,8 @@
       "guild": 1798546813412,
       "tebaknegara": 1798536828172,
       "pacar": 1798538206611,
-      "tembak": 1798538228925
+      "tembak": 1798538228925,
+      "quran": 1798546958406
     },
     "clanId": null,
     "isRegistered": false,
@@ -152006,7 +152007,7 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-29T12:22:17.518Z",
+    "lastSeen": "2026-12-29T12:22:35.944Z",
     "jid": "6285220336923",
     "rpg": {
       "stamina": 36,
@@ -152017,7 +152018,7 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 26920,
+    "exp": 26935,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798534869976,
@@ -152062,7 +152063,8 @@
       "allmenu": 1798546872856,
       "murrotal": 1798546902185,
       "quran": 1798546915342,
-      "absen": 1798546938664
+      "absen": 1798546938664,
+      "mulaiabsen": 1798546956500
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 19,
