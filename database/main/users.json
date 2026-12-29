@@ -83102,12 +83102,12 @@
   },
   "601120999441": {
     "jid": "601120999441",
-    "name": "Qazim",
+    "name": "Rusdi",
     "number": "601120999441",
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 57525,
+    "exp": 57540,
     "level": 1,
     "koin": 26084,
     "saldo": 0,
@@ -83117,7 +83117,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-10-04T06:10:17.208Z",
+    "lastSeen": "2026-12-29T03:26:54.245Z",
     "cooldowns": {
       "mancing": 1789461934997,
       "rest": 1789890604544,
@@ -83144,7 +83144,7 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "stamina": 42,
+      "stamina": 32,
       "health": 105,
       "mana": 53,
       "maxHealth": 150,
