@@ -44213,15 +44213,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T12:20:27.202Z",
+    "lastSeen": "2026-12-29T12:20:59.067Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99961,
     "isPremium": false,
     "isBanned": false,
-    "exp": 478492,
+    "exp": 478522,
     "level": 1,
-    "koin": 0,
+    "koin": 30000,
     "unlockedFeatures": [
       "game"
     ],
@@ -44302,7 +44302,7 @@
       "konsol": 1798467496832,
       "tebakepep": 1798534813310,
       "putus": 1798535252052,
-      "clan": 1798546796284,
+      "clan": 1798546859487,
       "guild": 1798546813412,
       "tebaknegara": 1798536828172,
       "pacar": 1798538206611,
@@ -157677,9 +157677,9 @@
       "maxStamina": 145,
       "guildId": "guild_1798536567796"
     },
-    "exp": 96618,
+    "exp": 96633,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T12:20:12.223Z",
+    "lastSeen": "2026-12-29T12:20:59.100Z",
     "cooldowns": {
       "ngemis": 1798544149890,
       "live": 1798546337928,
@@ -157702,7 +157702,7 @@
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
-    "koin": 1185673,
+    "koin": 1155673,
     "energi": 0,
     "lastStreamer": 1798544590522,
     "inventory": {}
