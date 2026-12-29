@@ -157066,7 +157066,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T01:00:29.022Z",
+    "lastSeen": "2026-12-29T01:01:02.403Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157079,7 +157079,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52955,
+    "exp": 53000,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157148,7 +157148,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798506033029,
+      "fisht": 1798506062410,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157165,10 +157165,10 @@
       "game"
     ],
     "fisch": {
-      "money": 13188496,
-      "level": 25,
-      "exp": 24946,
-      "expToNextLevel": 53688,
+      "money": 20231243,
+      "level": 27,
+      "exp": 42317,
+      "expToNextLevel": 90732,
       "usedFishingRod": "diamondrod",
       "fishingRods": {
         "basicrod": {
@@ -157203,18 +157203,18 @@
         },
         "diamondrod": {
           "name": "Diamond Rod",
-          "luck": 0.28,
-          "speed": 0.29,
+          "luck": 0.3,
+          "speed": 0.31,
           "comboFish": 2,
           "comboMutations": 1,
           "mutationsLuck": 0.007,
           "sellMultiplier": 0.3,
           "price": 2500000,
           "description": "Pancingan berlian — combo ikan meningkat.",
-          "level": 17,
+          "level": 19,
           "maxLevel": 20,
-          "exp": 44065,
-          "expToNextLevel": 65409
+          "exp": 21396,
+          "expToNextLevel": 147169
         }
       },
       "currentIsland": "terrapinisland",
@@ -157242,6 +157242,54 @@
             "Rainbow Cluster"
           ],
           "isMutated": true
+        },
+        {
+          "name": "🧬 Sea Bass",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 19.92,
+          "pricePerKg": 3800,
+          "price": 959450,
+          "mutations": [
+            "Aurora"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 45.11,
+          "pricePerKg": 3400,
+          "price": 2392632,
+          "mutations": [
+            "Prismize"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Sea Bass",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 51.24,
+          "pricePerKg": 3800,
+          "price": 2278134,
+          "mutations": [
+            "Crimson"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Smallmouth Bass",
+          "rarity": "rare",
+          "type": "fish",
+          "kg": 6.54,
+          "pricePerKg": 7800,
+          "price": 1412531,
+          "mutations": [
+            "Nocturnal"
+          ],
+          "isMutated": true
         }
       ],
       "fishFound": [
@@ -157262,7 +157310,9 @@
         "Fungal Cluster",
         "Grey Carp",
         "Swamp Bass",
-        "Bowfin"
+        "Bowfin",
+        "Sea Bass",
+        "Smallmouth Bass"
       ],
       "mutationFound": [
         "Diurnal",
@@ -157298,10 +157348,12 @@
         "Frozen",
         "Mossy",
         "Levitas",
-        "Glacial"
+        "Glacial",
+        "Aurora",
+        "Nocturnal"
       ],
-      "fishCaught": 52,
-      "totalEarned": 16068296,
+      "fishCaught": 56,
+      "totalEarned": 23111043,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157311,32 +157363,7 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 19.92,
-          "pricePerKg": 3800,
-          "price": 959450,
-          "mutations": [
-            "Aurora"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 45.11,
-          "pricePerKg": 3400,
-          "price": 2392632,
-          "mutations": [
-            "Prismize"
-          ],
-          "isMutated": true
-        }
-      ],
+      "fishingPending": [],
       "travelFound": [
         "mousewood",
         "roslitbay",
@@ -157345,8 +157372,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 36,
-      "lastFishTime": 1798506029026
+      "streak": 37,
+      "lastFishTime": 1798506050369
     }
   },
   "6287766467974": {
