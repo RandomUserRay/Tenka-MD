@@ -46035,7 +46035,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 21231,
+    "exp": 21246,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -157067,7 +157067,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T01:01:54.956Z",
+    "lastSeen": "2026-12-29T04:51:39.170Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157080,7 +157080,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 53090,
+    "exp": 53105,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157149,7 +157149,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798506114959,
+      "fisht": 1798519899177,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157166,7 +157166,7 @@
       "game"
     ],
     "fisch": {
-      "money": 47891774,
+      "money": 102504413,
       "level": 31,
       "exp": 209130,
       "expToNextLevel": 259136,
@@ -157234,34 +157234,7 @@
         }
       },
       "currentIsland": "terrapinisland",
-      "inventory": [
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 13.32,
-          "pricePerKg": 3800,
-          "price": 3074922,
-          "mutations": [
-            "Astral",
-            "Mythical"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 33.01,
-          "pricePerKg": 3400,
-          "price": 33333504,
-          "mutations": [
-            "Mossy",
-            "Chilled"
-          ],
-          "isMutated": true
-        }
-      ],
+      "inventory": [],
       "fishFound": [
         "Trout",
         "Red Snapper",
@@ -157325,7 +157298,7 @@
         "Chilled"
       ],
       "fishCaught": 58,
-      "totalEarned": 75771574,
+      "totalEarned": 130384213,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
