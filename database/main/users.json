@@ -44217,9 +44217,9 @@
     "energi": 99996,
     "isPremium": false,
     "isBanned": false,
-    "exp": 423825,
+    "exp": 423840,
     "level": 1,
-    "koin": 128536,
+    "koin": 129536,
     "unlockedFeatures": [
       "game"
     ],
@@ -151999,7 +151999,7 @@
       "health": 120,
       "mana": 110
     },
-    "exp": 22579,
+    "exp": 22609,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798534869976,
@@ -157650,9 +157650,9 @@
       "maxMana": 105,
       "maxStamina": 105
     },
-    "exp": 16432,
+    "exp": 16462,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T09:11:03.182Z",
+    "lastSeen": "2026-12-29T09:12:18.157Z",
     "cooldowns": {
       "ngemis": 1798535436009,
       "live": 1798535041524,
@@ -157664,11 +157664,12 @@
       "judi": 1798534657687,
       "rest": 1798535370671,
       "tebakepep": 1798535223928,
-      "tidur": 1798535069895
+      "tidur": 1798535069895,
+      "transfer": 1798535538467
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
-    "koin": 67669,
+    "koin": 66669,
     "energi": 30,
     "lastStreamer": 1798535122735
   }
