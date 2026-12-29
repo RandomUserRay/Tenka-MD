@@ -51180,10 +51180,10 @@
     "jid": "60198016344",
     "name": "wibu",
     "number": "60198016344",
-    "energi": 99998,
+    "energi": 99996,
     "isPremium": false,
     "isBanned": false,
-    "exp": 25497,
+    "exp": 25512,
     "level": 1,
     "koin": 15174,
     "unlockedFeatures": [],
@@ -51192,7 +51192,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-29T14:02:51.559Z",
+    "lastSeen": "2026-12-29T14:02:59.352Z",
     "cooldowns": {
       "level": 1786972837757,
       "tekateki": 1798285952738,
@@ -51216,7 +51216,9 @@
       "marry": 1798385971321,
       "menu": 1798434581739,
       "pinter": 1798437323537,
-      "absen": 1798437409736
+      "absen": 1798437409736,
+      "play": 1798552977990,
+      "ytmp4": 1798552981779
     },
     "clanId": null,
     "isRegistered": false,
@@ -51237,8 +51239,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "28/12/2026",
-    "activeDays": 3
+    "lastActiveDate": "29/12/2026",
+    "activeDays": 4
   },
   "6282258512326": {
     "jid": "6282258512326",
@@ -157122,7 +157124,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 66638,
+    "exp": 66653,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798546407910,
