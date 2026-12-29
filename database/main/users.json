@@ -1,13 +1,13 @@
 {
   "6285755379245": {
     "name": "Zay",
-    "lastSeen": "2026-12-29T05:13:28.838Z",
+    "lastSeen": "2026-12-28T15:44:06.808Z",
     "jid": "6285755379245",
     "number": "6285755379245",
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9000297834,
+    "exp": 9000297684,
     "level": 1,
     "koin": 90036390,
     "unlockedFeatures": [],
@@ -139,8 +139,8 @@
       ],
       "time": 1786853090787
     },
-    "lastActiveDate": "29/12/2026",
-    "activeDays": 98,
+    "lastActiveDate": "28/12/2026",
+    "activeDays": 97,
     "customBio": "gw pria sigma, dan jago coding",
     "customRoles": [
       {
@@ -157067,7 +157067,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T05:11:07.396Z",
+    "lastSeen": "2026-12-29T05:13:41.232Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157080,7 +157080,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 53375,
+    "exp": 53405,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157149,7 +157149,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798521067404,
+      "fisht": 1798521221240,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157166,10 +157166,10 @@
       "game"
     ],
     "fisch": {
-      "money": 876355036,
-      "level": 40,
-      "exp": 1281861,
-      "expToNextLevel": 2747988,
+      "money": 957158440,
+      "level": 41,
+      "exp": 149939,
+      "expToNextLevel": 3572384,
       "usedFishingRod": "mythicrod",
       "fishingRods": {
         "basicrod": {
@@ -157244,7 +157244,7 @@
           "description": "Pancingan mythic — memanggil ikan langka.",
           "level": 26,
           "maxLevel": 30,
-          "exp": 291521,
+          "exp": 1907587,
           "expToNextLevel": 2514505
         }
       },
@@ -157288,6 +157288,45 @@
             "Crimson"
           ],
           "isMutated": true
+        },
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 29.25,
+          "pricePerKg": 3400,
+          "price": 15663420,
+          "mutations": [
+            "Infernal",
+            "Gemstone"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Gudgeon",
+          "rarity": "rare",
+          "type": "fish",
+          "kg": 1.68,
+          "pricePerKg": 6400,
+          "price": 1100736,
+          "mutations": [
+            "Aurora",
+            "Gemstone"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Redeye Bass",
+          "rarity": "mythic",
+          "type": "fish",
+          "kg": 7.02,
+          "pricePerKg": 72400,
+          "price": 64039248,
+          "mutations": [
+            "Toxic",
+            "Astral"
+          ],
+          "isMutated": true
         }
       ],
       "fishFound": [
@@ -157311,7 +157350,8 @@
         "Bowfin",
         "Sea Bass",
         "Smallmouth Bass",
-        "Gudgeon"
+        "Gudgeon",
+        "Redeye Bass"
       ],
       "mutationFound": [
         "Diurnal",
@@ -157357,10 +157397,11 @@
         "Seeker",
         "Snowy",
         "Stardust",
-        "Blessed"
+        "Blessed",
+        "Toxic"
       ],
-      "fishCaught": 70,
-      "totalEarned": 1154234836,
+      "fishCaught": 73,
+      "totalEarned": 1235038240,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157379,8 +157420,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 43,
-      "lastFishTime": 1798521036191
+      "streak": 44,
+      "lastFishTime": 1798521214574
     }
   },
   "6287766467974": {
