@@ -44211,15 +44211,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T09:25:38.637Z",
+    "lastSeen": "2026-12-29T09:25:52.894Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99987,
     "isPremium": false,
     "isBanned": false,
-    "exp": 428376,
+    "exp": 428391,
     "level": 1,
-    "koin": 52845,
+    "koin": 27845,
     "unlockedFeatures": [
       "game"
     ],
@@ -44255,7 +44255,7 @@
       "sell": 1798448426723,
       "shop": 1798448443684,
       "use": 1785580936094,
-      "transfer": 1798536338900,
+      "transfer": 1798536353318,
       "quiz": 1785643101382,
       "level": 1789387538442,
       "kerja": 1798536084859,
@@ -157644,7 +157644,7 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 55,
+      "stamina": 45,
       "health": 75,
       "mana": 53,
       "level": 3,
@@ -157652,9 +157652,9 @@
       "maxMana": 110,
       "maxStamina": 110
     },
-    "exp": 26486,
+    "exp": 26501,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T09:25:14.192Z",
+    "lastSeen": "2026-12-29T09:25:56.909Z",
     "cooldowns": {
       "ngemis": 1798535738059,
       "live": 1798535963416,
@@ -157672,7 +157672,7 @@
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
-    "koin": 0,
+    "koin": 25000,
     "energi": 20,
     "lastStreamer": 1798535122735
   }
