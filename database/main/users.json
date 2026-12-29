@@ -44213,15 +44213,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T12:25:38.789Z",
+    "lastSeen": "2026-12-29T12:26:25.149Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99955,
     "isPremium": false,
     "isBanned": false,
-    "exp": 482663,
+    "exp": 482678,
     "level": 1,
-    "koin": 86136,
+    "koin": 85136,
     "unlockedFeatures": [
       "game"
     ],
@@ -44255,7 +44255,7 @@
       "train": 1785495954352,
       "stamina": 1798284255121,
       "sell": 1798448426723,
-      "shop": 1798547139228,
+      "shop": 1798547185814,
       "use": 1785580936094,
       "transfer": 1798536353318,
       "quiz": 1785643101382,
@@ -44336,7 +44336,8 @@
       "kaleng": 7,
       "kardus": 3,
       "sampah": 3,
-      "koran": 2
+      "koran": 2,
+      "stamina": 1
     },
     "access": [],
     "saldo": 0,
