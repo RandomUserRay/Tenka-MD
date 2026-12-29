@@ -157124,7 +157124,7 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-29T22:08:44.644Z",
+    "lastSeen": "2026-12-29T22:09:05.927Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 140,
@@ -157137,7 +157137,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 80184,
+    "exp": 80214,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798546407910,
@@ -157206,7 +157206,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798582125083,
+      "fisht": 1798582139523,
       "siapakahaku": 1798466159102,
       "meow": 1798522496578,
       "pat": 1798522531926,
@@ -157234,9 +157234,9 @@
       "game"
     ],
     "fisch": {
-      "money": 3831463104,
+      "money": 3876630030,
       "level": 47,
-      "exp": 1944599,
+      "exp": 2847936,
       "expToNextLevel": 17243209,
       "usedFishingRod": "mythicrod",
       "fishingRods": {
@@ -157512,6 +157512,45 @@
             "Infernal"
           ],
           "isMutated": true
+        },
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 27.96,
+          "pricePerKg": 3400,
+          "price": 26617920,
+          "mutations": [
+            "Snowy",
+            "Nuclear"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Sea Bass",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 20.59,
+          "pricePerKg": 3800,
+          "price": 5271574,
+          "mutations": [
+            "Lost",
+            "Aurulent"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 4.83,
+          "pricePerKg": 3400,
+          "price": 13277432,
+          "mutations": [
+            "Mossy",
+            "Serene"
+          ],
+          "isMutated": true
         }
       ],
       "fishFound": [
@@ -157589,10 +157628,11 @@
         "Universe",
         "Greedy",
         "Nova",
-        "Spirit"
+        "Spirit",
+        "Aurulent"
       ],
-      "fishCaught": 94,
-      "totalEarned": 4109342904,
+      "fishCaught": 97,
+      "totalEarned": 4154509830,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157604,28 +157644,15 @@
       "dailyStreak": 0,
       "fishingPending": [
         {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
+          "name": "🧬 Smallmouth Bass",
+          "rarity": "rare",
           "type": "fish",
-          "kg": 27.96,
-          "pricePerKg": 3400,
-          "price": 26617920,
+          "kg": 42.25,
+          "pricePerKg": 7800,
+          "price": 64880220,
           "mutations": [
-            "Snowy",
-            "Nuclear"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 20.59,
-          "pricePerKg": 3800,
-          "price": 5271574,
-          "mutations": [
-            "Lost",
-            "Aurulent"
+            "Shrouded",
+            "Stardust"
           ],
           "isMutated": true
         },
@@ -157633,12 +157660,25 @@
           "name": "🧬 Largemouth Bass",
           "rarity": "common",
           "type": "fish",
-          "kg": 4.83,
+          "kg": 32.1,
           "pricePerKg": 3400,
-          "price": 13277432,
+          "price": 3437910,
           "mutations": [
-            "Mossy",
-            "Serene"
+            "Celestial",
+            "Ember"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 44.44,
+          "pricePerKg": 3400,
+          "price": 12692064,
+          "mutations": [
+            "Nuclear",
+            "Atlantean"
           ],
           "isMutated": true
         }
@@ -157651,8 +157691,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 52,
-      "lastFishTime": 1798582102172
+      "streak": 53,
+      "lastFishTime": 1798582145929
     },
     "registeredAt": 1798581811451
   },
