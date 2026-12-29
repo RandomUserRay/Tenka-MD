@@ -157066,7 +157066,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T01:01:09.222Z",
+    "lastSeen": "2026-12-29T01:01:29.996Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157079,7 +157079,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 53015,
+    "exp": 53045,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157148,7 +157148,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798506069228,
+      "fisht": 1798506090000,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157165,7 +157165,7 @@
       "game"
     ],
     "fisch": {
-      "money": 36483348,
+      "money": 11483348,
       "level": 27,
       "exp": 42317,
       "expToNextLevel": 90732,
@@ -157215,6 +157215,21 @@
           "maxLevel": 20,
           "exp": 21396,
           "expToNextLevel": 147169
+        },
+        "ancientrod": {
+          "name": "Ancient Rod",
+          "luck": 0.2,
+          "speed": 0.2,
+          "comboFish": 2,
+          "comboMutations": 2,
+          "mutationsLuck": 0.015,
+          "sellMultiplier": 0.5,
+          "price": 25000000,
+          "description": "Pancingan kuno — mutasi combo meningkat.",
+          "level": 1,
+          "maxLevel": 25,
+          "exp": 0,
+          "expToNextLevel": 100
         }
       },
       "currentIsland": "terrapinisland",
