@@ -44213,13 +44213,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T12:22:59.606Z",
+    "lastSeen": "2026-12-29T12:23:17.524Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99959,
     "isPremium": false,
     "isBanned": false,
-    "exp": 480185,
+    "exp": 482498,
     "level": 1,
     "koin": 39318,
     "unlockedFeatures": [
@@ -44241,8 +44241,8 @@
       "casino": 1798546774720,
       "saldo": 1798546976745,
       "terima": 1798535213882,
-      "freelance": 1798546695644,
-      "live": 1798546707620,
+      "freelance": 1798547003336,
+      "live": 1798547000078,
       "rest": 1798546790452,
       "mancing": 1798448396210,
       "inv": 1789463822126,
@@ -44320,7 +44320,7 @@
       "maxHealth": 580,
       "mana": 340,
       "maxMana": 340,
-      "stamina": 340,
+      "stamina": 315,
       "maxStamina": 340,
       "attack": 12,
       "guildId": "guild_1798536567796"
@@ -152007,7 +152007,7 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-29T12:23:05.240Z",
+    "lastSeen": "2026-12-29T12:23:19.213Z",
     "jid": "6285220336923",
     "rpg": {
       "stamina": 36,
@@ -152018,7 +152018,7 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 26980,
+    "exp": 26995,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798534869976,
@@ -152062,13 +152062,13 @@
       "guildcreate": 1798537948116,
       "allmenu": 1798546872856,
       "murrotal": 1798546902185,
-      "quran": 1798546987083,
+      "quran": 1798547002784,
       "absen": 1798546938664,
       "mulaiabsen": 1798546956500
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 19,
-    "energi": 99983,
+    "energi": 99982,
     "koin": 0,
     "fun": {
       "tembakCount": 2,
@@ -157674,7 +157674,7 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 70,
+      "stamina": 45,
       "health": 190,
       "mana": 145,
       "level": 10,
@@ -157683,9 +157683,9 @@
       "maxStamina": 145,
       "guildId": "guild_1798536567796"
     },
-    "exp": 97365,
+    "exp": 97380,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T12:23:08.000Z",
+    "lastSeen": "2026-12-29T12:23:20.524Z",
     "cooldowns": {
       "ngemis": 1798544149890,
       "live": 1798546992953,
