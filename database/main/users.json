@@ -51183,7 +51183,7 @@
     "energi": 99996,
     "isPremium": false,
     "isBanned": false,
-    "exp": 25587,
+    "exp": 25602,
     "level": 1,
     "koin": 15174,
     "unlockedFeatures": [],
@@ -51192,7 +51192,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-29T14:07:05.537Z",
+    "lastSeen": "2026-12-29T14:07:17.770Z",
     "cooldowns": {
       "level": 1786972837757,
       "tekateki": 1798285952738,
@@ -51219,7 +51219,8 @@
       "absen": 1798437409736,
       "play": 1798552977990,
       "ytmp4": 1798552981779,
-      "menucat": 1798553225722
+      "menucat": 1798553225722,
+      "ping": 1798553239099
     },
     "clanId": null,
     "isRegistered": false,
