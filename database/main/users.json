@@ -157066,7 +157066,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T00:55:54.304Z",
+    "lastSeen": "2026-12-29T00:56:22.512Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157079,7 +157079,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52565,
+    "exp": 52595,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157148,7 +157148,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798505754308,
+      "fisht": 1798505782514,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157165,9 +157165,9 @@
       "game"
     ],
     "fisch": {
-      "money": 3640041,
+      "money": 3784715,
       "level": 20,
-      "exp": 10113,
+      "exp": 13005,
       "expToNextLevel": 14461,
       "usedFishingRod": "diamondrod",
       "fishingRods": {
@@ -157213,12 +157213,37 @@
           "description": "Pancingan berlian — combo ikan meningkat.",
           "level": 13,
           "maxLevel": 20,
-          "exp": 3445,
+          "exp": 6337,
           "expToNextLevel": 12921
         }
       },
       "currentIsland": "mushgroveswamp",
-      "inventory": [],
+      "inventory": [
+        {
+          "name": "🧬 White Perch",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 2.4,
+          "pricePerKg": 1960,
+          "price": 68795,
+          "mutations": [
+            "Shrouded"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Swamp Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 3.86,
+          "pricePerKg": 1680,
+          "price": 75879,
+          "mutations": [
+            "Heavenly"
+          ],
+          "isMutated": true
+        }
+      ],
       "fishFound": [
         "Trout",
         "Red Snapper",
@@ -157261,10 +157286,12 @@
         "Serene",
         "Aureolin",
         "Phoenix",
-        "Puritas"
+        "Puritas",
+        "Shrouded",
+        "Heavenly"
       ],
-      "fishCaught": 34,
-      "totalEarned": 6419841,
+      "fishCaught": 36,
+      "totalEarned": 6564515,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157282,8 +157309,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 26,
-      "lastFishTime": 1798499027383
+      "streak": 27,
+      "lastFishTime": 1798505775500
     }
   },
   "6287766467974": {
