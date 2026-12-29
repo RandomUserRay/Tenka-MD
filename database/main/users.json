@@ -157124,7 +157124,7 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-29T22:07:12.162Z",
+    "lastSeen": "2026-12-29T22:07:41.258Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 140,
@@ -157137,7 +157137,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 80064,
+    "exp": 80094,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798546407910,
@@ -157206,7 +157206,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798582032164,
+      "fisht": 1798582058384,
       "siapakahaku": 1798466159102,
       "meow": 1798522496578,
       "pat": 1798522531926,
@@ -157522,7 +157522,47 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 Chinook Salmon",
+          "rarity": "mythic",
+          "type": "fish",
+          "kg": 72.02,
+          "pricePerKg": 81200,
+          "price": 1657914804,
+          "mutations": [
+            "Diurnal",
+            "Toxic"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Sea Bass",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 29.21,
+          "pricePerKg": 3800,
+          "price": 46764965,
+          "mutations": [
+            "Umbra",
+            "Puritas"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Sea Bass",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 51.66,
+          "pricePerKg": 3800,
+          "price": 61837020,
+          "mutations": [
+            "Evil",
+            "Chilled"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood",
         "roslitbay",
@@ -157531,8 +157571,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 49,
-      "lastFishTime": 1798582025710
+      "streak": 50,
+      "lastFishTime": 1798582055060
     },
     "registeredAt": 1798581811451
   },
