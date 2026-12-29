@@ -157066,7 +157066,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T01:00:09.485Z",
+    "lastSeen": "2026-12-29T01:00:29.022Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157079,7 +157079,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52925,
+    "exp": 52955,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157148,7 +157148,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798506013489,
+      "fisht": 1798506033029,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157165,10 +157165,10 @@
       "game"
     ],
     "fisch": {
-      "money": 7729624,
-      "level": 22,
-      "exp": 13275,
-      "expToNextLevel": 24438,
+      "money": 13188496,
+      "level": 25,
+      "exp": 24946,
+      "expToNextLevel": 53688,
       "usedFishingRod": "diamondrod",
       "fishingRods": {
         "basicrod": {
@@ -157203,22 +157203,47 @@
         },
         "diamondrod": {
           "name": "Diamond Rod",
-          "luck": 0.26,
-          "speed": 0.27,
+          "luck": 0.28,
+          "speed": 0.29,
           "comboFish": 2,
           "comboMutations": 1,
           "mutationsLuck": 0.007,
           "sellMultiplier": 0.3,
           "price": 2500000,
           "description": "Pancingan berlian — combo ikan meningkat.",
-          "level": 15,
+          "level": 17,
           "maxLevel": 20,
-          "exp": 7565,
-          "expToNextLevel": 29071
+          "exp": 44065,
+          "expToNextLevel": 65409
         }
       },
       "currentIsland": "terrapinisland",
-      "inventory": [],
+      "inventory": [
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 36.22,
+          "pricePerKg": 3400,
+          "price": 2881656,
+          "mutations": [
+            "Glacial"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 48.59,
+          "pricePerKg": 3400,
+          "price": 2577216,
+          "mutations": [
+            "Rainbow Cluster"
+          ],
+          "isMutated": true
+        }
+      ],
       "fishFound": [
         "Trout",
         "Red Snapper",
@@ -157275,8 +157300,8 @@
         "Levitas",
         "Glacial"
       ],
-      "fishCaught": 50,
-      "totalEarned": 10609424,
+      "fishCaught": 52,
+      "totalEarned": 16068296,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157288,14 +157313,14 @@
       "dailyStreak": 0,
       "fishingPending": [
         {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
+          "name": "🧬 Sea Bass",
+          "rarity": "uncommon",
           "type": "fish",
-          "kg": 36.22,
-          "pricePerKg": 3400,
-          "price": 2881656,
+          "kg": 19.92,
+          "pricePerKg": 3800,
+          "price": 959450,
           "mutations": [
-            "Glacial"
+            "Aurora"
           ],
           "isMutated": true
         },
@@ -157303,11 +157328,11 @@
           "name": "🧬 Largemouth Bass",
           "rarity": "common",
           "type": "fish",
-          "kg": 48.59,
+          "kg": 45.11,
           "pricePerKg": 3400,
-          "price": 2577216,
+          "price": 2392632,
           "mutations": [
-            "Rainbow Cluster"
+            "Prismize"
           ],
           "isMutated": true
         }
@@ -157320,8 +157345,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 35,
-      "lastFishTime": 1798506009487
+      "streak": 36,
+      "lastFishTime": 1798506029026
     }
   },
   "6287766467974": {
