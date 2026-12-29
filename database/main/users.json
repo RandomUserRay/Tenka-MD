@@ -44211,13 +44211,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T09:32:30.509Z",
+    "lastSeen": "2026-12-29T09:33:22.579Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99985,
     "isPremium": false,
     "isBanned": false,
-    "exp": 433007,
+    "exp": 433022,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -157647,7 +157647,7 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 80,
+      "stamina": 55,
       "health": 130,
       "mana": 115,
       "level": 4,
@@ -157656,14 +157656,14 @@
       "maxStamina": 115,
       "guildId": "guild_1798536567796"
     },
-    "exp": 32341,
+    "exp": 33284,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T09:33:03.450Z",
+    "lastSeen": "2026-12-29T09:33:16.750Z",
     "cooldowns": {
       "ngemis": 1798536654843,
       "live": 1798536787716,
       "kerja": 1798536732955,
-      "freelance": 1798536387461,
+      "freelance": 1798536801334,
       "maling": 1798535979511,
       "saldo": 1798536718511,
       "casino": 1798536758832,
@@ -157677,7 +157677,7 @@
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
-    "koin": 103106,
+    "koin": 121685,
     "energi": 19,
     "lastStreamer": 1798535122735
   }
