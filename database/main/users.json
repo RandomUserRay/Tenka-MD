@@ -157066,7 +157066,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T00:57:09.371Z",
+    "lastSeen": "2026-12-29T00:57:47.317Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157079,7 +157079,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52670,
+    "exp": 52715,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157148,7 +157148,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798505829374,
+      "fisht": 1798505867320,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157165,9 +157165,9 @@
       "game"
     ],
     "fisch": {
-      "money": 4304369,
+      "money": 4515092,
       "level": 21,
-      "exp": 8935,
+      "exp": 13148,
       "expToNextLevel": 18799,
       "usedFishingRod": "diamondrod",
       "fishingRods": {
@@ -157213,7 +157213,7 @@
           "description": "Pancingan berlian — combo ikan meningkat.",
           "level": 14,
           "maxLevel": 20,
-          "exp": 3807,
+          "exp": 8020,
           "expToNextLevel": 19381
         }
       },
@@ -157290,6 +157290,30 @@
             "Tryhard"
           ],
           "isMutated": true
+        },
+        {
+          "name": "🧬 Swamp Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 2.38,
+          "pricePerKg": 1680,
+          "price": 124728,
+          "mutations": [
+            "Mastered"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 White Perch",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 1.5,
+          "pricePerKg": 1960,
+          "price": 85995,
+          "mutations": [
+            "Glowy"
+          ],
+          "isMutated": true
         }
       ],
       "fishFound": [
@@ -157338,10 +157362,12 @@
         "Shrouded",
         "Heavenly",
         "Bloom",
-        "Tryhard"
+        "Tryhard",
+        "Mastered",
+        "Glowy"
       ],
-      "fishCaught": 40,
-      "totalEarned": 7084169,
+      "fishCaught": 42,
+      "totalEarned": 7294892,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157359,8 +157385,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 29,
-      "lastFishTime": 1798505820802
+      "streak": 30,
+      "lastFishTime": 1798505859443
     }
   },
   "6287766467974": {
