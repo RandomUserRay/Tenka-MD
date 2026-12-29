@@ -157067,10 +157067,10 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T05:32:48.907Z",
+    "lastSeen": "2026-12-29T05:33:00.463Z",
     "jid": "6283178722462",
     "rpg": {
-      "stamina": 70,
+      "stamina": 60,
       "level": 6,
       "maxHealth": 150,
       "maxMana": 125,
@@ -157080,7 +157080,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 54810,
+    "exp": 55376,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157090,7 +157090,7 @@
       "mario": 1798285895134,
       "asahotak": 1798285942127,
       "tebakprofesi": 1798286202570,
-      "work": 1798521244381,
+      "work": 1798522385283,
       "jelek": 1798286600523,
       "bodoh": 1798286615532,
       "ganteng": 1798286997948,
@@ -157149,13 +157149,13 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798522369467,
+      "fisht": 1798522375062,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 4,
     "energi": 99999,
-    "koin": 68476,
+    "koin": 73837,
     "fun": {
       "tembakCount": 3,
       "pasangan": "6287873301235@s.whatsapp.net",
@@ -157166,9 +157166,9 @@
       "game"
     ],
     "fisch": {
-      "money": 957158440,
+      "money": 995252650,
       "level": 41,
-      "exp": 149939,
+      "exp": 911822,
       "expToNextLevel": 3572384,
       "usedFishingRod": "mythicrod",
       "fishingRods": {
@@ -157234,18 +157234,18 @@
         },
         "mythicrod": {
           "name": "Mythic Rod",
-          "luck": 0.55,
-          "speed": 0.53,
+          "luck": 0.56,
+          "speed": 0.54,
           "comboFish": 3,
           "comboMutations": 2,
           "mutationsLuck": 0.025,
           "sellMultiplier": 0.75,
           "price": 250000000,
           "description": "Pancingan mythic — memanggil ikan langka.",
-          "level": 26,
+          "level": 27,
           "maxLevel": 30,
-          "exp": 1907587,
-          "expToNextLevel": 2514505
+          "exp": 154965,
+          "expToNextLevel": 3771757
         }
       },
       "currentIsland": "terrapinisland",
@@ -157327,6 +157327,45 @@
             "Astral"
           ],
           "isMutated": true
+        },
+        {
+          "name": "🧬 Gudgeon",
+          "rarity": "rare",
+          "type": "fish",
+          "kg": 14.52,
+          "pricePerKg": 6400,
+          "price": 9513504,
+          "mutations": [
+            "Wrath",
+            "Heavenly"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Sea Bass",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 4.56,
+          "pricePerKg": 3800,
+          "price": 6186096,
+          "mutations": [
+            "Tryhard",
+            "Nuclear"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 14.76,
+          "pricePerKg": 3400,
+          "price": 22394610,
+          "mutations": [
+            "Tryhard",
+            "Snowy"
+          ],
+          "isMutated": true
         }
       ],
       "fishFound": [
@@ -157400,8 +157439,8 @@
         "Blessed",
         "Toxic"
       ],
-      "fishCaught": 73,
-      "totalEarned": 1235038240,
+      "fishCaught": 76,
+      "totalEarned": 1273132450,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157411,47 +157450,7 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [
-        {
-          "name": "🧬 Gudgeon",
-          "rarity": "rare",
-          "type": "fish",
-          "kg": 14.52,
-          "pricePerKg": 6400,
-          "price": 9513504,
-          "mutations": [
-            "Wrath",
-            "Heavenly"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 4.56,
-          "pricePerKg": 3800,
-          "price": 6186096,
-          "mutations": [
-            "Tryhard",
-            "Nuclear"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 14.76,
-          "pricePerKg": 3400,
-          "price": 22394610,
-          "mutations": [
-            "Tryhard",
-            "Snowy"
-          ],
-          "isMutated": true
-        }
-      ],
+      "fishingPending": [],
       "travelFound": [
         "mousewood",
         "roslitbay",
