@@ -157066,7 +157066,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T00:58:27.210Z",
+    "lastSeen": "2026-12-29T00:58:45.229Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157079,7 +157079,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52760,
+    "exp": 52790,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157148,7 +157148,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798505911219,
+      "fisht": 1798505929233,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157165,10 +157165,10 @@
       "game"
     ],
     "fisch": {
-      "money": 4739165,
-      "level": 21,
-      "exp": 17629,
-      "expToNextLevel": 18799,
+      "money": 5213001,
+      "level": 22,
+      "exp": 8306,
+      "expToNextLevel": 24438,
       "usedFishingRod": "diamondrod",
       "fishingRods": {
         "basicrod": {
@@ -157203,18 +157203,18 @@
         },
         "diamondrod": {
           "name": "Diamond Rod",
-          "luck": 0.25,
-          "speed": 0.26,
+          "luck": 0.26,
+          "speed": 0.27,
           "comboFish": 2,
           "comboMutations": 1,
           "mutationsLuck": 0.007,
           "sellMultiplier": 0.3,
           "price": 2500000,
           "description": "Pancingan berlian — combo ikan meningkat.",
-          "level": 14,
+          "level": 15,
           "maxLevel": 20,
-          "exp": 12501,
-          "expToNextLevel": 19381
+          "exp": 2596,
+          "expToNextLevel": 29071
         }
       },
       "currentIsland": "mushgroveswamp",
@@ -157338,6 +157338,30 @@
             "Crimson"
           ],
           "isMutated": true
+        },
+        {
+          "name": "🧬 Grey Carp",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 3.28,
+          "pricePerKg": 2240,
+          "price": 300857,
+          "mutations": [
+            "Frozen"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Swamp Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 3.2,
+          "pricePerKg": 1680,
+          "price": 172979,
+          "mutations": [
+            "Mossy"
+          ],
+          "isMutated": true
         }
       ],
       "fishFound": [
@@ -157390,10 +157414,12 @@
         "Tryhard",
         "Mastered",
         "Glowy",
-        "Anomalous"
+        "Anomalous",
+        "Frozen",
+        "Mossy"
       ],
-      "fishCaught": 44,
-      "totalEarned": 7518965,
+      "fishCaught": 46,
+      "totalEarned": 7992801,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157405,26 +157431,26 @@
       "dailyStreak": 0,
       "fishingPending": [
         {
-          "name": "🧬 Grey Carp",
+          "name": "🧬 White Perch",
           "rarity": "uncommon",
           "type": "fish",
-          "kg": 3.28,
-          "pricePerKg": 2240,
-          "price": 300857,
+          "kg": 4.96,
+          "pricePerKg": 1960,
+          "price": 94793,
           "mutations": [
-            "Frozen"
+            "Cursed Touch"
           ],
           "isMutated": true
         },
         {
-          "name": "🧬 Swamp Bass",
+          "name": "🧬 Fungal Cluster",
           "rarity": "common",
           "type": "fish",
-          "kg": 3.2,
-          "pricePerKg": 1680,
-          "price": 172979,
+          "kg": 1.36,
+          "pricePerKg": 1400,
+          "price": 25988,
           "mutations": [
-            "Mossy"
+            "Levitas"
           ],
           "isMutated": true
         }
@@ -157436,8 +157462,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 32,
-      "lastFishTime": 1798505907213
+      "streak": 33,
+      "lastFishTime": 1798505925231
     }
   },
   "6287766467974": {
