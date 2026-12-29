@@ -157066,7 +157066,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T00:57:47.317Z",
+    "lastSeen": "2026-12-29T00:58:00.592Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157079,7 +157079,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 52715,
+    "exp": 52730,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157148,7 +157148,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798505867320,
+      "fisht": 1798505884597,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157377,7 +157377,32 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 Bowfin",
+          "rarity": "rare",
+          "type": "fish",
+          "kg": 3.16,
+          "pricePerKg": 4200,
+          "price": 114912,
+          "mutations": [
+            "Anomalous"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 White Perch",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 4.76,
+          "pricePerKg": 1960,
+          "price": 109161,
+          "mutations": [
+            "Crimson"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood",
         "roslitbay",
@@ -157385,8 +157410,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 30,
-      "lastFishTime": 1798505859443
+      "streak": 31,
+      "lastFishTime": 1798505880594
     }
   },
   "6287766467974": {
