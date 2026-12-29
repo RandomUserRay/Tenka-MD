@@ -44211,13 +44211,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T09:06:12.330Z",
+    "lastSeen": "2026-12-29T09:06:28.284Z",
     "jid": "6285187952793",
     "number": "6285187952793",
-    "energi": 99998,
+    "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 419567,
+    "exp": 419582,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -44231,7 +44231,7 @@
     "cooldowns": {
       "leaderboard": 1783344081021,
       "afk": 1798424037766,
-      "maling": 1798534415286,
+      "maling": 1798535191220,
       "me": 1785421639685,
       "p": 1785454727127,
       "play": 1798284758525,
@@ -44306,7 +44306,7 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 510,
+      "health": 500,
       "level": 42,
       "maxHealth": 510,
       "mana": 305,
@@ -141222,7 +141222,7 @@
       "health": 110,
       "mana": 105
     },
-    "exp": 14732,
+    "exp": 14747,
     "energi": 99999,
     "name": "P",
     "lastSeen": "2026-11-07T01:53:25.284Z",
