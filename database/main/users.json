@@ -44217,9 +44217,9 @@
     "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 419687,
+    "exp": 422229,
     "level": 1,
-    "koin": 0,
+    "koin": 50840,
     "unlockedFeatures": [
       "game"
     ],
@@ -44307,13 +44307,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 500,
-      "level": 42,
-      "maxHealth": 510,
-      "mana": 305,
-      "maxMana": 305,
-      "stamina": 225,
-      "maxStamina": 305,
+      "health": 520,
+      "level": 43,
+      "maxHealth": 520,
+      "mana": 310,
+      "maxMana": 310,
+      "stamina": 310,
+      "maxStamina": 310,
       "attack": 12
     },
     "inventory": {
@@ -151999,7 +151999,7 @@
       "health": 120,
       "mana": 110
     },
-    "exp": 20293,
+    "exp": 20308,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798534869976,
@@ -157641,7 +157641,7 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 105,
+      "stamina": 80,
       "health": 110,
       "mana": 105,
       "level": 2,
@@ -157649,9 +157649,9 @@
       "maxMana": 105,
       "maxStamina": 105
     },
-    "exp": 12202,
+    "exp": 12217,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T09:08:47.645Z",
+    "lastSeen": "2026-12-29T09:09:05.755Z",
     "cooldowns": {
       "ngemis": 1798534322512,
       "live": 1798535041524,
