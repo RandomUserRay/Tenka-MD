@@ -12272,7 +12272,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 20217,
+    "exp": 20247,
     "level": 1,
     "koin": 24465,
     "unlockedFeatures": [],
@@ -44213,15 +44213,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T12:48:28.832Z",
+    "lastSeen": "2026-12-29T12:46:10.452Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99941,
     "isPremium": false,
     "isBanned": false,
-    "exp": 495978,
+    "exp": 491667,
     "level": 1,
-    "koin": 331709,
+    "koin": 203709,
     "unlockedFeatures": [
       "game"
     ],
@@ -44257,7 +44257,7 @@
       "sell": 1798448426723,
       "shop": 1798547185814,
       "use": 1785580936094,
-      "transfer": 1798548486738,
+      "transfer": 1798536353318,
       "quiz": 1785643101382,
       "level": 1798547817374,
       "kerja": 1798548226732,
@@ -44322,7 +44322,7 @@
       "maxHealth": 590,
       "mana": 345,
       "maxMana": 345,
-      "stamina": 265,
+      "stamina": 290,
       "maxStamina": 345,
       "attack": 12,
       "guildId": "guild_1798536567796"
@@ -130858,9 +130858,9 @@
   "6287892819825": {
     "jid": "6287892819825",
     "rpg": {},
-    "exp": 1455,
+    "exp": 1485,
     "name": "hell?",
-    "lastSeen": "2026-12-29T10:32:25.574Z",
+    "lastSeen": "2026-12-29T12:48:35.920Z",
     "cooldowns": {
       "play": 1796120399150,
       "ytmp4": 1791538540149,
@@ -130946,7 +130946,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 24524,
+    "exp": 24554,
     "energi": 99999,
     "name": "ikhsan",
     "lastSeen": "2026-12-10T12:05:21.965Z",
@@ -157677,7 +157677,7 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 125,
+      "stamina": 155,
       "health": 210,
       "mana": 155,
       "level": 12,
@@ -157686,13 +157686,13 @@
       "maxStamina": 155,
       "guildId": "guild_1798536567796"
     },
-    "exp": 113415,
+    "exp": 110709,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T12:48:09.006Z",
+    "lastSeen": "2026-12-29T12:44:16.226Z",
     "cooldowns": {
       "ngemis": 1798544149890,
-      "live": 1798548494068,
-      "kerja": 1798548467040,
+      "live": 1798548221398,
+      "kerja": 1798548190064,
       "freelance": 1798548197961,
       "maling": 1798544230613,
       "saldo": 1798548233729,
@@ -157715,7 +157715,7 @@
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
-    "koin": 1179249,
+    "koin": 1129302,
     "energi": 0,
     "lastStreamer": 1798544590522,
     "inventory": {
