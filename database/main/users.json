@@ -50573,7 +50573,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 38280,
+    "exp": 38295,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -129912,7 +129912,7 @@
   "628895546832": {
     "jid": "628895546832",
     "rpg": {},
-    "exp": 8805,
+    "exp": 8820,
     "name": "*",
     "lastSeen": "2026-12-26T08:36:07.799Z",
     "cooldowns": {
@@ -157673,9 +157673,9 @@
       "maxStamina": 135,
       "guildId": "guild_1798536567796"
     },
-    "exp": 77542,
+    "exp": 77557,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T11:35:56.602Z",
+    "lastSeen": "2026-12-29T11:36:38.031Z",
     "cooldowns": {
       "ngemis": 1798544149890,
       "live": 1798544046531,
@@ -157692,12 +157692,14 @@
       "slot": 1798536455306,
       "guild": 1798539201902,
       "tebakhewan": 1798536839012,
-      "top": 1798538077822
+      "top": 1798538077822,
+      "inv": 1798544198671
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
     "koin": 1121343,
     "energi": 10,
-    "lastStreamer": 1798535122735
+    "lastStreamer": 1798535122735,
+    "inventory": {}
   }
 }
