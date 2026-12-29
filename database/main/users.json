@@ -143008,10 +143008,10 @@
       "mana": 140,
       "stamina": 140
     },
-    "exp": 81103,
+    "exp": 81118,
     "energi": 99999,
     "name": "Saed Like bakso",
-    "lastSeen": "2026-12-29T10:30:35.087Z",
+    "lastSeen": "2026-12-29T10:53:47.720Z",
     "cooldowns": {
       "topchat": 1798273566184,
       "goblok": 1794066799223,
@@ -143072,7 +143072,8 @@
       "antitoxic": 1798540190975,
       "addtoxic": 1798540031684,
       "listtoxic": 1798540084930,
-      "deltoxic": 1798540236042
+      "deltoxic": 1798540236042,
+      "antiswgroup": 1798541628827
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 30,
