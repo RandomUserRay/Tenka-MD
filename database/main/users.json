@@ -37092,7 +37092,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 235670,
+    "exp": 235685,
     "level": 1,
     "koin": 223,
     "unlockedFeatures": [],
@@ -44211,13 +44211,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T09:06:28.284Z",
+    "lastSeen": "2026-12-29T09:06:53.404Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 419582,
+    "exp": 419597,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -44238,7 +44238,7 @@
       "robloxstalk": 1789655960195,
       "casino": 1798535089382,
       "saldo": 1798535052706,
-      "terima": 1785419930358,
+      "terima": 1798535213882,
       "freelance": 1798534995503,
       "live": 1798535035398,
       "rest": 1798534216107,
@@ -44330,7 +44330,8 @@
     "access": [],
     "saldo": 0,
     "fun": {
-      "jadiPacar": 1785419925220
+      "jadiPacar": 1798535213408,
+      "pasangan": "6285220336923@s.whatsapp.net"
     },
     "lastStreamer": 1798533151489,
     "lastActiveDate": "29/12/2026",
@@ -141222,7 +141223,7 @@
       "health": 110,
       "mana": 105
     },
-    "exp": 14747,
+    "exp": 14762,
     "energi": 99999,
     "name": "P",
     "lastSeen": "2026-11-07T01:53:25.284Z",
@@ -152039,8 +152040,10 @@
     "energi": 99996,
     "koin": 0,
     "fun": {
-      "tembakTarget": "6285187952793@s.whatsapp.net",
-      "tembakCount": 2
+      "tembakCount": 2,
+      "pasangan": "6285187952793@s.whatsapp.net",
+      "jadiPacar": 1798535213408,
+      "terimaCount": 1
     }
   },
   "6285714494070": {
@@ -157647,9 +157650,9 @@
       "maxMana": 105,
       "maxStamina": 105
     },
-    "exp": 10161,
+    "exp": 10176,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T09:06:20.662Z",
+    "lastSeen": "2026-12-29T09:07:00.914Z",
     "cooldowns": {
       "ngemis": 1798534322512,
       "live": 1798535041524,
@@ -157660,7 +157663,7 @@
       "casino": 1798535136179,
       "judi": 1798534657687,
       "rest": 1798534720335,
-      "tebakepep": 1798534975721,
+      "tebakepep": 1798535223928,
       "tidur": 1798535069895
     },
     "lastActiveDate": "29/12/2026",
