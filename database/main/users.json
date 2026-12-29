@@ -44211,13 +44211,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T09:55:48.650Z",
+    "lastSeen": "2026-12-29T09:57:21.119Z",
     "jid": "6285187952793",
     "number": "6285187952793",
-    "energi": 99983,
+    "energi": 99982,
     "isPremium": false,
     "isBanned": false,
-    "exp": 453303,
+    "exp": 453348,
     "level": 1,
     "koin": 324725,
     "unlockedFeatures": [
@@ -44302,7 +44302,9 @@
       "putus": 1798535252052,
       "clan": 1798537593820,
       "guild": 1798537639039,
-      "tebaknegara": 1798536828172
+      "tebaknegara": 1798536828172,
+      "pacar": 1798538206611,
+      "tembak": 1798538228925
     },
     "clanId": null,
     "isRegistered": false,
@@ -144921,7 +144923,7 @@
       "mana": 175,
       "stamina": 175
     },
-    "exp": 158042,
+    "exp": 158027,
     "name": "ilan",
     "lastSeen": "2026-12-28T03:21:54.549Z",
     "energi": 99999,
@@ -153653,7 +153655,7 @@
   "6289696446391": {
     "jid": "6289696446391",
     "rpg": {},
-    "exp": 3990,
+    "exp": 3975,
     "name": "Razroks • 夜の影",
     "lastSeen": "2026-12-28T03:08:27.228Z",
     "energi": 99999,
@@ -157654,7 +157656,7 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 95,
+      "stamina": 40,
       "health": 150,
       "mana": 130,
       "level": 7,
@@ -157663,14 +157665,14 @@
       "maxStamina": 130,
       "guildId": "guild_1798536567796"
     },
-    "exp": 62242,
+    "exp": 69368,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T09:56:20.904Z",
+    "lastSeen": "2026-12-29T09:57:04.149Z",
     "cooldowns": {
-      "ngemis": 1798537630031,
-      "live": 1798538014687,
-      "kerja": 1798538002105,
-      "freelance": 1798537964444,
+      "ngemis": 1798538185257,
+      "live": 1798538208937,
+      "kerja": 1798538195612,
+      "freelance": 1798538229478,
       "maling": 1798538097716,
       "saldo": 1798538172302,
       "casino": 1798536758832,
@@ -157686,7 +157688,7 @@
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
-    "koin": 773497,
+    "koin": 972925,
     "energi": 15,
     "lastStreamer": 1798535122735
   }
