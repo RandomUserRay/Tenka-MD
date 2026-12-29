@@ -44219,7 +44219,7 @@
     "isBanned": false,
     "exp": 425476,
     "level": 1,
-    "koin": 36170,
+    "koin": 41170,
     "unlockedFeatures": [
       "game"
     ],
@@ -151988,10 +151988,10 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-29T09:14:01.842Z",
+    "lastSeen": "2026-12-29T09:14:17.903Z",
     "jid": "6285220336923",
     "rpg": {
-      "stamina": 55,
+      "stamina": 35,
       "level": 3,
       "maxHealth": 120,
       "maxMana": 110,
@@ -151999,7 +151999,7 @@
       "health": 120,
       "mana": 110
     },
-    "exp": 22684,
+    "exp": 22699,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798534869976,
@@ -157651,9 +157651,9 @@
       "maxMana": 110,
       "maxStamina": 110
     },
-    "exp": 21396,
+    "exp": 21411,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T09:13:43.538Z",
+    "lastSeen": "2026-12-29T09:14:20.930Z",
     "cooldowns": {
       "ngemis": 1798535436009,
       "live": 1798535604201,
@@ -157666,11 +157666,11 @@
       "rest": 1798535370671,
       "tebakepep": 1798535223928,
       "tidur": 1798535069895,
-      "transfer": 1798535538467
+      "transfer": 1798535661161
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
-    "koin": 179900,
+    "koin": 174900,
     "energi": 29,
     "lastStreamer": 1798535122735
   }
