@@ -157067,7 +157067,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T04:52:57.125Z",
+    "lastSeen": "2026-12-29T04:53:10.903Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157080,7 +157080,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 53210,
+    "exp": 53225,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157149,7 +157149,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798519980873,
+      "fisht": 1798519990907,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157166,10 +157166,10 @@
       "game"
     ],
     "fisch": {
-      "money": 174078650,
-      "level": 35,
-      "exp": 37344,
-      "expToNextLevel": 740114,
+      "money": 304933066,
+      "level": 37,
+      "exp": 952169,
+      "expToNextLevel": 1250792,
       "usedFishingRod": "ancientrod",
       "fishingRods": {
         "basicrod": {
@@ -157219,18 +157219,18 @@
         },
         "ancientrod": {
           "name": "Ancient Rod",
-          "luck": 0.42,
-          "speed": 0.42,
+          "luck": 0.44,
+          "speed": 0.44,
           "comboFish": 2,
           "comboMutations": 2,
           "mutationsLuck": 0.015,
           "sellMultiplier": 0.5,
           "price": 25000000,
           "description": "Pancingan kuno — mutasi combo meningkat.",
-          "level": 23,
+          "level": 25,
           "maxLevel": 25,
-          "exp": 669756,
-          "expToNextLevel": 745039
+          "exp": 1424246,
+          "expToNextLevel": 1676337
         }
       },
       "currentIsland": "terrapinisland",
@@ -157284,6 +157284,32 @@
           "mutations": [
             "Glacial",
             "Wrath"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Sea Bass",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 4.65,
+          "pricePerKg": 3800,
+          "price": 8349075,
+          "mutations": [
+            "Evil",
+            "Serene"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Sea Bass",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 47.35,
+          "pricePerKg": 3800,
+          "price": 122505341,
+          "mutations": [
+            "Seeker",
+            "Tryhard"
           ],
           "isMutated": true
         }
@@ -157350,10 +157376,11 @@
         "Mythical",
         "Chilled",
         "Atlantean",
-        "Giant"
+        "Giant",
+        "Seeker"
       ],
-      "fishCaught": 62,
-      "totalEarned": 201958450,
+      "fishCaught": 64,
+      "totalEarned": 332812866,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157363,34 +157390,7 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 4.65,
-          "pricePerKg": 3800,
-          "price": 8349075,
-          "mutations": [
-            "Evil",
-            "Serene"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 47.35,
-          "pricePerKg": 3800,
-          "price": 122505341,
-          "mutations": [
-            "Seeker",
-            "Tryhard"
-          ],
-          "isMutated": true
-        }
-      ],
+      "fishingPending": [],
       "travelFound": [
         "mousewood",
         "roslitbay",
