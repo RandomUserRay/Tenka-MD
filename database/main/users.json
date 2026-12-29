@@ -16355,7 +16355,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9410177,
+    "exp": 9410192,
     "level": 1,
     "koin": 3314102,
     "unlockedFeatures": [],
@@ -44211,15 +44211,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T09:07:31.329Z",
+    "lastSeen": "2026-12-29T09:09:30.425Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 419672,
+    "exp": 422492,
     "level": 1,
-    "koin": 0,
+    "koin": 52878,
     "unlockedFeatures": [
       "game"
     ],
@@ -44258,7 +44258,7 @@
       "transfer": 1798448322809,
       "quiz": 1785643101382,
       "level": 1789387538442,
-      "kerja": 1798535028368,
+      "kerja": 1798535354304,
       "ngemis": 1798534316412,
       "mulung": 1785638154595,
       "pintar": 1798436213690,
@@ -44307,13 +44307,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 500,
-      "level": 42,
-      "maxHealth": 510,
-      "mana": 305,
-      "maxMana": 305,
-      "stamina": 250,
-      "maxStamina": 305,
+      "health": 520,
+      "level": 43,
+      "maxHealth": 520,
+      "mana": 310,
+      "maxMana": 310,
+      "stamina": 280,
+      "maxStamina": 310,
       "attack": 12
     },
     "inventory": {
@@ -141223,7 +141223,7 @@
       "health": 110,
       "mana": 105
     },
-    "exp": 14807,
+    "exp": 14882,
     "energi": 99999,
     "name": "P",
     "lastSeen": "2026-11-07T01:53:25.284Z",
@@ -142961,7 +142961,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 16941,
+    "exp": 16926,
     "energi": 99999,
     "name": "Juice",
     "lastSeen": "2026-12-27T14:39:08.545Z",
@@ -151999,7 +151999,7 @@
       "health": 120,
       "mana": 110
     },
-    "exp": 20293,
+    "exp": 20308,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798534869976,
@@ -157641,33 +157641,33 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 105,
-      "health": 110,
-      "mana": 105,
+      "stamina": 100,
+      "health": 105,
+      "mana": 53,
       "level": 2,
       "maxHealth": 110,
       "maxMana": 105,
       "maxStamina": 105
     },
-    "exp": 12187,
+    "exp": 13761,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T09:08:06.911Z",
+    "lastSeen": "2026-12-29T09:09:26.718Z",
     "cooldowns": {
       "ngemis": 1798534322512,
       "live": 1798535041524,
       "kerja": 1798535173506,
-      "freelance": 1798535031219,
+      "freelance": 1798535350363,
       "maling": 1798535185443,
-      "saldo": 1798535287760,
+      "saldo": 1798535327842,
       "casino": 1798535136179,
       "judi": 1798534657687,
-      "rest": 1798534720335,
+      "rest": 1798535370671,
       "tebakepep": 1798535223928,
       "tidur": 1798535069895
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
-    "koin": 12089,
+    "koin": 42669,
     "energi": 30,
     "lastStreamer": 1798535122735
   }
