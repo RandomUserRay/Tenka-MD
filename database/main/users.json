@@ -157124,7 +157124,7 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-29T22:10:57.728Z",
+    "lastSeen": "2026-12-29T22:11:08.555Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 140,
@@ -157137,7 +157137,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 80334,
+    "exp": 80349,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798546407910,
@@ -157740,7 +157740,50 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 10.18,
+          "pricePerKg": 3400,
+          "price": 28354144,
+          "mutations": [
+            "Nuclear",
+            "Glossy",
+            "Omniscient"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Sea Bass",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 43.29,
+          "pricePerKg": 3800,
+          "price": 113999886,
+          "mutations": [
+            "Mossy",
+            "Spirit",
+            "Aurelian"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 2.84,
+          "pricePerKg": 3400,
+          "price": 11009672,
+          "mutations": [
+            "Puritas",
+            "Astral",
+            "Anomalous"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood",
         "roslitbay",
@@ -157749,8 +157792,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 54,
-      "lastFishTime": 1798582250446
+      "streak": 55,
+      "lastFishTime": 1798582268557
     },
     "registeredAt": 1798581811451
   },
