@@ -4805,7 +4805,7 @@
     "energi": 99987,
     "isPremium": false,
     "isBanned": false,
-    "exp": 102350,
+    "exp": 104183,
     "level": 1,
     "koin": 205854,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-29T14:55:35.229Z",
+    "lastSeen": "2026-12-29T14:55:39.855Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4837,10 +4837,10 @@
       "rate": 1798465135873,
       "cekfemboy": 1798465228003,
       "ngamen": 1798552896617,
-      "ngemis": 1798552903222,
+      "ngemis": 1798556143466,
       "fisht": 1798503451478,
       "ngojek": 1798552883361,
-      "freelance": 1798552556737,
+      "freelance": 1798556140664,
       "nyapu": 1798552649011
     },
     "clanId": null,
@@ -4855,7 +4855,7 @@
       "maxStamina": 150,
       "health": 200,
       "mana": 150,
-      "stamina": 75,
+      "stamina": 70,
       "spouse": null,
       "marriedAt": null
     },
@@ -129928,7 +129928,7 @@
   "628895546832": {
     "jid": "628895546832",
     "rpg": {},
-    "exp": 9960,
+    "exp": 9975,
     "name": "*",
     "lastSeen": "2026-12-26T08:36:07.799Z",
     "cooldowns": {
