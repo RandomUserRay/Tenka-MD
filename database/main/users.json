@@ -157066,7 +157066,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T01:01:02.403Z",
+    "lastSeen": "2026-12-29T01:01:09.222Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157079,7 +157079,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 53000,
+    "exp": 53015,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157148,7 +157148,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798506062410,
+      "fisht": 1798506069228,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157165,7 +157165,7 @@
       "game"
     ],
     "fisch": {
-      "money": 20231243,
+      "money": 36483348,
       "level": 27,
       "exp": 42317,
       "expToNextLevel": 90732,
@@ -157218,80 +157218,7 @@
         }
       },
       "currentIsland": "terrapinisland",
-      "inventory": [
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 36.22,
-          "pricePerKg": 3400,
-          "price": 2881656,
-          "mutations": [
-            "Glacial"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 48.59,
-          "pricePerKg": 3400,
-          "price": 2577216,
-          "mutations": [
-            "Rainbow Cluster"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 19.92,
-          "pricePerKg": 3800,
-          "price": 959450,
-          "mutations": [
-            "Aurora"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 45.11,
-          "pricePerKg": 3400,
-          "price": 2392632,
-          "mutations": [
-            "Prismize"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 51.24,
-          "pricePerKg": 3800,
-          "price": 2278134,
-          "mutations": [
-            "Crimson"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Smallmouth Bass",
-          "rarity": "rare",
-          "type": "fish",
-          "kg": 6.54,
-          "pricePerKg": 7800,
-          "price": 1412531,
-          "mutations": [
-            "Nocturnal"
-          ],
-          "isMutated": true
-        }
-      ],
+      "inventory": [],
       "fishFound": [
         "Trout",
         "Red Snapper",
@@ -157353,7 +157280,7 @@
         "Nocturnal"
       ],
       "fishCaught": 56,
-      "totalEarned": 23111043,
+      "totalEarned": 39363148,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
