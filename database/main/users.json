@@ -157639,11 +157639,15 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 58,
-      "health": 105,
-      "mana": 53
+      "stamina": 105,
+      "health": 110,
+      "mana": 105,
+      "level": 2,
+      "maxHealth": 110,
+      "maxMana": 105,
+      "maxStamina": 105
     },
-    "exp": 9946,
+    "exp": 10146,
     "name": "Arkan",
     "lastSeen": "2026-12-29T09:06:20.662Z",
     "cooldowns": {
@@ -157651,7 +157655,7 @@
       "live": 1798535041524,
       "kerja": 1798535173506,
       "freelance": 1798535031219,
-      "maling": 1798534743839,
+      "maling": 1798535185443,
       "saldo": 1798535085754,
       "casino": 1798535136179,
       "judi": 1798534657687,
@@ -157661,7 +157665,7 @@
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
-    "koin": 2107,
+    "koin": 10107,
     "energi": 27,
     "lastStreamer": 1798535122735
   }
