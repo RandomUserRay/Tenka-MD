@@ -157653,11 +157653,12 @@
       "level": 4,
       "maxHealth": 130,
       "maxMana": 115,
-      "maxStamina": 115
+      "maxStamina": 115,
+      "guildId": "guild_1798536567796"
     },
-    "exp": 30378,
+    "exp": 30393,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T09:29:42.769Z",
+    "lastSeen": "2026-12-29T09:30:29.147Z",
     "cooldowns": {
       "ngemis": 1798536465197,
       "live": 1798536591665,
@@ -157671,7 +157672,8 @@
       "tebakepep": 1798535223928,
       "tidur": 1798536494108,
       "transfer": 1798536218723,
-      "slot": 1798536455306
+      "slot": 1798536455306,
+      "guild": 1798536629505
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
