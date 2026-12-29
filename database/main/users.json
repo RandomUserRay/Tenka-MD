@@ -151990,15 +151990,15 @@
     "lastSeen": "2026-12-29T08:57:01.720Z",
     "jid": "6285220336923",
     "rpg": {
-      "stamina": 50,
-      "level": 2,
-      "maxHealth": 110,
-      "maxMana": 105,
-      "maxStamina": 105,
-      "health": 110,
-      "mana": 105
+      "stamina": 110,
+      "level": 3,
+      "maxHealth": 120,
+      "maxMana": 110,
+      "maxStamina": 110,
+      "health": 120,
+      "mana": 110
     },
-    "exp": 19197,
+    "exp": 20008,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798290649910,
@@ -152036,7 +152036,7 @@
     "lastActiveDate": "29/12/2026",
     "activeDays": 19,
     "energi": 99999,
-    "koin": 182328,
+    "koin": 198566,
     "fun": {
       "tembakTarget": "6285712390452@s.whatsapp.net",
       "tembakCount": 1
