@@ -157067,7 +157067,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T04:53:10.903Z",
+    "lastSeen": "2026-12-29T04:53:34.328Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157080,7 +157080,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 53225,
+    "exp": 53255,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157149,7 +157149,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798519990907,
+      "fisht": 1798520014334,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157166,7 +157166,7 @@
       "game"
     ],
     "fisch": {
-      "money": 304933066,
+      "money": 358576046,
       "level": 37,
       "exp": 952169,
       "expToNextLevel": 1250792,
@@ -157231,89 +157231,25 @@
           "maxLevel": 25,
           "exp": 1424246,
           "expToNextLevel": 1676337
+        },
+        "mythicrod": {
+          "name": "Mythic Rod",
+          "luck": 0.3,
+          "speed": 0.28,
+          "comboFish": 3,
+          "comboMutations": 2,
+          "mutationsLuck": 0.025,
+          "sellMultiplier": 0.75,
+          "price": 250000000,
+          "description": "Pancingan mythic — memanggil ikan langka.",
+          "level": 1,
+          "maxLevel": 30,
+          "exp": 0,
+          "expToNextLevel": 100
         }
       },
       "currentIsland": "terrapinisland",
-      "inventory": [
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 60.02,
-          "pricePerKg": 3800,
-          "price": 49264416,
-          "mutations": [
-            "Glacial",
-            "Prismize"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 26.36,
-          "pricePerKg": 3800,
-          "price": 5409072,
-          "mutations": [
-            "Rainbow Cluster",
-            "Atlantean"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 17.72,
-          "pricePerKg": 3400,
-          "price": 2168928,
-          "mutations": [
-            "Nuclear",
-            "Giant"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 22.09,
-          "pricePerKg": 3800,
-          "price": 14731821,
-          "mutations": [
-            "Glacial",
-            "Wrath"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 4.65,
-          "pricePerKg": 3800,
-          "price": 8349075,
-          "mutations": [
-            "Evil",
-            "Serene"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 47.35,
-          "pricePerKg": 3800,
-          "price": 122505341,
-          "mutations": [
-            "Seeker",
-            "Tryhard"
-          ],
-          "isMutated": true
-        }
-      ],
+      "inventory": [],
       "fishFound": [
         "Trout",
         "Red Snapper",
@@ -157380,7 +157316,7 @@
         "Seeker"
       ],
       "fishCaught": 64,
-      "totalEarned": 332812866,
+      "totalEarned": 636455846,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
