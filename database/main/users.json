@@ -157067,7 +157067,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T04:52:41.192Z",
+    "lastSeen": "2026-12-29T04:52:57.125Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157080,7 +157080,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 53180,
+    "exp": 53210,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157149,7 +157149,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798519957296,
+      "fisht": 1798519980873,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157166,10 +157166,10 @@
       "game"
     ],
     "fisch": {
-      "money": 157177901,
-      "level": 34,
-      "exp": 268649,
-      "expToNextLevel": 569319,
+      "money": 174078650,
+      "level": 35,
+      "exp": 37344,
+      "expToNextLevel": 740114,
       "usedFishingRod": "ancientrod",
       "fishingRods": {
         "basicrod": {
@@ -157229,7 +157229,7 @@
           "description": "Pancingan kuno — mutasi combo meningkat.",
           "level": 23,
           "maxLevel": 25,
-          "exp": 331742,
+          "exp": 669756,
           "expToNextLevel": 745039
         }
       },
@@ -157258,6 +157258,32 @@
           "mutations": [
             "Rainbow Cluster",
             "Atlantean"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 17.72,
+          "pricePerKg": 3400,
+          "price": 2168928,
+          "mutations": [
+            "Nuclear",
+            "Giant"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Sea Bass",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 22.09,
+          "pricePerKg": 3800,
+          "price": 14731821,
+          "mutations": [
+            "Glacial",
+            "Wrath"
           ],
           "isMutated": true
         }
@@ -157323,10 +157349,11 @@
         "Nocturnal",
         "Mythical",
         "Chilled",
-        "Atlantean"
+        "Atlantean",
+        "Giant"
       ],
-      "fishCaught": 60,
-      "totalEarned": 185057701,
+      "fishCaught": 62,
+      "totalEarned": 201958450,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157338,15 +157365,15 @@
       "dailyStreak": 0,
       "fishingPending": [
         {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
+          "name": "🧬 Sea Bass",
+          "rarity": "uncommon",
           "type": "fish",
-          "kg": 17.72,
-          "pricePerKg": 3400,
-          "price": 2168928,
+          "kg": 4.65,
+          "pricePerKg": 3800,
+          "price": 8349075,
           "mutations": [
-            "Nuclear",
-            "Giant"
+            "Evil",
+            "Serene"
           ],
           "isMutated": true
         },
@@ -157354,12 +157381,12 @@
           "name": "🧬 Sea Bass",
           "rarity": "uncommon",
           "type": "fish",
-          "kg": 22.09,
+          "kg": 47.35,
           "pricePerKg": 3800,
-          "price": 14731821,
+          "price": 122505341,
           "mutations": [
-            "Glacial",
-            "Wrath"
+            "Seeker",
+            "Tryhard"
           ],
           "isMutated": true
         }
@@ -157372,8 +157399,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 40,
-      "lastFishTime": 1798519961195
+      "streak": 41,
+      "lastFishTime": 1798519977129
     }
   },
   "6287766467974": {
