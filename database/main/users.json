@@ -44217,7 +44217,7 @@
     "energi": 99996,
     "isPremium": false,
     "isBanned": false,
-    "exp": 423855,
+    "exp": 423885,
     "level": 1,
     "koin": 129536,
     "unlockedFeatures": [
@@ -151988,7 +151988,7 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-29T09:10:58.853Z",
+    "lastSeen": "2026-12-29T09:13:14.673Z",
     "jid": "6285220336923",
     "rpg": {
       "stamina": 55,
@@ -151999,7 +151999,7 @@
       "health": 120,
       "mana": 110
     },
-    "exp": 22639,
+    "exp": 22654,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798534869976,
@@ -152034,11 +152034,12 @@
       "d": 1798435948666,
       "linkgc": 1798534361444,
       "casino": 1798535461960,
-      "freelance": 1798535390118
+      "freelance": 1798535390118,
+      "pin": 1798535595312
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 19,
-    "energi": 99995,
+    "energi": 99993,
     "koin": 25000,
     "fun": {
       "tembakCount": 2,
@@ -157642,17 +157643,17 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 100,
-      "health": 105,
-      "mana": 53,
-      "level": 2,
-      "maxHealth": 110,
-      "maxMana": 105,
-      "maxStamina": 105
+      "stamina": 110,
+      "health": 120,
+      "mana": 110,
+      "level": 3,
+      "maxHealth": 120,
+      "maxMana": 110,
+      "maxStamina": 110
     },
-    "exp": 16492,
+    "exp": 21381,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T09:12:55.818Z",
+    "lastSeen": "2026-12-29T09:13:17.341Z",
     "cooldowns": {
       "ngemis": 1798535436009,
       "live": 1798535041524,
@@ -157669,7 +157670,7 @@
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
-    "koin": 33669,
+    "koin": 179900,
     "energi": 29,
     "lastStreamer": 1798535122735
   }
