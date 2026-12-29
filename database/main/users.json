@@ -157114,10 +157114,10 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-29T14:28:20.585Z",
+    "lastSeen": "2026-12-29T14:28:59.914Z",
     "jid": "6283178722462",
     "rpg": {
-      "stamina": 30,
+      "stamina": 15,
       "level": 7,
       "maxHealth": 160,
       "maxMana": 130,
@@ -157127,7 +157127,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 67082,
+    "exp": 67623,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798546407910,
@@ -157186,7 +157186,7 @@
       "sleep": 1798522420642,
       "casino": 1798457044082,
       "ngemis": 1798552905077,
-      "ngamen": 1798552907375,
+      "ngamen": 1798554541281,
       "level": 1798464569927,
       "tolak": 1798464756461,
       "cry": 1798465040548,
@@ -157196,7 +157196,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798554502347,
+      "fisht": 1798554531715,
       "siapakahaku": 1798466159102,
       "meow": 1798522496578,
       "pat": 1798522531926,
@@ -157223,9 +157223,9 @@
       "game"
     ],
     "fisch": {
-      "money": 995252650,
+      "money": 1549501101,
       "level": 41,
-      "exp": 911822,
+      "exp": 1874790,
       "expToNextLevel": 3572384,
       "usedFishingRod": "mythicrod",
       "fishingRods": {
@@ -157301,130 +157301,12 @@
           "description": "Pancingan mythic — memanggil ikan langka.",
           "level": 27,
           "maxLevel": 30,
-          "exp": 154965,
+          "exp": 1117933,
           "expToNextLevel": 3771757
         }
       },
       "currentIsland": "terrapinisland",
-      "inventory": [
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 8.43,
-          "pricePerKg": 3800,
-          "price": 18920250,
-          "mutations": [
-            "Glowy",
-            "Umbra"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 60.1,
-          "pricePerKg": 3800,
-          "price": 85128645,
-          "mutations": [
-            "Nocturnal",
-            "Blessed"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Smallmouth Bass",
-          "rarity": "rare",
-          "type": "fish",
-          "kg": 19.65,
-          "pricePerKg": 7800,
-          "price": 18105057,
-          "mutations": [
-            "Shrouded",
-            "Crimson"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 29.25,
-          "pricePerKg": 3400,
-          "price": 15663420,
-          "mutations": [
-            "Infernal",
-            "Gemstone"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Gudgeon",
-          "rarity": "rare",
-          "type": "fish",
-          "kg": 1.68,
-          "pricePerKg": 6400,
-          "price": 1100736,
-          "mutations": [
-            "Aurora",
-            "Gemstone"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Redeye Bass",
-          "rarity": "mythic",
-          "type": "fish",
-          "kg": 7.02,
-          "pricePerKg": 72400,
-          "price": 64039248,
-          "mutations": [
-            "Toxic",
-            "Astral"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Gudgeon",
-          "rarity": "rare",
-          "type": "fish",
-          "kg": 14.52,
-          "pricePerKg": 6400,
-          "price": 9513504,
-          "mutations": [
-            "Wrath",
-            "Heavenly"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 4.56,
-          "pricePerKg": 3800,
-          "price": 6186096,
-          "mutations": [
-            "Tryhard",
-            "Nuclear"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 14.76,
-          "pricePerKg": 3400,
-          "price": 22394610,
-          "mutations": [
-            "Tryhard",
-            "Snowy"
-          ],
-          "isMutated": true
-        }
-      ],
+      "inventory": [],
       "fishFound": [
         "Trout",
         "Red Snapper",
@@ -157494,10 +157376,11 @@
         "Snowy",
         "Stardust",
         "Blessed",
-        "Toxic"
+        "Toxic",
+        "Universe"
       ],
-      "fishCaught": 76,
-      "totalEarned": 1273132450,
+      "fishCaught": 79,
+      "totalEarned": 1827380901,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
@@ -157507,47 +157390,7 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 18.93,
-          "pricePerKg": 3400,
-          "price": 40548240,
-          "mutations": [
-            "Universe",
-            "Blessed"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 4.71,
-          "pricePerKg": 3400,
-          "price": 3363000,
-          "mutations": [
-            "Snowy",
-            "Toxic"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 6.33,
-          "pricePerKg": 3400,
-          "price": 4237200,
-          "mutations": [
-            "Blessed",
-            "Shrouded"
-          ],
-          "isMutated": true
-        }
-      ],
+      "fishingPending": [],
       "travelFound": [
         "mousewood",
         "roslitbay",
