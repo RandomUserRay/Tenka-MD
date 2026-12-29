@@ -157067,7 +157067,7 @@
   },
   "6283178722462": {
     "name": "Mora Xichen",
-    "lastSeen": "2026-12-29T05:13:58.559Z",
+    "lastSeen": "2026-12-29T05:32:48.907Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 70,
@@ -157080,7 +157080,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 54780,
+    "exp": 54810,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798466024667,
@@ -157149,7 +157149,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798521221240,
+      "fisht": 1798522369467,
       "siapakahaku": 1798466159102
     },
     "lastActiveDate": "29/12/2026",
@@ -157411,7 +157411,47 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 Gudgeon",
+          "rarity": "rare",
+          "type": "fish",
+          "kg": 14.52,
+          "pricePerKg": 6400,
+          "price": 9513504,
+          "mutations": [
+            "Wrath",
+            "Heavenly"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Sea Bass",
+          "rarity": "uncommon",
+          "type": "fish",
+          "kg": 4.56,
+          "pricePerKg": 3800,
+          "price": 6186096,
+          "mutations": [
+            "Tryhard",
+            "Nuclear"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 14.76,
+          "pricePerKg": 3400,
+          "price": 22394610,
+          "mutations": [
+            "Tryhard",
+            "Snowy"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood",
         "roslitbay",
@@ -157420,8 +157460,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 44,
-      "lastFishTime": 1798521214574
+      "streak": 45,
+      "lastFishTime": 1798522366051
     }
   },
   "6287766467974": {
