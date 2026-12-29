@@ -44211,13 +44211,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T09:55:48.650Z",
+    "lastSeen": "2026-12-29T09:56:45.893Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99983,
     "isPremium": false,
     "isBanned": false,
-    "exp": 453303,
+    "exp": 453318,
     "level": 1,
     "koin": 324725,
     "unlockedFeatures": [
@@ -44302,7 +44302,8 @@
       "putus": 1798535252052,
       "clan": 1798537593820,
       "guild": 1798537639039,
-      "tebaknegara": 1798536828172
+      "tebaknegara": 1798536828172,
+      "pacar": 1798538206611
     },
     "clanId": null,
     "isRegistered": false,
@@ -157654,7 +157655,7 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 85,
+      "stamina": 65,
       "health": 150,
       "mana": 130,
       "level": 7,
@@ -157663,12 +157664,12 @@
       "maxStamina": 130,
       "guildId": "guild_1798536567796"
     },
-    "exp": 62909,
+    "exp": 64020,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T09:56:31.774Z",
+    "lastSeen": "2026-12-29T09:56:44.568Z",
     "cooldowns": {
       "ngemis": 1798538185257,
-      "live": 1798538014687,
+      "live": 1798538208937,
       "kerja": 1798538195612,
       "freelance": 1798537964444,
       "maling": 1798538097716,
@@ -157686,7 +157687,7 @@
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
-    "koin": 780025,
+    "koin": 812925,
     "energi": 15,
     "lastStreamer": 1798535122735
   }
