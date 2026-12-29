@@ -157114,10 +157114,10 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-29T14:22:25.706Z",
+    "lastSeen": "2026-12-29T14:28:20.585Z",
     "jid": "6283178722462",
     "rpg": {
-      "stamina": 40,
+      "stamina": 30,
       "level": 7,
       "maxHealth": 160,
       "maxMana": 130,
@@ -157127,7 +157127,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 66818,
+    "exp": 67082,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798546407910,
@@ -157137,7 +157137,7 @@
       "mario": 1798285895134,
       "asahotak": 1798285942127,
       "tebakprofesi": 1798286202570,
-      "work": 1798552624840,
+      "work": 1798554504097,
       "jelek": 1798286600523,
       "bodoh": 1798286615532,
       "ganteng": 1798286997948,
@@ -157196,7 +157196,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798522375062,
+      "fisht": 1798554502347,
       "siapakahaku": 1798466159102,
       "meow": 1798522496578,
       "pat": 1798522531926,
@@ -157507,7 +157507,47 @@
       "sellUpgrade": 0,
       "lastDaily": null,
       "dailyStreak": 0,
-      "fishingPending": [],
+      "fishingPending": [
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 18.93,
+          "pricePerKg": 3400,
+          "price": 40548240,
+          "mutations": [
+            "Universe",
+            "Blessed"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 4.71,
+          "pricePerKg": 3400,
+          "price": 3363000,
+          "mutations": [
+            "Snowy",
+            "Toxic"
+          ],
+          "isMutated": true
+        },
+        {
+          "name": "🧬 Largemouth Bass",
+          "rarity": "common",
+          "type": "fish",
+          "kg": 6.33,
+          "pricePerKg": 3400,
+          "price": 4237200,
+          "mutations": [
+            "Blessed",
+            "Shrouded"
+          ],
+          "isMutated": true
+        }
+      ],
       "travelFound": [
         "mousewood",
         "roslitbay",
@@ -157516,8 +157556,8 @@
       ],
       "achievements": [],
       "achievementPoints": 0,
-      "streak": 45,
-      "lastFishTime": 1798522366051
+      "streak": 46,
+      "lastFishTime": 1798554498963
     }
   },
   "6287766467974": {
