@@ -16355,7 +16355,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9410267,
+    "exp": 9410282,
     "level": 1,
     "koin": 3314102,
     "unlockedFeatures": [],
@@ -44211,13 +44211,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T09:23:54.680Z",
+    "lastSeen": "2026-12-29T09:24:10.732Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99990,
     "isPremium": false,
     "isBanned": false,
-    "exp": 428301,
+    "exp": 428316,
     "level": 1,
     "koin": 52845,
     "unlockedFeatures": [
@@ -157652,9 +157652,9 @@
       "maxMana": 110,
       "maxStamina": 110
     },
-    "exp": 26426,
+    "exp": 26441,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T09:23:38.428Z",
+    "lastSeen": "2026-12-29T09:24:10.421Z",
     "cooldowns": {
       "ngemis": 1798535738059,
       "live": 1798535963416,
@@ -157668,12 +157668,12 @@
       "tebakepep": 1798535223928,
       "tidur": 1798535853581,
       "transfer": 1798536218723,
-      "slot": 1798535789538
+      "slot": 1798536253679
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
-    "koin": 175334,
-    "energi": 24,
+    "koin": 160334,
+    "energi": 23,
     "lastStreamer": 1798535122735
   }
 }
