@@ -44219,9 +44219,9 @@
     "energi": 99960,
     "isPremium": false,
     "isBanned": false,
-    "exp": 478567,
+    "exp": 479166,
     "level": 1,
-    "koin": 5000,
+    "koin": 10991,
     "unlockedFeatures": [
       "game"
     ],
@@ -44260,7 +44260,7 @@
       "transfer": 1798536353318,
       "quiz": 1785643101382,
       "level": 1789387538442,
-      "kerja": 1798546702447,
+      "kerja": 1798546914648,
       "ngemis": 1798538392172,
       "mulung": 1785638154595,
       "pintar": 1798436213690,
@@ -152006,7 +152006,7 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-29T12:21:40.222Z",
+    "lastSeen": "2026-12-29T12:21:54.919Z",
     "jid": "6285220336923",
     "rpg": {
       "stamina": 36,
@@ -152017,7 +152017,7 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 26845,
+    "exp": 26860,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798534869976,
@@ -152060,11 +152060,12 @@
       "audioquran": 1798537845319,
       "guildcreate": 1798537948116,
       "allmenu": 1798546872856,
-      "murrotal": 1798546902185
+      "murrotal": 1798546902185,
+      "quran": 1798546915342
     },
     "lastActiveDate": "29/12/2026",
     "activeDays": 19,
-    "energi": 99986,
+    "energi": 99985,
     "koin": 0,
     "fun": {
       "tembakCount": 2,
