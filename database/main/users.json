@@ -44211,15 +44211,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-29T08:59:02.610Z",
+    "lastSeen": "2026-12-29T09:00:11.298Z",
     "jid": "6285187952793",
     "number": "6285187952793",
-    "energi": 99981,
+    "energi": 99985,
     "isPremium": false,
     "isBanned": false,
-    "exp": 408178,
+    "exp": 409316,
     "level": 1,
-    "koin": 66340,
+    "koin": 67198,
     "unlockedFeatures": [
       "game"
     ],
@@ -44294,11 +44294,11 @@
       "masak": 1798436341102,
       "inventory": 1798448381223,
       "rampok": 1798455856055,
-      "menucat": 1798467922450,
+      "menucat": 1798534753892,
       "supermario": 1798467367550,
       "tebakjkt48": 1798468031992,
       "konsol": 1798467496832,
-      "tebakepep": 1798468048359
+      "tebakepep": 1798534813310
     },
     "clanId": null,
     "isRegistered": false,
@@ -151998,7 +151998,7 @@
       "health": 120,
       "mana": 110
     },
-    "exp": 20008,
+    "exp": 20053,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798290649910,
@@ -157633,21 +157633,21 @@
   "6282253861656": {
     "jid": "6282253861656",
     "rpg": {},
-    "exp": 60
+    "exp": 45
   },
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 60,
+      "stamina": 40,
       "health": 105,
       "mana": 53
     },
-    "exp": 4157,
+    "exp": 4172,
     "name": "Arkan",
-    "lastSeen": "2026-12-29T08:59:00.946Z",
+    "lastSeen": "2026-12-29T09:00:18.779Z",
     "cooldowns": {
       "ngemis": 1798534322512,
-      "live": 1798534567864,
+      "live": 1798534823249,
       "kerja": 1798534591192,
       "freelance": 1798534611272,
       "maling": 1798534743839,
@@ -157659,6 +157659,7 @@
     "lastActiveDate": "29/12/2026",
     "activeDays": 1,
     "koin": 35420,
-    "energi": 19
+    "energi": 19,
+    "lastStreamer": 1798535122735
   }
 }
