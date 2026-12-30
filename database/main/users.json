@@ -36190,7 +36190,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1133815,
+    "exp": 1133830,
     "level": 1,
     "koin": 13980,
     "unlockedFeatures": [],
@@ -46088,7 +46088,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 24156,
+    "exp": 24171,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -48033,7 +48033,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 188010,
+    "exp": 188025,
     "level": 1,
     "koin": 50622,
     "unlockedFeatures": [],
@@ -51725,7 +51725,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 833330,
+    "exp": 833345,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -55654,7 +55654,7 @@
     "energi": 999999,
     "isPremium": true,
     "isBanned": false,
-    "exp": 458621,
+    "exp": 458396,
     "level": 1,
     "koin": 5888876,
     "unlockedFeatures": [],
@@ -129409,7 +129409,7 @@
   },
   "6289524280314": {
     "name": "𝔅𝔬𝔯𝔤𝔞𝔯𝔢𝔩𝔫𝔱™♪♪",
-    "lastSeen": "2026-12-30T00:28:10.189Z",
+    "lastSeen": "2026-12-30T10:49:20.435Z",
     "jid": "6289524280314",
     "rpg": {
       "attack": 10,
@@ -129439,7 +129439,7 @@
       },
       "expeditions": []
     },
-    "exp": 205839,
+    "exp": 205884,
     "cooldowns": {
       "menucat": 1798288191668,
       "menu": 1798288181041,
@@ -129516,7 +129516,7 @@
       "cooking": 1791565261985,
       "bratcewek": 1791475035889,
       "welcome": 1791518194045,
-      "intro": 1798084852476,
+      "intro": 1798627760498,
       "cekwa": 1791476299185,
       "delete": 1791476319237,
       "goodbye": 1791518216046,
@@ -129873,7 +129873,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 23925,
+    "exp": 23955,
     "energi": 99999,
     "name": "⋆ ˚｡⋆୨୧  𝑚𝑎𝑦𝑟𝑎 ୨୧⋆｡˚ ⋆",
     "lastSeen": "2026-12-30T04:34:24.294Z",
@@ -129996,7 +129996,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 10395,
+    "exp": 10410,
     "name": "*",
     "lastSeen": "2026-12-26T08:36:07.799Z",
     "cooldowns": {
@@ -157859,6 +157859,11 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
+  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
     "lastSeen": "2026-12-30T10:06:24.047Z",
@@ -157876,11 +157881,6 @@
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
-  },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
   },
   "6288983344827": {
     "name": "Hans",
@@ -157939,7 +157939,7 @@
     "lastSeen": "2026-12-30T10:11:06.897Z",
     "jid": "6283199217881",
     "rpg": {},
-    "exp": 6626,
+    "exp": 6581,
     "energi": 999999,
     "cooldowns": {
       "family100": 1798625467504,
