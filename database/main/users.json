@@ -16375,7 +16375,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9411197,
+    "exp": 9411257,
     "level": 1,
     "koin": 3314102,
     "unlockedFeatures": [],
@@ -38872,7 +38872,7 @@
     "energi": 99979,
     "isPremium": false,
     "isBanned": false,
-    "exp": 39903,
+    "exp": 39918,
     "level": 1,
     "koin": 14536,
     "unlockedFeatures": [],
@@ -38907,7 +38907,7 @@
       "smeme": 1789731659957,
       "menu": 1798281905339,
       "menucat": 1798281950353,
-      "caudiosticker": 1798284612414,
+      "caudiosticker": 1798626357474,
       "saldo": 1798625732115
     },
     "clanId": null,
@@ -72125,7 +72125,7 @@
     "energi": 99994,
     "isPremium": false,
     "isBanned": false,
-    "exp": 49614,
+    "exp": 49659,
     "level": 1,
     "koin": 396925,
     "unlockedFeatures": [],
@@ -157666,7 +157666,7 @@
   "6289673372802": {
     "jid": "6289673372802",
     "rpg": {},
-    "exp": 45,
+    "exp": 30,
     "energi": 99999
   },
   "6285212631121": {
@@ -157960,10 +157960,5 @@
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
-  },
-  "6282114249684": {
-    "jid": "6282114249684",
-    "rpg": {},
-    "exp": 15
   }
 }
