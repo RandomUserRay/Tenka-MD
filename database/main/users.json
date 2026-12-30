@@ -44248,15 +44248,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T12:08:17.610Z",
+    "lastSeen": "2026-12-30T09:57:53.528Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99957,
     "isPremium": false,
     "isBanned": false,
-    "exp": 647400,
+    "exp": 637501,
     "level": 1,
-    "koin": 34952,
+    "koin": 0,
     "unlockedFeatures": [
       "game"
     ],
@@ -44276,8 +44276,8 @@
       "casino": 1798624678190,
       "saldo": 1798624671696,
       "terima": 1798535213882,
-      "freelance": 1798632496875,
-      "live": 1798632502467,
+      "freelance": 1798624630411,
+      "live": 1798624659140,
       "rest": 1798624642896,
       "mancing": 1798448396210,
       "inv": 1789463822126,
@@ -44295,7 +44295,7 @@
       "transfer": 1798623474083,
       "quiz": 1798615548271,
       "level": 1798614004507,
-      "kerja": 1798632491623,
+      "kerja": 1798624669682,
       "ngemis": 1798623097955,
       "mulung": 1785638154595,
       "pintar": 1798436213690,
@@ -44356,13 +44356,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 740,
-      "level": 65,
-      "maxHealth": 740,
-      "mana": 420,
-      "maxMana": 420,
-      "stamina": 400,
-      "maxStamina": 420,
+      "health": 105,
+      "level": 64,
+      "maxHealth": 730,
+      "mana": 53,
+      "maxMana": 415,
+      "stamina": 70,
+      "maxStamina": 415,
       "attack": 12,
       "guildId": "guild_1798536567796",
       "bank": 0
@@ -96955,7 +96955,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1815,
+    "exp": 1830,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -98259,7 +98259,7 @@
     "energi": 999998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 70834,
+    "exp": 70849,
     "level": 1,
     "koin": 4018,
     "saldo": 0,
@@ -136237,7 +136237,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 13125,
+    "exp": 13140,
     "energi": 99999,
     "name": "Matias Torres Ar-Rasyid",
     "lastSeen": "2026-12-13T23:54:45.128Z",
@@ -157860,11 +157860,6 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
-  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
     "lastSeen": "2026-12-30T10:06:24.047Z",
@@ -157882,6 +157877,11 @@
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
+  },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
   },
   "6288983344827": {
     "name": "Hans",
@@ -157903,9 +157903,9 @@
       "stamina": 90,
       "lastHourly": 1798621894335
     },
-    "exp": 32023,
+    "exp": 32053,
     "name": "LenaOD",
-    "lastSeen": "2026-12-30T12:07:24.524Z",
+    "lastSeen": "2026-12-30T12:08:24.533Z",
     "cooldowns": {
       "menucat": 1798631833122,
       "adventure": 1798621807593,
