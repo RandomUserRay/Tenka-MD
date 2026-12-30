@@ -13590,7 +13590,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 12240,
+    "exp": 12255,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -44254,9 +44254,9 @@
     "energi": 99940,
     "isPremium": false,
     "isBanned": false,
-    "exp": 676498,
+    "exp": 676483,
     "level": 1,
-    "koin": 0,
+    "koin": 48783,
     "unlockedFeatures": [
       "game"
     ],
@@ -44273,7 +44273,7 @@
       "p": 1785454727127,
       "play": 1798284758525,
       "robloxstalk": 1789655960195,
-      "casino": 1798639876494,
+      "casino": 1798639805876,
       "saldo": 1798639863991,
       "terima": 1798535213882,
       "freelance": 1798639817613,
@@ -158059,5 +158059,18 @@
     "jid": "6285174400986",
     "rpg": {},
     "exp": 15
+  },
+  "6285384003142": {
+    "name": "priliw✨",
+    "lastSeen": "2026-12-30T13:30:51.413Z",
+    "jid": "6285384003142",
+    "rpg": {},
+    "exp": 15,
+    "energi": 999999,
+    "cooldowns": {
+      "afk": 1798637458081
+    },
+    "lastActiveDate": "30/12/2026",
+    "activeDays": 1
   }
 }
