@@ -3105,7 +3105,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 754535,
+    "exp": 754505,
     "level": 1,
     "koin": 4090405,
     "unlockedFeatures": [],
@@ -41398,10 +41398,10 @@
     "jid": "6287712755893",
     "name": "̶n ̶f̶o̶r miwt",
     "number": "6287712755893",
-    "energi": 99962,
+    "energi": 99957,
     "isPremium": false,
     "isBanned": false,
-    "exp": 192059,
+    "exp": 196057,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -41410,10 +41410,10 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T06:13:35.134Z",
+    "lastSeen": "2026-12-30T10:01:58.852Z",
     "cooldowns": {
       "allmenu": 1798349176856,
-      "rob": 1798608872173,
+      "rob": 1798624922909,
       "jadibot": 1786817410360,
       "kick": 1798259320525,
       "antispam": 1797997059920,
@@ -41458,12 +41458,12 @@
       "h": 1798284454674,
       "guitarhero": 1798285542707,
       "tebaknegara": 1798552735124,
-      "work": 1798606811017,
+      "work": 1798624737614,
       "snake": 1798286148438,
       "supermario": 1798286210724,
       "nikah": 1798354184373,
       "kiss": 1798602370630,
-      "ngemis": 1798605585516,
+      "ngemis": 1798624767423,
       "dimana": 1798286562398,
       "cekkhodam": 1798286629136,
       "setwelcome": 1798286725205,
@@ -41476,10 +41476,10 @@
       "konsol": 1798336293188,
       "tetris": 1798336304997,
       "fotolive": 1798349268393,
-      "ngojek": 1798606817655,
-      "nyapu": 1798606825417,
+      "ngojek": 1798624763261,
+      "nyapu": 1798624772860,
       "tidur": 1798600039839,
-      "koin": 1798606828347,
+      "koin": 1798624774782,
       "dungeon": 1798602062990,
       "latihan": 1798354263254,
       "training": 1798354293603,
@@ -41493,21 +41493,22 @@
       "leaderboard": 1798440469589,
       "topkoin": 1798440474529,
       "judi": 1798440513979,
-      "casino": 1798607485297,
+      "casino": 1798624810369,
       "quiz": 1798552692642,
-      "freelance": 1798606816806,
+      "freelance": 1798624744765,
       "jualan": 1798606823275,
       "tf": 1798601785423,
       "transfer": 1798603560938,
       "train": 1798602131038,
       "sleep": 1798609168667,
-      "kill": 1798602486257,
+      "kill": 1798624901570,
       "punch": 1798605313032,
       "totalchat": 1798608095410,
       "remini": 1798609121105,
       "cekwibu": 1798610838333,
       "cekpintar": 1798611190162,
-      "cekjahat": 1798611215880
+      "cekjahat": 1798611215880,
+      "slap": 1798624867644
     },
     "clanId": null,
     "isRegistered": false,
@@ -41515,15 +41516,15 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 290,
+      "health": 265,
       "level": 20,
       "maxHealth": 290,
       "maxMana": 195,
       "maxStamina": 195,
       "mana": 195,
-      "stamina": 195,
-      "spouse": "60198016344@s.whatsapp.net",
-      "marriedAt": 1798354183859,
+      "stamina": 130,
+      "spouse": null,
+      "marriedAt": null,
       "attack": 14
     },
     "inventory": {
@@ -46087,7 +46088,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 24111,
+    "exp": 24126,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -51216,25 +51217,25 @@
     "jid": "60198016344",
     "name": "ml",
     "number": "60198016344",
-    "energi": 99979,
+    "energi": 99977,
     "isPremium": false,
     "isBanned": false,
-    "exp": 26472,
+    "exp": 26577,
     "level": 1,
-    "koin": 231434,
+    "koin": 206434,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T09:35:02.029Z",
+    "lastSeen": "2026-12-30T10:02:43.271Z",
     "cooldowns": {
       "level": 1786972837757,
       "tekateki": 1798285952738,
       "chess": 1798285988874,
       "tebaknegara": 1798623064504,
-      "kiss": 1798286376163,
+      "kiss": 1798624833620,
       "work": 1798286419228,
       "cekfemboy": 1798286536417,
       "kapan": 1798286582066,
@@ -51249,7 +51250,7 @@
       "nikah": 1798623271820,
       "allmenu": 1798623145045,
       "cekpacar": 1798385864210,
-      "marry": 1798623289788,
+      "marry": 1798624933487,
       "menu": 1798623177783,
       "pinter": 1798437323537,
       "absen": 1798437409736,
@@ -51260,7 +51261,9 @@
       "wormgpt": 1798553324293,
       "list": 1798622839660,
       "owner": 1798609130636,
-      "tebakkata": 1798623095831
+      "tebakkata": 1798623095831,
+      "slap": 1798624887105,
+      "divorce": 1798624908603
     },
     "clanId": null,
     "isRegistered": false,
@@ -51275,8 +51278,8 @@
       "health": 105,
       "mana": 53,
       "stamina": 100,
-      "spouse": "6287712755893@s.whatsapp.net",
-      "marriedAt": 1798354183859
+      "spouse": null,
+      "marriedAt": null
     },
     "inventory": {},
     "access": [],
@@ -55650,19 +55653,19 @@
     "jid": "6283857834910",
     "name": "Mizuu",
     "number": "6283857834910",
-    "energi": 999999,
+    "energi": 9997,
     "isPremium": true,
     "isBanned": false,
-    "exp": 456446,
+    "exp": 456296,
     "level": 1,
-    "koin": 5888876,
+    "koin": 5938876,
     "unlockedFeatures": [],
     "registeredAt": 1793367723421,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T10:00:54.228Z",
+    "lastSeen": "2026-12-30T09:50:55.507Z",
     "cooldowns": {
       "afk": 1791302016736,
       "bot": 1785306210435,
@@ -55686,7 +55689,7 @@
       "cekfemboy": 1793537326584,
       "pin": 1788353518587,
       "me": 1795686562758,
-      "marry": 1798624854489,
+      "marry": 1789135949843,
       "bank": 1798620825893,
       "profil": 1789119243016,
       "deposit": 1789119722960,
@@ -55737,8 +55740,8 @@
       "health": 350,
       "mana": 225,
       "bank": 0,
-      "spouse": "6283189190391@s.whatsapp.net",
-      "marriedAt": 1798624854231,
+      "spouse": null,
+      "marriedAt": null,
       "luck": 7,
       "attack": 10
     },
@@ -148681,20 +148684,9 @@
   },
   "6283189190391": {
     "jid": "6283189190391",
-    "rpg": {
-      "spouse": "6283857834910@s.whatsapp.net",
-      "marriedAt": 1798624854231
-    },
-    "exp": 7310,
-    "energi": 999999,
-    "koin": 1945,
-    "name": "|`•_fin|•√",
-    "lastSeen": "2026-12-30T10:00:52.586Z",
-    "cooldowns": {
-      "susunkata": 1798624852763
-    },
-    "lastActiveDate": "30/12/2026",
-    "activeDays": 1
+    "rpg": {},
+    "exp": 2910,
+    "energi": 99999
   },
   "6282151801120": {
     "jid": "6282151801120",
@@ -157208,7 +157200,7 @@
       "marriedAt": 1798605709807,
       "attack": 10
     },
-    "exp": 162217,
+    "exp": 162232,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798620196191,
@@ -157853,6 +157845,11 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
+  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
     "lastSeen": "2026-12-30T09:52:55.361Z",
@@ -157860,7 +157857,7 @@
     "rpg": {
       "bank": 0
     },
-    "exp": 1125,
+    "exp": 900,
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
@@ -157868,11 +157865,6 @@
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
-  },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
   },
   "6288983344827": {
     "name": "Hans",
@@ -157928,17 +157920,15 @@
   },
   "6283199217881": {
     "name": "𝐡𝐲𝐨𝐮𝐤𝐚 𝙭 𝒚𝒖𝒛𝒐 ☕",
-    "lastSeen": "2026-12-30T10:00:23.543Z",
+    "lastSeen": "2026-12-30T09:55:52.097Z",
     "jid": "6283199217881",
     "rpg": {},
-    "exp": 5936,
+    "exp": 330,
     "energi": 999999,
     "cooldowns": {
-      "family100": 1798624552241,
-      "susunkata": 1798624823981
+      "family100": 1798624552241
     },
     "lastActiveDate": "30/12/2026",
-    "activeDays": 1,
-    "koin": 3266
+    "activeDays": 1
   }
 }
