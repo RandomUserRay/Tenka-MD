@@ -41401,7 +41401,7 @@
     "energi": 99979,
     "isPremium": false,
     "isBanned": false,
-    "exp": 173741,
+    "exp": 173756,
     "level": 1,
     "koin": 744518,
     "unlockedFeatures": [],
@@ -157655,7 +157655,7 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 60,
+      "stamina": 40,
       "health": 240,
       "mana": 170,
       "level": 15,
@@ -157664,9 +157664,9 @@
       "maxStamina": 170,
       "guildId": "guild_1798536567796"
     },
-    "exp": 147111,
+    "exp": 147126,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T04:28:07.647Z",
+    "lastSeen": "2026-12-30T04:28:22.396Z",
     "cooldowns": {
       "ngemis": 1798549735330,
       "live": 1798603755100,
