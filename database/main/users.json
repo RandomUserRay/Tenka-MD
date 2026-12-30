@@ -44254,9 +44254,9 @@
     "energi": 99957,
     "isPremium": false,
     "isBanned": false,
-    "exp": 638517,
+    "exp": 640288,
     "level": 1,
-    "koin": 9712,
+    "koin": 45149,
     "unlockedFeatures": [
       "game"
     ],
@@ -44356,13 +44356,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 105,
-      "level": 64,
-      "maxHealth": 730,
-      "mana": 53,
-      "maxMana": 415,
-      "stamina": 35,
-      "maxStamina": 415,
+      "health": 740,
+      "level": 65,
+      "maxHealth": 740,
+      "mana": 420,
+      "maxMana": 420,
+      "stamina": 420,
+      "maxStamina": 420,
       "attack": 12,
       "guildId": "guild_1798536567796",
       "bank": 0
