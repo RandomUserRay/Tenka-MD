@@ -55652,7 +55652,7 @@
     "energi": 9999,
     "isPremium": true,
     "isBanned": false,
-    "exp": 455246,
+    "exp": 455321,
     "level": 1,
     "koin": 5938876,
     "unlockedFeatures": [],
@@ -55661,7 +55661,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T08:57:39.757Z",
+    "lastSeen": "2026-12-30T08:59:27.418Z",
     "cooldowns": {
       "afk": 1791302016736,
       "bot": 1785306210435,
@@ -55720,7 +55720,8 @@
       "unmutemember": 1796721386318,
       "antikudeta": 1798620666264,
       "kerja": 1798620731303,
-      "dungeon": 1798620764785
+      "dungeon": 1798620764785,
+      "levelup": 1798621167566
     },
     "clanId": null,
     "isRegistered": false,
@@ -55752,7 +55753,8 @@
     "activeDays": 27,
     "customBio": "tsundere waras, juragan femboy",
     "bgUrl": "https://files.catbox.moe/m9ljkw.jpg",
-    "profileColor": "blue"
+    "profileColor": "blue",
+    "settings": {}
   },
   "6283109376338": {
     "jid": "6283109376338",
@@ -157840,11 +157842,6 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
-  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
     "lastSeen": "2026-12-30T08:55:21.586Z",
@@ -157860,5 +157857,10 @@
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
+  },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
   }
 }
