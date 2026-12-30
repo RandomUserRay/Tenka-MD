@@ -158061,6 +158061,10 @@
     "rpg": {},
     "exp": 15,
     "energi": 999999,
-    "cooldowns": {}
+    "cooldowns": {
+      "afk": 1798637458081
+    },
+    "lastActiveDate": "30/12/2026",
+    "activeDays": 1
   }
 }
