@@ -4807,7 +4807,7 @@
     "isBanned": false,
     "exp": 108753,
     "level": 1,
-    "koin": 0,
+    "koin": 10000,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
@@ -41386,16 +41386,16 @@
     "energi": 99995,
     "isPremium": false,
     "isBanned": false,
-    "exp": 149770,
+    "exp": 149785,
     "level": 1,
-    "koin": 381370,
+    "koin": 371370,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T03:36:38.046Z",
+    "lastSeen": "2026-12-30T03:37:00.561Z",
     "cooldowns": {
       "allmenu": 1798349176856,
       "rob": 1798601005026,
@@ -41483,7 +41483,7 @@
       "freelance": 1798601732003,
       "jualan": 1798601256110,
       "tf": 1798601785423,
-      "transfer": 1798601798401
+      "transfer": 1798601821236
     },
     "clanId": null,
     "isRegistered": false,
@@ -157132,7 +157132,7 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-30T03:36:22.831Z",
+    "lastSeen": "2026-12-30T03:37:01.507Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 125,
@@ -157145,7 +157145,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 94527,
+    "exp": 94542,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798601468074,
@@ -157231,7 +157231,7 @@
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 5,
-    "energi": 99983,
+    "energi": 99982,
     "koin": 55050,
     "fun": {
       "tembakCount": 3,
