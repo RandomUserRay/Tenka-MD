@@ -44247,13 +44247,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T09:24:25.191Z",
+    "lastSeen": "2026-12-30T09:25:40.493Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99964,
     "isPremium": false,
     "isBanned": false,
-    "exp": 630729,
+    "exp": 630744,
     "level": 1,
     "koin": 208000,
     "unlockedFeatures": [
@@ -44295,7 +44295,7 @@
       "quiz": 1798615548271,
       "level": 1798614004507,
       "kerja": 1798622647138,
-      "ngemis": 1798615097573,
+      "ngemis": 1798622746204,
       "mulung": 1785638154595,
       "pintar": 1798436213690,
       "jelek": 1785642695629,
@@ -44360,7 +44360,7 @@
       "maxHealth": 730,
       "mana": 415,
       "maxMana": 415,
-      "stamina": 415,
+      "stamina": 100,
       "maxStamina": 415,
       "attack": 12,
       "guildId": "guild_1798536567796",
@@ -51219,7 +51219,7 @@
     "energi": 99979,
     "isPremium": false,
     "isBanned": false,
-    "exp": 26007,
+    "exp": 26037,
     "level": 1,
     "koin": 231434,
     "unlockedFeatures": [],
@@ -51228,12 +51228,12 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T09:25:33.316Z",
+    "lastSeen": "2026-12-30T09:25:48.324Z",
     "cooldowns": {
       "level": 1786972837757,
       "tekateki": 1798285952738,
       "chess": 1798285988874,
-      "tebaknegara": 1798622675840,
+      "tebaknegara": 1798622749285,
       "kiss": 1798286376163,
       "work": 1798286419228,
       "cekfemboy": 1798286536417,
@@ -157704,7 +157704,7 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 105,
+      "stamina": 95,
       "health": 320,
       "mana": 210,
       "level": 23,
@@ -157714,13 +157714,13 @@
       "guildId": "guild_1798536567796",
       "bank": 0
     },
-    "exp": 223870,
+    "exp": 224377,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T09:25:33.592Z",
+    "lastSeen": "2026-12-30T09:25:42.507Z",
     "cooldowns": {
       "ngemis": 1798622281494,
-      "live": 1798622271111,
-      "kerja": 1798622257247,
+      "live": 1798622739963,
+      "kerja": 1798622747409,
       "freelance": 1798622728329,
       "maling": 1798615145212,
       "saldo": 1798622289789,
@@ -157748,9 +157748,9 @@
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 2,
-    "koin": 0,
+    "koin": 4922,
     "energi": 99952,
-    "lastStreamer": 1798607091541,
+    "lastStreamer": 1798623038419,
     "inventory": {
       "stamina": 3
     }
@@ -157771,7 +157771,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 19909,
+    "exp": 19924,
     "name": "sigmα.thαn",
     "lastSeen": "2026-12-30T09:24:14.409Z",
     "cooldowns": {
