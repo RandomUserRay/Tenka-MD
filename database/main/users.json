@@ -158076,11 +158076,12 @@
   "62882017460108": {
     "jid": "62882017460108",
     "rpg": {},
-    "exp": 30,
+    "exp": 45,
     "name": "nellss store nope 2",
-    "lastSeen": "2026-12-30T14:27:01.580Z",
+    "lastSeen": "2026-12-30T14:27:54.397Z",
     "cooldowns": {
-      "menu": 1798640837774
+      "menu": 1798640837774,
+      "owner": 1798640876818
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
