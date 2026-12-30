@@ -4805,7 +4805,7 @@
     "energi": 99986,
     "isPremium": false,
     "isBanned": false,
-    "exp": 111909,
+    "exp": 111924,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T03:41:38.652Z",
+    "lastSeen": "2026-12-30T03:41:51.569Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -157163,7 +157163,7 @@
         "time": 1798602105927
       }
     },
-    "exp": 99122,
+    "exp": 99303,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798601468074,
@@ -157251,7 +157251,7 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 5,
     "energi": 99978,
-    "koin": 0,
+    "koin": 167,
     "fun": {
       "tembakCount": 3,
       "pasangan": "6287873301235@s.whatsapp.net",
@@ -157468,7 +157468,9 @@
       "lastFishTime": 1798582268557
     },
     "registeredAt": 1798581811451,
-    "inventory": {}
+    "inventory": {
+      "leather": 2
+    }
   },
   "6287766467974": {
     "jid": "6287766467974",
