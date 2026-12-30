@@ -44248,13 +44248,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T13:50:12.815Z",
+    "lastSeen": "2026-12-30T13:50:02.584Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99945,
     "isPremium": false,
     "isBanned": false,
-    "exp": 644226,
+    "exp": 644211,
     "level": 1,
     "koin": 295854,
     "unlockedFeatures": [
@@ -44345,7 +44345,7 @@
       "quran": 1798546958406,
       "energi": 1798547120412,
       "sticker": 1798547373518,
-      "luck": 1798638613089,
+      "luck": 1798638593662,
       "tebakmakanan": 1798614128495,
       "bank": 1798614737638,
       "tebakhewan": 1798615396669,
@@ -70120,19 +70120,19 @@
     "jid": "6287822035826",
     "name": "yeah :D",
     "number": "6287822035826",
-    "energi": 99985,
+    "energi": 99986,
     "isPremium": false,
     "isBanned": false,
-    "exp": 521879,
+    "exp": 521834,
     "level": 1,
-    "koin": 611056,
+    "koin": 911056,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T13:50:32.514Z",
+    "lastSeen": "2026-12-30T13:50:05.468Z",
     "cooldowns": {
       "menu": 1798545712998,
       "menucat": 1798545734320,
@@ -70144,7 +70144,7 @@
       "bego": 1784635968838,
       "absen": 1784636005434,
       "siapakahaku": 1798617774257,
-      "casino": 1798638617525,
+      "casino": 1798638353566,
       "freelance": 1798638534774,
       "transfer": 1798617933127,
       "inv": 1798612405934,
@@ -70209,7 +70209,7 @@
       "mario": 1798545514508,
       "slap": 1798545610062,
       "dungeon": 1798612415246,
-      "luck": 1798638632815,
+      "luck": 1798638605850,
       "hoki": 1798638599297
     },
     "clanId": null,
@@ -123748,7 +123748,7 @@
       "mana": 120,
       "stamina": 120
     },
-    "exp": 40170,
+    "exp": 40185,
     "energi": 99999,
     "name": "Noah",
     "lastSeen": "2026-11-29T07:01:24.820Z",
@@ -157733,9 +157733,9 @@
       "guildId": "guild_1798536567796",
       "bank": 0
     },
-    "exp": 243634,
+    "exp": 243619,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T13:50:28.210Z",
+    "lastSeen": "2026-12-30T13:48:48.617Z",
     "cooldowns": {
       "ngemis": 1798629189542,
       "live": 1798638134574,
@@ -157743,7 +157743,7 @@
       "freelance": 1798638120358,
       "maling": 1798638275968,
       "saldo": 1798638514478,
-      "casino": 1798638628456,
+      "casino": 1798638340916,
       "judi": 1798638208781,
       "rest": 1798629201931,
       "tebakepep": 1798605031794,
@@ -157769,7 +157769,7 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 2,
     "koin": 0,
-    "energi": 99933,
+    "energi": 99934,
     "lastStreamer": 1798623038419,
     "inventory": {
       "stamina": 3
@@ -158057,5 +158057,18 @@
     "jid": "6285174400986",
     "rpg": {},
     "exp": 15
+  },
+  "6285384003142": {
+    "name": "priliw✨",
+    "lastSeen": "2026-12-30T13:30:51.413Z",
+    "jid": "6285384003142",
+    "rpg": {},
+    "exp": 15,
+    "energi": 999999,
+    "cooldowns": {
+      "afk": 1798637458081
+    },
+    "lastActiveDate": "30/12/2026",
+    "activeDays": 1
   }
 }
