@@ -44247,13 +44247,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T07:11:12.579Z",
+    "lastSeen": "2026-12-30T07:10:33.942Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99955,
     "isPremium": false,
     "isBanned": false,
-    "exp": 585657,
+    "exp": 585642,
     "level": 1,
     "koin": 535261,
     "unlockedFeatures": [
@@ -44345,8 +44345,7 @@
       "energi": 1798547120412,
       "sticker": 1798547373518,
       "luck": 1798614442257,
-      "tebakmakanan": 1798614128495,
-      "bank": 1798614673415
+      "tebakmakanan": 1798614128495
     },
     "clanId": null,
     "isRegistered": false,
@@ -44362,8 +44361,7 @@
       "stamina": 35,
       "maxStamina": 390,
       "attack": 12,
-      "guildId": "guild_1798536567796",
-      "bank": 0
+      "guildId": "guild_1798536567796"
     },
     "inventory": {
       "shark": 3,
@@ -135951,7 +135949,7 @@
   "6283857914069": {
     "jid": "6283857914069",
     "rpg": {},
-    "exp": 6975,
+    "exp": 6990,
     "energi": 99999,
     "name": "Rian",
     "lastSeen": "2026-11-13T09:53:42.974Z",
@@ -157694,12 +157692,11 @@
       "maxHealth": 280,
       "maxMana": 190,
       "maxStamina": 190,
-      "guildId": "guild_1798536567796",
-      "bank": 0
+      "guildId": "guild_1798536567796"
     },
-    "exp": 189872,
+    "exp": 189857,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T07:10:49.725Z",
+    "lastSeen": "2026-12-30T07:09:42.009Z",
     "cooldowns": {
       "ngemis": 1798614564437,
       "live": 1798614237023,
@@ -157725,8 +157722,7 @@
       "stamina": 1798547326808,
       "buyfitur": 1798548833715,
       "luck": 1798612733386,
-      "rampok": 1798613959066,
-      "tarik": 1798614650285
+      "rampok": 1798613959066
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 2,
