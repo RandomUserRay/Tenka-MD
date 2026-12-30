@@ -48,6 +48,16 @@
   "errorLog": [
     {
       "cmd": "unknown",
+      "err": "AIRich is not a constructor",
+      "at": 1798615525693
+    },
+    {
+      "cmd": "unknown",
+      "err": "db.getAllUsers is not a function",
+      "at": 1798615525170
+    },
+    {
+      "cmd": "unknown",
       "err": "Connection Closed",
       "at": 1798462352020
     },
@@ -285,16 +295,6 @@
       "cmd": "unknown",
       "err": "Cannot read properties of undefined (reading 'id')",
       "at": 1794912349698
-    },
-    {
-      "cmd": "unknown",
-      "err": "Cannot read properties of undefined (reading 'id')",
-      "at": 1794912339252
-    },
-    {
-      "cmd": "unknown",
-      "err": "rate-overlimit",
-      "at": 1794832765346
     }
   ],
   "jpmBlacklist": [],
