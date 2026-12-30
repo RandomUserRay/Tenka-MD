@@ -4805,7 +4805,7 @@
     "energi": 100013,
     "isPremium": false,
     "isBanned": false,
-    "exp": 139198,
+    "exp": 139228,
     "level": 1,
     "koin": 378490,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T04:02:02.801Z",
+    "lastSeen": "2026-12-30T04:02:26.086Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4855,7 +4855,8 @@
       "punch": 1798603204594,
       "jualan": 1798603168122,
       "quiz": 1798603065884,
-      "cekwa": 1798603007336
+      "cekwa": 1798603007336,
+      "help": 1798603348178
     },
     "clanId": null,
     "isRegistered": false,
@@ -157250,7 +157251,7 @@
       "rob": 1798601172124,
       "dungeon": 1798602101070,
       "punch": 1798602431240,
-      "kiss": 1798603240276,
+      "kiss": 1798603343779,
       "laugh": 1798602586983,
       "jualan": 1798603148851,
       "kill": 1798602853674,
