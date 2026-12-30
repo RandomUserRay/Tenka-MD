@@ -4802,10 +4802,10 @@
     "jid": "6287873301235",
     "name": "ATARAX",
     "number": "6287873301235",
-    "energi": 99986,
+    "energi": 99985,
     "isPremium": false,
     "isBanned": false,
-    "exp": 111954,
+    "exp": 112044,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T03:42:14.050Z",
+    "lastSeen": "2026-12-30T03:42:19.966Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4847,7 +4847,8 @@
       "buyenergi": 1798601908155,
       "tidur": 1798601972879,
       "sell": 1798602046455,
-      "dungeon": 1798602126512
+      "dungeon": 1798602126512,
+      "train": 1798602143732
     },
     "clanId": null,
     "isRegistered": false,
@@ -4861,14 +4862,15 @@
       "maxStamina": 155,
       "health": 210,
       "mana": 155,
-      "stamina": 100,
+      "stamina": 82,
       "spouse": null,
       "marriedAt": null,
       "attack": 10,
       "dungeon_session": {
         "stage": "lobi",
         "time": 1798602125954
-      }
+      },
+      "speed": 6
     },
     "inventory": {},
     "access": [],
