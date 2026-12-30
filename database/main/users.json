@@ -4802,10 +4802,10 @@
     "jid": "6287873301235",
     "name": "ATARAX",
     "number": "6287873301235",
-    "energi": 100001,
+    "energi": 100000,
     "isPremium": false,
     "isBanned": false,
-    "exp": 130895,
+    "exp": 130910,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T03:55:45.338Z",
+    "lastSeen": "2026-12-30T03:55:56.859Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4855,7 +4855,7 @@
       "punch": 1798602586358,
       "jualan": 1798602691565,
       "quiz": 1798602783265,
-      "cekwa": 1798602945687
+      "cekwa": 1798602958920
     },
     "clanId": null,
     "isRegistered": false,
