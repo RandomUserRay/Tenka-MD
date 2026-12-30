@@ -157155,18 +157155,18 @@
     "lastSeen": "2026-12-30T04:02:19.682Z",
     "jid": "6283178722462",
     "rpg": {
-      "stamina": 88,
-      "level": 12,
-      "maxHealth": 210,
-      "maxMana": 155,
-      "maxStamina": 155,
-      "health": 210,
-      "mana": 155,
+      "stamina": 160,
+      "level": 13,
+      "maxHealth": 220,
+      "maxMana": 160,
+      "maxStamina": 160,
+      "health": 220,
+      "mana": 160,
       "spouse": null,
       "marriedAt": null,
       "attack": 10
     },
-    "exp": 119987,
+    "exp": 120002,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798602971637,
@@ -157663,9 +157663,9 @@
       "maxStamina": 170,
       "guildId": "guild_1798536567796"
     },
-    "exp": 141412,
+    "exp": 141427,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T03:38:20.050Z",
+    "lastSeen": "2026-12-30T04:02:32.877Z",
     "cooldowns": {
       "ngemis": 1798549735330,
       "live": 1798601774697,
@@ -157673,7 +157673,7 @@
       "freelance": 1798601795069,
       "maling": 1798544230613,
       "saldo": 1798601761702,
-      "casino": 1798601855867,
+      "casino": 1798603357986,
       "judi": 1798601834669,
       "rest": 1798601801041,
       "tebakepep": 1798535223928,
@@ -157693,8 +157693,8 @@
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 2,
-    "koin": 433004,
-    "energi": 99995,
+    "koin": 448004,
+    "energi": 99994,
     "lastStreamer": 1798594262271,
     "inventory": {
       "stamina": 3
