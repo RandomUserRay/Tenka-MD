@@ -157614,7 +157614,7 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 165,
+      "stamina": 140,
       "health": 230,
       "mana": 165,
       "level": 14,
@@ -157623,14 +157623,14 @@
       "maxStamina": 165,
       "guildId": "guild_1798536567796"
     },
-    "exp": 133457,
+    "exp": 135107,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T02:22:37.971Z",
+    "lastSeen": "2026-12-30T02:22:52.354Z",
     "cooldowns": {
       "ngemis": 1798549735330,
-      "live": 1798593964194,
+      "live": 1798597367710,
       "kerja": 1798593942644,
-      "freelance": 1798593952715,
+      "freelance": 1798597378503,
       "maling": 1798544230613,
       "saldo": 1798593970575,
       "casino": 1798593987693,
@@ -157653,7 +157653,7 @@
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 2,
-    "koin": 320708,
+    "koin": 353410,
     "energi": 99998,
     "lastStreamer": 1798594262271,
     "inventory": {
