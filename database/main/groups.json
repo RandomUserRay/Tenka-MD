@@ -20832,8 +20832,8 @@
         "name": "Sultan"
       },
       "6285187952793@s.whatsapp.net": {
-        "count": 2889,
-        "lastChat": 1798615629950,
+        "count": 2891,
+        "lastChat": 1798615657772,
         "name": "masnidar"
       },
       "6285126653429@s.whatsapp.net": {
@@ -20882,13 +20882,13 @@
         "name": "𝘛𝑒𝑛𝑘𝑎 𝑀𝐷"
       },
       "6285220336923@s.whatsapp.net": {
-        "count": 480,
-        "lastChat": 1798615629033,
+        "count": 481,
+        "lastChat": 1798615670807,
         "name": "fawaz"
       },
       "6285766886352@s.whatsapp.net": {
-        "count": 516,
-        "lastChat": 1798615624135,
+        "count": 517,
+        "lastChat": 1798615636939,
         "name": "Arkan"
       }
     },
@@ -64095,10 +64095,14 @@
     "leave": false,
     "jid": "120363413053190095@g.us"
   },
-  "120363430447041941@g.us": {
-    "welcome": false,
-    "goodbye": false,
-    "leave": false,
-    "jid": "120363430447041941@g.us"
+  "120363414086045561@g.us": {
+    "chatStats": {
+      "6285834663268@s.whatsapp.net": {
+        "count": 3,
+        "lastChat": 1798615648191,
+        "name": "aamel"
+      }
+    },
+    "jid": "120363414086045561@g.us"
   }
 }
