@@ -4805,7 +4805,7 @@
     "energi": 99974,
     "isPremium": false,
     "isBanned": false,
-    "exp": 116095,
+    "exp": 116110,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T03:51:31.167Z",
+    "lastSeen": "2026-12-30T03:51:42.174Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4853,7 +4853,8 @@
       "kiss": 1798602408566,
       "hug": 1798602510785,
       "punch": 1798602586358,
-      "jualan": 1798602691565
+      "jualan": 1798602691565,
+      "quiz": 1798602703023
     },
     "clanId": null,
     "isRegistered": false,
@@ -157149,10 +157150,10 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-30T03:51:29.912Z",
+    "lastSeen": "2026-12-30T03:51:39.493Z",
     "jid": "6283178722462",
     "rpg": {
-      "stamina": 90,
+      "stamina": 72,
       "level": 11,
       "maxHealth": 200,
       "maxMana": 150,
@@ -157163,7 +157164,7 @@
       "marriedAt": null,
       "attack": 10
     },
-    "exp": 105976,
+    "exp": 106622,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798602404105,
@@ -157249,12 +157250,13 @@
       "dungeon": 1798602101070,
       "punch": 1798602431240,
       "kiss": 1798602649411,
-      "laugh": 1798602586983
+      "laugh": 1798602586983,
+      "jualan": 1798602703529
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 5,
     "energi": 99970,
-    "koin": 59751,
+    "koin": 72384,
     "fun": {
       "tembakCount": 3,
       "pasangan": "6287873301235@s.whatsapp.net",
