@@ -55652,7 +55652,7 @@
     "energi": 9999,
     "isPremium": true,
     "isBanned": false,
-    "exp": 455396,
+    "exp": 455246,
     "level": 1,
     "koin": 5938876,
     "unlockedFeatures": [],
@@ -55661,7 +55661,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T08:58:25.571Z",
+    "lastSeen": "2026-12-30T08:57:39.757Z",
     "cooldowns": {
       "afk": 1791302016736,
       "bot": 1785306210435,
@@ -55677,7 +55677,7 @@
       "profile": 1789119195440,
       "gacha": 1785334162624,
       "menu": 1790696978617,
-      "allmenu": 1798621067048,
+      "allmenu": 1787574356980,
       "jodoh": 1785334103769,
       "soulmatch": 1785334475314,
       "gay": 1785539900405,
@@ -55720,9 +55720,7 @@
       "unmutemember": 1796721386318,
       "antikudeta": 1798620666264,
       "kerja": 1798620731303,
-      "dungeon": 1798620764785,
-      "menucat": 1798621090738,
-      "buyfitur": 1798621105831
+      "dungeon": 1798620764785
     },
     "clanId": null,
     "isRegistered": false,
@@ -133701,7 +133699,7 @@
   "628218185382": {
     "jid": "628218185382",
     "rpg": {},
-    "exp": 9480,
+    "exp": 9495,
     "name": "RARW🦖",
     "lastSeen": "2026-12-27T07:03:15.572Z",
     "cooldowns": {
@@ -157706,26 +157704,26 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 110,
-      "health": 270,
-      "mana": 200,
-      "level": 21,
-      "maxHealth": 300,
-      "maxMana": 200,
-      "maxStamina": 200,
+      "stamina": 210,
+      "health": 320,
+      "mana": 210,
+      "level": 23,
+      "maxHealth": 320,
+      "maxMana": 210,
+      "maxStamina": 210,
       "guildId": "guild_1798536567796",
       "bank": 0
     },
-    "exp": 207949,
+    "exp": 220970,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T08:41:23.810Z",
+    "lastSeen": "2026-12-30T08:59:07.824Z",
     "cooldowns": {
       "ngemis": 1798615132835,
-      "live": 1798617828570,
-      "kerja": 1798617821583,
-      "freelance": 1798617826591,
+      "live": 1798621125593,
+      "kerja": 1798621132092,
+      "freelance": 1798621129867,
       "maling": 1798615145212,
-      "saldo": 1798620069957,
+      "saldo": 1798621142513,
       "casino": 1798615640903,
       "judi": 1798614849671,
       "rest": 1798614010234,
@@ -157751,7 +157749,7 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 2,
     "koin": 44213,
-    "energi": 99957,
+    "energi": 99956,
     "lastStreamer": 1798607091541,
     "inventory": {
       "stamina": 3
@@ -157842,28 +157840,25 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
+  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
-    "lastSeen": "2026-12-30T08:59:01.884Z",
+    "lastSeen": "2026-12-30T08:55:21.586Z",
     "jid": "6281918477538",
     "rpg": {
       "bank": 0
     },
-    "exp": 200600,
+    "exp": 450,
     "lastActiveDate": "30/12/2026",
-    "activeDays": 1,
-    "energi": 99999999,
-    "isPremium": true,
-    "koin": 20000
+    "activeDays": 1
   },
   "6287870073032": {
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
-  },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
   }
 }
