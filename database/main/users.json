@@ -96274,7 +96274,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 375,
+    "exp": 390,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -157156,10 +157156,10 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-30T05:25:41.648Z",
+    "lastSeen": "2026-12-30T05:31:29.245Z",
     "jid": "6283178722462",
     "rpg": {
-      "stamina": 170,
+      "stamina": 135,
       "level": 15,
       "maxHealth": 240,
       "maxMana": 170,
@@ -157170,7 +157170,7 @@
       "marriedAt": 1798605709807,
       "attack": 10
     },
-    "exp": 149545,
+    "exp": 149575,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798607429065,
