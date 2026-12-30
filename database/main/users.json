@@ -4805,7 +4805,7 @@
     "energi": 100013,
     "isPremium": false,
     "isBanned": false,
-    "exp": 139228,
+    "exp": 139258,
     "level": 1,
     "koin": 378490,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T04:02:26.086Z",
+    "lastSeen": "2026-12-30T04:03:17.091Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4870,7 +4870,7 @@
       "maxStamina": 165,
       "health": 230,
       "mana": 165,
-      "stamina": 82,
+      "stamina": 72,
       "spouse": null,
       "marriedAt": null,
       "attack": 10,
@@ -44247,9 +44247,9 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 508482,
+    "exp": 510087,
     "level": 1,
-    "koin": 21175,
+    "koin": 37233,
     "unlockedFeatures": [
       "game"
     ],
@@ -44345,13 +44345,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 600,
-      "level": 51,
-      "maxHealth": 600,
-      "mana": 350,
-      "maxMana": 350,
-      "stamina": 260,
-      "maxStamina": 350,
+      "health": 610,
+      "level": 52,
+      "maxHealth": 610,
+      "mana": 355,
+      "maxMana": 355,
+      "stamina": 355,
+      "maxStamina": 355,
       "attack": 12,
       "guildId": "guild_1798536567796"
     },
@@ -157654,7 +157654,7 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 160,
+      "stamina": 140,
       "health": 240,
       "mana": 170,
       "level": 15,
@@ -157663,9 +157663,9 @@
       "maxStamina": 170,
       "guildId": "guild_1798536567796"
     },
-    "exp": 142060,
+    "exp": 142075,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T04:03:09.900Z",
+    "lastSeen": "2026-12-30T04:03:16.641Z",
     "cooldowns": {
       "ngemis": 1798549735330,
       "live": 1798601774697,
