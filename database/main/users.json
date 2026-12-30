@@ -41401,7 +41401,7 @@
     "energi": 99965,
     "isPremium": false,
     "isBanned": false,
-    "exp": 191174,
+    "exp": 191189,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -157740,5 +157740,10 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1,
     "energi": 23
+  },
+  "6285810683056": {
+    "jid": "6285810683056",
+    "rpg": {},
+    "exp": 30
   }
 }
