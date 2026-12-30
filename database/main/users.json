@@ -41401,7 +41401,7 @@
     "energi": 99965,
     "isPremium": false,
     "isBanned": false,
-    "exp": 191189,
+    "exp": 191249,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -44244,15 +44244,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T05:57:57.401Z",
+    "lastSeen": "2026-12-30T05:59:15.277Z",
     "jid": "6285187952793",
     "number": "6285187952793",
-    "energi": 99975,
+    "energi": 99973,
     "isPremium": false,
     "isBanned": false,
-    "exp": 545744,
+    "exp": 545804,
     "level": 1,
-    "koin": 89683,
+    "koin": 39683,
     "unlockedFeatures": [
       "game"
     ],
@@ -44269,8 +44269,8 @@
       "p": 1785454727127,
       "play": 1798284758525,
       "robloxstalk": 1789655960195,
-      "casino": 1798610283079,
-      "saldo": 1798610267053,
+      "casino": 1798610342893,
+      "saldo": 1798610320958,
       "terima": 1798535213882,
       "freelance": 1798610243603,
       "live": 1798610250774,
@@ -44341,7 +44341,7 @@
       "quran": 1798546958406,
       "energi": 1798547120412,
       "sticker": 1798547373518,
-      "luck": 1798606813979
+      "luck": 1798610352903
     },
     "clanId": null,
     "isRegistered": false,
@@ -65401,7 +65401,7 @@
     "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9780,
+    "exp": 9795,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -143065,7 +143065,7 @@
       "mana": 140,
       "stamina": 140
     },
-    "exp": 82318,
+    "exp": 82303,
     "energi": 99999,
     "name": "Saed Like bakso",
     "lastSeen": "2026-12-29T15:28:30.335Z",
@@ -147666,7 +147666,7 @@
   "6282278406143": {
     "jid": "6282278406143",
     "rpg": {},
-    "exp": 5442,
+    "exp": 5412,
     "name": "agus",
     "lastSeen": "2026-12-07T10:44:12.478Z",
     "energi": 99999,
@@ -157078,7 +157078,7 @@
     "lastSeen": "2026-12-25T13:20:43.030Z",
     "jid": "6289526143920",
     "rpg": {},
-    "exp": 435,
+    "exp": 450,
     "energi": 99999
   },
   "6285186852014": {
@@ -157158,7 +157158,7 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-30T05:53:05.403Z",
+    "lastSeen": "2026-12-30T05:58:47.728Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 162,
@@ -157172,7 +157172,7 @@
       "marriedAt": 1798605709807,
       "attack": 10
     },
-    "exp": 161632,
+    "exp": 161677,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798607429065,
@@ -157250,7 +157250,7 @@
       "tetris": 1798537234400,
       "freelance": 1798608922268,
       "ngojek": 1798608933753,
-      "play": 1798609992241,
+      "play": 1798610328805,
       "ytmp4": 1798552799863,
       "wormgpt": 1798553289489,
       "profil": 1798581813678,
@@ -157281,7 +157281,7 @@
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 5,
-    "energi": 100089,
+    "energi": 100088,
     "koin": 0,
     "fun": {
       "tembakCount": 3,
@@ -157684,18 +157684,18 @@
       "maxStamina": 175,
       "guildId": "guild_1798536567796"
     },
-    "exp": 159757,
+    "exp": 159787,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T05:58:32.592Z",
+    "lastSeen": "2026-12-30T05:59:04.826Z",
     "cooldowns": {
       "ngemis": 1798606875293,
       "live": 1798610018579,
       "kerja": 1798609435275,
       "freelance": 1798610010047,
       "maling": 1798544230613,
-      "saldo": 1798609451447,
-      "casino": 1798606897340,
-      "judi": 1798601834669,
+      "saldo": 1798610313749,
+      "casino": 1798610350551,
+      "judi": 1798610329905,
       "rest": 1798610046593,
       "tebakepep": 1798605031794,
       "tidur": 1798610073992,
@@ -157715,8 +157715,8 @@
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 2,
-    "koin": 47803,
-    "energi": 99985,
+    "koin": 0,
+    "energi": 99983,
     "lastStreamer": 1798607091541,
     "inventory": {
       "stamina": 3
@@ -157744,6 +157744,10 @@
   "6285810683056": {
     "jid": "6285810683056",
     "rpg": {},
-    "exp": 30
+    "exp": 90,
+    "name": "hfiz udh mkan",
+    "lastSeen": "2026-12-30T05:59:14.217Z",
+    "cooldowns": {},
+    "energi": 24
   }
 }
