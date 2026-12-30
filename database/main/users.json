@@ -44244,15 +44244,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T06:03:21.046Z",
+    "lastSeen": "2026-12-30T06:03:30.123Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99968,
     "isPremium": false,
     "isBanned": false,
-    "exp": 546526,
+    "exp": 548528,
     "level": 1,
-    "koin": 12800,
+    "koin": 52543,
     "unlockedFeatures": [
       "game"
     ],
@@ -44272,7 +44272,7 @@
       "casino": 1798610584179,
       "saldo": 1798610552735,
       "terima": 1798535213882,
-      "freelance": 1798610243603,
+      "freelance": 1798610607258,
       "live": 1798610438145,
       "rest": 1798609060053,
       "mancing": 1798448396210,
@@ -44354,7 +44354,7 @@
       "maxHealth": 640,
       "mana": 370,
       "maxMana": 370,
-      "stamina": 250,
+      "stamina": 240,
       "maxStamina": 370,
       "attack": 12,
       "guildId": "guild_1798536567796"
@@ -157754,5 +157754,10 @@
     "energi": 23,
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
+  },
+  "6282377328578": {
+    "jid": "6282377328578",
+    "rpg": {},
+    "exp": 15
   }
 }
