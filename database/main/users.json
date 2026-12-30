@@ -36593,7 +36593,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 330853,
+    "exp": 330868,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -41401,7 +41401,7 @@
     "energi": 99979,
     "isPremium": false,
     "isBanned": false,
-    "exp": 173711,
+    "exp": 173741,
     "level": 1,
     "koin": 744518,
     "unlockedFeatures": [],
@@ -44241,13 +44241,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T04:27:58.942Z",
+    "lastSeen": "2026-12-30T04:28:03.319Z",
     "jid": "6285187952793",
     "number": "6285187952793",
-    "energi": 99998,
+    "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 516840,
+    "exp": 516855,
     "level": 1,
     "koin": 215714,
     "unlockedFeatures": [
@@ -44261,7 +44261,7 @@
     "cooldowns": {
       "leaderboard": 1783344081021,
       "afk": 1798538590766,
-      "maling": 1798538036433,
+      "maling": 1798604887652,
       "me": 1785421639685,
       "p": 1785454727127,
       "play": 1798284758525,
@@ -44289,7 +44289,7 @@
       "quiz": 1785643101382,
       "level": 1798547817374,
       "kerja": 1798604849311,
-      "ngemis": 1798538392172,
+      "ngemis": 1798604886419,
       "mulung": 1785638154595,
       "pintar": 1798436213690,
       "jelek": 1785642695629,
@@ -44350,7 +44350,7 @@
       "maxHealth": 610,
       "mana": 355,
       "maxMana": 355,
-      "stamina": 275,
+      "stamina": 100,
       "maxStamina": 355,
       "attack": 12,
       "guildId": "guild_1798536567796"
@@ -157655,7 +157655,7 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 85,
+      "stamina": 60,
       "health": 240,
       "mana": 170,
       "level": 15,
@@ -157664,9 +157664,9 @@
       "maxStamina": 170,
       "guildId": "guild_1798536567796"
     },
-    "exp": 146065,
+    "exp": 146080,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T04:27:05.939Z",
+    "lastSeen": "2026-12-30T04:28:07.647Z",
     "cooldowns": {
       "ngemis": 1798549735330,
       "live": 1798603755100,
