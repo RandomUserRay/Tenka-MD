@@ -44247,13 +44247,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T07:45:47.930Z",
+    "lastSeen": "2026-12-30T08:49:55.994Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99965,
     "isPremium": false,
     "isBanned": false,
-    "exp": 616463,
+    "exp": 616478,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -44273,7 +44273,7 @@
       "play": 1798284758525,
       "robloxstalk": 1789655960195,
       "casino": 1798616729651,
-      "saldo": 1798615756096,
+      "saldo": 1798620598468,
       "terima": 1798535213882,
       "freelance": 1798616753182,
       "live": 1798616761578,
@@ -55676,7 +55676,7 @@
       "cekganteng": 1793537355515,
       "profile": 1789119195440,
       "gacha": 1785334162624,
-      "menu": 1798620597440,
+      "menu": 1790696978617,
       "allmenu": 1787574356980,
       "jodoh": 1785334103769,
       "soulmatch": 1785334475314,
@@ -55740,8 +55740,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "30/12/2026",
-    "activeDays": 27,
+    "lastActiveDate": "8/12/2026",
+    "activeDays": 26,
     "customBio": "tsundere waras, juragan femboy",
     "bgUrl": "https://files.catbox.moe/m9ljkw.jpg",
     "profileColor": "blue"
@@ -152088,7 +152088,7 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 29260,
+    "exp": 29275,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798534869976,
@@ -157832,6 +157832,11 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
+  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
     "lastSeen": "2026-12-30T08:48:25.892Z",
@@ -157845,10 +157850,5 @@
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
-  },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
   }
 }
