@@ -44247,13 +44247,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T07:11:32.130Z",
+    "lastSeen": "2026-12-30T07:11:55.705Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99955,
     "isPremium": false,
     "isBanned": false,
-    "exp": 585687,
+    "exp": 585702,
     "level": 1,
     "koin": 535261,
     "unlockedFeatures": [
@@ -44346,7 +44346,7 @@
       "sticker": 1798547373518,
       "luck": 1798614442257,
       "tebakmakanan": 1798614128495,
-      "bank": 1798614673415
+      "bank": 1798614716263
     },
     "clanId": null,
     "isRegistered": false,
@@ -136219,7 +136219,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 12825,
+    "exp": 12810,
     "energi": 99999,
     "name": "Matias Torres Ar-Rasyid",
     "lastSeen": "2026-12-13T23:54:45.128Z",
@@ -157687,19 +157687,19 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 60,
-      "health": 280,
-      "mana": 190,
-      "level": 19,
-      "maxHealth": 280,
-      "maxMana": 190,
-      "maxStamina": 190,
+      "stamina": 195,
+      "health": 290,
+      "mana": 195,
+      "level": 20,
+      "maxHealth": 290,
+      "maxMana": 195,
+      "maxStamina": 195,
       "guildId": "guild_1798536567796",
       "bank": 0
     },
-    "exp": 189872,
+    "exp": 190201,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T07:10:49.725Z",
+    "lastSeen": "2026-12-30T07:11:54.658Z",
     "cooldowns": {
       "ngemis": 1798614564437,
       "live": 1798614237023,
@@ -157730,7 +157730,7 @@
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 2,
-    "koin": 125000,
+    "koin": 128140,
     "energi": 99972,
     "lastStreamer": 1798607091541,
     "inventory": {
