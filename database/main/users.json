@@ -157877,24 +157877,26 @@
   "6287786396089": {
     "jid": "6287786396089",
     "rpg": {
-      "health": 100
+      "health": 100,
+      "stamina": 90
     },
-    "exp": 1315,
+    "exp": 1613,
     "name": "LenaOD",
-    "lastSeen": "2026-12-30T09:10:22.340Z",
+    "lastSeen": "2026-12-30T09:10:53.236Z",
     "cooldowns": {
       "menucat": 1798621781786,
-      "adventure": 1798621807593
+      "adventure": 1798621807593,
+      "kerja": 1798621857053
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 1,
     "energi": 24,
-    "koin": 10795,
+    "koin": 13632,
     "quest": {}
   },
   "6285152113114": {
     "jid": "6285152113114",
     "rpg": {},
-    "exp": 45
+    "exp": 75
   }
 }
