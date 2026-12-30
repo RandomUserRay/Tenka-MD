@@ -44244,13 +44244,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T05:50:11.387Z",
+    "lastSeen": "2026-12-30T05:50:27.898Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99979,
     "isPremium": false,
     "isBanned": false,
-    "exp": 539283,
+    "exp": 539313,
     "level": 1,
     "koin": 18824,
     "unlockedFeatures": [
@@ -44354,7 +44354,7 @@
       "maxHealth": 630,
       "mana": 53,
       "maxMana": 365,
-      "stamina": 40,
+      "stamina": 5,
       "maxStamina": 365,
       "attack": 12,
       "guildId": "guild_1798536567796"
@@ -157172,7 +157172,7 @@
       "marriedAt": 1798605709807,
       "attack": 10
     },
-    "exp": 161512,
+    "exp": 161527,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798607429065,
@@ -157730,7 +157730,7 @@
   "6288230393720": {
     "jid": "6288230393720",
     "rpg": {},
-    "exp": 90,
+    "exp": 105,
     "name": "Sigmathan",
     "lastSeen": "2026-12-30T05:50:07.279Z",
     "cooldowns": {
