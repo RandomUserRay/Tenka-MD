@@ -51219,7 +51219,7 @@
     "energi": 99979,
     "isPremium": false,
     "isBanned": false,
-    "exp": 25992,
+    "exp": 26007,
     "level": 1,
     "koin": 231434,
     "unlockedFeatures": [],
@@ -51228,7 +51228,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T09:25:18.190Z",
+    "lastSeen": "2026-12-30T09:25:33.316Z",
     "cooldowns": {
       "level": 1786972837757,
       "tekateki": 1798285952738,
@@ -157704,7 +157704,7 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 125,
+      "stamina": 105,
       "health": 320,
       "mana": 210,
       "level": 23,
@@ -157714,9 +157714,9 @@
       "guildId": "guild_1798536567796",
       "bank": 0
     },
-    "exp": 223855,
+    "exp": 223870,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T09:25:20.992Z",
+    "lastSeen": "2026-12-30T09:25:33.592Z",
     "cooldowns": {
       "ngemis": 1798622281494,
       "live": 1798622271111,
