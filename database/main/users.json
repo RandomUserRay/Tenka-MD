@@ -4805,7 +4805,7 @@
     "energi": 99979,
     "isPremium": false,
     "isBanned": false,
-    "exp": 115855,
+    "exp": 115885,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T03:47:37.186Z",
+    "lastSeen": "2026-12-30T03:48:04.195Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4868,10 +4868,6 @@
       "spouse": null,
       "marriedAt": null,
       "attack": 10,
-      "dungeon_session": {
-        "stage": "lobi",
-        "time": 1798602125954
-      },
       "speed": 6
     },
     "inventory": {},
@@ -41399,7 +41395,7 @@
     "energi": 99985,
     "isPremium": false,
     "isBanned": false,
-    "exp": 156959,
+    "exp": 156974,
     "level": 1,
     "koin": 421441,
     "unlockedFeatures": [],
@@ -41498,7 +41494,8 @@
       "tf": 1798601785423,
       "transfer": 1798601821236,
       "train": 1798602131038,
-      "sleep": 1798602277811
+      "sleep": 1798602277811,
+      "kill": 1798602486257
     },
     "clanId": null,
     "isRegistered": false,
@@ -157163,7 +157160,7 @@
       "marriedAt": null,
       "attack": 10
     },
-    "exp": 103911,
+    "exp": 103926,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798602404105,
