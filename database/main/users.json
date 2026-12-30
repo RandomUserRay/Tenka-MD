@@ -55647,12 +55647,12 @@
   },
   "6283857834910": {
     "jid": "6283857834910",
-    "name": "Mizuu",
+    "name": "Aoi Mizuhara",
     "number": "6283857834910",
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 251396,
+    "exp": 251381,
     "level": 1,
     "koin": 5915501,
     "unlockedFeatures": [],
@@ -55661,7 +55661,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T07:28:46.733Z",
+    "lastSeen": "2026-12-08T09:16:26.192Z",
     "cooldowns": {
       "afk": 1791302016736,
       "bot": 1785306210435,
@@ -55717,8 +55717,7 @@
       "saudio": 1796518392237,
       "temagc": 1796649716865,
       "mutemember": 1796721224159,
-      "unmutemember": 1796721386318,
-      "ping": 1798615729995
+      "unmutemember": 1796721386318
     },
     "clanId": null,
     "isRegistered": false,
@@ -55741,8 +55740,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "30/12/2026",
-    "activeDays": 27,
+    "lastActiveDate": "8/12/2026",
+    "activeDays": 26,
     "customBio": "tsundere waras, juragan femboy",
     "bgUrl": "https://files.catbox.moe/m9ljkw.jpg",
     "profileColor": "blue"
@@ -150101,9 +150100,9 @@
   "6285834663268": {
     "jid": "6285834663268",
     "rpg": {},
-    "exp": 945,
+    "exp": 960,
     "name": "aamel",
-    "lastSeen": "2026-12-30T07:27:28.191Z",
+    "lastSeen": "2026-12-30T07:28:37.535Z",
     "cooldowns": {
       "play": 1796620974919,
       "s": 1795798108539,
@@ -150116,7 +150115,7 @@
       "tebaklagu": 1796030986421,
       "cekfemboy": 1796031158269
     },
-    "energi": 99999,
+    "energi": 99989,
     "lastActiveDate": "30/12/2026",
     "activeDays": 7
   },
@@ -152078,7 +152077,7 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-30T07:25:25.163Z",
+    "lastSeen": "2026-12-30T07:28:56.926Z",
     "jid": "6285220336923",
     "rpg": {
       "stamina": 85,
@@ -152089,7 +152088,7 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 29200,
+    "exp": 29245,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798534869976,
@@ -152110,7 +152109,7 @@
       "slot": 1798549777389,
       "kerja": 1798535670378,
       "level": 1798615385325,
-      "close": 1798284824295,
+      "close": 1798615689914,
       "open": 1798284833753,
       "tebakkata": 1798615273601,
       "catur": 1798284904951,
@@ -157803,19 +157802,5 @@
     "jid": "6285797433135",
     "rpg": {},
     "exp": 15
-  },
-  "6281918477538": {
-    "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
-    "lastSeen": "2026-12-30T07:27:16.162Z",
-    "jid": "6281918477538",
-    "rpg": {},
-    "exp": 150,
-    "lastActiveDate": "30/12/2026",
-    "activeDays": 1
-  },
-  "6287870073032": {
-    "jid": "6287870073032",
-    "rpg": {},
-    "exp": 30
   }
 }
