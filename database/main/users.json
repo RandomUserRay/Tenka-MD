@@ -4802,10 +4802,10 @@
     "jid": "6287873301235",
     "name": "ATARAX",
     "number": "6287873301235",
-    "energi": 99987,
+    "energi": 99986,
     "isPremium": false,
     "isBanned": false,
-    "exp": 111834,
+    "exp": 111849,
     "level": 1,
     "koin": 109470,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T03:40:45.960Z",
+    "lastSeen": "2026-12-30T03:41:01.344Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -41389,7 +41389,7 @@
     "energi": 99991,
     "isPremium": false,
     "isBanned": false,
-    "exp": 152437,
+    "exp": 152452,
     "level": 1,
     "koin": 400092,
     "unlockedFeatures": [],
@@ -41398,7 +41398,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T03:40:38.495Z",
+    "lastSeen": "2026-12-30T03:41:02.296Z",
     "cooldowns": {
       "allmenu": 1798349176856,
       "rob": 1798601005026,
@@ -41503,7 +41503,11 @@
       "stamina": 165,
       "spouse": "60198016344@s.whatsapp.net",
       "marriedAt": 1798354183859,
-      "attack": 13
+      "attack": 13,
+      "dungeon_session": {
+        "stage": "lobi",
+        "time": 1798602062302
+      }
     },
     "inventory": {},
     "access": [],
