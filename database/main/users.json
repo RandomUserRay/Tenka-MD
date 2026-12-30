@@ -68532,10 +68532,10 @@
     "jid": "6283135864303",
     "name": "_",
     "number": "6283135864303",
-    "energi": 99970,
+    "energi": 999989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 184536,
+    "exp": 184551,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -68550,7 +68550,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T11:37:24.125Z",
+    "lastSeen": "2026-12-30T12:09:33.174Z",
     "cooldowns": {
       "afk": 1795845901410,
       "s": 1797940734501,
@@ -100462,7 +100462,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 61350,
+    "exp": 61335,
     "level": 1,
     "koin": 1000000,
     "saldo": 0,
@@ -152112,7 +152112,7 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 29320,
+    "exp": 29305,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798534869976,
@@ -157860,6 +157860,11 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
+  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
     "lastSeen": "2026-12-30T10:06:24.047Z",
@@ -157877,11 +157882,6 @@
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
-  },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
   },
   "6288983344827": {
     "name": "Hans",
