@@ -4802,10 +4802,10 @@
     "jid": "6287873301235",
     "name": "ATARAX",
     "number": "6287873301235",
-    "energi": 99977,
+    "energi": 99976,
     "isPremium": false,
     "isBanned": false,
-    "exp": 115945,
+    "exp": 115975,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T03:49:03.357Z",
+    "lastSeen": "2026-12-30T03:49:42.475Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4851,7 +4851,8 @@
       "train": 1798602143732,
       "run": 1798602333444,
       "kiss": 1798602408566,
-      "hug": 1798602510785
+      "hug": 1798602510785,
+      "punch": 1798602586358
     },
     "clanId": null,
     "isRegistered": false,
@@ -41396,7 +41397,7 @@
     "energi": 99984,
     "isPremium": false,
     "isBanned": false,
-    "exp": 157049,
+    "exp": 157064,
     "level": 1,
     "koin": 521441,
     "unlockedFeatures": [],
@@ -157147,7 +157148,7 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-30T03:49:04.729Z",
+    "lastSeen": "2026-12-30T03:49:44.312Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 125,
@@ -157161,7 +157162,7 @@
       "marriedAt": null,
       "attack": 10
     },
-    "exp": 103941,
+    "exp": 103956,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798602404105,
@@ -157246,11 +157247,12 @@
       "rob": 1798601172124,
       "dungeon": 1798602101070,
       "punch": 1798602431240,
-      "kiss": 1798602547563
+      "kiss": 1798602547563,
+      "laugh": 1798602586983
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 5,
-    "energi": 99973,
+    "energi": 99972,
     "koin": 21227,
     "fun": {
       "tembakCount": 3,
