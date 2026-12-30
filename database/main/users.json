@@ -55649,19 +55649,19 @@
     "jid": "6283857834910",
     "name": "Mizuu",
     "number": "6283857834910",
-    "energi": 99999,
-    "isPremium": false,
+    "energi": 99999999,
+    "isPremium": true,
     "isBanned": false,
-    "exp": 251396,
+    "exp": 451531,
     "level": 1,
-    "koin": 5915501,
+    "koin": 5935501,
     "unlockedFeatures": [],
     "registeredAt": 1793367723421,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T08:47:22.182Z",
+    "lastSeen": "2026-12-30T08:48:55.776Z",
     "cooldowns": {
       "afk": 1791302016736,
       "bot": 1785306210435,
@@ -55717,8 +55717,7 @@
       "saudio": 1796518392237,
       "temagc": 1796649716865,
       "mutemember": 1796721224159,
-      "unmutemember": 1796721386318,
-      "ping": 1798620448128
+      "unmutemember": 1796721386318
     },
     "clanId": null,
     "isRegistered": false,
@@ -55741,8 +55740,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "30/12/2026",
-    "activeDays": 27,
+    "lastActiveDate": "8/12/2026",
+    "activeDays": 26,
     "customBio": "tsundere waras, juragan femboy",
     "bgUrl": "https://files.catbox.moe/m9ljkw.jpg",
     "profileColor": "blue"
@@ -131011,7 +131010,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 24539,
+    "exp": 24524,
     "energi": 99999,
     "name": "ikhsan",
     "lastSeen": "2026-12-10T12:05:21.965Z",
@@ -152089,7 +152088,7 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 29245,
+    "exp": 29260,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798534869976,
@@ -157833,17 +157832,12 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
-  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
-    "lastSeen": "2026-12-30T07:27:16.162Z",
+    "lastSeen": "2026-12-30T08:48:25.892Z",
     "jid": "6281918477538",
     "rpg": {},
-    "exp": 150,
+    "exp": 225,
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
@@ -157851,5 +157845,10 @@
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
+  },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
   }
 }
