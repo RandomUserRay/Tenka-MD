@@ -55654,7 +55654,7 @@
     "energi": 9999,
     "isPremium": true,
     "isBanned": false,
-    "exp": 460121,
+    "exp": 460346,
     "level": 1,
     "koin": 5888876,
     "unlockedFeatures": [],
@@ -98259,7 +98259,7 @@
     "energi": 999998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 70864,
+    "exp": 70894,
     "level": 1,
     "koin": 4018,
     "saldo": 0,
@@ -124111,10 +124111,10 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 25875,
-    "energi": 999999,
+    "exp": 25860,
+    "energi": 9999,
     "name": "tenma satpam grup",
-    "lastSeen": "2026-12-30T12:38:31.432Z",
+    "lastSeen": "2026-12-30T05:28:39.698Z",
     "cooldowns": {
       "allmenu": 1791551248416,
       "p": 1798182858494,
@@ -151207,17 +151207,17 @@
   "6281373334023": {
     "jid": "6281373334023",
     "rpg": {
-      "level": 10,
-      "maxHealth": 190,
-      "maxMana": 145,
-      "maxStamina": 145,
-      "health": 190,
-      "mana": 145,
-      "stamina": 145
+      "level": 9,
+      "maxHealth": 180,
+      "maxMana": 140,
+      "maxStamina": 140,
+      "health": 155,
+      "mana": 140,
+      "stamina": 140
     },
-    "exp": 91523,
+    "exp": 88524,
     "name": "Kids Udah Immortal",
-    "lastSeen": "2026-12-30T12:39:23.714Z",
+    "lastSeen": "2026-12-30T03:19:21.075Z",
     "cooldowns": {
       "brat": 1796473987934,
       "bratimg": 1796473979822,
@@ -151253,7 +151253,7 @@
       "kick": 1796183475062,
       "play": 1796780313235,
       "ytmp4": 1798529714556,
-      "m": 1798634346768,
+      "m": 1796790267483,
       "allmenu": 1798116977784,
       "pakustad": 1796259795167,
       "smeme": 1796259887322,
@@ -151267,7 +151267,7 @@
       "tebakmakanan": 1796296712536,
       "profil": 1796297273550,
       "qr": 1796297436562,
-      "tebakkata": 1798634364722,
+      "tebakkata": 1798117144808,
       "sc": 1796555680983,
       "donasi": 1796301535745,
       "music1": 1796358603868,
@@ -151294,10 +151294,10 @@
       "top": 1797400448759,
       "rob": 1798600763812
     },
-    "energi": 1000007,
+    "energi": 999998,
     "lastActiveDate": "30/12/2026",
     "activeDays": 22,
-    "koin": 39661,
+    "koin": 38609,
     "registeredAt": 1796297271918,
     "fun": {
       "tembakTarget": "6283167062831@s.whatsapp.net",
@@ -157860,11 +157860,6 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
-  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
     "lastSeen": "2026-12-30T10:06:24.047Z",
@@ -157882,6 +157877,11 @@
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
+  },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
   },
   "6288983344827": {
     "name": "Hans",
