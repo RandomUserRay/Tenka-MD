@@ -4805,7 +4805,7 @@
     "energi": 99987,
     "isPremium": false,
     "isBanned": false,
-    "exp": 111789,
+    "exp": 111834,
     "level": 1,
     "koin": 109470,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T03:40:22.096Z",
+    "lastSeen": "2026-12-30T03:40:45.960Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4845,7 +4845,8 @@
       "koin": 1798601281947,
       "transfer": 1798601545834,
       "buyenergi": 1798601908155,
-      "tidur": 1798601972879
+      "tidur": 1798601972879,
+      "sell": 1798602046455
     },
     "clanId": null,
     "isRegistered": false,
@@ -41388,7 +41389,7 @@
     "energi": 99991,
     "isPremium": false,
     "isBanned": false,
-    "exp": 152392,
+    "exp": 152437,
     "level": 1,
     "koin": 400092,
     "unlockedFeatures": [],
@@ -41397,7 +41398,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T03:40:25.026Z",
+    "lastSeen": "2026-12-30T03:40:38.495Z",
     "cooldowns": {
       "allmenu": 1798349176856,
       "rob": 1798601005026,
@@ -41466,7 +41467,7 @@
       "ngojek": 1798601883012,
       "nyapu": 1798600001618,
       "tidur": 1798600039839,
-      "koin": 1798601917214,
+      "koin": 1798602038925,
       "dungeon": 1798354221572,
       "latihan": 1798354263254,
       "training": 1798354293603,
@@ -157134,7 +157135,7 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-30T03:40:07.113Z",
+    "lastSeen": "2026-12-30T03:40:47.290Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 90,
@@ -157147,7 +157148,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 99047,
+    "exp": 99077,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798601468074,
@@ -157204,7 +157205,7 @@
       "saldo": 1798601970344,
       "nikah": 1798465680783,
       "sleep": 1798554951477,
-      "casino": 1798602010748,
+      "casino": 1798602051154,
       "ngemis": 1798601933329,
       "ngamen": 1798601928552,
       "level": 1798464569927,
@@ -157233,8 +157234,8 @@
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 5,
-    "energi": 99979,
-    "koin": 38606,
+    "energi": 99978,
+    "koin": 0,
     "fun": {
       "tembakCount": 3,
       "pasangan": "6287873301235@s.whatsapp.net",
