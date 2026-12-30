@@ -36593,7 +36593,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 332383,
+    "exp": 332398,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -46088,7 +46088,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 24426,
+    "exp": 24441,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -98259,7 +98259,7 @@
     "energi": 999998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 70819,
+    "exp": 70804,
     "level": 1,
     "koin": 4018,
     "saldo": 0,
@@ -132447,7 +132447,7 @@
   "62887435100255": {
     "jid": "62887435100255",
     "rpg": {},
-    "exp": 765,
+    "exp": 750,
     "energi": 99999,
     "name": "Kayy",
     "lastSeen": "2026-10-19T11:12:32.432Z",
@@ -136298,7 +136298,7 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 34485,
+    "exp": 34470,
     "energi": 99999,
     "name": "Z.𝕱𝕴𝕽𝖅𝕬",
     "lastSeen": "2026-12-26T12:20:23.931Z",
@@ -157860,6 +157860,11 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
+  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
     "lastSeen": "2026-12-30T10:06:24.047Z",
@@ -157877,11 +157882,6 @@
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
-  },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
   },
   "6288983344827": {
     "name": "Hans",
