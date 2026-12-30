@@ -36593,7 +36593,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 332338,
+    "exp": 332353,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -46088,7 +46088,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 24276,
+    "exp": 24291,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -129873,7 +129873,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 23955,
+    "exp": 23970,
     "energi": 99999,
     "name": "⋆ ˚｡⋆୨୧  𝑚𝑎𝑦𝑟𝑎 ୨୧⋆｡˚ ⋆",
     "lastSeen": "2026-12-30T04:34:24.294Z",
@@ -129996,7 +129996,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 10440,
+    "exp": 10470,
     "name": "*",
     "lastSeen": "2026-12-26T08:36:07.799Z",
     "cooldowns": {
@@ -136237,7 +136237,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 12840,
+    "exp": 12810,
     "energi": 99999,
     "name": "Matias Torres Ar-Rasyid",
     "lastSeen": "2026-12-13T23:54:45.128Z",
@@ -157859,6 +157859,11 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
+  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
     "lastSeen": "2026-12-30T10:06:24.047Z",
@@ -157876,11 +157881,6 @@
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
-  },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
   },
   "6288983344827": {
     "name": "Hans",
