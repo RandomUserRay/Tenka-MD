@@ -44248,15 +44248,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T13:41:33.961Z",
+    "lastSeen": "2026-12-30T13:40:50.598Z",
     "jid": "6285187952793",
     "number": "6285187952793",
-    "energi": 99955,
+    "energi": 99956,
     "isPremium": false,
     "isBanned": false,
-    "exp": 640761,
+    "exp": 640731,
     "level": 1,
-    "koin": 62000,
+    "koin": 0,
     "unlockedFeatures": [
       "game"
     ],
@@ -44330,7 +44330,7 @@
       "bodoh": 1798436233704,
       "masak": 1798436341102,
       "inventory": 1798448381223,
-      "rampok": 1798638085181,
+      "rampok": 1798623295307,
       "menucat": 1798615516999,
       "supermario": 1798467367550,
       "tebakjkt48": 1798615194806,
@@ -44356,7 +44356,7 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 715,
+      "health": 740,
       "level": 65,
       "maxHealth": 740,
       "mana": 420,
@@ -70122,7 +70122,7 @@
     "energi": 99990,
     "isPremium": false,
     "isBanned": false,
-    "exp": 518098,
+    "exp": 518068,
     "level": 1,
     "koin": 379169,
     "unlockedFeatures": [],
@@ -70131,7 +70131,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T13:41:01.277Z",
+    "lastSeen": "2026-12-30T13:40:52.945Z",
     "cooldowns": {
       "menu": 1798545712998,
       "menucat": 1798545734320,
@@ -70179,7 +70179,7 @@
       "quiz": 1785150558434,
       "smeme": 1785317682868,
       "robloxstalk": 1786025586083,
-      "saldo": 1798638061789,
+      "saldo": 1798637993964,
       "sabar": 1785595862319,
       "kerja": 1798637970208,
       "slot": 1798543616970,
@@ -96955,7 +96955,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1875,
+    "exp": 1890,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -157730,22 +157730,22 @@
       "guildId": "guild_1798536567796",
       "bank": 0
     },
-    "exp": 241523,
+    "exp": 241493,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T13:41:28.258Z",
+    "lastSeen": "2026-12-30T13:40:45.723Z",
     "cooldowns": {
       "ngemis": 1798629189542,
       "live": 1798629170331,
       "kerja": 1798629181078,
       "freelance": 1798629159097,
       "maling": 1798615145212,
-      "saldo": 1798638061280,
+      "saldo": 1798638009173,
       "casino": 1798638029397,
       "judi": 1798623494022,
       "rest": 1798629201931,
       "tebakepep": 1798605031794,
       "tidur": 1798629206163,
-      "transfer": 1798638088500,
+      "transfer": 1798623432244,
       "slot": 1798623315713,
       "guild": 1798546634420,
       "tebakhewan": 1798536839012,
@@ -157764,7 +157764,7 @@
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 2,
-    "koin": 300893,
+    "koin": 362893,
     "energi": 99940,
     "lastStreamer": 1798623038419,
     "inventory": {
@@ -158052,6 +158052,23 @@
   "6285174400986": {
     "jid": "6285174400986",
     "rpg": {},
-    "exp": 15
+    "exp": 30,
+    "name": "ruv",
+    "lastSeen": "2026-12-30T13:41:42.007Z",
+    "energi": 999999,
+    "cooldowns": {}
+  },
+  "6285384003142": {
+    "name": "priliw✨",
+    "lastSeen": "2026-12-30T13:30:51.413Z",
+    "jid": "6285384003142",
+    "rpg": {},
+    "exp": 15,
+    "energi": 999999,
+    "cooldowns": {
+      "afk": 1798637458081
+    },
+    "lastActiveDate": "30/12/2026",
+    "activeDays": 1
   }
 }
