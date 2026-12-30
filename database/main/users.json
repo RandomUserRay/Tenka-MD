@@ -44247,13 +44247,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T06:37:15.345Z",
+    "lastSeen": "2026-12-30T06:37:19.185Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99961,
     "isPremium": false,
     "isBanned": false,
-    "exp": 571176,
+    "exp": 571191,
     "level": 1,
     "koin": 125000,
     "unlockedFeatures": [
@@ -44357,7 +44357,7 @@
       "maxHealth": 670,
       "mana": 385,
       "maxMana": 385,
-      "stamina": 385,
+      "stamina": 100,
       "maxStamina": 385,
       "attack": 12,
       "guildId": "guild_1798536567796"
@@ -70110,7 +70110,7 @@
     "isBanned": false,
     "exp": 483529,
     "level": 1,
-    "koin": 474342,
+    "koin": 348157,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
@@ -133682,7 +133682,7 @@
   "628218185382": {
     "jid": "628218185382",
     "rpg": {},
-    "exp": 9420,
+    "exp": 9435,
     "name": "RARW🦖",
     "lastSeen": "2026-12-27T07:03:15.572Z",
     "cooldowns": {
@@ -157693,7 +157693,7 @@
       "maxStamina": 185,
       "guildId": "guild_1798536567796"
     },
-    "exp": 170132,
+    "exp": 170432,
     "name": "Arkan",
     "lastSeen": "2026-12-30T06:37:16.373Z",
     "cooldowns": {
@@ -157720,11 +157720,12 @@
       "shop": 1798547224494,
       "stamina": 1798547326808,
       "buyfitur": 1798548833715,
-      "luck": 1798606629243
+      "luck": 1798606629243,
+      "rampok": 1798612640083
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 2,
-    "koin": 47460,
+    "koin": 173645,
     "energi": 99981,
     "lastStreamer": 1798607091541,
     "inventory": {
