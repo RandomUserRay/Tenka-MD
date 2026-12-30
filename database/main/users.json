@@ -4805,16 +4805,16 @@
     "energi": 100012,
     "isPremium": false,
     "isBanned": false,
-    "exp": 143955,
+    "exp": 143970,
     "level": 1,
-    "koin": 397293,
+    "koin": 347293,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T04:35:02.905Z",
+    "lastSeen": "2026-12-30T04:41:49.804Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4829,7 +4829,7 @@
       "casino": 1798603326581,
       "cerai": 1798455568446,
       "sleep": 1798602469159,
-      "nikah": 1798552766794,
+      "nikah": 1798605711699,
       "menu": 1798594531515,
       "terima": 1798464842795,
       "poke": 1798465059289,
@@ -4871,8 +4871,8 @@
       "health": 240,
       "mana": 170,
       "stamina": 112,
-      "spouse": null,
-      "marriedAt": null,
+      "spouse": "6283178722462@s.whatsapp.net",
+      "marriedAt": 1798605709807,
       "attack": 10,
       "speed": 6
     },
@@ -68510,10 +68510,10 @@
     "jid": "6283135864303",
     "name": "_",
     "number": "6283135864303",
-    "energi": 99999,
+    "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 184386,
+    "exp": 184401,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -68528,7 +68528,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-29T12:40:32.182Z",
+    "lastSeen": "2026-12-30T04:41:41.525Z",
     "cooldowns": {
       "afk": 1795845901410,
       "s": 1797940734501,
@@ -68621,7 +68621,7 @@
       "caudiosticker": 1795842917059,
       "caudiostiker": 1797695798949,
       "femboysvid": 1795845269293,
-      "tt": 1798369083701,
+      "tt": 1798605705549,
       "saudio": 1798548083497
     },
     "clanId": null,
@@ -68673,8 +68673,8 @@
       "jadiPacar": 1786715009248,
       "terimaCount": 1
     },
-    "lastActiveDate": "29/12/2026",
-    "activeDays": 61
+    "lastActiveDate": "30/12/2026",
+    "activeDays": 62
   },
   "6283157535809": {
     "jid": "6283157535809",
@@ -157153,7 +157153,7 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-30T04:41:29.186Z",
+    "lastSeen": "2026-12-30T04:41:45.797Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 20,
@@ -157163,11 +157163,11 @@
       "maxStamina": 160,
       "health": 220,
       "mana": 160,
-      "spouse": null,
-      "marriedAt": null,
+      "spouse": "6287873301235@s.whatsapp.net",
+      "marriedAt": 1798605709807,
       "attack": 10
     },
-    "exp": 129599,
+    "exp": 129614,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798605687986,
@@ -157258,11 +157258,12 @@
       "kill": 1798602853674,
       "cekwa": 1798603029332,
       "tomekah": 1798603121069,
-      "tiktokstalk": 1798603484076
+      "tiktokstalk": 1798603484076,
+      "baka": 1798605709809
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 5,
-    "energi": 99974,
+    "energi": 99973,
     "koin": 0,
     "fun": {
       "tembakCount": 3,
