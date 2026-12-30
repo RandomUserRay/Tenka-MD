@@ -70108,7 +70108,7 @@
     "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 480768,
+    "exp": 480798,
     "level": 1,
     "koin": 482304,
     "unlockedFeatures": [],
@@ -70206,12 +70206,20 @@
       "maxHealth": 580,
       "mana": 340,
       "maxMana": 340,
-      "stamina": 340,
+      "stamina": 310,
       "maxStamina": 340,
       "attack": 10,
       "dungeon_session": {
-        "stage": "lobi",
-        "time": 1798612414651
+        "stage": "encounter",
+        "dungeonId": 1,
+        "dungeonName": "🌲 Hutan Gelap",
+        "levelReq": 1,
+        "monster": "Goblin Liar",
+        "monsterPower": 38,
+        "maxReward": 300,
+        "minReward": 100,
+        "dropChance": 40,
+        "time": 1798612438748
       }
     },
     "inventory": {
