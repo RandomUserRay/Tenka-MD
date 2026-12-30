@@ -44248,15 +44248,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T13:54:54.090Z",
+    "lastSeen": "2026-12-30T13:55:10.235Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99955,
     "isPremium": false,
     "isBanned": false,
-    "exp": 650986,
+    "exp": 651001,
     "level": 1,
-    "koin": 125000,
+    "koin": 100000,
     "unlockedFeatures": [
       "game"
     ],
@@ -44292,7 +44292,7 @@
       "sell": 1798448426723,
       "shop": 1798547185814,
       "use": 1785580936094,
-      "transfer": 1798638643817,
+      "transfer": 1798638910524,
       "quiz": 1798615548271,
       "level": 1798614004507,
       "kerja": 1798638527448,
@@ -157770,7 +157770,7 @@
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 2,
-    "koin": 0,
+    "koin": 25000,
     "energi": 99925,
     "lastStreamer": 1798623038419,
     "inventory": {
