@@ -48019,13 +48019,13 @@
   },
   "6285716629814": {
     "name": "shn",
-    "lastSeen": "2026-12-30T05:54:58.564Z",
+    "lastSeen": "2026-12-30T01:14:39.405Z",
     "jid": "6285716629814",
     "number": "6285716629814",
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 187800,
+    "exp": 187785,
     "level": 1,
     "koin": 50622,
     "unlockedFeatures": [],
@@ -48048,7 +48048,7 @@
       "cekhodam": 1783588827428,
       "play": 1783967340271,
       "delete": 1786189132000,
-      "h": 1798610099154,
+      "h": 1798554057301,
       "close": 1783856013947,
       "open": 1783856033917,
       "afk": 1789666100242,
@@ -48086,8 +48086,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "30/12/2026",
-    "activeDays": 36
+    "lastActiveDate": "29/12/2026",
+    "activeDays": 35
   },
   "6282315759343": {
     "jid": "6282315759343",
@@ -144987,7 +144987,7 @@
       "mana": 175,
       "stamina": 175
     },
-    "exp": 158552,
+    "exp": 158567,
     "name": "ilan",
     "lastSeen": "2026-12-29T10:31:48.474Z",
     "energi": 99999,
@@ -157684,18 +157684,18 @@
       "maxStamina": 175,
       "guildId": "guild_1798536567796"
     },
-    "exp": 159787,
+    "exp": 159742,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T05:55:13.767Z",
+    "lastSeen": "2026-12-30T05:54:28.936Z",
     "cooldowns": {
       "ngemis": 1798606875293,
       "live": 1798610018579,
       "kerja": 1798609435275,
       "freelance": 1798610010047,
       "maling": 1798544230613,
-      "saldo": 1798610081578,
-      "casino": 1798610102362,
-      "judi": 1798610118214,
+      "saldo": 1798609451447,
+      "casino": 1798606897340,
+      "judi": 1798601834669,
       "rest": 1798610046593,
       "tebakepep": 1798605031794,
       "tidur": 1798610073992,
@@ -157715,8 +157715,8 @@
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 2,
-    "koin": 191212,
-    "energi": 99983,
+    "koin": 47803,
+    "energi": 99985,
     "lastStreamer": 1798607091541,
     "inventory": {
       "stamina": 3
@@ -157735,7 +157735,7 @@
     "lastSeen": "2026-12-30T05:54:34.573Z",
     "cooldowns": {
       "cekganteng": 1798609842341,
-      "play": 1798610082100
+      "play": 1798609958071
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 1,
