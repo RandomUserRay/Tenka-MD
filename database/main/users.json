@@ -13590,7 +13590,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 12255,
+    "exp": 12240,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -41402,7 +41402,7 @@
     "energi": 99962,
     "isPremium": false,
     "isBanned": false,
-    "exp": 192464,
+    "exp": 192479,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -44254,9 +44254,9 @@
     "energi": 99940,
     "isPremium": false,
     "isBanned": false,
-    "exp": 676483,
+    "exp": 676498,
     "level": 1,
-    "koin": 48783,
+    "koin": 0,
     "unlockedFeatures": [
       "game"
     ],
@@ -44273,7 +44273,7 @@
       "p": 1785454727127,
       "play": 1798284758525,
       "robloxstalk": 1789655960195,
-      "casino": 1798639805876,
+      "casino": 1798639876494,
       "saldo": 1798639863991,
       "terima": 1798535213882,
       "freelance": 1798639817613,
@@ -129444,7 +129444,7 @@
       },
       "expeditions": []
     },
-    "exp": 206859,
+    "exp": 206889,
     "cooldowns": {
       "menucat": 1798638606264,
       "menu": 1798638584810,
@@ -130001,7 +130001,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 11790,
+    "exp": 11805,
     "name": "*",
     "lastSeen": "2026-12-26T08:36:07.799Z",
     "cooldowns": {
@@ -157735,16 +157735,16 @@
       "guildId": "guild_1798536567796",
       "bank": 0
     },
-    "exp": 258478,
+    "exp": 258493,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T14:11:05.524Z",
+    "lastSeen": "2026-12-30T14:11:26.410Z",
     "cooldowns": {
       "ngemis": 1798639389249,
       "live": 1798639366667,
       "kerja": 1798639376234,
       "freelance": 1798639356475,
       "maling": 1798638275968,
-      "saldo": 1798639400296,
+      "saldo": 1798639886681,
       "casino": 1798639782953,
       "judi": 1798639241708,
       "rest": 1798639862208,
@@ -158059,18 +158059,5 @@
     "jid": "6285174400986",
     "rpg": {},
     "exp": 15
-  },
-  "6285384003142": {
-    "name": "priliw✨",
-    "lastSeen": "2026-12-30T13:30:51.413Z",
-    "jid": "6285384003142",
-    "rpg": {},
-    "exp": 15,
-    "energi": 999999,
-    "cooldowns": {
-      "afk": 1798637458081
-    },
-    "lastActiveDate": "30/12/2026",
-    "activeDays": 1
   }
 }
