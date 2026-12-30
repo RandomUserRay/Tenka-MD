@@ -70123,7 +70123,7 @@
     "energi": 99988,
     "isPremium": false,
     "isBanned": false,
-    "exp": 519388,
+    "exp": 521268,
     "level": 1,
     "koin": 758338,
     "unlockedFeatures": [],
@@ -70132,7 +70132,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T13:46:39.181Z",
+    "lastSeen": "2026-12-30T13:46:44.101Z",
     "cooldowns": {
       "menu": 1798545712998,
       "menucat": 1798545734320,
@@ -70216,13 +70216,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "level": 52,
-      "health": 585,
-      "maxHealth": 610,
-      "mana": 355,
-      "maxMana": 355,
-      "stamina": 260,
-      "maxStamina": 355,
+      "level": 53,
+      "health": 620,
+      "maxHealth": 620,
+      "mana": 360,
+      "maxMana": 360,
+      "stamina": 355,
+      "maxStamina": 360,
       "attack": 10
     },
     "inventory": {
