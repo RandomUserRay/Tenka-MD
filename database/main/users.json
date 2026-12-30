@@ -157878,12 +157878,12 @@
     "jid": "6287786396089",
     "rpg": {
       "health": 100,
-      "stamina": 65,
+      "stamina": 40,
       "lastHourly": 1798621894335
     },
-    "exp": 32569,
+    "exp": 32684,
     "name": "LenaOD",
-    "lastSeen": "2026-12-30T09:18:09.557Z",
+    "lastSeen": "2026-12-30T09:18:16.989Z",
     "cooldowns": {
       "menucat": 1798622195580,
       "adventure": 1798621807593,
@@ -157898,15 +157898,18 @@
       "menu": 1798622144059,
       "bonk": 1798622161895,
       "owner": 1798622181508,
-      "steal": 1798622256541
+      "steal": 1798622256541,
+      "hunt": 1798622300031
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 1,
-    "energi": 21,
+    "energi": 20,
     "koin": 24450,
     "quest": {},
     "registeredAt": 1798621962239,
-    "inventory": {},
+    "inventory": {
+      "rabbit": 1
+    },
     "settings": {}
   },
   "6285152113114": {
