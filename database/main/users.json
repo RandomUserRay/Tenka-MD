@@ -157730,6 +157730,13 @@
   "6288230393720": {
     "jid": "6288230393720",
     "rpg": {},
-    "exp": 15
+    "exp": 30,
+    "name": "Sigmathan",
+    "lastSeen": "2026-12-30T05:48:27.483Z",
+    "cooldowns": {
+      "cekganteng": 1798609708118
+    },
+    "lastActiveDate": "30/12/2026",
+    "activeDays": 1
   }
 }
