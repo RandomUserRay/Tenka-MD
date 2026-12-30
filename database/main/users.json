@@ -44247,13 +44247,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T06:26:24.082Z",
+    "lastSeen": "2026-12-30T06:36:15.762Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99961,
     "isPremium": false,
     "isBanned": false,
-    "exp": 568687,
+    "exp": 568702,
     "level": 1,
     "koin": 125000,
     "unlockedFeatures": [
@@ -44357,7 +44357,7 @@
       "maxHealth": 660,
       "mana": 380,
       "maxMana": 380,
-      "stamina": 100,
+      "stamina": 75,
       "maxStamina": 380,
       "attack": 12,
       "guildId": "guild_1798536567796"
@@ -70108,7 +70108,7 @@
     "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 480973,
+    "exp": 480988,
     "level": 1,
     "koin": 482516,
     "unlockedFeatures": [],
@@ -70117,7 +70117,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T06:35:11.056Z",
+    "lastSeen": "2026-12-30T06:36:14.726Z",
     "cooldowns": {
       "menu": 1798545712998,
       "menucat": 1798545734320,
@@ -70206,7 +70206,7 @@
       "maxHealth": 580,
       "mana": 340,
       "maxMana": 340,
-      "stamina": 310,
+      "stamina": 290,
       "maxStamina": 340,
       "attack": 10
     },
