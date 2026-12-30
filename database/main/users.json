@@ -44247,13 +44247,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T07:10:33.942Z",
+    "lastSeen": "2026-12-30T07:11:32.130Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99955,
     "isPremium": false,
     "isBanned": false,
-    "exp": 585642,
+    "exp": 585687,
     "level": 1,
     "koin": 535261,
     "unlockedFeatures": [
@@ -44273,7 +44273,7 @@
       "play": 1798284758525,
       "robloxstalk": 1789655960195,
       "casino": 1798614456421,
-      "saldo": 1798614350765,
+      "saldo": 1798614693051,
       "terima": 1798535213882,
       "freelance": 1798614428458,
       "live": 1798614436273,
@@ -44345,7 +44345,8 @@
       "energi": 1798547120412,
       "sticker": 1798547373518,
       "luck": 1798614442257,
-      "tebakmakanan": 1798614128495
+      "tebakmakanan": 1798614128495,
+      "bank": 1798614673415
     },
     "clanId": null,
     "isRegistered": false,
@@ -44361,7 +44362,8 @@
       "stamina": 35,
       "maxStamina": 390,
       "attack": 12,
-      "guildId": "guild_1798536567796"
+      "guildId": "guild_1798536567796",
+      "bank": 0
     },
     "inventory": {
       "shark": 3,
@@ -135949,7 +135951,7 @@
   "6283857914069": {
     "jid": "6283857914069",
     "rpg": {},
-    "exp": 6990,
+    "exp": 6975,
     "energi": 99999,
     "name": "Rian",
     "lastSeen": "2026-11-13T09:53:42.974Z",
@@ -157692,11 +157694,12 @@
       "maxHealth": 280,
       "maxMana": 190,
       "maxStamina": 190,
-      "guildId": "guild_1798536567796"
+      "guildId": "guild_1798536567796",
+      "bank": 0
     },
-    "exp": 189857,
+    "exp": 189872,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T07:09:42.009Z",
+    "lastSeen": "2026-12-30T07:10:49.725Z",
     "cooldowns": {
       "ngemis": 1798614564437,
       "live": 1798614237023,
@@ -157722,7 +157725,8 @@
       "stamina": 1798547326808,
       "buyfitur": 1798548833715,
       "luck": 1798612733386,
-      "rampok": 1798613959066
+      "rampok": 1798613959066,
+      "tarik": 1798614650285
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 2,
