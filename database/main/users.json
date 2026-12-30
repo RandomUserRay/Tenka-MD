@@ -41401,7 +41401,7 @@
     "energi": 99962,
     "isPremium": false,
     "isBanned": false,
-    "exp": 191864,
+    "exp": 191879,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -41410,7 +41410,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T06:11:47.797Z",
+    "lastSeen": "2026-12-30T06:13:08.109Z",
     "cooldowns": {
       "allmenu": 1798349176856,
       "rob": 1798608872173,
@@ -41506,7 +41506,7 @@
       "totalchat": 1798608095410,
       "remini": 1798609121105,
       "cekwibu": 1798610838333,
-      "cekpintar": 1798611108440
+      "cekpintar": 1798611190162
     },
     "clanId": null,
     "isRegistered": false,
@@ -44246,15 +44246,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T06:12:39.518Z",
+    "lastSeen": "2026-12-30T06:13:05.510Z",
     "jid": "6285187952793",
     "number": "6285187952793",
-    "energi": 99967,
+    "energi": 99966,
     "isPremium": false,
     "isBanned": false,
-    "exp": 555129,
+    "exp": 555344,
     "level": 1,
-    "koin": 97250,
+    "koin": 105250,
     "unlockedFeatures": [
       "game"
     ],
@@ -44266,7 +44266,7 @@
     "cooldowns": {
       "leaderboard": 1783344081021,
       "afk": 1798538590766,
-      "maling": 1798609478488,
+      "maling": 1798611190830,
       "me": 1785421639685,
       "p": 1785454727127,
       "play": 1798284758525,
@@ -157161,7 +157161,7 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-30T06:12:11.874Z",
+    "lastSeen": "2026-12-30T06:13:08.044Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 162,
@@ -157175,7 +157175,7 @@
       "marriedAt": 1798605709807,
       "attack": 10
     },
-    "exp": 162022,
+    "exp": 162037,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798607429065,
@@ -157283,7 +157283,7 @@
       "totalchat": 1798608342977,
       "cekwibu": 1798610826490,
       "cekgila": 1798611118772,
-      "cekpintar": 1798611132665
+      "cekpintar": 1798611189351
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 5,
@@ -157736,9 +157736,9 @@
   "6288230393720": {
     "jid": "6288230393720",
     "rpg": {},
-    "exp": 390,
+    "exp": 405,
     "name": "Sigmathan",
-    "lastSeen": "2026-12-30T06:12:52.595Z",
+    "lastSeen": "2026-12-30T06:13:03.241Z",
     "cooldowns": {
       "cekganteng": 1798609842341,
       "play": 1798610627158,
@@ -157777,6 +157777,11 @@
   },
   "6285138489244": {
     "jid": "6285138489244",
+    "rpg": {},
+    "exp": 15
+  },
+  "6285797433135": {
+    "jid": "6285797433135",
     "rpg": {},
     "exp": 15
   }
