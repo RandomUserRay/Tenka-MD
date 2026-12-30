@@ -4805,16 +4805,16 @@
     "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 108438,
+    "exp": 108453,
     "level": 1,
-    "koin": 296035,
+    "koin": 286035,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T03:28:01.691Z",
+    "lastSeen": "2026-12-30T03:30:57.605Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4842,7 +4842,8 @@
       "ngojek": 1798601260799,
       "freelance": 1798601255260,
       "nyapu": 1798552649011,
-      "koin": 1798601281947
+      "koin": 1798601281947,
+      "transfer": 1798601457984
     },
     "clanId": null,
     "isRegistered": false,
@@ -157129,7 +157130,7 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-30T03:30:42.118Z",
+    "lastSeen": "2026-12-30T03:30:59.364Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 135,
@@ -157142,7 +157143,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 91400,
+    "exp": 91415,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798546407910,
@@ -157229,7 +157230,7 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 5,
     "energi": 99987,
-    "koin": 9959,
+    "koin": 19959,
     "fun": {
       "tembakCount": 3,
       "pasangan": "6287873301235@s.whatsapp.net",
