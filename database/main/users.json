@@ -13585,12 +13585,12 @@
   },
   "6283891535005": {
     "jid": "6283891535005",
-    "name": "yukii",
+    "name": "yukiiHiro",
     "number": "6283891535005",
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 12090,
+    "exp": 12105,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -13599,7 +13599,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-11-25T14:04:25.815Z",
+    "lastSeen": "2026-12-30T11:45:23.368Z",
     "cooldowns": {
       "s": 1781540271316
     },
@@ -157979,5 +157979,18 @@
     "jid": "54422252028112",
     "rpg": {},
     "exp": 15
+  },
+  "6285147285656": {
+    "name": "ren",
+    "lastSeen": "2026-12-30T11:45:18.895Z",
+    "jid": "6285147285656",
+    "rpg": {},
+    "exp": 15,
+    "energi": 999999,
+    "cooldowns": {
+      "menu": 1798631128336
+    },
+    "lastActiveDate": "30/12/2026",
+    "activeDays": 1
   }
 }
