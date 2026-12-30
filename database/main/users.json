@@ -136298,7 +136298,7 @@
       "mana": 115,
       "stamina": 115
     },
-    "exp": 34695,
+    "exp": 34710,
     "energi": 999998,
     "name": "Z.𝕱𝕴𝕽𝖅𝕬",
     "lastSeen": "2026-12-30T11:54:02.040Z",
@@ -158008,6 +158008,13 @@
   "6283893922926": {
     "jid": "6283893922926",
     "rpg": {},
-    "exp": 90
+    "exp": 105,
+    "name": "Sante Eternelle",
+    "lastSeen": "2026-12-30T11:57:32.056Z",
+    "cooldowns": {
+      "menucat": 1798631852385
+    },
+    "lastActiveDate": "30/12/2026",
+    "activeDays": 1
   }
 }
