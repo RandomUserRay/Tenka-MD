@@ -11575,8 +11575,8 @@
     "chat": {},
     "chatStats": {
       "6285753061976@s.whatsapp.net": {
-        "count": 5092,
-        "lastChat": 1798626883667,
+        "count": 5089,
+        "lastChat": 1798626849871,
         "name": "bct"
       },
       "6282221996953@s.whatsapp.net": {
@@ -11620,8 +11620,8 @@
         "name": "REHAN"
       },
       "6285284369141@s.whatsapp.net": {
-        "count": 1078,
-        "lastChat": 1798626870124,
+        "count": 1076,
+        "lastChat": 1798626851774,
         "name": "Parid"
       },
       "6285248334834@s.whatsapp.net": {
@@ -53751,13 +53751,13 @@
         "name": "⸔﹄𝐂𝐑𝐔𝐙𝐄𝐑.𝐀𝐌﹃⸕"
       },
       "6283857834910@s.whatsapp.net": {
-        "count": 19,
-        "lastChat": 1798625132251,
+        "count": 22,
+        "lastChat": 1798626896360,
         "name": "Mizuu"
       },
       "6283199217881@s.whatsapp.net": {
-        "count": 52,
-        "lastChat": 1798625571423,
+        "count": 53,
+        "lastChat": 1798626897290,
         "name": "𝐡𝐲𝐨𝐮𝐤𝐚 𝙭 𝒚𝒖𝒛𝒐 ☕"
       },
       "6285767774906@s.whatsapp.net": {
@@ -64125,6 +64125,12 @@
     "leave": false,
     "jid": "120363413053190095@g.us"
   },
+  "120363430447041941@g.us": {
+    "welcome": false,
+    "goodbye": false,
+    "leave": false,
+    "jid": "120363430447041941@g.us"
+  },
   "120363414086045561@g.us": {
     "chatStats": {
       "6285834663268@s.whatsapp.net": {
@@ -64134,12 +64140,6 @@
       }
     },
     "jid": "120363414086045561@g.us"
-  },
-  "120363430447041941@g.us": {
-    "welcome": false,
-    "goodbye": false,
-    "leave": false,
-    "jid": "120363430447041941@g.us"
   },
   "120363414644154615@g.us": {
     "chatStats": {
@@ -64220,5 +64220,11 @@
     "goodbye": false,
     "leave": false,
     "jid": "120363416028247293@g.us"
+  },
+  "120363432058626841@g.us": {
+    "welcome": false,
+    "goodbye": false,
+    "leave": false,
+    "jid": "120363432058626841@g.us"
   }
 }
