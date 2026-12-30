@@ -157879,9 +157879,9 @@
     "rpg": {
       "health": 100
     },
-    "exp": 1300,
+    "exp": 1315,
     "name": "LenaOD",
-    "lastSeen": "2026-12-30T09:10:03.992Z",
+    "lastSeen": "2026-12-30T09:10:22.340Z",
     "cooldowns": {
       "menucat": 1798621781786,
       "adventure": 1798621807593
@@ -157889,7 +157889,8 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1,
     "energi": 24,
-    "koin": 10795
+    "koin": 10795,
+    "quest": {}
   },
   "6285152113114": {
     "jid": "6285152113114",
