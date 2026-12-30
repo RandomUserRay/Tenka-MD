@@ -3105,7 +3105,7 @@
     "energi": 999999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 754775,
+    "exp": 754790,
     "level": 1,
     "koin": 4090405,
     "unlockedFeatures": [],
@@ -3114,7 +3114,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T13:46:44.448Z",
+    "lastSeen": "2026-12-30T13:46:53.608Z",
     "cooldowns": {
       "iqc": 1780115533418,
       "cektsundere": 1795935121226,
@@ -3201,7 +3201,7 @@
       "dice": 1788080130572,
       "putus": 1793537305835,
       "divorce": 1788533051363,
-      "cekimut": 1795935084846,
+      "cekimut": 1798638413861,
       "cekjahat": 1795935598685,
       "sendbug": 1789292116531,
       "yandere": 1790085077590,
@@ -158052,14 +158052,15 @@
   "6285174400986": {
     "jid": "6285174400986",
     "rpg": {},
-    "exp": 75,
+    "exp": 90,
     "name": "ruv",
-    "lastSeen": "2026-12-30T13:46:05.011Z",
+    "lastSeen": "2026-12-30T13:46:49.754Z",
     "energi": 999999,
     "cooldowns": {
       "menucat": 1798638178396,
       "femboy": 1798638335015,
-      "tsundere": 1798638368556
+      "tsundere": 1798638368556,
+      "yandere": 1798638410012
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
