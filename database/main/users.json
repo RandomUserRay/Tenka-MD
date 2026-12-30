@@ -44244,15 +44244,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T05:50:27.898Z",
+    "lastSeen": "2026-12-30T05:53:21.820Z",
     "jid": "6285187952793",
     "number": "6285187952793",
-    "energi": 99979,
+    "energi": 99976,
     "isPremium": false,
     "isBanned": false,
-    "exp": 539313,
+    "exp": 541547,
     "level": 1,
-    "koin": 18824,
+    "koin": 0,
     "unlockedFeatures": [
       "game"
     ],
@@ -44269,11 +44269,11 @@
       "p": 1785454727127,
       "play": 1798284758525,
       "robloxstalk": 1789655960195,
-      "casino": 1798609082016,
-      "saldo": 1798609812750,
+      "casino": 1798610006137,
+      "saldo": 1798609993884,
       "terima": 1798535213882,
-      "freelance": 1798609424255,
-      "live": 1798609430421,
+      "freelance": 1798609838052,
+      "live": 1798609839782,
       "rest": 1798609060053,
       "mancing": 1798448396210,
       "inv": 1789463822126,
@@ -44291,14 +44291,14 @@
       "transfer": 1798606390279,
       "quiz": 1785643101382,
       "level": 1798606563731,
-      "kerja": 1798609426794,
+      "kerja": 1798609832741,
       "ngemis": 1798609471389,
       "mulung": 1785638154595,
       "pintar": 1798436213690,
       "jelek": 1785642695629,
       "daily": 1785643005272,
       "buyenergi": 1798546739440,
-      "slot": 1798609114451,
+      "slot": 1798609976737,
       "status": 1798536506160,
       "judi": 1798609097585,
       "tidur": 1798609078131,
@@ -44349,13 +44349,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 105,
-      "level": 54,
-      "maxHealth": 630,
-      "mana": 53,
-      "maxMana": 365,
-      "stamina": 5,
-      "maxStamina": 365,
+      "health": 640,
+      "level": 55,
+      "maxHealth": 640,
+      "mana": 370,
+      "maxMana": 370,
+      "stamina": 350,
+      "maxStamina": 370,
       "attack": 12,
       "guildId": "guild_1798536567796"
     },
@@ -44377,7 +44377,7 @@
     "fun": {
       "jadiPacar": 1798535213408
     },
-    "lastStreamer": 1798606770604,
+    "lastStreamer": 1798610138825,
     "lastActiveDate": "30/12/2026",
     "activeDays": 17
   },
@@ -63673,10 +63673,10 @@
     "jid": "62895604726050",
     "name": "qilbiss🧚🏻‍♀️👸🏻",
     "number": "62895604726050",
-    "energi": 99999,
+    "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 35415,
+    "exp": 35445,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -63685,7 +63685,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-29T14:02:24.520Z",
+    "lastSeen": "2026-12-30T05:51:09.607Z",
     "cooldowns": {
       "tebakgambar": 1785317965506,
       "tebakkata": 1798205752107,
@@ -63696,7 +63696,7 @@
       "s": 1785589831749,
       "level": 1788183478945,
       "stickerpack": 1785647744908,
-      "play": 1798552952447,
+      "play": 1798609877297,
       "brat": 1789211567333,
       "iqc": 1786861790153,
       "bratwhite": 1786969524452,
@@ -63725,8 +63725,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "29/12/2026",
-    "activeDays": 8
+    "lastActiveDate": "30/12/2026",
+    "activeDays": 9
   },
   "6285775213169": {
     "jid": "6285775213169",
@@ -143065,7 +143065,7 @@
       "mana": 140,
       "stamina": 140
     },
-    "exp": 82348,
+    "exp": 82258,
     "energi": 99999,
     "name": "Saed Like bakso",
     "lastSeen": "2026-12-29T15:28:30.335Z",
@@ -144987,7 +144987,7 @@
       "mana": 175,
       "stamina": 175
     },
-    "exp": 158657,
+    "exp": 158552,
     "name": "ilan",
     "lastSeen": "2026-12-29T10:31:48.474Z",
     "energi": 99999,
@@ -157158,7 +157158,7 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-30T05:48:50.603Z",
+    "lastSeen": "2026-12-30T05:53:05.403Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 162,
@@ -157172,7 +157172,7 @@
       "marriedAt": 1798605709807,
       "attack": 10
     },
-    "exp": 161527,
+    "exp": 161632,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798607429065,
@@ -157250,7 +157250,7 @@
       "tetris": 1798537234400,
       "freelance": 1798608922268,
       "ngojek": 1798608933753,
-      "play": 1798594725446,
+      "play": 1798609992241,
       "ytmp4": 1798552799863,
       "wormgpt": 1798553289489,
       "profil": 1798581813678,
@@ -157267,8 +157267,8 @@
       "baka": 1798605709809,
       "rub": 1798605990969,
       "cekbaik": 1798606365502,
-      "cekganteng": 1798609731254,
-      "cekcantik": 1798606412371,
+      "cekganteng": 1798609830314,
+      "cekcantik": 1798609862048,
       "cekhoki": 1798607622077,
       "ceksial": 1798607672081,
       "cekpsikopat": 1798606466677,
@@ -157281,7 +157281,7 @@
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 5,
-    "energi": 100090,
+    "energi": 100089,
     "koin": 0,
     "fun": {
       "tembakCount": 3,
@@ -157675,7 +157675,7 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 40,
+      "stamina": 15,
       "health": 105,
       "mana": 53,
       "level": 16,
@@ -157684,14 +157684,14 @@
       "maxStamina": 175,
       "guildId": "guild_1798536567796"
     },
-    "exp": 158163,
+    "exp": 159712,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T05:44:10.768Z",
+    "lastSeen": "2026-12-30T05:53:38.076Z",
     "cooldowns": {
       "ngemis": 1798606875293,
-      "live": 1798609427586,
+      "live": 1798610018579,
       "kerja": 1798609435275,
-      "freelance": 1798609434110,
+      "freelance": 1798610010047,
       "maling": 1798544230613,
       "saldo": 1798609451447,
       "casino": 1798606897340,
@@ -157715,7 +157715,7 @@
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 2,
-    "koin": 17423,
+    "koin": 47803,
     "energi": 99985,
     "lastStreamer": 1798607091541,
     "inventory": {
@@ -157730,13 +157730,15 @@
   "6288230393720": {
     "jid": "6288230393720",
     "rpg": {},
-    "exp": 105,
+    "exp": 150,
     "name": "Sigmathan",
-    "lastSeen": "2026-12-30T05:50:07.279Z",
+    "lastSeen": "2026-12-30T05:52:31.689Z",
     "cooldowns": {
-      "cekganteng": 1798609808261
+      "cekganteng": 1798609842341,
+      "play": 1798609958071
     },
     "lastActiveDate": "30/12/2026",
-    "activeDays": 1
+    "activeDays": 1,
+    "energi": 24
   }
 }
