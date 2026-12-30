@@ -64150,6 +64150,12 @@
     "leave": false,
     "jid": "120363413053190095@g.us"
   },
+  "120363430447041941@g.us": {
+    "welcome": false,
+    "goodbye": false,
+    "leave": false,
+    "jid": "120363430447041941@g.us"
+  },
   "120363414086045561@g.us": {
     "chatStats": {
       "6285834663268@s.whatsapp.net": {
@@ -64159,12 +64165,6 @@
       }
     },
     "jid": "120363414086045561@g.us"
-  },
-  "120363430447041941@g.us": {
-    "welcome": false,
-    "goodbye": false,
-    "leave": false,
-    "jid": "120363430447041941@g.us"
   },
   "120363414644154615@g.us": {
     "chatStats": {
@@ -64222,8 +64222,8 @@
         "name": "Hans"
       },
       "6287786396089@s.whatsapp.net": {
-        "count": 87,
-        "lastChat": 1798632511885,
+        "count": 88,
+        "lastChat": 1798632623790,
         "name": "LenaOD"
       },
       "6285152113114@s.whatsapp.net": {
@@ -64297,7 +64297,15 @@
           "time": 1798631550246
         }
       ]
-    }
+    },
+    "customReplies": [
+      {
+        "trigger": "izin min",
+        "reply": " https://chat.whatsapp.com/HWVtrIlkuMt6acsy5S5TgG?s=cl&p=a&iam=2",
+        "image": null,
+        "createdAt": 1798632623798
+      }
+    ]
   },
   "120363416028247293@g.us": {
     "welcome": false,
