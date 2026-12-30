@@ -51180,10 +51180,10 @@
     "jid": "60198016344",
     "name": "wibu",
     "number": "60198016344",
-    "energi": 99988,
+    "energi": 99985,
     "isPremium": false,
     "isBanned": false,
-    "exp": 25797,
+    "exp": 25827,
     "level": 1,
     "koin": 15174,
     "unlockedFeatures": [],
@@ -51192,7 +51192,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T01:29:33.113Z",
+    "lastSeen": "2026-12-30T01:33:49.783Z",
     "cooldowns": {
       "level": 1786972837757,
       "tekateki": 1798285952738,
@@ -51217,8 +51217,8 @@
       "menu": 1798553140690,
       "pinter": 1798437323537,
       "absen": 1798437409736,
-      "play": 1798594172831,
-      "ytmp4": 1798594177366,
+      "play": 1798594431986,
+      "ytmp4": 1798594433477,
       "menucat": 1798553225722,
       "ping": 1798553239099,
       "wormgpt": 1798553324293,
@@ -157125,7 +157125,7 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-30T01:33:28.331Z",
+    "lastSeen": "2026-12-30T01:33:52.253Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 140,
@@ -157138,7 +157138,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 80634,
+    "exp": 80664,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798546407910,
@@ -157207,7 +157207,7 @@
       "dino": 1798465747064,
       "cerai": 1798465860305,
       "buyfitur": 1798466003567,
-      "fisht": 1798582282089,
+      "fisht": 1798594432255,
       "siapakahaku": 1798466159102,
       "meow": 1798522496578,
       "pat": 1798522531926,
@@ -157235,7 +157235,7 @@
       "game"
     ],
     "fisch": {
-      "money": 2647576260,
+      "money": 9843726578,
       "level": 48,
       "exp": 11023648,
       "expToNextLevel": 22416171,
@@ -157333,365 +157333,7 @@
         }
       },
       "currentIsland": "terrapinisland",
-      "inventory": [
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 50.16,
-          "pricePerKg": 3800,
-          "price": 72049824,
-          "mutations": [
-            "Atomic",
-            "Glacial"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 53.93,
-          "pricePerKg": 3800,
-          "price": 81736503,
-          "mutations": [
-            "Nocturnal",
-            "Puritas"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 23.75,
-          "pricePerKg": 3400,
-          "price": 31795425,
-          "mutations": [
-            "Glowy",
-            "Infernal"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 3.72,
-          "pricePerKg": 3400,
-          "price": 3735113,
-          "mutations": [
-            "Evil",
-            "Stardust"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Smallmouth Bass",
-          "rarity": "rare",
-          "type": "fish",
-          "kg": 30.73,
-          "pricePerKg": 7800,
-          "price": 151007400,
-          "mutations": [
-            "Mastered",
-            "Glowy"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Walleye",
-          "rarity": "epic",
-          "type": "fish",
-          "kg": 52.51,
-          "pricePerKg": 14500,
-          "price": 69953153,
-          "mutations": [
-            "Levitas",
-            "Bloom"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 12.6,
-          "pricePerKg": 3400,
-          "price": 2698920,
-          "mutations": [
-            "Astral",
-            "Greedy"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 20,
-          "pricePerKg": 3400,
-          "price": 5355000,
-          "mutations": [
-            "Nova",
-            "Aureolin"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 6.94,
-          "pricePerKg": 3400,
-          "price": 4955160,
-          "mutations": [
-            "Mastered",
-            "Cursed Touch"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Chinook Salmon",
-          "rarity": "mythic",
-          "type": "fish",
-          "kg": 72.02,
-          "pricePerKg": 81200,
-          "price": 1657914804,
-          "mutations": [
-            "Diurnal",
-            "Toxic"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 29.21,
-          "pricePerKg": 3800,
-          "price": 46764965,
-          "mutations": [
-            "Umbra",
-            "Puritas"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 51.66,
-          "pricePerKg": 3800,
-          "price": 61837020,
-          "mutations": [
-            "Evil",
-            "Chilled"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 49.03,
-          "pricePerKg": 3800,
-          "price": 62797230,
-          "mutations": [
-            "Puritas",
-            "Luminescent"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 8.35,
-          "pricePerKg": 3400,
-          "price": 2086686,
-          "mutations": [
-            "Cursed Touch",
-            "Spirit"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 22.92,
-          "pricePerKg": 3400,
-          "price": 27274800,
-          "mutations": [
-            "Snowy",
-            "Infernal"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 27.96,
-          "pricePerKg": 3400,
-          "price": 26617920,
-          "mutations": [
-            "Snowy",
-            "Nuclear"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 20.59,
-          "pricePerKg": 3800,
-          "price": 5271574,
-          "mutations": [
-            "Lost",
-            "Aurulent"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 4.83,
-          "pricePerKg": 3400,
-          "price": 13277432,
-          "mutations": [
-            "Mossy",
-            "Serene"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Smallmouth Bass",
-          "rarity": "rare",
-          "type": "fish",
-          "kg": 42.25,
-          "pricePerKg": 7800,
-          "price": 64880220,
-          "mutations": [
-            "Shrouded",
-            "Stardust"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 32.1,
-          "pricePerKg": 3400,
-          "price": 3437910,
-          "mutations": [
-            "Celestial",
-            "Ember"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 44.44,
-          "pricePerKg": 3400,
-          "price": 12692064,
-          "mutations": [
-            "Nuclear",
-            "Atlantean"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 49.87,
-          "pricePerKg": 3400,
-          "price": 377368264,
-          "mutations": [
-            "Puritas",
-            "Nuclear",
-            "Wrath"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 39.97,
-          "pricePerKg": 3400,
-          "price": 521848320,
-          "mutations": [
-            "Glacial",
-            "Infernal",
-            "Rainbow Cluster"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 17.85,
-          "pricePerKg": 3800,
-          "price": 137355750,
-          "mutations": [
-            "Umbra",
-            "Shrouded",
-            "Mythical"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 10.18,
-          "pricePerKg": 3400,
-          "price": 28354144,
-          "mutations": [
-            "Nuclear",
-            "Glossy",
-            "Omniscient"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Sea Bass",
-          "rarity": "uncommon",
-          "type": "fish",
-          "kg": 43.29,
-          "pricePerKg": 3800,
-          "price": 113999886,
-          "mutations": [
-            "Mossy",
-            "Spirit",
-            "Aurelian"
-          ],
-          "isMutated": true
-        },
-        {
-          "name": "🧬 Largemouth Bass",
-          "rarity": "common",
-          "type": "fish",
-          "kg": 2.84,
-          "pricePerKg": 3400,
-          "price": 11009672,
-          "mutations": [
-            "Puritas",
-            "Astral",
-            "Anomalous"
-          ],
-          "isMutated": true
-        }
-      ],
+      "inventory": [],
       "fishFound": [
         "Trout",
         "Red Snapper",
@@ -157776,7 +157418,7 @@
         "Aurelian"
       ],
       "fishCaught": 106,
-      "totalEarned": 5425456060,
+      "totalEarned": 12621606378,
       "gachaTickets": 0,
       "gachaPity": 0,
       "prestigeTokens": 0,
