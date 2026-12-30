@@ -13590,7 +13590,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 12180,
+    "exp": 12210,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -98259,7 +98259,7 @@
     "energi": 999998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 70954,
+    "exp": 70969,
     "level": 1,
     "koin": 4018,
     "saldo": 0,
@@ -157860,11 +157860,6 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
-  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
     "lastSeen": "2026-12-30T10:06:24.047Z",
@@ -157882,6 +157877,11 @@
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
+  },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
   },
   "6288983344827": {
     "name": "Hans",
