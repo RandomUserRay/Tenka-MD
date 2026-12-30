@@ -44248,13 +44248,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T13:44:57.924Z",
+    "lastSeen": "2026-12-30T13:45:04.104Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99951,
     "isPremium": false,
     "isBanned": false,
-    "exp": 641211,
+    "exp": 641226,
     "level": 1,
     "koin": 253500,
     "unlockedFeatures": [
@@ -44348,7 +44348,8 @@
       "luck": 1798638225437,
       "tebakmakanan": 1798614128495,
       "bank": 1798614737638,
-      "tebakhewan": 1798615396669
+      "tebakhewan": 1798615396669,
+      "limit": 1798638304458
     },
     "clanId": null,
     "isRegistered": false,
