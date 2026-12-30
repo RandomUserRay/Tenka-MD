@@ -36593,7 +36593,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 332353,
+    "exp": 332368,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -129996,7 +129996,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 10575,
+    "exp": 10620,
     "name": "*",
     "lastSeen": "2026-12-26T08:36:07.799Z",
     "cooldowns": {
@@ -157181,16 +157181,8 @@
   "6289613121990": {
     "jid": "6289613121990",
     "rpg": {},
-    "exp": 75,
-    "energi": 99999,
-    "name": "Rabb",
-    "lastSeen": "2026-12-30T11:20:45.240Z",
-    "cooldowns": {
-      "menucat": 1798629633789,
-      "menu": 1798629653966
-    },
-    "lastActiveDate": "30/12/2026",
-    "activeDays": 1
+    "exp": 30,
+    "energi": 99999
   },
   "6283863736409": {
     "jid": "6283863736409",
