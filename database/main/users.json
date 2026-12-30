@@ -44247,13 +44247,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T07:01:02.458Z",
+    "lastSeen": "2026-12-30T07:02:06.325Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99961,
     "isPremium": false,
     "isBanned": false,
-    "exp": 578118,
+    "exp": 578133,
     "level": 1,
     "koin": 187857,
     "unlockedFeatures": [
@@ -44344,7 +44344,8 @@
       "quran": 1798546958406,
       "energi": 1798547120412,
       "sticker": 1798547373518,
-      "luck": 1798612727895
+      "luck": 1798612727895,
+      "tebakmakanan": 1798614128495
     },
     "clanId": null,
     "isRegistered": false,
@@ -70108,7 +70109,7 @@
     "energi": 99991,
     "isPremium": false,
     "isBanned": false,
-    "exp": 490310,
+    "exp": 490325,
     "level": 1,
     "koin": 103080,
     "unlockedFeatures": [],
@@ -157693,7 +157694,7 @@
       "maxStamina": 190,
       "guildId": "guild_1798536567796"
     },
-    "exp": 183386,
+    "exp": 183401,
     "name": "Arkan",
     "lastSeen": "2026-12-30T07:00:50.590Z",
     "cooldowns": {
