@@ -41386,7 +41386,7 @@
     "energi": 99995,
     "isPremium": false,
     "isBanned": false,
-    "exp": 149740,
+    "exp": 149755,
     "level": 1,
     "koin": 381370,
     "unlockedFeatures": [],
@@ -41395,7 +41395,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T03:35:54.063Z",
+    "lastSeen": "2026-12-30T03:36:25.071Z",
     "cooldowns": {
       "allmenu": 1798349176856,
       "rob": 1798601005026,
@@ -41481,7 +41481,8 @@
       "casino": 1798601641328,
       "quiz": 1798552692642,
       "freelance": 1798601732003,
-      "jualan": 1798601256110
+      "jualan": 1798601256110,
+      "tf": 1798601785423
     },
     "clanId": null,
     "isRegistered": false,
@@ -157143,7 +157144,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 94497,
+    "exp": 94512,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798601468074,
@@ -157200,7 +157201,7 @@
       "saldo": 1798601535303,
       "nikah": 1798465680783,
       "sleep": 1798554951477,
-      "casino": 1798601665278,
+      "casino": 1798601786309,
       "ngemis": 1798601276860,
       "ngamen": 1798601279412,
       "level": 1798464569927,
@@ -157230,7 +157231,7 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 5,
     "energi": 99983,
-    "koin": 27525,
+    "koin": 55050,
     "fun": {
       "tembakCount": 3,
       "pasangan": "6287873301235@s.whatsapp.net",
@@ -157620,18 +157621,18 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 100,
-      "health": 230,
-      "mana": 165,
-      "level": 14,
-      "maxHealth": 230,
-      "maxMana": 165,
-      "maxStamina": 165,
+      "stamina": 170,
+      "health": 240,
+      "mana": 170,
+      "level": 15,
+      "maxHealth": 240,
+      "maxMana": 170,
+      "maxStamina": 170,
       "guildId": "guild_1798536567796"
     },
-    "exp": 138927,
+    "exp": 141322,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T03:36:18.508Z",
+    "lastSeen": "2026-12-30T03:36:26.883Z",
     "cooldowns": {
       "ngemis": 1798549735330,
       "live": 1798601774697,
@@ -157659,7 +157660,7 @@
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 2,
-    "koin": 400386,
+    "koin": 448004,
     "energi": 99998,
     "lastStreamer": 1798594262271,
     "inventory": {
