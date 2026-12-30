@@ -9,7 +9,7 @@
     "isBanned": false,
     "exp": 9000298884,
     "level": 1,
-    "koin": 63815596,
+    "koin": 71115504,
     "unlockedFeatures": [],
     "registeredAt": 1793264817622,
     "lastRegisteredAt": null,
@@ -41384,7 +41384,7 @@
     "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 139226,
+    "exp": 139181,
     "level": 1,
     "koin": 116763,
     "unlockedFeatures": [],
@@ -124055,19 +124055,19 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 14775,
-    "energi": 999999,
+    "exp": 13470,
+    "energi": 999998,
     "name": "tenma satpam grup",
-    "lastSeen": "2026-12-30T03:15:35.317Z",
+    "lastSeen": "2026-12-30T03:15:35.296Z",
     "cooldowns": {
       "allmenu": 1791551248416,
       "p": 1798182858494,
-      "menu": 1798372943086
+      "menu": 1798372943086,
+      "rob": 1798600538612
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 10,
-    "fun": {},
-    "koin": 26220794
+    "fun": {}
   },
   "6285242211494": {
     "name": "วางแผน",
@@ -156729,7 +156729,7 @@
   "6283852328063": {
     "jid": "6283852328063",
     "rpg": {},
-    "exp": 3825,
+    "exp": 3810,
     "energi": 99999
   },
   "144366836392133": {
