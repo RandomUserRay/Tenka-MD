@@ -55652,7 +55652,7 @@
     "energi": 9999,
     "isPremium": true,
     "isBanned": false,
-    "exp": 455246,
+    "exp": 455321,
     "level": 1,
     "koin": 5938876,
     "unlockedFeatures": [],
@@ -55661,7 +55661,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T08:57:39.757Z",
+    "lastSeen": "2026-12-30T08:58:10.583Z",
     "cooldowns": {
       "afk": 1791302016736,
       "bot": 1785306210435,
@@ -55677,7 +55677,7 @@
       "profile": 1789119195440,
       "gacha": 1785334162624,
       "menu": 1790696978617,
-      "allmenu": 1787574356980,
+      "allmenu": 1798621067048,
       "jodoh": 1785334103769,
       "soulmatch": 1785334475314,
       "gay": 1785539900405,
@@ -55720,7 +55720,8 @@
       "unmutemember": 1796721386318,
       "antikudeta": 1798620666264,
       "kerja": 1798620731303,
-      "dungeon": 1798620764785
+      "dungeon": 1798620764785,
+      "menucat": 1798621090738
     },
     "clanId": null,
     "isRegistered": false,
