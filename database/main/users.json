@@ -55652,7 +55652,7 @@
     "energi": 9999,
     "isPremium": true,
     "isBanned": false,
-    "exp": 455171,
+    "exp": 455096,
     "level": 1,
     "koin": 5938876,
     "unlockedFeatures": [],
@@ -55661,7 +55661,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T08:56:59.508Z",
+    "lastSeen": "2026-12-30T08:53:45.652Z",
     "cooldowns": {
       "afk": 1791302016736,
       "bot": 1785306210435,
@@ -133699,7 +133699,7 @@
   "628218185382": {
     "jid": "628218185382",
     "rpg": {},
-    "exp": 9480,
+    "exp": 9495,
     "name": "RARW🦖",
     "lastSeen": "2026-12-27T07:03:15.572Z",
     "cooldowns": {
@@ -157840,6 +157840,11 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
+  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
     "lastSeen": "2026-12-30T08:55:21.586Z",
@@ -157855,10 +157860,5 @@
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
-  },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
   }
 }
