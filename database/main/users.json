@@ -157823,8 +157823,12 @@
     "exp": 30,
     "name": "des✿",
     "lastSeen": "2026-12-30T08:37:59.412Z",
-    "cooldowns": {},
-    "energi": 24
+    "cooldowns": {
+      "play": 1798619899011
+    },
+    "energi": 24,
+    "lastActiveDate": "30/12/2026",
+    "activeDays": 1
   },
   "6285181008903": {
     "jid": "6285181008903",
