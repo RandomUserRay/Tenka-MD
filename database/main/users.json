@@ -44242,13 +44242,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T05:02:21.507Z",
+    "lastSeen": "2026-12-30T05:01:28.582Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99985,
     "isPremium": false,
     "isBanned": false,
-    "exp": 533482,
+    "exp": 533437,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -124081,19 +124081,21 @@
       "mana": 105,
       "stamina": 80
     },
-    "exp": 13785,
+    "exp": 15729,
     "energi": 999999,
     "name": "tenma satpam grup",
-    "lastSeen": "2026-12-30T05:02:22.322Z",
+    "lastSeen": "2026-12-30T05:02:21.670Z",
     "cooldowns": {
       "allmenu": 1791551248416,
       "p": 1798182858494,
       "menu": 1798372943086,
-      "rob": 1798600538612
+      "rob": 1798600538612,
+      "freelance": 1798606946864
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 10,
-    "fun": {}
+    "fun": {},
+    "koin": 40089
   },
   "6285242211494": {
     "name": "วางแผน",
@@ -157678,9 +157680,9 @@
       "maxStamina": 175,
       "guildId": "guild_1798536567796"
     },
-    "exp": 155876,
+    "exp": 155861,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T05:01:33.253Z",
+    "lastSeen": "2026-12-30T05:01:10.397Z",
     "cooldowns": {
       "ngemis": 1798606875293,
       "live": 1798606792620,
@@ -157688,7 +157690,7 @@
       "freelance": 1798606812599,
       "maling": 1798544230613,
       "saldo": 1798606824415,
-      "casino": 1798606897340,
+      "casino": 1798606836181,
       "judi": 1798601834669,
       "rest": 1798606853807,
       "tebakepep": 1798605031794,
@@ -157709,8 +157711,8 @@
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 2,
-    "koin": 0,
-    "energi": 99985,
+    "koin": 62462,
+    "energi": 99986,
     "lastStreamer": 1798607091541,
     "inventory": {
       "stamina": 3
