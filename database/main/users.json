@@ -16375,7 +16375,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9411737,
+    "exp": 9411632,
     "level": 1,
     "koin": 3314102,
     "unlockedFeatures": [],
@@ -29428,10 +29428,10 @@
     "jid": "6285187171485",
     "name": "Ry",
     "number": "6285187171485",
-    "energi": 99998,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 209622,
+    "exp": 209607,
     "level": 1,
     "koin": 18203,
     "unlockedFeatures": [
@@ -29442,7 +29442,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T10:37:03.070Z",
+    "lastSeen": "2026-12-29T09:52:02.116Z",
     "cooldowns": {
       "menu": 1798110842185,
       "allmenu": 1786790208296,
@@ -29528,7 +29528,7 @@
       "tupai": 1797518254486,
       "slow": 1797518371619,
       "superslow": 1784810158643,
-      "blown": 1798627024817,
+      "blown": 1797518399564,
       "hytamkan": 1788092426947,
       "tohd": 1784724080206,
       "jodoh": 1783561982666,
@@ -29654,8 +29654,8 @@
     },
     "lastStreamer": 1785228390775,
     "saldo": 0,
-    "lastActiveDate": "30/12/2026",
-    "activeDays": 57
+    "lastActiveDate": "29/12/2026",
+    "activeDays": 56
   },
   "6285810482980": {
     "jid": "6285810482980",
@@ -35297,7 +35297,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 36354,
+    "exp": 36294,
     "level": 1,
     "koin": 103250,
     "unlockedFeatures": [],
@@ -55654,7 +55654,7 @@
     "energi": 999999,
     "isPremium": true,
     "isBanned": false,
-    "exp": 456596,
+    "exp": 457121,
     "level": 1,
     "koin": 5888876,
     "unlockedFeatures": [],
@@ -141313,7 +141313,7 @@
       "health": 110,
       "mana": 105
     },
-    "exp": 17507,
+    "exp": 17147,
     "energi": 99999,
     "name": "P",
     "lastSeen": "2026-11-07T01:53:25.284Z",
@@ -157859,11 +157859,6 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
-  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
     "lastSeen": "2026-12-30T10:06:24.047Z",
@@ -157881,6 +157876,11 @@
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
+  },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
   },
   "6288983344827": {
     "name": "Hans",
@@ -157939,7 +157939,7 @@
     "lastSeen": "2026-12-30T10:11:06.897Z",
     "jid": "6283199217881",
     "rpg": {},
-    "exp": 6221,
+    "exp": 6311,
     "energi": 999999,
     "cooldowns": {
       "family100": 1798625467504,
@@ -157963,5 +157963,10 @@
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
+  },
+  "6282114249684": {
+    "jid": "6282114249684",
+    "rpg": {},
+    "exp": 15
   }
 }
