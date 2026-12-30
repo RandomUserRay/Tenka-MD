@@ -55650,10 +55650,10 @@
     "jid": "6283857834910",
     "name": "Mizuu",
     "number": "6283857834910",
-    "energi": 999999,
+    "energi": 999998,
     "isPremium": true,
     "isBanned": false,
-    "exp": 456746,
+    "exp": 456821,
     "level": 1,
     "koin": 5888876,
     "unlockedFeatures": [],
@@ -55662,7 +55662,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T10:22:56.748Z",
+    "lastSeen": "2026-12-30T10:23:10.687Z",
     "cooldowns": {
       "afk": 1791302016736,
       "bot": 1785306210435,
@@ -55704,7 +55704,7 @@
       "femboy": 1793537314839,
       "ganteng": 1790684950647,
       "cekimut": 1790685001410,
-      "s": 1796381139265,
+      "s": 1798626192564,
       "promote": 1791894633467,
       "unmutegc": 1793538333060,
       "setbio": 1793369123926,
@@ -157957,5 +157957,10 @@
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
+  },
+  "6282114249684": {
+    "jid": "6282114249684",
+    "rpg": {},
+    "exp": 15
   }
 }
