@@ -3105,7 +3105,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 754655,
+    "exp": 754670,
     "level": 1,
     "koin": 4090405,
     "unlockedFeatures": [],
@@ -36593,7 +36593,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 332518,
+    "exp": 332488,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -158081,6 +158081,18 @@
     "lastSeen": "2026-12-30T14:27:01.580Z",
     "cooldowns": {
       "menu": 1798640837774
+    },
+    "lastActiveDate": "30/12/2026",
+    "activeDays": 1
+  },
+  "6285178367198": {
+    "name": "Muhammad Zidan",
+    "lastSeen": "2026-12-30T14:48:18.134Z",
+    "jid": "6285178367198",
+    "rpg": {},
+    "exp": 15,
+    "cooldowns": {
+      "menu": 1798642100747
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
