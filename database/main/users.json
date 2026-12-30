@@ -124055,15 +124055,16 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 13470,
-    "energi": 999998,
+    "exp": 13485,
+    "energi": 999999,
     "name": "tenma satpam grup",
-    "lastSeen": "2026-12-30T03:15:35.296Z",
+    "lastSeen": "2026-12-30T03:18:17.216Z",
     "cooldowns": {
       "allmenu": 1791551248416,
       "p": 1798182858494,
       "menu": 1798372943086,
-      "rob": 1798600538612
+      "rob": 1798600538612,
+      "koin": 1798600697361
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 10,
