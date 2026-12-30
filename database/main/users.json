@@ -41401,7 +41401,7 @@
     "energi": 99962,
     "isPremium": false,
     "isBanned": false,
-    "exp": 191519,
+    "exp": 191534,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -157731,12 +157731,13 @@
   "6288230393720": {
     "jid": "6288230393720",
     "rpg": {},
-    "exp": 195,
+    "exp": 210,
     "name": "Sigmathan",
-    "lastSeen": "2026-12-30T06:03:37.297Z",
+    "lastSeen": "2026-12-30T06:06:25.130Z",
     "cooldowns": {
       "cekganteng": 1798609842341,
-      "play": 1798610627158
+      "play": 1798610627158,
+      "cekwibu": 1798610785616
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 1,
