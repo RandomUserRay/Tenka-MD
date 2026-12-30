@@ -44241,15 +44241,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T04:03:05.722Z",
+    "lastSeen": "2026-12-30T04:03:13.790Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 507457,
+    "exp": 508482,
     "level": 1,
-    "koin": 970,
+    "koin": 21175,
     "unlockedFeatures": [
       "game"
     ],
@@ -44269,7 +44269,7 @@
       "casino": 1798549507729,
       "saldo": 1798603381460,
       "terima": 1798535213882,
-      "freelance": 1798549583647,
+      "freelance": 1798603391811,
       "live": 1798549604352,
       "rest": 1798546790452,
       "mancing": 1798448396210,
@@ -44350,7 +44350,7 @@
       "maxHealth": 600,
       "mana": 350,
       "maxMana": 350,
-      "stamina": 270,
+      "stamina": 260,
       "maxStamina": 350,
       "attack": 12,
       "guildId": "guild_1798536567796"
@@ -157152,7 +157152,7 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-30T04:03:05.653Z",
+    "lastSeen": "2026-12-30T04:03:13.071Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 160,
@@ -157166,11 +157166,11 @@
       "marriedAt": null,
       "attack": 10
     },
-    "exp": 120032,
+    "exp": 120047,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798603388648,
-      "menucat": 1798603067359,
+      "menucat": 1798603393795,
       "burung": 1798285480066,
       "dinorunner": 1798285645536,
       "mario": 1798285895134,
@@ -157663,13 +157663,13 @@
       "maxStamina": 170,
       "guildId": "guild_1798536567796"
     },
-    "exp": 141442,
+    "exp": 142060,
     "name": "Arkan",
     "lastSeen": "2026-12-30T04:03:09.900Z",
     "cooldowns": {
       "ngemis": 1798549735330,
       "live": 1798601774697,
-      "kerja": 1798601782838,
+      "kerja": 1798603394161,
       "freelance": 1798601795069,
       "maling": 1798544230613,
       "saldo": 1798601761702,
@@ -157693,7 +157693,7 @@
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 2,
-    "koin": 448004,
+    "koin": 454189,
     "energi": 99994,
     "lastStreamer": 1798594262271,
     "inventory": {
