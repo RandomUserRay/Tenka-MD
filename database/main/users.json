@@ -55653,7 +55653,7 @@
     "energi": 999999,
     "isPremium": true,
     "isBanned": false,
-    "exp": 456446,
+    "exp": 456521,
     "level": 1,
     "koin": 5888876,
     "unlockedFeatures": [],
@@ -92185,7 +92185,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 101715,
+    "exp": 101700,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -98253,10 +98253,10 @@
     "jid": "6283139380069",
     "name": "shiro",
     "number": "6283139380069",
-    "energi": 99999,
+    "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 70789,
+    "exp": 70804,
     "level": 1,
     "koin": 4018,
     "saldo": 0,
@@ -98266,7 +98266,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-28T02:55:43.316Z",
+    "lastSeen": "2026-12-30T10:03:25.187Z",
     "cooldowns": {
       "afk": 1796643549372,
       "play": 1796894069395,
@@ -98301,7 +98301,7 @@
       "swgc": 1790670948129,
       "allmenu": 1795429847875,
       "stickerpack": 1791022109686,
-      "tt": 1797750416919,
+      "tt": 1798625009849,
       "imut": 1790758638087,
       "ganteng": 1790758652749,
       "stickerlydl": 1797399865638,
@@ -98344,8 +98344,8 @@
     },
     "inventory": {},
     "access": [],
-    "lastActiveDate": "20/12/2026",
-    "activeDays": 78
+    "lastActiveDate": "30/12/2026",
+    "activeDays": 79
   },
   "6285814414356": {
     "jid": "6285814414356",
@@ -100459,7 +100459,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 61275,
+    "exp": 61290,
     "level": 1,
     "koin": 1000000,
     "saldo": 0,
@@ -148685,7 +148685,7 @@
       "spouse": "6283857834910@s.whatsapp.net",
       "marriedAt": 1798624854231
     },
-    "exp": 7310,
+    "exp": 7340,
     "energi": 999999,
     "koin": 1945,
     "name": "|`•_fin|•√",
@@ -157853,11 +157853,6 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
-  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
     "lastSeen": "2026-12-30T09:52:55.361Z",
@@ -157865,7 +157860,7 @@
     "rpg": {
       "bank": 0
     },
-    "exp": 1125,
+    "exp": 1200,
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
@@ -157873,6 +157868,11 @@
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
+  },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
   },
   "6288983344827": {
     "name": "Hans",
@@ -157931,7 +157931,7 @@
     "lastSeen": "2026-12-30T10:00:23.543Z",
     "jid": "6283199217881",
     "rpg": {},
-    "exp": 5936,
+    "exp": 5966,
     "energi": 999999,
     "cooldowns": {
       "family100": 1798624552241,
