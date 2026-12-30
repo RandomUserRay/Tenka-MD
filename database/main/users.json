@@ -157692,11 +157692,12 @@
       "maxHealth": 280,
       "maxMana": 190,
       "maxStamina": 190,
-      "guildId": "guild_1798536567796"
+      "guildId": "guild_1798536567796",
+      "bank": 0
     },
-    "exp": 189857,
+    "exp": 189872,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T07:09:42.009Z",
+    "lastSeen": "2026-12-30T07:10:49.725Z",
     "cooldowns": {
       "ngemis": 1798614564437,
       "live": 1798614237023,
@@ -157722,7 +157723,8 @@
       "stamina": 1798547326808,
       "buyfitur": 1798548833715,
       "luck": 1798612733386,
-      "rampok": 1798613959066
+      "rampok": 1798613959066,
+      "tarik": 1798614650285
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 2,
