@@ -4805,7 +4805,7 @@
     "energi": 99982,
     "isPremium": false,
     "isBanned": false,
-    "exp": 114567,
+    "exp": 114582,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -41394,10 +41394,10 @@
     "jid": "6287712755893",
     "name": "̶n ̶f̶o̶r miwt",
     "number": "6287712755893",
-    "energi": 99989,
+    "energi": 99988,
     "isPremium": false,
     "isBanned": false,
-    "exp": 156764,
+    "exp": 156794,
     "level": 1,
     "koin": 421441,
     "unlockedFeatures": [],
@@ -41406,7 +41406,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T03:43:16.662Z",
+    "lastSeen": "2026-12-30T03:44:34.912Z",
     "cooldowns": {
       "allmenu": 1798349176856,
       "rob": 1798601005026,
@@ -41495,7 +41495,8 @@
       "jualan": 1798602200483,
       "tf": 1798601785423,
       "transfer": 1798601821236,
-      "train": 1798602131038
+      "train": 1798602131038,
+      "sleep": 1798602277811
     },
     "clanId": null,
     "isRegistered": false,
@@ -157160,7 +157161,7 @@
       "marriedAt": null,
       "attack": 10
     },
-    "exp": 103716,
+    "exp": 103746,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798602149375,
