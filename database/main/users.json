@@ -41398,10 +41398,10 @@
     "jid": "6287712755893",
     "name": "̶n ̶f̶o̶r miwt",
     "number": "6287712755893",
-    "energi": 99969,
+    "energi": 99968,
     "isPremium": false,
     "isBanned": false,
-    "exp": 191069,
+    "exp": 191084,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -41410,7 +41410,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T05:34:39.489Z",
+    "lastSeen": "2026-12-30T05:37:54.216Z",
     "cooldowns": {
       "allmenu": 1798349176856,
       "rob": 1798608872173,
@@ -41454,7 +41454,7 @@
       "bandingkan-hp": 1798186440978,
       "fakeml": 1798281279782,
       "play": 1798192022799,
-      "hd": 1798281380917,
+      "hd": 1798609085180,
       "h": 1798284454674,
       "guitarhero": 1798285542707,
       "tebaknegara": 1798552735124,
@@ -44243,13 +44243,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T05:37:45.895Z",
+    "lastSeen": "2026-12-30T05:38:01.394Z",
     "jid": "6285187952793",
     "number": "6285187952793",
-    "energi": 99983,
+    "energi": 99982,
     "isPremium": false,
     "isBanned": false,
-    "exp": 536324,
+    "exp": 536354,
     "level": 1,
     "koin": 34412,
     "unlockedFeatures": [
@@ -44268,7 +44268,7 @@
       "p": 1785454727127,
       "play": 1798284758525,
       "robloxstalk": 1789655960195,
-      "casino": 1798607941116,
+      "casino": 1798609082016,
       "saldo": 1798609052196,
       "terima": 1798535213882,
       "freelance": 1798609045026,
@@ -44300,7 +44300,7 @@
       "slot": 1798606494509,
       "status": 1798536506160,
       "judi": 1798606506093,
-      "tidur": 1798436368967,
+      "tidur": 1798609078131,
       "gay": 1789263628629,
       "cekpacar": 1789263677537,
       "ganteng": 1789303158099,
@@ -44353,7 +44353,7 @@
       "maxHealth": 630,
       "mana": 53,
       "maxMana": 365,
-      "stamina": 63,
+      "stamina": 100,
       "maxStamina": 365,
       "attack": 12,
       "guildId": "guild_1798536567796"
@@ -133674,7 +133674,7 @@
   "628218185382": {
     "jid": "628218185382",
     "rpg": {},
-    "exp": 9315,
+    "exp": 9330,
     "name": "RARW🦖",
     "lastSeen": "2026-12-27T07:03:15.572Z",
     "cooldowns": {
@@ -157724,5 +157724,10 @@
     "jid": "6282339131131",
     "rpg": {},
     "exp": 30
+  },
+  "6288230393720": {
+    "jid": "6288230393720",
+    "rpg": {},
+    "exp": 15
   }
 }
