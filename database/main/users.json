@@ -38872,7 +38872,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 39693,
+    "exp": 39708,
     "level": 1,
     "koin": 14536,
     "unlockedFeatures": [],
@@ -72121,19 +72121,19 @@
     "jid": "601163956586",
     "name": "harniza",
     "number": "601163956586",
-    "energi": 99999,
+    "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 48909,
+    "exp": 48984,
     "level": 1,
-    "koin": 461925,
+    "koin": 446925,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-29T09:43:45.070Z",
+    "lastSeen": "2026-12-30T10:14:31.327Z",
     "cooldowns": {
       "afk": 1790993804471,
       "smeme": 1789731801068,
@@ -72181,7 +72181,8 @@
       "slot": 1798285450392,
       "putus": 1798285986816,
       "rampok": 1798286127855,
-      "rob": 1798286149631
+      "rob": 1798286149631,
+      "maling": 1798625644115
     },
     "clanId": null,
     "isRegistered": false,
@@ -72190,7 +72191,7 @@
     "regGender": null,
     "rpg": {
       "level": 5,
-      "health": 115,
+      "health": 85,
       "maxHealth": 140,
       "mana": 120,
       "maxMana": 120,
@@ -72220,8 +72221,8 @@
       "terimaCount": 1,
       "tembakTarget": "6285187952793@s.whatsapp.net"
     },
-    "lastActiveDate": "29/12/2026",
-    "activeDays": 25,
+    "lastActiveDate": "30/12/2026",
+    "activeDays": 26,
     "lastStreamer": 1789730017380
   },
   "6287793284347": {
@@ -100459,7 +100460,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 61395,
+    "exp": 61335,
     "level": 1,
     "koin": 1000000,
     "saldo": 0,
@@ -129870,7 +129871,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 23850,
+    "exp": 23865,
     "energi": 99999,
     "name": "⋆ ˚｡⋆୨୧  𝑚𝑎𝑦𝑟𝑎 ୨୧⋆｡˚ ⋆",
     "lastSeen": "2026-12-30T04:34:24.294Z",
@@ -157853,6 +157854,11 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
+  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
     "lastSeen": "2026-12-30T10:06:24.047Z",
@@ -157870,11 +157876,6 @@
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
-  },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
   },
   "6288983344827": {
     "name": "Hans",
@@ -157933,7 +157934,7 @@
     "lastSeen": "2026-12-30T10:11:06.897Z",
     "jid": "6283199217881",
     "rpg": {},
-    "exp": 6266,
+    "exp": 6221,
     "energi": 999999,
     "cooldowns": {
       "family100": 1798625467504,
