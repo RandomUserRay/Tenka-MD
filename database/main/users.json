@@ -41401,7 +41401,7 @@
     "energi": 99962,
     "isPremium": false,
     "isBanned": false,
-    "exp": 191789,
+    "exp": 191804,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -44246,15 +44246,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T06:11:50.870Z",
+    "lastSeen": "2026-12-30T06:12:00.506Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99967,
     "isPremium": false,
     "isBanned": false,
-    "exp": 551345,
+    "exp": 553633,
     "level": 1,
-    "koin": 51785,
+    "koin": 97250,
     "unlockedFeatures": [
       "game"
     ],
@@ -44274,7 +44274,7 @@
       "casino": 1798610629456,
       "saldo": 1798610899316,
       "terima": 1798535213882,
-      "freelance": 1798610878881,
+      "freelance": 1798611116560,
       "live": 1798610888365,
       "rest": 1798609060053,
       "mancing": 1798448396210,
@@ -44356,7 +44356,7 @@
       "maxHealth": 650,
       "mana": 375,
       "maxMana": 375,
-      "stamina": 315,
+      "stamina": 305,
       "maxStamina": 375,
       "attack": 12,
       "guildId": "guild_1798536567796"
@@ -157081,7 +157081,7 @@
     "lastSeen": "2026-12-25T13:20:43.030Z",
     "jid": "6289526143920",
     "rpg": {},
-    "exp": 450,
+    "exp": 465,
     "energi": 99999
   },
   "6285186852014": {
@@ -157161,7 +157161,7 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-30T06:11:35.964Z",
+    "lastSeen": "2026-12-30T06:11:58.020Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 162,
@@ -157175,7 +157175,7 @@
       "marriedAt": 1798605709807,
       "attack": 10
     },
-    "exp": 161962,
+    "exp": 161977,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798607429065,
@@ -157282,7 +157282,7 @@
       "buyenergi": 1798607375035,
       "totalchat": 1798608342977,
       "cekwibu": 1798610826490,
-      "cekgila": 1798611096917
+      "cekgila": 1798611118772
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 5,
