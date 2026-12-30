@@ -44247,13 +44247,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T06:13:44.451Z",
+    "lastSeen": "2026-12-30T06:16:45.089Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99966,
     "isPremium": false,
     "isBanned": false,
-    "exp": 555359,
+    "exp": 555374,
     "level": 1,
     "koin": 105250,
     "unlockedFeatures": [
@@ -44357,7 +44357,7 @@
       "maxHealth": 650,
       "mana": 375,
       "maxMana": 375,
-      "stamina": 100,
+      "stamina": 75,
       "maxStamina": 375,
       "attack": 12,
       "guildId": "guild_1798536567796"
