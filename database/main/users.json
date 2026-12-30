@@ -41401,7 +41401,7 @@
     "energi": 99962,
     "isPremium": false,
     "isBanned": false,
-    "exp": 191549,
+    "exp": 191564,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -41410,7 +41410,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T06:04:35.636Z",
+    "lastSeen": "2026-12-30T06:07:15.404Z",
     "cooldowns": {
       "allmenu": 1798349176856,
       "rob": 1798608872173,
@@ -157278,7 +157278,8 @@
       "cekbucin": 1798606530529,
       "cekimut": 1798606551586,
       "buyenergi": 1798607375035,
-      "totalchat": 1798608342977
+      "totalchat": 1798608342977,
+      "cekwibu": 1798610826490
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 5,
@@ -157731,7 +157732,7 @@
   "6288230393720": {
     "jid": "6288230393720",
     "rpg": {},
-    "exp": 240,
+    "exp": 255,
     "name": "Sigmathan",
     "lastSeen": "2026-12-30T06:07:01.782Z",
     "cooldowns": {
