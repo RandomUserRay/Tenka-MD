@@ -189,7 +189,7 @@
     "energi": 99999,
     "isPremium": true,
     "isBanned": false,
-    "exp": 135985685,
+    "exp": 135985610,
     "level": 1,
     "koin": 60752169,
     "unlockedFeatures": [],
@@ -44254,7 +44254,7 @@
     "energi": 99945,
     "isPremium": false,
     "isBanned": false,
-    "exp": 645299,
+    "exp": 645314,
     "level": 1,
     "koin": 264320,
     "unlockedFeatures": [
@@ -70124,7 +70124,7 @@
     "energi": 99984,
     "isPremium": false,
     "isBanned": false,
-    "exp": 525080,
+    "exp": 525095,
     "level": 1,
     "koin": 311056,
     "unlockedFeatures": [],
@@ -158058,18 +158058,5 @@
     "jid": "6285174400986",
     "rpg": {},
     "exp": 15
-  },
-  "6285384003142": {
-    "name": "priliw✨",
-    "lastSeen": "2026-12-30T13:30:51.413Z",
-    "jid": "6285384003142",
-    "rpg": {},
-    "exp": 15,
-    "energi": 999999,
-    "cooldowns": {
-      "afk": 1798637458081
-    },
-    "lastActiveDate": "30/12/2026",
-    "activeDays": 1
   }
 }
