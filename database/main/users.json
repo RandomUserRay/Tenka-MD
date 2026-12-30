@@ -55654,7 +55654,7 @@
     "energi": 9999,
     "isPremium": true,
     "isBanned": false,
-    "exp": 460121,
+    "exp": 460346,
     "level": 1,
     "koin": 5888876,
     "unlockedFeatures": [],
@@ -98259,7 +98259,7 @@
     "energi": 999998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 70864,
+    "exp": 70879,
     "level": 1,
     "koin": 4018,
     "saldo": 0,
@@ -124111,10 +124111,10 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 25875,
-    "energi": 999999,
+    "exp": 25860,
+    "energi": 9999,
     "name": "tenma satpam grup",
-    "lastSeen": "2026-12-30T12:38:31.432Z",
+    "lastSeen": "2026-12-30T05:28:39.698Z",
     "cooldowns": {
       "allmenu": 1791551248416,
       "p": 1798182858494,
@@ -157860,11 +157860,6 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
-  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
     "lastSeen": "2026-12-30T10:06:24.047Z",
@@ -157882,6 +157877,11 @@
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
+  },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
   },
   "6288983344827": {
     "name": "Hans",
