@@ -16375,7 +16375,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9411632,
+    "exp": 9411707,
     "level": 1,
     "koin": 3314102,
     "unlockedFeatures": [],
@@ -35297,7 +35297,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 36294,
+    "exp": 36324,
     "level": 1,
     "koin": 103250,
     "unlockedFeatures": [],
@@ -55654,7 +55654,7 @@
     "energi": 999999,
     "isPremium": true,
     "isBanned": false,
-    "exp": 456671,
+    "exp": 456596,
     "level": 1,
     "koin": 5888876,
     "unlockedFeatures": [],
@@ -136237,7 +136237,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 12825,
+    "exp": 12810,
     "energi": 99999,
     "name": "Matias Torres Ar-Rasyid",
     "lastSeen": "2026-12-13T23:54:45.128Z",
@@ -141313,7 +141313,7 @@
       "health": 110,
       "mana": 105
     },
-    "exp": 17147,
+    "exp": 17447,
     "energi": 99999,
     "name": "P",
     "lastSeen": "2026-11-07T01:53:25.284Z",
@@ -157939,7 +157939,7 @@
     "lastSeen": "2026-12-30T10:11:06.897Z",
     "jid": "6283199217881",
     "rpg": {},
-    "exp": 6236,
+    "exp": 6221,
     "energi": 999999,
     "cooldowns": {
       "family100": 1798625467504,
@@ -157963,10 +157963,5 @@
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
-  },
-  "6282114249684": {
-    "jid": "6282114249684",
-    "rpg": {},
-    "exp": 15
   }
 }
