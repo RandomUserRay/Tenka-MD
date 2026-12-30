@@ -3100,12 +3100,12 @@
   },
   "6285240302212": {
     "jid": "6285240302212",
-    "name": "FELIX",
+    "name": "ORV",
     "number": "6285240302212",
-    "energi": 999998,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 754685,
+    "exp": 754655,
     "level": 1,
     "koin": 4090405,
     "unlockedFeatures": [],
@@ -3114,7 +3114,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T13:51:49.381Z",
+    "lastSeen": "2026-12-18T02:21:41.295Z",
     "cooldowns": {
       "iqc": 1780115533418,
       "cektsundere": 1795935121226,
@@ -3176,7 +3176,7 @@
       "tebaknegara": 1787747090717,
       "kicks": 1795679734648,
       "cekkhodam": 1783062546427,
-      "s": 1798638711268,
+      "s": 1795689017065,
       "rfemboyvid": 1783239608583,
       "furryvid": 1783229351946,
       "hytamkan": 1783777396215,
@@ -3196,7 +3196,7 @@
       "breeding": 1787977386102,
       "ytmp4": 1795786309426,
       "love": 1790084553042,
-      "top": 1798638659479,
+      "top": 1795761311641,
       "dadu": 1788080107307,
       "dice": 1788080130572,
       "putus": 1793537305835,
@@ -3262,8 +3262,8 @@
     },
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "30/12/2026",
-    "activeDays": 39,
+    "lastActiveDate": "18/12/2026",
+    "activeDays": 38,
     "fun": {}
   },
   "6283171708445": {
@@ -44248,13 +44248,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T13:50:02.584Z",
+    "lastSeen": "2026-12-30T13:50:12.815Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99945,
     "isPremium": false,
     "isBanned": false,
-    "exp": 644211,
+    "exp": 644226,
     "level": 1,
     "koin": 295854,
     "unlockedFeatures": [
@@ -44345,7 +44345,7 @@
       "quran": 1798546958406,
       "energi": 1798547120412,
       "sticker": 1798547373518,
-      "luck": 1798638593662,
+      "luck": 1798638613089,
       "tebakmakanan": 1798614128495,
       "bank": 1798614737638,
       "tebakhewan": 1798615396669,
@@ -70120,19 +70120,19 @@
     "jid": "6287822035826",
     "name": "yeah :D",
     "number": "6287822035826",
-    "energi": 99986,
+    "energi": 99985,
     "isPremium": false,
     "isBanned": false,
-    "exp": 521834,
+    "exp": 521879,
     "level": 1,
-    "koin": 911056,
+    "koin": 611056,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T13:50:05.468Z",
+    "lastSeen": "2026-12-30T13:50:32.514Z",
     "cooldowns": {
       "menu": 1798545712998,
       "menucat": 1798545734320,
@@ -70144,7 +70144,7 @@
       "bego": 1784635968838,
       "absen": 1784636005434,
       "siapakahaku": 1798617774257,
-      "casino": 1798638353566,
+      "casino": 1798638617525,
       "freelance": 1798638534774,
       "transfer": 1798617933127,
       "inv": 1798612405934,
@@ -70209,7 +70209,7 @@
       "mario": 1798545514508,
       "slap": 1798545610062,
       "dungeon": 1798612415246,
-      "luck": 1798638605850,
+      "luck": 1798638632815,
       "hoki": 1798638599297
     },
     "clanId": null,
@@ -123748,7 +123748,7 @@
       "mana": 120,
       "stamina": 120
     },
-    "exp": 40185,
+    "exp": 40170,
     "energi": 99999,
     "name": "Noah",
     "lastSeen": "2026-11-29T07:01:24.820Z",
@@ -149653,7 +149653,7 @@
   "6285754257562": {
     "jid": "6285754257562",
     "rpg": {},
-    "exp": 3750,
+    "exp": 3765,
     "energi": 99999,
     "name": "REQUIEN",
     "lastSeen": "2026-12-27T13:21:05.032Z",
@@ -157600,7 +157600,7 @@
   "6285771296019": {
     "jid": "6285771296019",
     "rpg": {},
-    "exp": 165,
+    "exp": 180,
     "name": "Doombianto",
     "lastSeen": "2026-12-26T14:29:55.384Z",
     "cooldowns": {},
@@ -157733,9 +157733,9 @@
       "guildId": "guild_1798536567796",
       "bank": 0
     },
-    "exp": 243619,
+    "exp": 243634,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T13:48:48.617Z",
+    "lastSeen": "2026-12-30T13:50:28.210Z",
     "cooldowns": {
       "ngemis": 1798629189542,
       "live": 1798638134574,
@@ -157743,7 +157743,7 @@
       "freelance": 1798638120358,
       "maling": 1798638275968,
       "saldo": 1798638514478,
-      "casino": 1798638340916,
+      "casino": 1798638628456,
       "judi": 1798638208781,
       "rest": 1798629201931,
       "tebakepep": 1798605031794,
@@ -157769,7 +157769,7 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 2,
     "koin": 0,
-    "energi": 99934,
+    "energi": 99933,
     "lastStreamer": 1798623038419,
     "inventory": {
       "stamina": 3
@@ -157864,6 +157864,11 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
+  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
     "lastSeen": "2026-12-30T10:06:24.047Z",
@@ -157881,11 +157886,6 @@
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
-  },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
   },
   "6288983344827": {
     "name": "Hans",
@@ -157996,7 +157996,7 @@
     "lastSeen": "2026-12-30T11:45:18.895Z",
     "jid": "6285147285656",
     "rpg": {},
-    "exp": 30,
+    "exp": 15,
     "energi": 999999,
     "cooldowns": {
       "menu": 1798631128336
