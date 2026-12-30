@@ -55653,7 +55653,7 @@
     "energi": 9997,
     "isPremium": true,
     "isBanned": false,
-    "exp": 456296,
+    "exp": 456371,
     "level": 1,
     "koin": 5938876,
     "unlockedFeatures": [],
@@ -157920,13 +157920,14 @@
     "lastSeen": "2026-12-30T09:58:23.140Z",
     "jid": "6283199217881",
     "rpg": {},
-    "exp": 345,
-    "energi": 999999,
+    "exp": 2433,
+    "energi": 1000006,
     "cooldowns": {
       "family100": 1798624552241,
       "susunkata": 1798624704982
     },
     "lastActiveDate": "30/12/2026",
-    "activeDays": 1
+    "activeDays": 1,
+    "koin": 841
   }
 }
