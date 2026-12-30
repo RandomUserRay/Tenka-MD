@@ -41401,16 +41401,16 @@
     "energi": 99962,
     "isPremium": false,
     "isBanned": false,
-    "exp": 192569,
+    "exp": 192059,
     "level": 1,
-    "koin": 4654,
+    "koin": 0,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T09:59:12.015Z",
+    "lastSeen": "2026-12-30T06:13:35.134Z",
     "cooldowns": {
       "allmenu": 1798349176856,
       "rob": 1798608872173,
@@ -41458,7 +41458,7 @@
       "h": 1798284454674,
       "guitarhero": 1798285542707,
       "tebaknegara": 1798552735124,
-      "work": 1798624737614,
+      "work": 1798606811017,
       "snake": 1798286148438,
       "supermario": 1798286210724,
       "nikah": 1798354184373,
@@ -41479,7 +41479,7 @@
       "ngojek": 1798606817655,
       "nyapu": 1798606825417,
       "tidur": 1798600039839,
-      "koin": 1798624752466,
+      "koin": 1798606828347,
       "dungeon": 1798602062990,
       "latihan": 1798354263254,
       "training": 1798354293603,
@@ -41495,7 +41495,7 @@
       "judi": 1798440513979,
       "casino": 1798607485297,
       "quiz": 1798552692642,
-      "freelance": 1798624744765,
+      "freelance": 1798606816806,
       "jualan": 1798606823275,
       "tf": 1798601785423,
       "transfer": 1798603560938,
@@ -41521,7 +41521,7 @@
       "maxMana": 195,
       "maxStamina": 195,
       "mana": 195,
-      "stamina": 160,
+      "stamina": 195,
       "spouse": "60198016344@s.whatsapp.net",
       "marriedAt": 1798354183859,
       "attack": 14
@@ -46087,7 +46087,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 24126,
+    "exp": 24111,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -55653,7 +55653,7 @@
     "energi": 9997,
     "isPremium": true,
     "isBanned": false,
-    "exp": 456296,
+    "exp": 456371,
     "level": 1,
     "koin": 5938876,
     "unlockedFeatures": [],
@@ -157842,11 +157842,6 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
-  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
     "lastSeen": "2026-12-30T09:52:55.361Z",
@@ -157854,7 +157849,7 @@
     "rpg": {
       "bank": 0
     },
-    "exp": 900,
+    "exp": 1050,
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
@@ -157862,6 +157857,11 @@
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
+  },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
   },
   "6288983344827": {
     "name": "Hans",
@@ -157917,15 +157917,17 @@
   },
   "6283199217881": {
     "name": "𝐡𝐲𝐨𝐮𝐤𝐚 𝙭 𝒚𝒖𝒛𝒐 ☕",
-    "lastSeen": "2026-12-30T09:55:52.097Z",
+    "lastSeen": "2026-12-30T09:59:06.597Z",
     "jid": "6283199217881",
     "rpg": {},
-    "exp": 330,
-    "energi": 999999,
+    "exp": 4317,
+    "energi": 1000006,
     "cooldowns": {
-      "family100": 1798624552241
+      "family100": 1798624552241,
+      "susunkata": 1798624747010
     },
     "lastActiveDate": "30/12/2026",
-    "activeDays": 1
+    "activeDays": 1,
+    "koin": 1469
   }
 }
