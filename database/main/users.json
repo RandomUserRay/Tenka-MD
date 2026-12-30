@@ -51219,7 +51219,7 @@
     "energi": 99979,
     "isPremium": false,
     "isBanned": false,
-    "exp": 26322,
+    "exp": 26337,
     "level": 1,
     "koin": 231434,
     "unlockedFeatures": [],
@@ -51228,7 +51228,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T09:31:34.445Z",
+    "lastSeen": "2026-12-30T09:32:20.495Z",
     "cooldowns": {
       "level": 1786972837757,
       "tekateki": 1798285952738,
@@ -51247,7 +51247,7 @@
       "tidur": 1798385691865,
       "unlimited": 1798385733296,
       "nikah": 1798385951393,
-      "allmenu": 1798553192977,
+      "allmenu": 1798623145045,
       "cekpacar": 1798385864210,
       "marry": 1798385971321,
       "menu": 1798622857800,
@@ -157764,17 +157764,17 @@
   "6288230393720": {
     "jid": "6288230393720",
     "rpg": {
-      "level": 3,
-      "maxHealth": 120,
-      "maxMana": 110,
-      "maxStamina": 110,
-      "health": 120,
-      "mana": 110,
-      "stamina": 110
+      "level": 4,
+      "maxHealth": 130,
+      "maxMana": 115,
+      "maxStamina": 115,
+      "health": 130,
+      "mana": 115,
+      "stamina": 115
     },
-    "exp": 29876,
+    "exp": 32560,
     "name": "sigmα.thαn",
-    "lastSeen": "2026-12-30T09:29:18.270Z",
+    "lastSeen": "2026-12-30T09:32:17.276Z",
     "cooldowns": {
       "cekganteng": 1798609842341,
       "play": 1798618015758,
@@ -157788,12 +157788,12 @@
       "cekpintar": 1798619839382,
       "cekpsikopat": 1798619860926,
       "cekumur": 1798619877716,
-      "tebaknegara": 1798622959756
+      "tebaknegara": 1798623138484
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 1,
-    "energi": 106,
-    "koin": 17602
+    "energi": 111,
+    "koin": 18225
   },
   "6285810683056": {
     "jid": "6285810683056",
