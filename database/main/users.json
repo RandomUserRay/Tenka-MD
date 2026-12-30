@@ -4805,7 +4805,7 @@
     "energi": 99988,
     "isPremium": false,
     "isBanned": false,
-    "exp": 108933,
+    "exp": 108963,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T03:39:08.934Z",
+    "lastSeen": "2026-12-30T03:39:35.910Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4844,7 +4844,8 @@
       "nyapu": 1798552649011,
       "koin": 1798601281947,
       "transfer": 1798601545834,
-      "buyenergi": 1798601908155
+      "buyenergi": 1798601908155,
+      "tidur": 1798601972879
     },
     "clanId": null,
     "isRegistered": false,
@@ -4856,9 +4857,9 @@
       "maxHealth": 200,
       "maxMana": 150,
       "maxStamina": 150,
-      "health": 200,
-      "mana": 150,
-      "stamina": 1,
+      "health": 105,
+      "mana": 53,
+      "stamina": 55,
       "spouse": null,
       "marriedAt": null
     },
@@ -41387,7 +41388,7 @@
     "energi": 99992,
     "isPremium": false,
     "isBanned": false,
-    "exp": 152362,
+    "exp": 152377,
     "level": 1,
     "koin": 200046,
     "unlockedFeatures": [],
@@ -157133,7 +157134,7 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-30T03:39:12.340Z",
+    "lastSeen": "2026-12-30T03:39:29.830Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 100,
@@ -157146,7 +157147,7 @@
       "spouse": null,
       "marriedAt": null
     },
-    "exp": 97012,
+    "exp": 97072,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798601468074,
@@ -157200,7 +157201,7 @@
       "cekkhodam": 1798420539112,
       "stalkroblox": 1798454246301,
       "kuis": 1798457292019,
-      "saldo": 1798601535303,
+      "saldo": 1798601970344,
       "nikah": 1798465680783,
       "sleep": 1798554951477,
       "casino": 1798601953124,
@@ -157584,7 +157585,7 @@
     "rpg": {
       "stamina": 90
     },
-    "exp": 2960,
+    "exp": 2975,
     "name": "kyle",
     "lastSeen": "2026-12-28T06:33:18.914Z",
     "cooldowns": {
