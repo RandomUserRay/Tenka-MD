@@ -4802,10 +4802,10 @@
     "jid": "6287873301235",
     "name": "ATARAX",
     "number": "6287873301235",
-    "energi": 100000,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 130910,
+    "exp": 130925,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T03:55:56.859Z",
+    "lastSeen": "2026-12-30T03:56:09.964Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4855,7 +4855,7 @@
       "punch": 1798602586358,
       "jualan": 1798602691565,
       "quiz": 1798602783265,
-      "cekwa": 1798602958920
+      "cekwa": 1798602972867
     },
     "clanId": null,
     "isRegistered": false,
@@ -157151,7 +157151,7 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-30T03:55:47.874Z",
+    "lastSeen": "2026-12-30T03:56:02.134Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 145,
@@ -157165,11 +157165,11 @@
       "marriedAt": null,
       "attack": 10
     },
-    "exp": 111243,
+    "exp": 111273,
     "cooldowns": {
       "2048": 1798285844435,
-      "menu": 1798602905932,
-      "menucat": 1798602926544,
+      "menu": 1798602971637,
+      "menucat": 1798602962639,
       "burung": 1798285480066,
       "dinorunner": 1798285645536,
       "mario": 1798285895134,
