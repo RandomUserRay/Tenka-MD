@@ -4802,19 +4802,19 @@
     "jid": "6287873301235",
     "name": "ATARAX",
     "number": "6287873301235",
-    "energi": 99986,
+    "energi": 99987,
     "isPremium": false,
     "isBanned": false,
-    "exp": 111924,
+    "exp": 111789,
     "level": 1,
-    "koin": 0,
+    "koin": 109470,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T03:41:51.569Z",
+    "lastSeen": "2026-12-30T03:40:22.096Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4823,10 +4823,10 @@
       "siapa": 1798436635465,
       "stalkroblox": 1798454189316,
       "kuis": 1798464723320,
-      "saldo": 1798602084959,
+      "saldo": 1798601976687,
       "buyfitur": 1798454936832,
       "work": 1798601849006,
-      "casino": 1798602065294,
+      "casino": 1798602013939,
       "cerai": 1798455568446,
       "sleep": 1798601953531,
       "nikah": 1798552766794,
@@ -4845,8 +4845,7 @@
       "koin": 1798601281947,
       "transfer": 1798601545834,
       "buyenergi": 1798601908155,
-      "tidur": 1798601972879,
-      "sell": 1798602046455
+      "tidur": 1798601972879
     },
     "clanId": null,
     "isRegistered": false,
@@ -41389,16 +41388,16 @@
     "energi": 99991,
     "isPremium": false,
     "isBanned": false,
-    "exp": 152665,
+    "exp": 152392,
     "level": 1,
-    "koin": 400340,
+    "koin": 400092,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T03:41:02.296Z",
+    "lastSeen": "2026-12-30T03:40:25.026Z",
     "cooldowns": {
       "allmenu": 1798349176856,
       "rob": 1798601005026,
@@ -41467,8 +41466,8 @@
       "ngojek": 1798601883012,
       "nyapu": 1798600001618,
       "tidur": 1798600039839,
-      "koin": 1798602038925,
-      "dungeon": 1798602062990,
+      "koin": 1798601917214,
+      "dungeon": 1798354221572,
       "latihan": 1798354263254,
       "training": 1798354293603,
       "bagaimana": 1798358663960,
@@ -41500,14 +41499,12 @@
       "maxMana": 175,
       "maxStamina": 175,
       "mana": 175,
-      "stamina": 135,
+      "stamina": 165,
       "spouse": "60198016344@s.whatsapp.net",
       "marriedAt": 1798354183859,
       "attack": 13
     },
-    "inventory": {
-      "iron": 3
-    },
+    "inventory": {},
     "access": [],
     "saldo": 0,
     "lastActiveDate": "30/12/2026",
@@ -157132,15 +157129,15 @@
   "6282298699549": {
     "jid": "6282298699549",
     "rpg": {},
-    "exp": 345,
+    "exp": 360,
     "energi": 99999
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-30T03:41:40.566Z",
+    "lastSeen": "2026-12-30T03:40:07.113Z",
     "jid": "6283178722462",
     "rpg": {
-      "stamina": 60,
+      "stamina": 90,
       "level": 10,
       "maxHealth": 190,
       "maxMana": 145,
@@ -157148,22 +157145,9 @@
       "health": 190,
       "mana": 145,
       "spouse": null,
-      "marriedAt": null,
-      "attack": 10,
-      "dungeon_session": {
-        "stage": "encounter",
-        "dungeonId": 1,
-        "dungeonName": "🌲 Hutan Gelap",
-        "levelReq": 1,
-        "monster": "Slime Raksasa",
-        "monsterPower": 14,
-        "maxReward": 300,
-        "minReward": 100,
-        "dropChance": 40,
-        "time": 1798602105927
-      }
+      "marriedAt": null
     },
-    "exp": 99303,
+    "exp": 99047,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798601468074,
@@ -157220,7 +157204,7 @@
       "saldo": 1798601970344,
       "nikah": 1798465680783,
       "sleep": 1798554951477,
-      "casino": 1798602051154,
+      "casino": 1798602010748,
       "ngemis": 1798601933329,
       "ngamen": 1798601928552,
       "level": 1798464569927,
@@ -157245,13 +157229,12 @@
       "ytmp4": 1798552799863,
       "wormgpt": 1798553289489,
       "profil": 1798581813678,
-      "rob": 1798601172124,
-      "dungeon": 1798602101070
+      "rob": 1798601172124
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 5,
-    "energi": 99978,
-    "koin": 167,
+    "energi": 99979,
+    "koin": 38606,
     "fun": {
       "tembakCount": 3,
       "pasangan": "6287873301235@s.whatsapp.net",
@@ -157467,10 +157450,7 @@
       "streak": 55,
       "lastFishTime": 1798582268557
     },
-    "registeredAt": 1798581811451,
-    "inventory": {
-      "leather": 2
-    }
+    "registeredAt": 1798581811451
   },
   "6287766467974": {
     "jid": "6287766467974",
@@ -157507,7 +157487,7 @@
   "6282278550161": {
     "jid": "6282278550161",
     "rpg": {},
-    "exp": 5610,
+    "exp": 5625,
     "name": "Asep",
     "lastSeen": "2026-12-27T14:32:36.831Z",
     "cooldowns": {
