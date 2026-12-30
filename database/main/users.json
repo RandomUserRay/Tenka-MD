@@ -55649,12 +55649,12 @@
     "jid": "6283857834910",
     "name": "Aoi Mizuhara",
     "number": "6283857834910",
-    "energi": 99999,
-    "isPremium": false,
+    "energi": 99999999,
+    "isPremium": true,
     "isBanned": false,
-    "exp": 251381,
+    "exp": 451381,
     "level": 1,
-    "koin": 5915501,
+    "koin": 5935501,
     "unlockedFeatures": [],
     "registeredAt": 1793367723421,
     "lastRegisteredAt": null,
@@ -157832,17 +157832,12 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
-  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
-    "lastSeen": "2026-12-30T07:27:16.162Z",
+    "lastSeen": "2026-12-30T08:48:25.892Z",
     "jid": "6281918477538",
     "rpg": {},
-    "exp": 150,
+    "exp": 225,
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
@@ -157850,5 +157845,10 @@
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
+  },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
   }
 }
