@@ -55647,12 +55647,12 @@
   },
   "6283857834910": {
     "jid": "6283857834910",
-    "name": "Mizuu",
+    "name": "Aoi Mizuhara",
     "number": "6283857834910",
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 251411,
+    "exp": 251381,
     "level": 1,
     "koin": 5915501,
     "unlockedFeatures": [],
@@ -55661,7 +55661,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T08:47:34.932Z",
+    "lastSeen": "2026-12-08T09:16:26.192Z",
     "cooldowns": {
       "afk": 1791302016736,
       "bot": 1785306210435,
@@ -55684,7 +55684,7 @@
       "top": 1794066057338,
       "cekfemboy": 1793537326584,
       "pin": 1788353518587,
-      "me": 1798620460329,
+      "me": 1795686562758,
       "marry": 1789135949843,
       "bank": 1789213562881,
       "profil": 1789119243016,
@@ -55717,8 +55717,7 @@
       "saudio": 1796518392237,
       "temagc": 1796649716865,
       "mutemember": 1796721224159,
-      "unmutemember": 1796721386318,
-      "ping": 1798620448128
+      "unmutemember": 1796721386318
     },
     "clanId": null,
     "isRegistered": false,
@@ -55741,8 +55740,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "30/12/2026",
-    "activeDays": 27,
+    "lastActiveDate": "8/12/2026",
+    "activeDays": 26,
     "customBio": "tsundere waras, juragan femboy",
     "bgUrl": "https://files.catbox.moe/m9ljkw.jpg",
     "profileColor": "blue"
@@ -152089,7 +152088,7 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 29245,
+    "exp": 29260,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798534869976,
@@ -157833,6 +157832,11 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
+  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
     "lastSeen": "2026-12-30T07:27:16.162Z",
@@ -157846,10 +157850,5 @@
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
-  },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
   }
 }
