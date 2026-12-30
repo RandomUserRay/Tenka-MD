@@ -36190,7 +36190,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1133830,
+    "exp": 1133815,
     "level": 1,
     "koin": 13980,
     "unlockedFeatures": [],
@@ -44248,13 +44248,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T10:51:02.256Z",
+    "lastSeen": "2026-12-30T09:57:53.528Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99957,
     "isPremium": false,
     "isBanned": false,
-    "exp": 642670,
+    "exp": 637501,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -44274,9 +44274,9 @@
       "play": 1798284758525,
       "robloxstalk": 1789655960195,
       "casino": 1798624678190,
-      "saldo": 1798627863384,
+      "saldo": 1798624671696,
       "terima": 1798535213882,
-      "freelance": 1798627850722,
+      "freelance": 1798624630411,
       "live": 1798624659140,
       "rest": 1798624642896,
       "mancing": 1798448396210,
@@ -44295,7 +44295,7 @@
       "transfer": 1798623474083,
       "quiz": 1798615548271,
       "level": 1798614004507,
-      "kerja": 1798627851564,
+      "kerja": 1798624669682,
       "ngemis": 1798623097955,
       "mulung": 1785638154595,
       "pintar": 1798436213690,
@@ -44356,13 +44356,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 740,
-      "level": 65,
-      "maxHealth": 740,
-      "mana": 420,
-      "maxMana": 420,
-      "stamina": 420,
-      "maxStamina": 420,
+      "health": 105,
+      "level": 64,
+      "maxHealth": 730,
+      "mana": 53,
+      "maxMana": 415,
+      "stamina": 70,
+      "maxStamina": 415,
       "attack": 12,
       "guildId": "guild_1798536567796",
       "bank": 0
@@ -46088,7 +46088,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 24216,
+    "exp": 24156,
     "level": 1,
     "koin": 3081,
     "unlockedFeatures": [],
@@ -48033,7 +48033,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 188025,
+    "exp": 188010,
     "level": 1,
     "koin": 50622,
     "unlockedFeatures": [],
@@ -51725,7 +51725,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 833345,
+    "exp": 833330,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -55654,7 +55654,7 @@
     "energi": 999999,
     "isPremium": true,
     "isBanned": false,
-    "exp": 458396,
+    "exp": 458921,
     "level": 1,
     "koin": 5888876,
     "unlockedFeatures": [],
@@ -129409,7 +129409,7 @@
   },
   "6289524280314": {
     "name": "𝔅𝔬𝔯𝔤𝔞𝔯𝔢𝔩𝔫𝔱™♪♪",
-    "lastSeen": "2026-12-30T10:49:20.435Z",
+    "lastSeen": "2026-12-30T00:28:10.189Z",
     "jid": "6289524280314",
     "rpg": {
       "attack": 10,
@@ -129439,7 +129439,7 @@
       },
       "expeditions": []
     },
-    "exp": 205914,
+    "exp": 205839,
     "cooldowns": {
       "menucat": 1798288191668,
       "menu": 1798288181041,
@@ -129516,7 +129516,7 @@
       "cooking": 1791565261985,
       "bratcewek": 1791475035889,
       "welcome": 1791518194045,
-      "intro": 1798627760498,
+      "intro": 1798084852476,
       "cekwa": 1791476299185,
       "delete": 1791476319237,
       "goodbye": 1791518216046,
@@ -129873,7 +129873,7 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 23955,
+    "exp": 23925,
     "energi": 99999,
     "name": "⋆ ˚｡⋆୨୧  𝑚𝑎𝑦𝑟𝑎 ୨୧⋆｡˚ ⋆",
     "lastSeen": "2026-12-30T04:34:24.294Z",
@@ -129996,7 +129996,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 10410,
+    "exp": 10395,
     "name": "*",
     "lastSeen": "2026-12-26T08:36:07.799Z",
     "cooldowns": {
@@ -157859,11 +157859,6 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
-  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
     "lastSeen": "2026-12-30T10:06:24.047Z",
@@ -157881,6 +157876,11 @@
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
+  },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
   },
   "6288983344827": {
     "name": "Hans",
@@ -157939,7 +157939,7 @@
     "lastSeen": "2026-12-30T10:11:06.897Z",
     "jid": "6283199217881",
     "rpg": {},
-    "exp": 6581,
+    "exp": 6686,
     "energi": 999999,
     "cooldowns": {
       "family100": 1798625467504,
