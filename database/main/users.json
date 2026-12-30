@@ -44247,13 +44247,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T08:59:23.619Z",
+    "lastSeen": "2026-12-30T08:49:55.994Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99965,
     "isPremium": false,
     "isBanned": false,
-    "exp": 618621,
+    "exp": 616478,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -44273,10 +44273,10 @@
       "play": 1798284758525,
       "robloxstalk": 1789655960195,
       "casino": 1798616729651,
-      "saldo": 1798621151033,
+      "saldo": 1798620598468,
       "terima": 1798535213882,
-      "freelance": 1798621168148,
-      "live": 1798621169879,
+      "freelance": 1798616753182,
+      "live": 1798616761578,
       "rest": 1798613961865,
       "mancing": 1798448396210,
       "inv": 1789463822126,
@@ -44294,7 +44294,7 @@
       "transfer": 1798614959351,
       "quiz": 1798615548271,
       "level": 1798614004507,
-      "kerja": 1798621167249,
+      "kerja": 1798616758640,
       "ngemis": 1798615097573,
       "mulung": 1785638154595,
       "pintar": 1798436213690,
@@ -44360,7 +44360,7 @@
       "maxHealth": 710,
       "mana": 405,
       "maxMana": 405,
-      "stamina": 250,
+      "stamina": 305,
       "maxStamina": 405,
       "attack": 12,
       "guildId": "guild_1798536567796",
@@ -55652,7 +55652,7 @@
     "energi": 9999,
     "isPremium": true,
     "isBanned": false,
-    "exp": 455246,
+    "exp": 459736,
     "level": 1,
     "koin": 5938876,
     "unlockedFeatures": [],
@@ -55661,7 +55661,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T08:57:39.757Z",
+    "lastSeen": "2026-12-30T09:00:08.183Z",
     "cooldowns": {
       "afk": 1791302016736,
       "bot": 1785306210435,
@@ -55720,7 +55720,9 @@
       "unmutemember": 1796721386318,
       "antikudeta": 1798620666264,
       "kerja": 1798620731303,
-      "dungeon": 1798620764785
+      "dungeon": 1798620764785,
+      "levelup": 1798621178205,
+      "daily": 1798621208186
     },
     "clanId": null,
     "isRegistered": false,
@@ -55744,7 +55746,8 @@
     "inventory": {
       "iron": 1,
       "diamond": 2,
-      "leather": 3
+      "leather": 3,
+      "potion": 1
     },
     "access": [],
     "saldo": 0,
@@ -55752,7 +55755,10 @@
     "activeDays": 27,
     "customBio": "tsundere waras, juragan femboy",
     "bgUrl": "https://files.catbox.moe/m9ljkw.jpg",
-    "profileColor": "blue"
+    "profileColor": "blue",
+    "settings": {
+      "levelupNotif": true
+    }
   },
   "6283109376338": {
     "jid": "6283109376338",
@@ -133699,7 +133705,7 @@
   "628218185382": {
     "jid": "628218185382",
     "rpg": {},
-    "exp": 9540,
+    "exp": 9495,
     "name": "RARW🦖",
     "lastSeen": "2026-12-27T07:03:15.572Z",
     "cooldowns": {
@@ -157714,9 +157720,9 @@
       "guildId": "guild_1798536567796",
       "bank": 0
     },
-    "exp": 220985,
+    "exp": 220970,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T08:59:35.654Z",
+    "lastSeen": "2026-12-30T08:59:07.824Z",
     "cooldowns": {
       "ngemis": 1798615132835,
       "live": 1798621125593,
@@ -157725,8 +157731,8 @@
       "maling": 1798615145212,
       "saldo": 1798621142513,
       "casino": 1798615640903,
-      "judi": 1798621152939,
-      "rest": 1798621176472,
+      "judi": 1798614849671,
+      "rest": 1798614010234,
       "tebakepep": 1798605031794,
       "tidur": 1798614051160,
       "transfer": 1798611880303,
@@ -157748,7 +157754,7 @@
     },
     "lastActiveDate": "30/12/2026",
     "activeDays": 2,
-    "koin": 0,
+    "koin": 44213,
     "energi": 99956,
     "lastStreamer": 1798607091541,
     "inventory": {
@@ -157840,11 +157846,6 @@
     "lastActiveDate": "30/12/2026",
     "activeDays": 1
   },
-  "6285181008903": {
-    "jid": "6285181008903",
-    "rpg": {},
-    "exp": 30
-  },
   "6281918477538": {
     "name": "𝙈𝙊𝙈𝙈𝙔 𝙄𝙕𝙐𝙈𝙄",
     "lastSeen": "2026-12-30T08:55:21.586Z",
@@ -157860,5 +157861,10 @@
     "jid": "6287870073032",
     "rpg": {},
     "exp": 60
+  },
+  "6285181008903": {
+    "jid": "6285181008903",
+    "rpg": {},
+    "exp": 30
   }
 }
