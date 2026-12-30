@@ -39300,7 +39300,9 @@
         "23:00"
       ],
       "enabled": true,
-      "lastSent": {},
+      "lastSent": {
+        "23:00_2026-12-30": true
+      },
       "createdAt": 1798646234757
     },
     "6282278406143@s.whatsapp.net_120363413357655179@g.us": {
