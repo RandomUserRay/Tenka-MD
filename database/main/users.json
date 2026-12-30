@@ -41401,7 +41401,7 @@
     "energi": 99965,
     "isPremium": false,
     "isBanned": false,
-    "exp": 191249,
+    "exp": 191264,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -44244,13 +44244,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-30T05:59:15.277Z",
+    "lastSeen": "2026-12-30T05:59:28.925Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99973,
     "isPremium": false,
     "isBanned": false,
-    "exp": 545804,
+    "exp": 545819,
     "level": 1,
     "koin": 79366,
     "unlockedFeatures": [
@@ -44341,7 +44341,7 @@
       "quran": 1798546958406,
       "energi": 1798547120412,
       "sticker": 1798547373518,
-      "luck": 1798610352903
+      "luck": 1798610369936
     },
     "clanId": null,
     "isRegistered": false,
@@ -157744,10 +157744,14 @@
   "6285810683056": {
     "jid": "6285810683056",
     "rpg": {},
-    "exp": 90,
+    "exp": 120,
     "name": "hfiz udh mkan",
     "lastSeen": "2026-12-30T05:59:14.217Z",
-    "cooldowns": {},
-    "energi": 24
+    "cooldowns": {
+      "play": 1798610366170
+    },
+    "energi": 24,
+    "lastActiveDate": "30/12/2026",
+    "activeDays": 1
   }
 }
