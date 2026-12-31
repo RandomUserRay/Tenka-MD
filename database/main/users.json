@@ -38875,7 +38875,7 @@
     "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 40203,
+    "exp": 40218,
     "level": 1,
     "koin": 14536,
     "unlockedFeatures": [],
@@ -152132,7 +152132,7 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-31T07:40:04.046Z",
+    "lastSeen": "2026-12-31T12:03:32.440Z",
     "jid": "6285220336923",
     "rpg": {
       "stamina": 85,
@@ -152143,11 +152143,11 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 29485,
+    "exp": 29515,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798702819140,
-      "menu": 1798537784236,
+      "menu": 1798718614418,
       "caudiosticker": 1798283161539,
       "menucat": 1798546887110,
       "ttmp4": 1798201907554,
@@ -152191,7 +152191,8 @@
       "absen": 1798546938664,
       "mulaiabsen": 1798546956500,
       "rest": 1798549585386,
-      "tebakhewan": 1798615357067
+      "tebakhewan": 1798615357067,
+      "antitoxic": 1798718612543
     },
     "lastActiveDate": "31/12/2026",
     "activeDays": 21,
