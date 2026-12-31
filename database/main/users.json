@@ -38875,7 +38875,7 @@
     "energi": 99993,
     "isPremium": false,
     "isBanned": false,
-    "exp": 43490,
+    "exp": 43505,
     "level": 1,
     "koin": 62298,
     "unlockedFeatures": [],
@@ -38884,7 +38884,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-31T12:35:59.825Z",
+    "lastSeen": "2026-12-31T12:36:42.056Z",
     "cooldowns": {
       "play": 1798718527687,
       "qwa": 1783162238880,
@@ -38931,7 +38931,7 @@
       "maxStamina": 120,
       "health": 140,
       "mana": 120,
-      "stamina": 85
+      "stamina": 65
     },
     "inventory": {
       "fish": 1,
@@ -156898,7 +156898,7 @@
   "62895638516622": {
     "jid": "62895638516622",
     "rpg": {},
-    "exp": 570,
+    "exp": 585,
     "energi": 99999
   },
   "6287825142133": {
