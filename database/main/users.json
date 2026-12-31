@@ -51222,7 +51222,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 26472,
+    "exp": 26487,
     "level": 1,
     "koin": 231434,
     "unlockedFeatures": [],
@@ -51231,7 +51231,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T09:35:02.029Z",
+    "lastSeen": "2026-12-31T09:05:47.303Z",
     "cooldowns": {
       "level": 1786972837757,
       "tekateki": 1798285952738,
@@ -51263,7 +51263,7 @@
       "wormgpt": 1798553324293,
       "list": 1798622839660,
       "owner": 1798609130636,
-      "tebakkata": 1798623095831
+      "tebakkata": 1798707947865
     },
     "clanId": null,
     "isRegistered": false,
@@ -51284,8 +51284,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "30/12/2026",
-    "activeDays": 5
+    "lastActiveDate": "31/12/2026",
+    "activeDays": 6
   },
   "6282258512326": {
     "jid": "6282258512326",
@@ -53861,7 +53861,7 @@
       "tsundere": 1797849309142,
       "cektsundere": 1784032255902,
       "bratimg": 1784430436018,
-      "kerja": 1798514812483,
+      "kerja": 1798707944752,
       "buyenergi": 1784280796782,
       "freelance": 1798707936291,
       "money": 1798518672356,
@@ -157852,15 +157852,16 @@
   "6282377328578": {
     "jid": "6282377328578",
     "rpg": {},
-    "exp": 60,
+    "exp": 75,
     "name": "Humairah",
-    "lastSeen": "2026-12-30T06:05:59.720Z",
+    "lastSeen": "2026-12-31T09:05:47.076Z",
     "cooldowns": {
-      "play": 1798610769587
+      "play": 1798610769587,
+      "menucat": 1798707947204
     },
     "energi": 99999,
-    "lastActiveDate": "30/12/2026",
-    "activeDays": 1
+    "lastActiveDate": "31/12/2026",
+    "activeDays": 2
   },
   "6285138489244": {
     "jid": "6285138489244",
