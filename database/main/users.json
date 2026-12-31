@@ -37581,7 +37581,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 678650,
+    "exp": 678665,
     "level": 1,
     "koin": 27254,
     "unlockedFeatures": [],
@@ -37590,7 +37590,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-29T03:27:11.953Z",
+    "lastSeen": "2026-12-31T09:08:28.309Z",
     "cooldowns": {
       "play": 1798021733232,
       "bratanime": 1783056739259,
@@ -37663,7 +37663,7 @@
       "koin": 1797936347889,
       "gift": 1784035075494,
       "kerja": 1798294790176,
-      "freelance": 1798514824523,
+      "freelance": 1798708112902,
       "energi": 1797986760539,
       "buyenergi": 1784184722594,
       "slot": 1784637968695,
@@ -37742,7 +37742,7 @@
       "maxStamina": 435,
       "health": 770,
       "mana": 435,
-      "stamina": 315,
+      "stamina": 290,
       "spouse": null,
       "marriedAt": null,
       "bank": 4955031
@@ -37759,8 +37759,8 @@
       "terimaCount": 1
     },
     "saldo": 0,
-    "lastActiveDate": "29/12/2026",
-    "activeDays": 10
+    "lastActiveDate": "31/12/2026",
+    "activeDays": 11
   },
   "60103351258": {
     "jid": "60103351258",
@@ -41402,7 +41402,7 @@
     "energi": 99989,
     "isPremium": false,
     "isBanned": false,
-    "exp": 192599,
+    "exp": 192614,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -41411,7 +41411,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-31T09:07:59.459Z",
+    "lastSeen": "2026-12-31T09:08:27.635Z",
     "cooldowns": {
       "allmenu": 1798349176856,
       "rob": 1798608872173,
@@ -157808,14 +157808,14 @@
       "mana": 120,
       "stamina": 120
     },
-    "exp": 44477,
+    "exp": 44492,
     "name": "sigmα.thαn",
-    "lastSeen": "2026-12-31T09:07:56.420Z",
+    "lastSeen": "2026-12-31T09:08:33.644Z",
     "cooldowns": {
       "cekganteng": 1798609842341,
       "play": 1798640735735,
       "cekwibu": 1798642847352,
-      "cekgila": 1798708076546,
+      "cekgila": 1798708113896,
       "cekjahat": 1798611267845,
       "tebakgambar": 1798615963445,
       "tebakkata": 1798643038895,
@@ -157853,7 +157853,7 @@
   "6282377328578": {
     "jid": "6282377328578",
     "rpg": {},
-    "exp": 120,
+    "exp": 150,
     "name": "Humairah",
     "lastSeen": "2026-12-31T09:06:13.558Z",
     "cooldowns": {
