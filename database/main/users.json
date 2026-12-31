@@ -41402,9 +41402,9 @@
     "energi": 99987,
     "isPremium": false,
     "isBanned": false,
-    "exp": 199829,
+    "exp": 201430,
     "level": 1,
-    "koin": 422788,
+    "koin": 454827,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
@@ -41518,13 +41518,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 265,
-      "level": 20,
-      "maxHealth": 290,
-      "maxMana": 195,
-      "maxStamina": 195,
-      "mana": 195,
-      "stamina": 135,
+      "health": 300,
+      "level": 21,
+      "maxHealth": 300,
+      "maxMana": 200,
+      "maxStamina": 200,
+      "mana": 200,
+      "stamina": 200,
       "spouse": "60198016344@s.whatsapp.net",
       "marriedAt": 1798354183859,
       "attack": 14
@@ -141330,7 +141330,7 @@
       "health": 110,
       "mana": 105
     },
-    "exp": 17177,
+    "exp": 17192,
     "energi": 99999,
     "name": "P",
     "lastSeen": "2026-11-07T01:53:25.284Z",
@@ -157227,10 +157227,10 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-31T10:36:43.690Z",
+    "lastSeen": "2026-12-31T10:36:52.898Z",
     "jid": "6283178722462",
     "rpg": {
-      "stamina": 112,
+      "stamina": 94,
       "level": 17,
       "maxHealth": 260,
       "maxMana": 180,
@@ -157241,7 +157241,7 @@
       "marriedAt": 1798605709807,
       "attack": 10
     },
-    "exp": 164708,
+    "exp": 164723,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798709571293,
