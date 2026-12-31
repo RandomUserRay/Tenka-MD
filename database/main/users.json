@@ -44260,9 +44260,9 @@
     "energi": 99995,
     "isPremium": false,
     "isBanned": false,
-    "exp": 696895,
+    "exp": 691858,
     "level": 1,
-    "koin": 342406,
+    "koin": 191722,
     "unlockedFeatures": [
       "game"
     ],
@@ -44283,7 +44283,7 @@
       "saldo": 1798718549688,
       "terima": 1798535213882,
       "freelance": 1798718453247,
-      "live": 1798718696191,
+      "live": 1798718480970,
       "rest": 1798639852649,
       "mancing": 1798638172281,
       "inv": 1789463822126,
@@ -70131,7 +70131,7 @@
     "energi": 99993,
     "isPremium": false,
     "isBanned": false,
-    "exp": 539789,
+    "exp": 539759,
     "level": 1,
     "koin": 390101,
     "unlockedFeatures": [],
@@ -142191,7 +142191,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 14505,
+    "exp": 14520,
     "energi": 99999,
     "name": "milky Tiger",
     "lastSeen": "2026-12-18T14:05:15.781Z",
@@ -152133,7 +152133,7 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-31T12:04:54.664Z",
+    "lastSeen": "2026-12-31T12:03:49.030Z",
     "jid": "6285220336923",
     "rpg": {
       "stamina": 85,
@@ -152144,7 +152144,7 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 29575,
+    "exp": 29545,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798702819140,
@@ -152193,8 +152193,7 @@
       "mulaiabsen": 1798546956500,
       "rest": 1798549585386,
       "tebakhewan": 1798615357067,
-      "antitoxic": 1798718612543,
-      "topchat": 1798718694788
+      "antitoxic": 1798718612543
     },
     "lastActiveDate": "31/12/2026",
     "activeDays": 21,
