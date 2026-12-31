@@ -4802,7 +4802,7 @@
     "jid": "6287873301235",
     "name": "ATARAX",
     "number": "6287873301235",
-    "energi": 99998,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 146779,
@@ -36190,7 +36190,7 @@
     "jid": "6282131144804",
     "name": "Raendra Ashprite Astréa",
     "number": "6282131144804",
-    "energi": 99968,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 1134055,
@@ -38872,7 +38872,7 @@
     "jid": "60195075272",
     "name": "pnpcyamgnumpanglewat",
     "number": "60195075272",
-    "energi": 99990,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 45711,
@@ -41416,7 +41416,7 @@
     "jid": "6287712755893",
     "name": "̶n ̶f̶o̶r miwt",
     "number": "6287712755893",
-    "energi": 99980,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 204896,
@@ -44270,7 +44270,7 @@
     "lastSeen": "2026-12-31T12:35:12.840Z",
     "jid": "6285187952793",
     "number": "6285187952793",
-    "energi": 99987,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 728086,
@@ -53849,7 +53849,7 @@
     "lastSeen": "2026-12-31T10:15:14.597Z",
     "jid": "62882003337904",
     "number": "62882003337904",
-    "energi": 99998,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 267307,
@@ -70141,7 +70141,7 @@
     "jid": "6287822035826",
     "name": "yeah :D",
     "number": "6287822035826",
-    "energi": 99994,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 556889,
@@ -91734,7 +91734,7 @@
     "jid": "6285147498740",
     "name": "umm",
     "number": "6285147498740",
-    "energi": 99998,
+    "energi": 99999,
     "isPremium": false,
     "isBanned": false,
     "exp": 14445,
@@ -134059,7 +134059,7 @@
       "sticker": 1796375124198,
       "pin": 1796807828015
     },
-    "energi": 999999,
+    "energi": 99999,
     "lastActiveDate": "31/12/2026",
     "activeDays": 15,
     "koin": 37128
@@ -150184,7 +150184,7 @@
       "tebaklagu": 1796030986421,
       "cekfemboy": 1796031158269
     },
-    "energi": 99991,
+    "energi": 99999,
     "lastActiveDate": "31/12/2026",
     "activeDays": 8
   },
@@ -152213,7 +152213,7 @@
     },
     "lastActiveDate": "31/12/2026",
     "activeDays": 21,
-    "energi": 999998,
+    "energi": 99999,
     "koin": 1936,
     "fun": {
       "tembakCount": 2,
@@ -157380,7 +157380,7 @@
     },
     "lastActiveDate": "31/12/2026",
     "activeDays": 6,
-    "energi": 99991,
+    "energi": 99999,
     "koin": 30001,
     "fun": {
       "tembakCount": 3,
@@ -157820,7 +157820,7 @@
     "lastActiveDate": "31/12/2026",
     "activeDays": 3,
     "koin": 0,
-    "energi": 99994,
+    "energi": 99999,
     "lastStreamer": 1798623038419,
     "inventory": {
       "stamina": 3
@@ -157866,7 +157866,7 @@
     },
     "lastActiveDate": "31/12/2026",
     "activeDays": 2,
-    "energi": 99992,
+    "energi": 99999,
     "koin": 25056,
     "registeredAt": 1798626737804
   },
@@ -157891,7 +157891,7 @@
       "bratvid2": 1798715542651,
       "brat": 1798715523083
     },
-    "energi": 99983,
+    "energi": 99999,
     "lastActiveDate": "31/12/2026",
     "activeDays": 2,
     "koin": 3199
@@ -157918,7 +157918,7 @@
       "bratvid2": 1798715538708,
       "bratwhite": 1798715500551
     },
-    "energi": 99979,
+    "energi": 99999,
     "lastActiveDate": "31/12/2026",
     "activeDays": 2,
     "koin": 10000
@@ -158223,6 +158223,7 @@
   "6283849055117": {
     "jid": "6283849055117",
     "rpg": {},
-    "exp": 15
+    "exp": 15,
+    "energi": 99999
   }
 }
