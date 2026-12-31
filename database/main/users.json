@@ -44254,15 +44254,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-31T12:07:04.393Z",
+    "lastSeen": "2026-12-31T12:07:10.395Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99995,
     "isPremium": false,
     "isBanned": false,
-    "exp": 696955,
+    "exp": 699446,
     "level": 1,
-    "koin": 342406,
+    "koin": 391937,
     "unlockedFeatures": [
       "game"
     ],
@@ -44282,7 +44282,7 @@
       "casino": 1798718659241,
       "saldo": 1798718549688,
       "terima": 1798535213882,
-      "freelance": 1798718453247,
+      "freelance": 1798718834725,
       "live": 1798718696191,
       "rest": 1798639852649,
       "mancing": 1798638172281,
@@ -44369,7 +44369,7 @@
       "maxHealth": 790,
       "mana": 445,
       "maxMana": 445,
-      "stamina": 390,
+      "stamina": 365,
       "maxStamina": 445,
       "attack": 12,
       "guildId": "guild_1798536567796",
@@ -152133,7 +152133,7 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-31T12:07:01.841Z",
+    "lastSeen": "2026-12-31T12:07:13.584Z",
     "jid": "6285220336923",
     "rpg": {
       "stamina": 85,
@@ -152144,7 +152144,7 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 29650,
+    "exp": 29665,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798702819140,
@@ -152196,7 +152196,7 @@
       "antitoxic": 1798718612543,
       "topchat": 1798718694788,
       "listtoxic": 1798718768773,
-      "addtoxic": 1798718822097
+      "addtoxic": 1798718833746
     },
     "lastActiveDate": "31/12/2026",
     "activeDays": 21,
