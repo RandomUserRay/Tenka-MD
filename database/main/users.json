@@ -51222,7 +51222,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 26517,
+    "exp": 26532,
     "level": 1,
     "koin": 231434,
     "unlockedFeatures": [],
@@ -51231,7 +51231,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-31T09:05:47.303Z",
+    "lastSeen": "2026-12-31T09:07:19.024Z",
     "cooldowns": {
       "level": 1786972837757,
       "tekateki": 1798285952738,
@@ -51263,7 +51263,8 @@
       "wormgpt": 1798553324293,
       "list": 1798622839660,
       "owner": 1798609130636,
-      "tebakkata": 1798707947865
+      "tebakkata": 1798707947865,
+      "iq": 1798708039104
     },
     "clanId": null,
     "isRegistered": false,
@@ -157807,9 +157808,9 @@
       "mana": 120,
       "stamina": 120
     },
-    "exp": 44432,
+    "exp": 44447,
     "name": "sigmα.thαn",
-    "lastSeen": "2026-12-30T15:03:58.666Z",
+    "lastSeen": "2026-12-31T09:07:18.386Z",
     "cooldowns": {
       "cekganteng": 1798609842341,
       "play": 1798640735735,
@@ -157820,15 +157821,15 @@
       "tebakkata": 1798643038895,
       "totalchat": 1798616668203,
       "lirik": 1798618003108,
-      "cekpintar": 1798619839382,
+      "cekpintar": 1798708038491,
       "cekpsikopat": 1798619860926,
       "cekumur": 1798619877716,
       "tebaknegara": 1798642890853,
       "profil": 1798626741321,
       "menu": 1798626773711
     },
-    "lastActiveDate": "30/12/2026",
-    "activeDays": 1,
+    "lastActiveDate": "31/12/2026",
+    "activeDays": 2,
     "energi": 100007,
     "koin": 25056,
     "registeredAt": 1798626737804
