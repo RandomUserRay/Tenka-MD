@@ -38872,10 +38872,10 @@
     "jid": "60195075272",
     "name": "pnpcyamgnumpanglewat",
     "number": "60195075272",
-    "energi": 99997,
+    "energi": 99996,
     "isPremium": false,
     "isBanned": false,
-    "exp": 40248,
+    "exp": 40363,
     "level": 1,
     "koin": 14536,
     "unlockedFeatures": [],
@@ -38884,7 +38884,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-31T12:17:30.879Z",
+    "lastSeen": "2026-12-31T12:21:37.788Z",
     "cooldowns": {
       "play": 1798718527687,
       "qwa": 1783162238880,
@@ -38926,9 +38926,11 @@
       "maxStamina": 120,
       "health": 140,
       "mana": 120,
-      "stamina": 120
+      "stamina": 105
     },
-    "inventory": {},
+    "inventory": {
+      "fish": 1
+    },
     "access": [],
     "saldo": 0,
     "fun": {},
@@ -152144,7 +152146,7 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 29770,
+    "exp": 29785,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798702819140,
