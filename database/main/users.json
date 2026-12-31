@@ -38875,7 +38875,7 @@
     "energi": 99996,
     "isPremium": false,
     "isBanned": false,
-    "exp": 42231,
+    "exp": 42246,
     "level": 1,
     "koin": 70607,
     "unlockedFeatures": [],
@@ -38884,7 +38884,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-31T12:26:31.174Z",
+    "lastSeen": "2026-12-31T12:27:10.919Z",
     "cooldowns": {
       "play": 1798718527687,
       "qwa": 1783162238880,
@@ -38915,7 +38915,8 @@
       "sticker": 1798713714585,
       "kerja": 1798719825007,
       "daily": 1798719885274,
-      "luck": 1798719991758
+      "luck": 1798719991758,
+      "info": 1798720031511
     },
     "clanId": null,
     "isRegistered": false,
@@ -44260,13 +44261,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-31T12:27:01.630Z",
+    "lastSeen": "2026-12-31T12:27:08.076Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99990,
     "isPremium": false,
     "isBanned": false,
-    "exp": 709597,
+    "exp": 709627,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
