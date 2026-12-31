@@ -44254,13 +44254,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-31T12:04:16.467Z",
+    "lastSeen": "2026-12-31T12:04:52.326Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99995,
     "isPremium": false,
     "isBanned": false,
-    "exp": 691843,
+    "exp": 691858,
     "level": 1,
     "koin": 191722,
     "unlockedFeatures": [
@@ -44369,7 +44369,7 @@
       "maxHealth": 790,
       "mana": 445,
       "maxMana": 445,
-      "stamina": 410,
+      "stamina": 390,
       "maxStamina": 445,
       "attack": 12,
       "guildId": "guild_1798536567796",
@@ -70505,7 +70505,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1737,
+    "exp": 1752,
     "level": 1,
     "koin": 14898,
     "unlockedFeatures": [],
@@ -70514,7 +70514,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-30T07:15:57.018Z",
+    "lastSeen": "2026-12-31T12:04:42.667Z",
     "cooldowns": {
       "menucat": 1798263377487,
       "saldo": 1798614886598,
@@ -70522,7 +70522,8 @@
       "monyet": 1798475960456,
       "money": 1798436271358,
       "kerja": 1798614803691,
-      "rampok": 1798614877967
+      "rampok": 1798614877967,
+      "luck": 1798718682883
     },
     "clanId": null,
     "isRegistered": false,
@@ -70536,8 +70537,8 @@
     "inventory": {},
     "access": [],
     "saldo": 0,
-    "lastActiveDate": "30/12/2026",
-    "activeDays": 4
+    "lastActiveDate": "31/12/2026",
+    "activeDays": 5
   },
   "6285730497917": {
     "jid": "6285730497917",
