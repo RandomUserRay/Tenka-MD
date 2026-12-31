@@ -41419,7 +41419,7 @@
     "energi": 99980,
     "isPremium": false,
     "isBanned": false,
-    "exp": 204746,
+    "exp": 204761,
     "level": 1,
     "koin": 947390,
     "unlockedFeatures": [],
@@ -130022,7 +130022,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 13875,
+    "exp": 13890,
     "name": "*",
     "lastSeen": "2026-12-30T14:34:38.244Z",
     "cooldowns": {
@@ -152238,7 +152238,7 @@
   },
   "6282154636241": {
     "name": "difarXmew",
-    "lastSeen": "2026-12-31T13:02:44.736Z",
+    "lastSeen": "2026-12-31T13:03:24.209Z",
     "jid": "6282154636241",
     "rpg": {
       "level": 3,
@@ -152249,14 +152249,14 @@
       "mana": 110,
       "stamina": 110
     },
-    "exp": 32132,
+    "exp": 32147,
     "cooldowns": {
       "pin": 1797856469425,
       "menucat": 1796592613556,
       "s": 1795944769325,
       "cekkhodam": 1795947331743,
       "tebakhewan": 1795947406931,
-      "menu": 1796592593527,
+      "menu": 1798722196938,
       "tebakanime": 1795992191743,
       "tagall": 1796616874757,
       "tebakkimia": 1795949654391,
@@ -152269,11 +152269,12 @@
       "tebakbendera": 1796077312641,
       "brat": 1796548850122,
       "op": 1796593057437,
-      "mywaifu": 1796592791186
+      "mywaifu": 1796592791186,
+      "allmenu": 1798722206003
     },
     "energi": 99999,
-    "lastActiveDate": "21/12/2026",
-    "activeDays": 6,
+    "lastActiveDate": "31/12/2026",
+    "activeDays": 7,
     "koin": 13652,
     "registeredAt": 1795988269399
   },
