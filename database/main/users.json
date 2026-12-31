@@ -4805,7 +4805,7 @@
     "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 146584,
+    "exp": 146599,
     "level": 1,
     "koin": 367280,
     "unlockedFeatures": [],
@@ -4814,7 +4814,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-31T10:38:13.660Z",
+    "lastSeen": "2026-12-31T10:53:52.649Z",
     "cooldowns": {
       "pintar": 1783007324598,
       "tebakkata": 1798465367081,
@@ -4856,7 +4856,8 @@
       "jualan": 1798603427693,
       "quiz": 1798603065884,
       "cekwa": 1798603007336,
-      "help": 1798603348178
+      "help": 1798603348178,
+      "lesby": 1798714432935
     },
     "clanId": null,
     "isRegistered": false,
@@ -157228,7 +157229,7 @@
   },
   "6283178722462": {
     "name": "ha? hanyut",
-    "lastSeen": "2026-12-31T10:53:26.028Z",
+    "lastSeen": "2026-12-31T10:53:34.891Z",
     "jid": "6283178722462",
     "rpg": {
       "stamina": 94,
@@ -157242,11 +157243,11 @@
       "marriedAt": 1798605709807,
       "attack": 10
     },
-    "exp": 164933,
+    "exp": 164948,
     "cooldowns": {
       "2048": 1798285844435,
-      "menu": 1798709571293,
-      "menucat": 1798709567833,
+      "menu": 1798714416295,
+      "menucat": 1798714415336,
       "burung": 1798285480066,
       "dinorunner": 1798285645536,
       "mario": 1798285895134,
