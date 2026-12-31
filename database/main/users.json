@@ -38917,7 +38917,8 @@
       "daily": 1798719885274,
       "luck": 1798720546202,
       "info": 1798720031511,
-      "casino": 1798720562997
+      "casino": 1798720562997,
+      "live": 1798720606939
     },
     "clanId": null,
     "isRegistered": false,
@@ -38941,7 +38942,8 @@
     "saldo": 0,
     "fun": {},
     "lastActiveDate": "31/12/2026",
-    "activeDays": 14
+    "activeDays": 14,
+    "lastStreamer": 1798720906055
   },
   "6285159963218": {
     "jid": "6285159963218",
@@ -70139,7 +70141,7 @@
     "energi": 99995,
     "isPremium": false,
     "isBanned": false,
-    "exp": 554656,
+    "exp": 556679,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [],
@@ -70148,7 +70150,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-31T12:33:18.342Z",
+    "lastSeen": "2026-12-31T12:36:57.983Z",
     "cooldowns": {
       "menu": 1798638770113,
       "menucat": 1798638776601,
@@ -70182,7 +70184,7 @@
       "cekpintar": 1784713645091,
       "use": 1784728566745,
       "inventory": 1798448504104,
-      "live": 1798720323873,
+      "live": 1798720612667,
       "pintar": 1784722087333,
       "bodoh": 1784722096377,
       "dadu": 1784727925557,
@@ -70198,7 +70200,7 @@
       "robloxstalk": 1786025586083,
       "saldo": 1798720354702,
       "sabar": 1785595862319,
-      "kerja": 1798720327034,
+      "kerja": 1798720615634,
       "slot": 1798720384142,
       "mulung": 1785672926722,
       "simi": 1798545768990,
@@ -70240,7 +70242,7 @@
       "maxHealth": 650,
       "mana": 375,
       "maxMana": 375,
-      "stamina": 310,
+      "stamina": 100,
       "maxStamina": 375,
       "attack": 10
     },
@@ -156898,7 +156900,7 @@
   "62895638516622": {
     "jid": "62895638516622",
     "rpg": {},
-    "exp": 585,
+    "exp": 600,
     "energi": 99999
   },
   "6287825142133": {
