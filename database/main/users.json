@@ -38875,16 +38875,16 @@
     "energi": 99993,
     "isPremium": false,
     "isBanned": false,
-    "exp": 43505,
+    "exp": 43759,
     "level": 1,
-    "koin": 62298,
+    "koin": 64691,
     "unlockedFeatures": [],
     "registeredAt": null,
     "lastRegisteredAt": null,
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-31T12:36:42.056Z",
+    "lastSeen": "2026-12-31T12:37:05.981Z",
     "cooldowns": {
       "play": 1798718527687,
       "qwa": 1783162238880,
@@ -38918,7 +38918,8 @@
       "luck": 1798720546202,
       "info": 1798720031511,
       "casino": 1798720562997,
-      "live": 1798720606939
+      "live": 1798720606939,
+      "ngemis": 1798720630186
     },
     "clanId": null,
     "isRegistered": false,
@@ -38932,7 +38933,7 @@
       "maxStamina": 120,
       "health": 140,
       "mana": 120,
-      "stamina": 65
+      "stamina": 60
     },
     "inventory": {
       "fish": 1,
