@@ -38875,7 +38875,7 @@
     "energi": 99996,
     "isPremium": false,
     "isBanned": false,
-    "exp": 41000,
+    "exp": 42186,
     "level": 1,
     "koin": 70607,
     "unlockedFeatures": [],
@@ -38884,7 +38884,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-31T12:23:41.269Z",
+    "lastSeen": "2026-12-31T12:24:45.271Z",
     "cooldowns": {
       "play": 1798718527687,
       "qwa": 1783162238880,
@@ -38913,7 +38913,8 @@
       "caudiosticker": 1798640370662,
       "saldo": 1798719451038,
       "sticker": 1798713714585,
-      "kerja": 1798719825007
+      "kerja": 1798719825007,
+      "daily": 1798719885274
     },
     "clanId": null,
     "isRegistered": false,
@@ -38930,7 +38931,8 @@
       "stamina": 95
     },
     "inventory": {
-      "fish": 1
+      "fish": 1,
+      "potion": 2
     },
     "access": [],
     "saldo": 0,
@@ -44257,15 +44259,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-31T12:24:37.073Z",
+    "lastSeen": "2026-12-31T12:24:47.084Z",
     "jid": "6285187952793",
     "number": "6285187952793",
-    "energi": 99992,
+    "energi": 99991,
     "isPremium": false,
     "isBanned": false,
-    "exp": 709447,
+    "exp": 709462,
     "level": 1,
-    "koin": 3156496,
+    "koin": 6312992,
     "unlockedFeatures": [
       "game"
     ],
@@ -44282,7 +44284,7 @@
       "p": 1785454727127,
       "play": 1798284758525,
       "robloxstalk": 1789655960195,
-      "casino": 1798719641067,
+      "casino": 1798719890126,
       "saldo": 1798719837320,
       "terima": 1798535213882,
       "freelance": 1798719850048,
