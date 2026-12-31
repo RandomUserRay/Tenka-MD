@@ -148265,7 +148265,7 @@
   "6288228853696": {
     "jid": "6288228853696",
     "rpg": {},
-    "exp": 9300,
+    "exp": 9285,
     "energi": 99999,
     "name": "enigma",
     "lastSeen": "2026-12-25T13:24:02.737Z",
@@ -157755,27 +157755,27 @@
   "6285766886352": {
     "jid": "6285766886352",
     "rpg": {
-      "stamina": 110,
-      "health": 350,
-      "mana": 225,
-      "level": 26,
-      "maxHealth": 350,
-      "maxMana": 225,
-      "maxStamina": 225,
+      "stamina": 100,
+      "health": 360,
+      "mana": 230,
+      "level": 27,
+      "maxHealth": 360,
+      "maxMana": 230,
+      "maxStamina": 230,
       "guildId": "guild_1798536567796",
       "bank": 0
     },
-    "exp": 258493,
+    "exp": 267754,
     "name": "Arkan",
-    "lastSeen": "2026-12-30T14:11:26.410Z",
+    "lastSeen": "2026-12-31T11:38:51.950Z",
     "cooldowns": {
-      "ngemis": 1798639389249,
-      "live": 1798639366667,
-      "kerja": 1798639376234,
-      "freelance": 1798639356475,
+      "ngemis": 1798717127951,
+      "live": 1798717096699,
+      "kerja": 1798717091879,
+      "freelance": 1798717092920,
       "maling": 1798638275968,
-      "saldo": 1798639886681,
-      "casino": 1798639782953,
+      "saldo": 1798717120625,
+      "casino": 1798717134811,
       "judi": 1798639241708,
       "rest": 1798639862208,
       "tebakepep": 1798605031794,
@@ -157798,10 +157798,10 @@
       "level": 1798615428986,
       "limit": 1798638311372
     },
-    "lastActiveDate": "30/12/2026",
-    "activeDays": 2,
-    "koin": 0,
-    "energi": 99999,
+    "lastActiveDate": "31/12/2026",
+    "activeDays": 3,
+    "koin": 40504,
+    "energi": 99998,
     "lastStreamer": 1798623038419,
     "inventory": {
       "stamina": 3
@@ -157854,7 +157854,7 @@
   "6285810683056": {
     "jid": "6285810683056",
     "rpg": {},
-    "exp": 4873,
+    "exp": 4918,
     "name": "hfiz udh mkan",
     "lastSeen": "2026-12-31T11:12:13.233Z",
     "cooldowns": {
@@ -157880,7 +157880,7 @@
   "6282377328578": {
     "jid": "6282377328578",
     "rpg": {},
-    "exp": 1410,
+    "exp": 1440,
     "name": "Humairah",
     "lastSeen": "2026-12-31T11:12:07.697Z",
     "cooldowns": {
