@@ -1,13 +1,13 @@
 {
   "6285755379245": {
     "name": "Zay",
-    "lastSeen": "2026-12-31T09:00:32.137Z",
+    "lastSeen": "2026-12-31T12:07:36.767Z",
     "jid": "6285755379245",
     "number": "6285755379245",
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 9000299184,
+    "exp": 9000299259,
     "level": 1,
     "koin": 71115504,
     "unlockedFeatures": [],
@@ -44254,15 +44254,15 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2026-12-31T12:07:17.528Z",
+    "lastSeen": "2026-12-31T12:07:04.393Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99995,
     "isPremium": false,
     "isBanned": false,
-    "exp": 700870,
+    "exp": 696955,
     "level": 1,
-    "koin": 405877,
+    "koin": 342406,
     "unlockedFeatures": [
       "game"
     ],
@@ -44282,7 +44282,7 @@
       "casino": 1798718659241,
       "saldo": 1798718549688,
       "terima": 1798535213882,
-      "freelance": 1798718834725,
+      "freelance": 1798718453247,
       "live": 1798718696191,
       "rest": 1798639852649,
       "mancing": 1798638172281,
@@ -44301,7 +44301,7 @@
       "transfer": 1798639651245,
       "quiz": 1798615548271,
       "level": 1798718490974,
-      "kerja": 1798718847188,
+      "kerja": 1798718459383,
       "ngemis": 1798718563335,
       "mulung": 1785638154595,
       "pintar": 1798436213690,
@@ -44364,13 +44364,13 @@
     "regAge": null,
     "regGender": null,
     "rpg": {
-      "health": 800,
-      "level": 71,
-      "maxHealth": 800,
-      "mana": 450,
-      "maxMana": 450,
-      "stamina": 450,
-      "maxStamina": 450,
+      "health": 790,
+      "level": 70,
+      "maxHealth": 790,
+      "mana": 445,
+      "maxMana": 445,
+      "stamina": 390,
+      "maxStamina": 445,
       "attack": 12,
       "guildId": "guild_1798536567796",
       "bank": 0
@@ -70131,7 +70131,7 @@
     "energi": 99993,
     "isPremium": false,
     "isBanned": false,
-    "exp": 539804,
+    "exp": 539789,
     "level": 1,
     "koin": 390101,
     "unlockedFeatures": [],
@@ -152133,7 +152133,7 @@
   },
   "6285220336923": {
     "name": "fawaz",
-    "lastSeen": "2026-12-31T12:07:13.584Z",
+    "lastSeen": "2026-12-31T12:07:01.841Z",
     "jid": "6285220336923",
     "rpg": {
       "stamina": 85,
@@ -152144,7 +152144,7 @@
       "health": 105,
       "mana": 53
     },
-    "exp": 29665,
+    "exp": 29650,
     "cooldowns": {
       "p": 1795932004762,
       "play": 1798702819140,
@@ -152196,7 +152196,7 @@
       "antitoxic": 1798718612543,
       "topchat": 1798718694788,
       "listtoxic": 1798718768773,
-      "addtoxic": 1798718833746
+      "addtoxic": 1798718822097
     },
     "lastActiveDate": "31/12/2026",
     "activeDays": 21,
