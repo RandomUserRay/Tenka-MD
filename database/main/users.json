@@ -36596,7 +36596,7 @@
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 332548,
+    "exp": 332563,
     "level": 1,
     "koin": 510091,
     "unlockedFeatures": [],
@@ -41406,7 +41406,7 @@
     "energi": 99981,
     "isPremium": false,
     "isBanned": false,
-    "exp": 202060,
+    "exp": 202090,
     "level": 1,
     "koin": 909654,
     "unlockedFeatures": [],
@@ -130008,7 +130008,7 @@
       "mana": 105,
       "stamina": 105
     },
-    "exp": 13095,
+    "exp": 13110,
     "name": "*",
     "lastSeen": "2026-12-30T14:34:38.244Z",
     "cooldowns": {
@@ -148265,7 +148265,7 @@
   "6288228853696": {
     "jid": "6288228853696",
     "rpg": {},
-    "exp": 9300,
+    "exp": 9285,
     "energi": 99999,
     "name": "enigma",
     "lastSeen": "2026-12-25T13:24:02.737Z",
@@ -157245,7 +157245,7 @@
       "marriedAt": 1798605709807,
       "attack": 10
     },
-    "exp": 165053,
+    "exp": 165083,
     "cooldowns": {
       "2048": 1798285844435,
       "menu": 1798714416295,
@@ -157854,9 +157854,9 @@
   "6285810683056": {
     "jid": "6285810683056",
     "rpg": {},
-    "exp": 4588,
+    "exp": 4678,
     "name": "hfiz udh mkan",
-    "lastSeen": "2026-12-31T11:06:36.969Z",
+    "lastSeen": "2026-12-31T11:07:35.426Z",
     "cooldowns": {
       "play": 1798711948361,
       "ytmp4": 1798617631878,
@@ -157869,9 +157869,10 @@
       "stiker": 1798714985421,
       "smeme": 1798715074833,
       "bratanime": 1798715150647,
-      "bratvid2": 1798715213164
+      "bratvid2": 1798715213164,
+      "brat": 1798715255634
     },
-    "energi": 99989,
+    "energi": 99988,
     "lastActiveDate": "31/12/2026",
     "activeDays": 2,
     "koin": 3199
