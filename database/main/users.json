@@ -44280,9 +44280,9 @@
     "energi": 99992,
     "isPremium": false,
     "isBanned": false,
-    "exp": 741697,
+    "exp": 743568,
     "level": 1,
-    "koin": 0,
+    "koin": 37424,
     "unlockedFeatures": [
       "game"
     ],
@@ -44302,7 +44302,7 @@
       "casino": 1798891668020,
       "saldo": 1798892547848,
       "terima": 1798535213882,
-      "freelance": 1798892502692,
+      "freelance": 1798893962865,
       "live": 1798892510832,
       "rest": 1798891959478,
       "mancing": 1798638172281,
@@ -70153,7 +70153,7 @@
     "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 559735,
+    "exp": 559765,
     "level": 1,
     "koin": 17500,
     "unlockedFeatures": [],
@@ -70162,7 +70162,7 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2027-01-02T12:45:48.069Z",
+    "lastSeen": "2027-01-02T12:46:04.445Z",
     "cooldowns": {
       "menu": 1798638770113,
       "menucat": 1798638776601,
@@ -70254,7 +70254,7 @@
       "maxHealth": 650,
       "mana": 375,
       "maxMana": 375,
-      "stamina": 40,
+      "stamina": 10,
       "maxStamina": 375,
       "attack": 10
     },
