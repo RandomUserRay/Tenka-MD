@@ -44272,13 +44272,13 @@
   },
   "6285187952793": {
     "name": "masnidar",
-    "lastSeen": "2027-01-02T12:08:25.938Z",
+    "lastSeen": "2027-01-02T12:08:37.106Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99998,
     "isPremium": false,
     "isBanned": false,
-    "exp": 730347,
+    "exp": 730377,
     "level": 1,
     "koin": 0,
     "unlockedFeatures": [
@@ -44374,7 +44374,8 @@
       "bank": 1798614737638,
       "tebakhewan": 1798615396669,
       "limit": 1798638304458,
-      "hoki": 1798639331121
+      "hoki": 1798639331121,
+      "topkoin": 1798891717213
     },
     "clanId": null,
     "isRegistered": false,
@@ -157790,9 +157791,9 @@
       "guildId": "guild_1798536567796",
       "bank": 0
     },
-    "exp": 274069,
+    "exp": 274084,
     "name": "Arkan",
-    "lastSeen": "2027-01-02T12:07:02.200Z",
+    "lastSeen": "2027-01-02T12:08:47.492Z",
     "cooldowns": {
       "ngemis": 1798717127951,
       "live": 1798891610520,
@@ -157821,7 +157822,8 @@
       "rampok": 1798718272155,
       "tarik": 1798614650285,
       "level": 1798615428986,
-      "limit": 1798638311372
+      "limit": 1798638311372,
+      "topexp": 1798891727608
     },
     "lastActiveDate": "2/1/2027",
     "activeDays": 4,
