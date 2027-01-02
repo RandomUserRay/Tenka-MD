@@ -80067,10 +80067,10 @@
     "jid": "62882006955037",
     "name": "EXECUTOR",
     "number": "62882006955037",
-    "energi": 99999,
+    "energi": 99997,
     "isPremium": false,
     "isBanned": false,
-    "exp": 1140,
+    "exp": 1155,
     "level": 1,
     "koin": 0,
     "saldo": 0,
@@ -80080,13 +80080,14 @@
     "registrationCount": 0,
     "hasClaimedRegisterReward": false,
     "unregisteredAt": null,
-    "lastSeen": "2026-12-25T23:58:17.362Z",
+    "lastSeen": "2027-01-02T12:11:10.228Z",
     "cooldowns": {
       "brat": 1798240225407,
       "bratvid": 1798240265527,
       "ytmp4": 1798240278590,
       "tebakkata": 1798243059850,
-      "menu": 1798243109112
+      "menu": 1798243109112,
+      "ytmp3": 1798891875606
     },
     "clanId": null,
     "isRegistered": false,
@@ -80096,8 +80097,8 @@
     "rpg": {},
     "inventory": {},
     "access": [],
-    "lastActiveDate": "26/12/2026",
-    "activeDays": 1
+    "lastActiveDate": "2/1/2027",
+    "activeDays": 2
   },
   "6287898053434": {
     "jid": "6287898053434",
@@ -141355,7 +141356,7 @@
       "health": 110,
       "mana": 105
     },
-    "exp": 19637,
+    "exp": 19652,
     "energi": 99999,
     "name": "Parid",
     "lastSeen": "2027-01-02T11:33:10.643Z",
