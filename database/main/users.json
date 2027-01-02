@@ -44272,15 +44272,15 @@
   },
   "6285187952793": {
     "name": "DAFFASUKAPOPICE",
-    "lastSeen": "2027-01-02T12:06:16.586Z",
+    "lastSeen": "2027-01-02T12:06:23.704Z",
     "jid": "6285187952793",
     "number": "6285187952793",
     "energi": 99999,
     "isPremium": false,
     "isBanned": false,
-    "exp": 728131,
+    "exp": 729935,
     "level": 1,
-    "koin": 0,
+    "koin": 35796,
     "unlockedFeatures": [
       "game"
     ],
@@ -44300,7 +44300,7 @@
       "casino": 1798720478234,
       "saldo": 1798720471208,
       "terima": 1798535213882,
-      "freelance": 1798720464946,
+      "freelance": 1798891580868,
       "live": 1798720431522,
       "rest": 1798639852649,
       "mancing": 1798638172281,
@@ -44387,7 +44387,7 @@
       "maxHealth": 820,
       "mana": 460,
       "maxMana": 460,
-      "stamina": 425,
+      "stamina": 415,
       "maxStamina": 460,
       "attack": 12,
       "guildId": "guild_1798536567796",
@@ -44412,8 +44412,8 @@
       "jadiPacar": 1798535213408
     },
     "lastStreamer": 1798718780712,
-    "lastActiveDate": "31/12/2026",
-    "activeDays": 18
+    "lastActiveDate": "2/1/2027",
+    "activeDays": 19
   },
   "62895383932080": {
     "jid": "62895383932080",
@@ -141353,7 +141353,7 @@
       "health": 110,
       "mana": 105
     },
-    "exp": 19577,
+    "exp": 19592,
     "energi": 99999,
     "name": "Parid",
     "lastSeen": "2027-01-02T11:33:10.643Z",
@@ -157790,7 +157790,7 @@
       "guildId": "guild_1798536567796",
       "bank": 0
     },
-    "exp": 272793,
+    "exp": 272808,
     "name": "Arkan",
     "lastSeen": "2026-12-31T12:50:30.350Z",
     "cooldowns": {
